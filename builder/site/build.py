@@ -195,7 +195,7 @@ def z(o,n):
 z("if (h.startsWith('page-'))","if (h.startsWith('culture-')) { try { return { route: 'culture', cul: decodeURIComponent(h.slice(8)) }; } catch (e) { return { route: 'explore' }; } } if (h.startsWith('page-'))")
 z("id: 'dead', tp: '',","id: 'dead', cul: '', ctp: '', tp: '',")
 z("this.docs = {}; this.ok = [];","this.trail = []; this.docs = {}; this.ok = [];")
-z("  hash() { const t = tidy(location.hash); if (this.state.route === t.route && (!t.id || t.id === this.state.id)) return;","""  mark() { const s = this.state, e = {}; for (const k of ['route', 'id', 'cul', 'ctp', 'tags', 'off', 'open', 'q', 'tp', 'f', 'n', 'a', 'b', 'done', 'tab']) e[k] = s[k]; e.y = innerWidth >= 820 ? scrollY : this.box ? this.box.scrollTop : 0; this.trail.push(e); if (this.trail.length > 60) this.trail.shift(); }
+z("  hash() { const t = tidy(location.hash); if (this.state.route === t.route && (!t.id || t.id === this.state.id)) return;","""  mark() { const s = this.state, e = {}; for (const k of ['route', 'id', 'pair', 'cul', 'ctp', 'tags', 'off', 'open', 'q', 'tp', 'f', 'n', 'a', 'b', 'done', 'tab']) e[k] = s[k]; e.y = innerWidth >= 820 ? scrollY : this.box ? this.box.scrollTop : 0; this.trail.push(e); if (this.trail.length > 60) this.trail.shift(); }
   visit(route, more) { this.go(route, { ...(route === 'culture' ? { ctp: '' } : {}), ...more }); }
   put(e) { const { y, route, ...rest } = e; this.hop = true; this.go(route, rest); setTimeout(() => { if (this.box) this.box.scrollTop = y; scrollTo(0, y); }); }
   back() { const e = this.trail.pop(); if (e) this.put(e); else this.go('explore', { tags: [], q: '' }); if (!e) this.trail = []; }
@@ -232,6 +232,16 @@ a=K.index("ks = [p.toLowerCase()"); K=K[:a]+"cd = CODE[DATA.N[c][0]] = DATA.CODE
 l("return { a: c.a, p: c.p, vb:","return { a: c.a, p: c.p, c: CODE[c.a] || c.p, code: CODE[c.a] || '', vb:")
 l("ini: '', vb: VB, prof: null, profT: '' }","ini: '', vb: VB, prof: null, profT: '', c: '' }")
 l("count: has.length === 1","hasC: !!CODE[cn], count: has.length === 1")
+# "What else they share" only makes sense for two cultures: it shows when a custom is opened from a comparison
+a=L.index("const more = all.filter("); e=L.index("\n",a)
+L=L[:a]+"""const two = s.pair && mine.includes(s.pair[0]) && mine.includes(s.pair[1]) ? s.pair : null;
+const both = two ? all.filter(c => c.id !== cur.id && c.e[two[0]] && c.e[two[1]]).sort((x, y) => (y.t === cur.t) - (x.t === cur.t) || ownN(x).length - ownN(y).length) : [];
+const moreT = two ? 'What else ' + tag(two[0]).p + ' and ' + tag(two[1]).p + ' cultures share' : '', moreN = 'See all ' + (both.length + 1), moreAll = two ? go('compare', { a: tag(two[0]).p, b: tag(two[1]).p, done: true, msg: '' }) : null;
+const more = both.slice(0, 5).map(c => ({ name: c.name, ref: ico(c.pic), top: c.t || '', open: opn({ id: c.id, pair: two }) }));"""+L[e:]
+l("page, more, hasMore: more.length > 0,","page, more, moreT, moreN, moreAll, hasMore: more.length > 0,")
+l("bt: c.e[b.a][2], open: opn({ id: c.id })","bt: c.e[b.a][2], open: opn({ id: c.id, pair: [a.a, b.a] })")
+l("const us = n => n + ' American', fav = n => s.tags.length","const us = n => n + ' American', fav = n => s.pair ? (s.pair.includes(n) || s.pair.includes(us(n)) ? 0 : 1) : s.tags.length")
+z("repOpen: false, ...(more || {}) });","repOpen: false, pair: null, ...(more || {}) });")
 if PROD:
     l("sendT: s.busy ? 'Sending…' : 'Send it for review'","sendT: s.busy ? 'Sending…' : this.me ? 'Send it for review' : 'Sign in with Google and send', signedOut: !this.me, signedIn: !!this.me, signedAs: 'Signed in as ' + (this.email || 'you') + '.', signIn: () => this.signIn(), signOut: () => this.signOut()")
     a=S.index("  async connect() {"); b=S.index("\n}\nconst plan2",a)
