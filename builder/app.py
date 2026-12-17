@@ -41,7 +41,7 @@ def app(web,route,H0):
     seg=lambda on: '' if web else '<div style="flex-shrink: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; padding: 4px; border-radius: 10px; background: #F1F2F4">'+''.join('<button type="button" onClick="{{%s}}" aria-pressed="%s" style="height: 44px; border-radius: 7px; border: 1px solid %s; background: %s; color: #1D2024; font: 600 15px %s; cursor: pointer">%s</button>'%(go,'true' if i==on else 'false','#858A92' if i==on else 'transparent','#FFFFFF' if i==on else 'transparent',FF,l) for i,(l,go) in enumerate((('Search','toExplore'),('Compare two','toCompare'))))+'</div>'
     flt='<div role="group" aria-label="Show" style="display: flex; flex-wrap: wrap; gap: 8px; flex-shrink: 0">'+CH('filters','',44)+'</div>'
     BR='<div style="font: 700 20px/24px '+FF+'; letter-spacing: -0.4px">Minwa</div>'
-    T=H(1,h1 if not web else 52,'What do we have in common?')
+    T=H(1,h1 if not web else 52,'Compare cultures')
     if web: sc['Explore']='<div style="display: flex; flex-wrap: wrap; gap: 32px 56px; align-items: flex-start"><div style="flex: 1 1 420px; min-width: 0; '+COL+'20px">'+T+sbox+sug+tg+flt+'</div><div style="flex: 1 1 420px; min-width: 0">'+feat+'</div></div>'+rows
     else: sc['Explore']='<div style="'+COL+'12px">'+BR+T+seg(0)+sbox+sug+tg+feat+flt+rows+'</div>'
     # page
@@ -60,7 +60,7 @@ def app(web,route,H0):
     gn='<div style="padding: 14px 16px; border-radius: 8px; background: #F1F2F4; font-size: 15px; line-height: 21px">This list grows as people add to it. These are common examples, not rules, and every family does things its own way.</div>'
     hd2='<div style="display: flex; gap: 10px">'+FG('a',66)+FG('b',66)+'</div>'
     if web: sc['Compare']=H(1,h1,'Compare two cultures')+form+IF('entry',pr,True)+IF('done','<div style="'+COL+'28px; border-top: 1px solid #D8DBE0; padding-top: 32px"><div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 20px">'+hd2+H(2,32,'What {{a.a}} and {{b.a}} cultures share')+'</div>'+res+gn+'</div>')
-    else: sc['Compare']=IF('entry','<div style="'+COL+'16px"><div style="'+COL+'12px">'+BR+H(1,h1,'What do we have in common?')+seg(1)+'</div>'+form+'<div style="padding-top: 8px">'+pr+'</div></div>',True)+IF('done','<div style="'+COL+'16px">'+BACK('change','Change cultures')+hd2+H(1,h1,'{{a.a}} and {{b.a}}')+H(2,22,'What they share')+res+gn+'</div>')
+    else: sc['Compare']=IF('entry','<div style="'+COL+'16px"><div style="'+COL+'12px">'+BR+H(1,h1,'Compare cultures')+seg(1)+'</div>'+form+'<div style="padding-top: 8px">'+pr+'</div></div>',True)+IF('done','<div style="'+COL+'16px">'+BACK('change','Change cultures')+hd2+H(1,h1,'{{a.a}} and {{b.a}}')+H(2,22,'What they share')+res+gn+'</div>')
     # add
     grp=lambda l,x:'<div role="group" aria-label="'+l+'" style="'+COL+'7px"><span style="'+LAB+'">'+l+'</span>'+x+'</div>'
     f=grp('This is a','<div style="display: flex; gap: 8px">'+CH('kinds','flex: 1; ')+'</div>')+FLD('What is it?','name','onName','Don’t whistle at night')

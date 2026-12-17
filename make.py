@@ -24,8 +24,8 @@ for k,u in (('vietnamese','U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A
 shutil.copy(glob.glob('node_modules/@fontsource-variable/public-sans/LICENSE')[0],'public/assets/public-sans-license.txt')
 h=h[:m.start()]+'<script src="%s"></script>\n<script src="%s" async></script>'%(app,be)+h[m.end():]
 h=re.sub(r'<link rel="stylesheet" href="https://fonts.googleapis[^>]*>','<link rel="preload" as="font" type="font/woff2" href="%s" crossorigin>'%pre,h); h=h.replace('<style>\n','<style>\n'+css,1)
-D='See which customs and beliefs cultures share. Search a custom, open a culture, or compare any two.'
-h=h.replace('<title>Minwa</title>','<title>Minwa: what cultures have in common</title>\n<meta name="description" content="%s">\n<meta property="og:title" content="Minwa: what cultures have in common">\n<meta property="og:description" content="%s">\n<meta property="og:type" content="website">\n<meta name="theme-color" content="#FFFFFF">\n<link rel="icon" href="/icon.svg" type="image/svg+xml">\n<link rel="apple-touch-icon" href="/apple-touch-icon.png">\n<link rel="manifest" href="/manifest.webmanifest">'%(D,D))
+D='Compare cultures and see the customs and beliefs they share.'
+h=h.replace('<title>Minwa</title>','<title>Minwa: Compare cultures</title>\n<meta name="description" content="%s">\n<meta property="og:title" content="Minwa: Compare cultures">\n<meta property="og:description" content="%s">\n<meta property="og:type" content="website">\n<meta name="theme-color" content="#FFFFFF">\n<link rel="icon" href="/icon.svg" type="image/svg+xml">\n<link rel="apple-touch-icon" href="/apple-touch-icon.png">\n<link rel="manifest" href="/manifest.webmanifest">'%(D,D))
 # link previews need the full address: fill this in once the site has one, for example https://minwa.example
 SITE=''
 if SITE: h=h.replace('<link rel="manifest"','<meta property="og:image" content="%s/share.png">\n<meta name="twitter:card" content="summary_large_image">\n<link rel="manifest"'%SITE)
