@@ -25,11 +25,14 @@ shutil.copy(glob.glob('node_modules/@fontsource-variable/public-sans/LICENSE')[0
 h=h[:m.start()]+'<script src="%s"></script>\n<script src="%s" async></script>'%(app,be)+h[m.end():]
 h=re.sub(r'<link rel="stylesheet" href="https://fonts.googleapis[^>]*>','<link rel="preload" as="font" type="font/woff2" href="%s" crossorigin>'%pre,h); h=h.replace('<style>\n','<style>\n'+css,1)
 D='See which customs and beliefs cultures share. Search a custom, open a culture, or compare any two.'
-h=h.replace('<title>Minwa</title>','<title>Minwa: what cultures have in common</title>\n<meta name="description" content="%s">\n<meta property="og:title" content="Minwa: what cultures have in common">\n<meta property="og:description" content="%s">\n<meta property="og:type" content="website">\n<meta name="theme-color" content="#FFFFFF">\n<link rel="icon" href="/icon.svg" type="image/svg+xml">\n<link rel="manifest" href="/manifest.webmanifest">'%(D,D))
+h=h.replace('<title>Minwa</title>','<title>Minwa: what cultures have in common</title>\n<meta name="description" content="%s">\n<meta property="og:title" content="Minwa: what cultures have in common">\n<meta property="og:description" content="%s">\n<meta property="og:type" content="website">\n<meta name="theme-color" content="#FFFFFF">\n<link rel="icon" href="/icon.svg" type="image/svg+xml">\n<link rel="apple-touch-icon" href="/apple-touch-icon.png">\n<link rel="manifest" href="/manifest.webmanifest">'%(D,D))
+# link previews need the full address: fill this in once the site has one, for example https://minwa.example
+SITE=''
+if SITE: h=h.replace('<link rel="manifest"','<meta property="og:image" content="%s/share.png">\n<meta name="twitter:card" content="summary_large_image">\n<link rel="manifest"'%SITE)
 h=h.replace('<div id="app"></div>','<div id="app"></div>\n<noscript><p style="padding:24px;font:17px/25px system-ui">Minwa needs JavaScript to show its customs. Turn it on and reload the page.</p></noscript>')
 open('public/index.html','w').write(h)
-open('public/icon.svg','w').write('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#1D2024"/><path d="M16 47V17h6l10 17 10-17h6v30" fill="none" stroke="#fff" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/></svg>')
-open('public/manifest.webmanifest','w').write('{"name":"Minwa","short_name":"Minwa","start_url":"/","display":"standalone","background_color":"#FFFFFF","theme_color":"#FFFFFF","icons":[{"src":"/icon.svg","sizes":"any","type":"image/svg+xml"}]}')
+for f in ('icon.svg','icon-192.png','icon-512.png','apple-touch-icon.png','share.png'): shutil.copy('brand/'+f,'public/'+f)
+open('public/manifest.webmanifest','w').write('{"name":"Minwa","short_name":"Minwa","start_url":"/","display":"standalone","background_color":"#FFFFFF","theme_color":"#FFFFFF","icons":[{"src":"/icon.svg","sizes":"any","type":"image/svg+xml"},{"src":"/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},{"src":"/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]}')
 shutil.copy('public_headers.txt','public/_headers')
 open('public/robots.txt','w').write('User-agent: *\nAllow: /\n')
 for f in sorted(glob.glob('public/**',recursive=True)):

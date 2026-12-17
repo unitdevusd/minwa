@@ -257,4 +257,9 @@ if PROD:
     S=re.sub(r'<meta name="claude:search"[^>]*>\n','',S)
 OUT='index.prod.html' if PROD else 'index.html'
 html=S.replace('/*LOGIC*/',K.replace('DRAWS','')+L.strip()).replace('<!--SYM-->',SY).replace('<!--T0-->',T[0]).replace('<!--T1-->',T[1])
+# the Happy bowl logo, beside the name
+def bowl(z): return '<svg aria-hidden="true" width="%d" height="%d" viewBox="5 14 86 77" style="display: block; flex-shrink: 0">'%(round(z*86/77),z)+BOWL+'</svg>'
+BOWL='''<path d="M18 32a11 11 0 0 1 22 0M56 32a11 11 0 0 1 22 0" fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="round"></path><path d="M8 46h80c0 20-11 32-26 35v7H34v-7C19 78 8 66 8 46z" fill="currentColor"></path>'''
+o="letter-spacing: -0.4px\">Minwa</div>"; assert html.count(o)==2; html=html.replace(o,"letter-spacing: -0.4px; display: flex; align-items: center; gap: 8px\">"+bowl(22)+"Minwa</div>")
+o="letter-spacing: -0.5px; cursor: pointer\">Minwa</button>"; assert html.count(o)==1; html=html.replace(o,"letter-spacing: -0.5px; cursor: pointer; display: flex; align-items: center; gap: 10px\">"+bowl(27)+"Minwa</button>")
 open(OUT,'w').write(html); print(len(html), 'Sign' in html, re.findall(r"s\.signed|signNext|patch\(g",html))
