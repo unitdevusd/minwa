@@ -1,0 +1,140 @@
+mv|fasting||Ramadan|Friends in other states call each other at sunset.
+mv|iftar|||Many join an iftar at the nearest campus or mosque.
+mv|twonames|||Most people need to explain where the Maldives are.
+mv|fusion|||Mas huni is made with canned tuna and grated coconut from the store.
+mv|freedom|Independence Day|July 26|Small groups meet for food and songs.
+mv|heritage|||Stories here often start with the sea and the risk of losing the islands.
+tl|freedom|Independence restored|May 20|Friends of Timor groups and students recall the day in 2002 when the country became free.
+tl|dayofremembrance|Santa Cruz|November 12|Vigils recall the 1991 shootings at a Dili cemetery.
+tl|fusion|||Timor coffee shows up in many American cafés.
+tl|twonames|||Families may use Tetum, Portuguese, Indonesian and English in one day.
+tl|heritage|||American solidarity groups from the 1990s still host talks and music.
+tm|freedom|Independence Day|September 27|Students share plov and dance.
+tm|fusion|||Plov made with supermarket rice and short ribs.
+tm|twonames|||Many speak Turkmen, Russian, Turkish and English.
+tm|saturday|||Parents teach the language at home or online.
+tm|eidfitr|||Often held with Turkish mosques and cultural centers.
+tm|guesttea|||Green tea stays on the table all evening.
+cy|churchlife|||Greek Orthodox parishes are the meeting place.
+cy|organizations|||Village clubs raised money for schools and refugees back home.
+cy|dayofremembrance||July 20|Groups mark the 1974 invasion and those still missing.
+cy|saturday|Greek school|Afternoons and Saturdays|Language, dance and poems for national days.
+cy|fusion|||Halloumi went from the suitcase to every grocery store.
+cy|cookout|Souvla||The long skewers barely fit in an American yard.
+cy|freedom|Independence Day|October 1|Dance groups perform at parish halls.
+bh,qa,om,ae,kw|iftar||Ramadan|Students from across the Gulf cook together.
+bh,qa,om,kw|eidfitr||End of Ramadan|Prayer at the nearest mosque, then a video call home.
+bh,qa,om,ae,kw|coffee|Gahwa||A small pot and dates come out for any visitor.
+bh,qa,ae,kw|organizations|||Student unions help newcomers find housing and friends.
+bh,qa,om,ae|nationaldress|||White robes and embroidered dresses appear on campus culture nights.
+bh,qa,om,ae|fusion|Machboos||Spiced rice, made with whatever the American store has.
+bh,qa,om,ae,kw|twonames|||Many children here grow up with Arabic at home and English at school.
+bh,qa,ae|towns|||Most live near universities and embassies, not in one neighborhood.
+om|freedom|National Day|November|Student groups share halwa and music.
+kw|fusion|||Tea, dates and American burgers at the same table.
+bn|freedom|National Day|February 23|Students cook together and wear national dress.
+bn|fusion|Nasi katok||Rice, fried chicken and sambal, made at home.
+bn|twonames|||People often have to explain where Brunei is.
+bn|iftar||Ramadan|Shared with Malaysian and Indonesian friends.
+bn|organizations|||Southeast Asian student clubs are the usual meeting place.
+bt|saturday|Nepali class|Weekends|Elders teach reading and songs at community centers.
+bt|fusion|||Momo and chili cheese from home kitchens and small groceries.
+bt|churchlife|||Hindu, Buddhist, Kirat and Christian families all have groups.
+bt|translate|||Children help grandparents with mail and doctors.
+bt|lights|Tihar|October or November|Groups sing house to house for days.
+bt|elders|||Adult day centers give grandparents a place to talk and garden.
+ye|fusion|||Saltah and mandi in strip malls, and bodega chopped cheese.
+ye|iftar||Ramadan|Dearborn's night markets stay open until early morning.
+ye|wrapgift|||Honey from home is the gift everyone wants.
+ye|translate|||Kids help run the register and read the mail.
+ye|nationaldress|||Curved daggers and sashes for weddings in banquet halls.
+bo|altar|||A shelf in a small apartment, with bowls of water each morning.
+bo|circledance|Gorshey||Open dance nights in parks and community halls.
+bo|fusion|||Momo trucks and beef noodle shops in Queens.
+bo|buddha|Saga Dawa|May or June|People give up meat and give to others.
+il|dayofremembrance|||Community centers light candles on Holocaust Remembrance Day and Israel's memorial day.
+il|cookout|Mangal|Spring|Independence Day picnics in the park.
+il|towns|||Los Angeles, New York, New Jersey and South Florida.
+kz|towns|||Brooklyn and Philadelphia have small communities.
+kz|freedom|Independence Day|December 16|Dombra music and a shared meal.
+kz|fusion|||Beshbarmak with store-bought noodles.
+kz|saturday|||Children's groups teach songs and words.
+kz|textiles|||A felt rug or wall hanging from grandmother.
+kz|twonames|||Most speak Kazakh, Russian and English.
+kg|fusion|||Dumplings and hand-pulled noodles in Chicago cafés.
+kg|freedom|Independence Day|August 31|Families picnic with games and music.
+kg|saturday|||Schools teach Kyrgyz, dance and the Manas epic.
+kg|organizations|||Truckers and new arrivals share jobs and loads.
+kg|textiles|Shyrdak||Felt rugs hang in living rooms.
+ge|churchlife|||Georgian Orthodox parishes meet in New York, New Jersey and beyond.
+ge|christmas||January 7|Orthodox Christmas, with walnut and pomegranate dishes.
+ge|fusion|Khinkali||Soup dumplings, eaten by hand, on American menus.
+ge|saturday|Sunday school|Weekends|The alphabet, songs and dance.
+tj|towns|||Brooklyn and Queens, beside Uzbek and Afghan shops.
+tj|freedom|Independence Day|September 9|Music, dance and plov.
+tj|saturday|||Families teach Tajik at home, with poems by Rudaki.
+tj|fusion|||Plov trays at school potlucks.
+tj|textiles|Suzani||Embroidered wall cloths hang at weddings.
+tj|guesttea|||Green tea with dried fruit and nuts.
+mm|saturday|||Monasteries hold Burmese class.
+mm|dayofremembrance|8888|August 8|Groups remember the 1988 uprising.
+mm|organizations|||Refugee groups help with jobs, gardens and language.
+uz|saturday|||Language and dance in Brooklyn.
+uz|fusion|||Samsa and lagman beside pizza.
+uz|doorgames|||Relatives still block the way until someone pays.
+uz|freedom|Independence Day|September 1|Families gather for music and plov.
+ps|fusion|||Musakhan rolls and knafeh at the bakery.
+ps|weeklymeal|||Friday lunch at Teta's.
+ps|organizations|||Village societies hold yearly conventions.
+mn|fusion|||Buuz sold at festivals and from home kitchens.
+mn|hair|First haircut||Family members each snip a lock and give a gift.
+mn|organizations|||Parent groups and Buddhist temples run most events.
+mn|nationaldress|Deel||Worn at new year, weddings and graduations.
+sa|eidadha|||Families gather at the mosque, then share a lamb.
+sa|fusion|Kabsa||Cooked for roommates in a college kitchen.
+sa|nationaldress|||White thobes on National Day.
+sa|organizations|||Student clubs at many universities look after newcomers.
+sa|towns|||Most live near universities, so there's no single neighborhood.
+lb|churchlife|||Maronite, Melkite and Orthodox parishes are over a century old.
+lb|organizations|||Village clubs still hold reunions.
+jo|churchlife|||Christian and Muslim families often share the same hometown clubs.
+jo|fusion|||Shawarma shops, and mansaf made with imported dried yogurt.
+jo|freedom|Independence Day|May 25|Dabke and flags at the park.
+jo|iftar||Ramadan|Sweet pancakes called qatayef after the meal.
+az|saturday|||Language, dance and carpet classes.
+az|dayofremembrance|Khojaly|February 26|Community groups hold memorials.
+az|towns|||Houston, New York and the Washington area.
+az|fusion|||Plov and kebab at backyard parties.
+az|organizations|||Cultural centers in several states host Novruz.
+sy|eidfitr|||Bakeries sell trays of maamoul.
+sy|organizations|||Families help new arrivals find homes and furniture.
+sy|weeklymeal|||A long Friday or Sunday lunch.
+iq|nowruz|Newroz|March 21|Kurdish families in Nashville dance around the fire.
+iq|fusion|||Samoon bread and kebab in strip malls.
+tr|fusion|||Doner, baklava and pide shops.
+tr|childday|Children's Day|April 23|Schools and clubs put children on stage.
+tr|iftar||Ramadan|Community centers invite the neighbors.
+am|fusion|||Lahmajun, sold by the dozen.
+af|textiles|||Rugs came first, sometimes before furniture.
+af|translate|||Children handle the phone calls.
+bd|iftar||Ramadan|Piaju, chickpeas and puffed rice from the sidewalk.
+np|april|Nepali New Year|April|Picnics and dance shows in the park.
+np|saturday|||Language and Sherpa or Newar dance classes.
+lk|saturday|Dhamma school|Sundays|Temples teach language and meditation.
+lk|newhome|||Milk boils over on an electric stove.
+lk|organizations|||School alumni clubs play cricket and raise money.
+lk|fusion|||Kottu roti at the food hall.
+my|eidfitr|Hari Raya||Rendang and ketupat for a room of mixed friends.
+my|organizations|||Student clubs host Malaysia Night.
+my|freedom|Merdeka|August 31|Badminton, nasi lemak and flags.
+my|moon|||Mooncakes shipped from a favorite shop.
+sg|reunion|||Clubs in big cities meet for hawker-style meals.
+sg|twonames|||Singlish comes out when two Singaporeans meet.
+sg|eidfitr|Hari Raya||Friends bring cookies for an open house.
+sg|organizations|||Alumni and overseas groups help newcomers.
+sg|moon|||Lanterns and snow-skin mooncakes at home.
+id|iftar||Ramadan|Fried snacks and sweet iced fruit.
+id|organizations|||Student and church groups run bazaars.
+th|nationaldress|||Worn for temple fairs and dance shows.
+th|saturday|||Temples run Thai classes and summer camp.
+th|newhome|||Nine monks, or as many as can come.

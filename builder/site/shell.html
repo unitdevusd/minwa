@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Minwa</title>
+<meta name="claude:search" content="Minwa is a web app showing which customs and beliefs cultures share. People search a custom or culture, filter by group, compare two cultures, and suggest customs that an admin approves or declines. Plain white pages with line drawings and country flags.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light}
+*{-webkit-tap-highlight-color:transparent}
+body{margin:0;background:#FFFFFF;color:#1D2024;font-family:'Public Sans',system-ui,sans-serif}
+input::placeholder,textarea::placeholder{color:#6B7078;opacity:1}
+:focus-visible{outline:3px solid #2F6FED;outline-offset:2px}
+h1:focus{outline:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<!--SYM-->
+<div id="app"></div>
+<template id="t0"><!--T0--></template>
+<template id="t1"><!--T1--></template>
+<script>
+{
+/* ---- small renderer: fills the design's templates and updates the page in place ---- */
+const HOLE = /\{\{\s*([\w.]+)\s*\}\}/g, ONE = /^\{\{\s*([\w.]+)\s*\}\}$/;
+const look = (p, sc) => p.split('.').reduce((o, k) => o == null ? undefined : o[k], sc);
+const fill = (t, sc) => { const m = t.match(ONE); return m ? look(m[1], sc) : t.replace(HOLE, (_, p) => { const v = look(p, sc); return v == null ? '' : v; }); };
+const plan = (n, sc, out) => {
+  if (n.nodeType === 3) { const v = fill(n.data, sc); if (v != null && v !== '') out.push({ n, t: String(v) }); return out; }
+  if (n.nodeType !== 1) return out;
+  if (n.localName === 'sc-if') { if (fill(n.getAttribute('value'), sc)) n.childNodes.forEach(c => plan(c, sc, out)); return out; }
+  if (n.localName === 'sc-for') { (fill(n.getAttribute('list'), sc) || []).forEach(x => { const s2 = Object.create(sc); s2[n.getAttribute('as')] = x; n.childNodes.forEach(c => plan(c, s2, out)); }); return out; }
+  const v = { n, a: {}, h: {}, c: [] };
+  for (const { name, value } of n.attributes) { const x = fill(value, sc); if (/^on/.test(name)) v.h[name.slice(2)] = x; else if (name === 'ref') v.ref = x; else if (x != null) v.a[name] = String(x); }
+  n.childNodes.forEach(c => plan(c, sc, v.c)); out.push(v); return out;
+};
+const make = v => { const d = v.n.cloneNode(false); d.__n = v.n; if (v.t == null) for (const { name, value } of [...d.attributes]) if (/^on|^ref$|^value$/.test(name) || value.includes('{{')) d.removeAttribute(name); return d; };
+const patch = (host, list) => {
+  let old = host.firstChild;
+  for (const v of list) {
+    let d = old; while (d && d.__n !== v.n) d = d.nextSibling;
+    if (d) while (old !== d) { const x = old; old = old.nextSibling; x.remove(); }
+    else host.insertBefore(d = make(v), old);
+    if (d === old) old = old.nextSibling;
+    if (v.t != null) { if (d.data !== v.t) d.data = v.t; continue; }
+    d.__h = v.h; if (v.ref) v.ref(d);
+    const field = d.localName === 'input' || d.localName === 'textarea';
+    for (const k in v.a) if (field && k === 'value') { if (d.value !== v.a[k]) d.value = v.a[k]; } else if (d.getAttribute(k) !== v.a[k]) d.setAttribute(k, v.a[k]);
+    for (const { name } of v.n.attributes) if (!/^on|^ref$|^value$/.test(name) && !(name in v.a)) d.removeAttribute(name);
+    patch(d, v.c);
+  }
+  while (old) { const x = old; old = old.nextSibling; x.remove(); }
+};
+
+/* ---- saved data and navigation ---- */
+const DRAWN = ['candle', 'bowl', 'shoe', 'eye', 'tree', 'moon', 'fire', 'env', 'tooth', 'chop', 'bath', 'hello'];
+const str = (x, n) => typeof x === 'string' ? x.slice(0, n) : '';
+const clean1 = (id, g) => ({ id, kind: g.kind === 'Belief' ? 'Belief' : 'Custom', pic: DRAWN.includes(g.pic) ? g.pic : 'candle', name: str(g.name, 80) || 'Untitled', how: str(g.how, 400), who: str(g.who, 40) || 'Unknown', scope: g.scope === 'part' ? 'part' : 'all', part: str(g.part, 60), src: str(g.src, 200), at: +g.at || 0 });
+const HASH = { explore: 'explore', compare: 'compare', add: 'add', mine: 'my-suggestions', review: 'review', rules: 'house-rules' };
+const tidy = h => { h = h.replace(/^#/, ''); if (h.startsWith('page-')) return { route: 'page', id: h.slice(5) }; const r = Object.keys(HASH).find(k => HASH[k] === h); return { route: r || 'explore' }; };
+const newId = () => Array.from(crypto.getRandomValues(new Uint8Array(8)), b => b.toString(16).padStart(2, '0')).join('');
+const NOTE = 'We can’t reach saved suggestions right now. Try again in a minute.';
+class Base {
+  constructor(start) {
+    this.state = { route: 'explore', id: 'dead', tp: '', n: 40, q: '', f: 'All', tags: [], open: '', off: {}, a: '', b: '', done: false, msg: '', kind: 'Custom', pic: 'candle', name: '', how: '', who: '', cq: '', scope: '', part: '', src: '', err: '', tab: 'Waiting', ask: 0, find: {}, link: {}, busy: false, last: null, redo: '', note: '', wipe: false, rep: '', repOpen: false, repFor: '', repErr: '', ...start, ...tidy(location.hash) };
+    this.docs = {}; this.ok = []; this.me = null; this.admin = false; this.db = null; this.ready = false;
+  }
+  setState(o) { Object.assign(this.state, o); this.draw(); window.claude?.hot?.snapshot?.(() => ({ ...this.state, busy: false })); }
+  draw() { if (this.q) return; this.q = true; queueMicrotask(() => { this.q = false; const wide = innerWidth >= 820; patch(document.getElementById('app'), plan2(wide, this.renderVals())); if (this.land) { this.land = false; const h = document.querySelector('#app h1'); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); } } }); }
+  go(route, more) {
+    this.land = true; this.setState({ route, msg: '', err: '', note: '', wipe: false, repOpen: false, ...(more || {}) });
+    const h = route === 'page' ? 'page-' + this.state.id : HASH[route]; if (h && location.hash !== '#' + h) location.hash = h;
+    if (this.box) this.box.scrollTop = 0; scrollTo(0, 0);
+  }
+  hash() { const t = tidy(location.hash); if (this.state.route === t.route && (!t.id || t.id === this.state.id)) return; if (this.state.route === 'sent' && t.route === 'add') return; this.land = true; this.setState({ ...t, err: '', msg: '', note: '', repOpen: false }); if (this.box) this.box.scrollTop = 0; scrollTo(0, 0); }
+  sug() {
+    const ok = new Map(this.ok.map(g => [g.id, g])), out = [];
+    for (const uid in this.docs) for (const [id, g] of Object.entries(this.docs[uid].items || {})) { if (!g || typeof g !== 'object') continue; const y = ok.get(id); ok.delete(id);
+      out.push({ ...clean1(id, g), uid, mine: uid === this.me, ...(y ? { ...y, st: 'Approved' } : { st: g.st === 'Declined' ? 'Declined' : 'Waiting', why: str(g.why, 80) }) }); }
+    ok.forEach(y => out.push({ ...y, st: 'Approved', mine: false }));
+    return out.sort((x, y) => y.at - x.at);
+  }
+  hasMine() { const d = this.docs[this.me]; return !!d && (Object.keys(d.items || {}).length + Object.keys(d.reports || {}).length) > 0; }
+  reports() { const out = []; for (const uid in this.docs) for (const [id, x] of Object.entries(this.docs[uid].reports || {})) if (x && !x.done) out.push({ id, uid, page: str(x.page, 60), name: str(x.name, 80), note: str(x.note, 400), at: +x.at || 0 }); return out.sort((x, y) => y.at - x.at); }
+  mineRef() { return this.db && this.me ? this.db.doc('sug/' + this.me) : null; }
+  why(e) { return !this.db || !this.me ? 'You need to be signed in to Claude to send this.' : e && e.code === 'invalid_argument' ? 'For now, Minwa only takes suggestions from people the owner has invited to edit.' : 'It didn’t send. Check your connection and try again.'; }
+  async putMine(o) { const ref = this.mineRef(); if (!ref) throw {}; const now = await ref.get(); return now.exists ? ref.update(o) : ref.set(o); }
+  async submit(g) {
+    const s = this.state, waiting = this.sug().filter(x => x.mine && x.st === 'Waiting').length;
+    if (waiting >= 10) return this.setState({ err: 'You have 10 suggestions waiting. Give the admin time to catch up.' });
+    const id = s.redo && this.sug().some(x => x.mine && x.id === s.redo && x.st !== 'Approved') ? s.redo : newId();
+    this.setState({ busy: true, err: '' });
+    try { await this.putMine({ items: { [id]: { ...g, st: 'Waiting', why: '', at: Date.now() } } }); this.setState({ busy: false, last: g, redo: '', name: '', how: '', who: '', cq: '', scope: '', part: '', src: '', kind: 'Custom', pic: 'candle' }); this.go('sent'); }
+    catch (e) { this.setState({ busy: false, err: this.why(e) }); }
+  }
+  async report(page) {
+    const note = this.state.rep.trim(); if (!note) return this.setState({ repErr: 'Say what’s wrong first.' }); if (this.state.busy) return; this.setState({ busy: true });
+    try { await this.putMine({ reports: { [newId()]: { page: page.id, name: page.name, note, at: Date.now(), done: false } } }); this.setState({ busy: false, repOpen: false, repFor: page.id, rep: '' }); }
+    catch (e) { this.setState({ busy: false, repErr: this.why(e) }); }
+  }
+  async act(f) { if (this.state.busy) return; this.setState({ busy: true, note: '' }); try { await f(); this.setState({ busy: false, ask: 0 }); } catch (e) { this.setState({ busy: false, note: 'That didn’t save. Try again.' }); } }
+  approve(g, link) { const { kind, pic, name, how, who, scope, part, src, at } = g; return this.act(() => this.db.doc('approved/' + g.id).set({ kind, pic, name, how, who, scope, part, src, at, link, okAt: Date.now() })); }
+  decline(g, why) { return this.act(() => this.db.doc('sug/' + g.uid).update({ items: { [g.id]: { st: 'Declined', why } } })); }
+  undo(g) { return this.act(async () => { if (g.st === 'Approved') { const own = this.docs[g.uid]; if (!g.uid || !own) { /* the sender deleted theirs: keep a copy so it can be reviewed again */ const { kind, pic, name, how, who, scope, part, src, at } = g; await this.putMine({ items: { [g.id]: { kind, pic, name, how, who, scope, part, src, at, st: 'Waiting', why: '' } } }); } await this.db.doc('approved/' + g.id).delete(); } else await this.db.doc('sug/' + g.uid).update({ items: { [g.id]: { st: 'Waiting', why: '' } } }); }); }
+  reportDone(x) { return this.act(() => this.db.doc('sug/' + x.uid).update({ reports: { [x.id]: { done: true } } })); }
+  dropItem(id) { return this.act(async () => { const ref = this.mineRef(), d = JSON.parse(JSON.stringify((await ref.get()).data() || {})); if (d.items) delete d.items[id]; await ref.set(d); }); }
+  wipe() { return this.act(async () => { await this.mineRef().delete(); this.setState({ wipe: false }); }); }
+  async connect() {
+    if (!window.claude?.use) return;
+    const [db, user] = await Promise.all([claude.use('db'), claude.use('user')]);
+    if (!db) return; this.db = db; this.me = (await user?.id?.()) || null; this.admin = !!(await user?.canEdit?.()); this.draw();
+    const late = setTimeout(() => this.setState({ note: NOTE }), 10000), good = sn => { if (!sn.metadata.fromCache) { clearTimeout(late); if (this.state.note === NOTE) this.setState({ note: '' }); } }, bad = () => { clearTimeout(late); this.setState({ note: NOTE }); };
+    db.collection('approved').onSnapshot(sn => { this.ok = sn.docs.map(d => { const g = d.data(); return { ...clean1(d.id, g), link: str(g.link, 60) || 'new', okAt: +g.okAt || 0 }; }); good(sn); this.draw(); }, bad);
+    if (this.admin) db.collection('sug').onSnapshot(sn => { this.docs = {}; sn.docs.forEach(d => { this.docs[d.id] = d.data(); }); this.draw(); }, bad);
+    else if (this.me) db.doc('sug/' + this.me).onSnapshot(d => { this.docs = d.exists ? { [this.me]: d.data() } : {}; this.draw(); }, bad);
+  }
+}
+const plan2 = (wide, vals) => { const out = []; document.getElementById(wide ? 't1' : 't0').content.childNodes.forEach(n => plan(n, vals, out)); return out; };
+
+/*LOGIC*/
+
+/* ---- start ---- */
+const boot = saved => {
+  const app = window.__app = new App(saved && typeof saved === 'object' ? saved : {});
+  for (const k of ['click', 'input', 'submit']) document.getElementById('app').addEventListener(k, ev => {
+    for (let n = ev.target; n && n.id !== 'app'; n = n.parentNode) { const f = n.__h && n.__h[k === 'input' ? 'change' : k]; if (typeof f === 'function') { if (k === 'submit') ev.preventDefault(); f(ev); return; } }
+  });
+  addEventListener('hashchange', () => app.hash());
+  let w = innerWidth >= 820; addEventListener('resize', () => { if (w !== innerWidth >= 820) { w = !w; app.draw(); } });
+  app.draw(); app.connect();
+};
+const hot = window.claude?.hot;
+if (hot?.ready) hot.ready(boot); else boot(hot?.data);
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,198 @@
+luckyfood|Lucky foods for the new year|
+midnight|Loud noise at midnight on New Year's|
+firstfoot|The first visitor of the new year brings your luck|
+watchnight|People pray as the new year begins|
+firejump|Jumping over fire for good luck|The flames are said to take away sickness and bad luck, so you start fresh.
+picnic|Families picnic outside to welcome spring|
+doorgames|The groom must pay or play games to reach the bride|
+strings|Blessing strings are tied on the wrist|
+glass|A glass or plate is broken at the wedding|
+ululate|Women make a high, trilling call to celebrate|It's called ululating. You'll hear it at weddings and when there's good news.
+sacredfire|The couple circle a fire or an altar|
+mirror|The couple first see each other in a mirror|
+sharedcup|The couple drink from the same cup|
+kingqueen|The couple are treated like royalty|
+bouquet|Wedding charms and tosses for luck|
+dough|Something sticky goes on the newlyweds' door|If it sticks, so will the marriage.
+hundred|A party when the baby is 100 days old|
+choose|A baby picks an object that shows its future|
+firstrice|A ceremony for the baby's first food|
+tooth|A party for the baby's first tooth|
+losttooth|What to do with a lost baby tooth|
+haircut|The baby's first haircut is a ceremony|
+firststeps|A ceremony for the baby's first steps|
+nopraise|Don't praise a baby too much|
+babyname|How a baby gets its name|
+birthdaysoup|A special food for birthdays|
+sixty|A big celebration at age 60|In the Asian zodiac, the cycle starts over at sixty, so it's like being born again.
+comingofage|A ceremony for becoming an adult|
+days|Prayers on set days after a death|
+altar|A place at home to honor ancestors|
+firstsip|Pouring out a drink for the ancestors|
+leaveit|Cleanse yourself after a funeral|
+firstcustomer|The first customer brings the day's luck|
+bargain|People bargain at the market|
+cards|Give and receive with both hands|
+organizations|Communities started their own groups and businesses|
+ricewaste|Don't waste a grain of rice|
+pour|Pour for others, not for yourself|
+coffee|Coffee has its own ceremony|
+cupreading|Fortunes are read in a coffee or tea cup|
+iftar|Breaking the Ramadan fast together at sunset|
+fasting|People fast as a form of prayer|
+weeklymeal|A big family meal every week|
+doublefold|The family makes dumplings together|
+takeplate|Guests take food home|
+soup|The soup or dish you eat when you're sick|
+soulfood|Great dishes that came from hard times|
+cookout|Grilling outdoors with family and friends|
+kimchi|Families make a winter's worth of food together|
+holidaytable|The dish every holiday needs|
+bow|Greetings without a handshake|
+dap|Greeting each other with a nod|
+handkiss|Greet the elders first|
+kinterms|Every older person is an auntie or uncle|
+feet|Don't touch heads or point your feet at people|The head is seen as the highest part of a person, and the feet as the lowest.
+cheekkiss|People greet with a kiss on the cheek|
+nose|People greet by touching noses|
+threshold|Don't step on the doorsill|Step over it. Spirits, owners or luck live there.
+gifts|Gifts you should never give|
+wrapgift|Don't open a gift in front of the giver|
+thirteen|The number 13 is unlucky|
+eyetwitch|A twitching eye means news is coming|
+talkingabout|Signs that someone is talking about you|Burning ears, hiccups or a sneeze: your body gets the news first.
+sneeze|Wait if someone sneezes before you leave|
+cat|A cat crossing your path means something|
+mirrorladder|Broken mirrors and ladders bring bad luck|
+zodiac|The year you were born has an animal|
+astro|Astrology helps choose a husband or wife|
+luckydate|Choosing a lucky date for big events|
+dream|Dreams tell you what's coming|
+wish|Ways to make a wish|
+amulet|Charms that protect you|
+smoke|Smoke clears out bad energy|
+eclipse|Beliefs about eclipses|
+houseluck|Where things go in the house affects your luck|
+ghostlady|The ghost of a woman in white|
+sleepparalysis|A spirit sits on your chest while you sleep|
+babysees|Babies can see spirits|
+doorguard|Something by the front door keeps harm out|
+bottletree|Bottles hung in a tree catch bad spirits|
+newhome|A ceremony for moving into a new home|
+spirithouse|A small house outside for the spirits|
+excuseme|Ask the spirits for permission before you pass|
+jinn|Jinn, unseen beings who live beside us|
+littlefolk|Small spirits that play tricks and hide things|
+water|Water spirits that pull people under|
+meetsoul|A lost soul can be called home|
+shaman|Healers who talk to the spirits|
+floorlife|Sitting, eating and sleeping on the floor|
+reuse|Saving and reusing everything|
+harvest|A harvest feast to give thanks|
+lights|Festivals of light|
+holi|A festival of throwing colors|
+raksha|A day for brothers and sisters|
+eidadha|Eid al-Adha, when meat is shared|One part for family, one for friends, one for those in need.
+eidfitr|Eid al-Fitr, the feast after Ramadan|
+christmas|How each culture celebrates Christmas|
+easter|Easter eggs and traditions|
+solstice|Celebrating the longest night of the year|
+dragonboat|Dragon boat races|
+starlovers|A festival for two stars in love|
+rain|Water and rain festivals|
+kites|Flying kites|
+childday|A holiday for children|
+dashain|A festival of good beating evil|
+freedom|Independence and freedom days|
+dayofremembrance|Days to remember those who were lost|
+heritage|Months and weeks that celebrate a culture|
+halloween|Costumes and masks to scare off spirits|
+love|How each culture does Valentine's Day|
+homecoming|Homecoming, when everyone comes back|
+horses|Horse racing and riding contests|
+call|Call and response|One person calls out, and everyone answers.
+anthem|Songs that make everyone stand|
+merit|Giving to others brings blessings|
+pilgrimage|Walking or traveling to a holy place|
+fiesta|Every town celebrates its patron saint|
+prayerflags|Prayer flags in the wind|Every flap is said to send a blessing.
+maskdance|Masked dances|
+circledance|Dancing in a circle|
+lineup|The dance everyone knows|
+drum|Drums at the center of everything|
+epic|Long stories that are sung from memory|
+trickster|Stories where a small, clever animal wins|
+dozens|A game of trading insults|Nobody's mad. If you get mad, you lose.
+stepping|Stepping, making rhythm with the body|Stomp, clap, shout, repeat.
+puppets|Shadow puppets and puppet shows|
+nationaldress|Traditional clothes for special days|
+headwrap|Headwraps and hats with meaning|
+textiles|Handmade cloth with meaning|
+hair|What hair and braids mean|
+barber|The barbershop is where everyone talks|
+tattoo|Tattoos and marks with meaning|
+facepaint|Painting the face|
+rangoli|Art drawn on the ground for guests|
+calligraphy|Beautiful handwriting as an art|
+falcon|Hunting with falcons and eagles|
+cupping|Cupping to heal the body|Warm cups leave round marks on the skin, and people say they pull out what's wrong.
+coining|Scraping the skin with a coin to heal|A coin and some oil leave red lines, and are said to let out the "bad wind" that made you sick.
+warmwater|Drink warm water, not cold|
+cureall|A home remedy for everything|
+massage|Traditional massage|
+mancala|Mancala, the game of seeds and holes|
+stones|Jacks and tossing stones|Toss one up, grab the others, and catch it before it falls. All with one hand.
+doubledutch|Jump rope|
+handgames|Clapping games|
+playcards|Playing cards together|
+tiles|Dominoes and tile games|
+backgammon|Backgammon|
+chess|Chess and other board games|
+yut|Holiday games|Sticks, dice and a lot of shouting.
+takraw|Kicking games where the ball can't touch the ground|
+kabaddi|Tag games|
+wrestle|Traditional wrestling|
+streetlights|Be home before dark|
+tipping|Tipping at restaurants|
+fridaynight|High school football on Friday nights|
+superbowl|The big game is like a holiday|
+prom|Prom, the last dance of high school|
+graduation|The whole family celebrates a graduation|
+groundhog|Animals that predict the weather|
+divinenine|Fraternities and sororities|
+secondline|Dancing behind a brass band in the street|
+reddrink|Red drinks with meaning|
+peoplehood|Asking "Who are your people?"|
+saturday|Language school on weekends|
+twonames|One name at school, another at home|
+removeshoesparty|Everyone's shoes pile up at the door at parties|
+fusion|Dishes that mix two cultures|
+towns|Neighborhoods that feel like home|
+newroots|Old festivals in a new country|
+careers|The whole family helps you do well in school|
+lei|Giving flowers to wear around the neck|
+carnival|Carnival|
+jonkonnu|Jonkonnu, masked dancing at Christmas|
+rootwork|Healing and protection with roots and herbs|
+flyhome|Stories of people who flew home to Africa|
+maroons|Towns built by people who escaped slavery|
+redrice|Rice cooked in one pot|
+okra|Cooking with okra|
+pounding|Pounded or mashed food, like fufu|
+twins|Twins are special|
+crossroads|Spirits live at the crossroads|
+marketwomen|Women who run the market|
+fieldsong|Work songs|
+headload|Carrying things on the head|
+cattle|Cattle are treated like family|
+beads|Beads with meaning|
+threekings|The Three Kings bring gifts|
+posadas|Acting out Mary and Joseph's search for a room|
+pinata|Breaking a piñata|
+serenata|Singing under someone's window|
+oldyear|Burning a dummy of the old year|
+corn|Corn at the heart of every meal|
+mate|Sharing mate, a tea, from one cup|
+pachamama|Feeding Mother Earth|
+sobremesa|Staying at the table to talk after a meal|
+compadres|Godparents become family|

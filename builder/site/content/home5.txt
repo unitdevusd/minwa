@@ -1,0 +1,263 @@
+%L|eye|Mal de ojo||A strong look can make a baby cry all night. An egg or a red thread helps.
+%L|days|Novena||Nine nights of rosary, coffee and bread after a burial.
+%L|woodknock|Tocar madera||Knock on wood without legs.
+%L|comingofage|Quinceañera|15th birthday|A Mass, a waltz with Dad and a court of friends.
+%L|purse|||A bag on the floor loses its money.
+%L|cheekkiss|||A kiss on the cheek for hello and again for goodbye.
+%L|hotcold|||Don't iron and then open the fridge.
+%L|rest|La cuarentena||Forty days with soup, a covered back and no chores.
+%L|christmas|Nochebuena|December 24|The big dinner starts late, and gifts open at midnight.
+%L|easter|Semana Santa||Processions, carpets of flowers, fish and the beach.
+%L|bigmama|Abuela||Sunday, advice and the recipe nobody wrote down.
+%L|kinterms|Tío, tía||Mom's friends count, too.
+%L|bowl|||"¿Ya comiste?" is not really a question.
+%L|takeplate|||Leftovers leave in margarine tubs.
+%L|elders|||Grandparents often live with the family, and their word counts.
+%L|thirteen|Martes 13||"On Tuesday, don't marry or set sail."
+%L|fiesta|Fiestas patronales||The town's saint gets music, rides, food and fireworks.
+%L|dead|Día de los Difuntos|November 1 and 2|Families bring flowers, food and talk to the cemetery.
+%L|gravevisit|All Souls' Day|November 2|Graves are washed, painted and covered in flowers.
+%L|luckyfood|Twelve grapes|December 31|One wish for every stroke of midnight.
+%L|newclothes|||Yellow underwear for money, red for love.
+%L|midnight|||Run around the block with a suitcase if you want to travel.
+%L|cureall|||Chamomile, oregano, lime, honey and vapor rub.
+%L|wethair|||Don't go out with wet hair or bare feet.
+%L|babyname|||Two last names, one from each side.
+%L|losttooth|Ratón Pérez||A mouse trades a coin for the tooth under the pillow.
+%L|nopraise|||Touch the baby after you say how cute it is.
+%L|repast|||Neighbors arrive with coffee, bread and chairs.
+%L|churchlife|||Baptisms, first communions and the feast after.
+%L|playcards|||Spanish cards and a lot of signals.
+%L|dream|||Dreaming of teeth means a death, and someone always knows the lottery number.
+%L|soup|||Caldo for colds, heartbreak and hangovers.
+%L|hair|||Long braids, Sunday curls and opinions from your aunts.
+%L|clean|||Sweep the house before midnight and throw the old year out.
+%L|handkiss|||Greet everyone in the room, one by one.
+%L|barber|||Soccer on the screen, and a fresh cut before every party.
+%L|sharedwork|||Neighbors raise roofs, clear roads and cook for the crew.
+es|eye|Mal de ojo||Red thread or a small jet hand for babies.
+es|woodknock|Tocar madera||Said and done at once.
+es|thirteen|Martes 13||The unlucky day is Tuesday.
+es|luckyfood|Las doce uvas|December 31|Twelve grapes with twelve bells, and nobody chews properly.
+es|newclothes|||Red underwear, ideally a gift.
+es|easter|Semana Santa||Hooded brotherhoods carry heavy floats to slow drums.
+es|christmas|Nochebuena|December 24|Seafood, turrón and Midnight Mass.
+es|cheekkiss|Dos besos||Two kisses, right cheek first.
+es|losttooth|Ratoncito Pérez||The mouse was born in a story written for a boy king.
+es|fiesta|Fiestas patronales||Every village has its week. Some run with bulls, some throw tomatoes.
+es|babyname|||Two last names, and no one changes theirs at marriage.
+es|dead|Todos los Santos|November 1|Chrysanthemums, and sweets called saint's bones.
+es|gravevisit|Todos los Santos|November 1|Families clean and flower the graves.
+es|wish|||Wishes float on a paper lantern or a dandelion.
+es|takeplate|||Tapas are for sharing, never for one.
+es|onedish|Paella|Sunday|Purists eat from the pan with a spoon.
+es|bigmama|||Croquettes from the abuela can't be copied.
+es|kinterms|Tío, tía||Also what friends call each other.
+es|bread|||Dropped bread was once kissed, and it's still set right side up.
+es|circledance|Sardana||Catalans hold hands in a ring in the square.
+es|drum|||Towns in Aragon drum all night in Holy Week.
+es|horses|||Riders jump the fire on St. Anthony's night.
+es|firejump|San Juan|June 23|Jump the bonfire, then run into the sea.
+es|nationaldress|||Flamenco dresses at the fair, regional dress at fiestas.
+es|billfight|||"I'll get this one, you get the next."
+es|playcards|Mus||Partners cheat with their faces, legally.
+es|churchlife|||Baptisms and first communions fill the calendar.
+es|lights|||Towns compete for the brightest Christmas streets.
+es|hotcold|||Beware of drafts.
+es|carnival|Carnaval|Before Lent|Cádiz sings jokes, and Tenerife crowns a queen in a giant costume.
+es|soup|Caldo, sopa de ajo||Garlic soup for cold mornings.
+es|picnic|Romería||A pilgrimage with a saint, carts and lunch.
+es|pilgrimage|Camino de Santiago||People have walked it for over a thousand years.
+es|reunion|||August means everyone is back in the village.
+es|cashgift|||Guests pay for their plate, and then some.
+mx|altar|Ofrenda|Late October|Marigolds, bread, salt, water and photographs.
+mx|ghostlady|La Llorona||She weeps by the river for her children.
+mx|shaman|Curandera||Herbs, prayer and an egg for a cleansing.
+mx|smoke|Copal||Resin smoke opens ceremonies and welcomes the dead.
+mx|anthem|El Grito|September 15|The president rings the bell and shouts "¡Viva México!"
+mx|freedom|Independence Day|September 16|The day after the Grito comes the parade.
+mx|textiles|Huipil, rebozo||Each town's weaving has its own designs.
+mx|nationaldress|||China poblana, charro suits and embroidered blouses.
+mx|moneydance|Baile del billete||Guests pin bills on the couple.
+mx|sacredfire|El lazo||A rope or rosary loops the couple together.
+mx|strings|||Red thread on a baby's forehead stops hiccups.
+mx|epic|Corridos||Ballads tell of heroes, loves and outlaws.
+mx|facepaint|Calaveras||Sugar-skull faces for Day of the Dead.
+mx|eclipse|||Pregnant women wear a safety pin or red underwear.
+mx|savings|Tanda||Friends and coworkers take turns at the pot.
+mx|trickster|Tío Coyote||Rabbit fools Coyote again and again.
+mx|firstcustomer|Persignarse||Vendors make a cross with the first bill.
+mx|bargain|||"¿Cuánto es lo menos?"
+mx|amulet|Ojo de venado||A deer's-eye seed for babies.
+mx|littlefolk|Chaneques, duendes||They hide your keys and guard the woods.
+mx|refuse|||Say no, and you'll get a bigger plate.
+mx|pilgrimage|Guadalupe|December 12|Millions walk to the basilica.
+mx|maskdance|Viejitos, diablos||Old-man masks and devil dances.
+mx|handgames|||Clapping games like "Chocolate" fill recess.
+gt|kites|Barriletes gigantes|November 1|Giant kites in Sumpango and Santiago carry messages to the dead.
+gt|textiles|Huipil||Maya women's blouses show town and family.
+gt|nationaldress|Traje||Worn daily by many Maya women.
+gt|smoke|Pom||Copal rises at the church steps in Chichicastenango.
+gt|maskdance|||Dances of the conquest, deer and monkeys.
+gt|ghostlady|La Siguanaba||A beautiful woman with the face of a horse.
+gt|littlefolk|El Sombrerón||A tiny man in a big hat who braids girls' hair.
+gt|harvest|||Maya communities bless seeds before planting.
+gt|holidaytable|Fiambre|November 1|A cold salad with dozens of ingredients.
+gt|freedom|Independence Day|September 15|Torch runs and school bands.
+gt|strings|||Red bracelets guard babies.
+hn|freedom|Independence Day|September 15|Drumlines march for hours.
+hn|ghostlady|La Sucia||She waits at the creek at night.
+hn|littlefolk|El Duende||He likes girls with long hair.
+hn|circledance|Punta||Garifuna rhythm, now everyone's.
+hn|nationaldress|||Full skirts trimmed with ribbon or corn husks.
+hn|textiles|||Lenca women shape black and white clay.
+hn|rain|Lluvia de peces|May to July|Yoro celebrates the year it "rains fish".
+hn|carnival|La Ceiba|May|A street fair and parade for San Isidro.
+sv|ghostlady|La Siguanaba||She laughs, and her face turns into a horse's.
+sv|littlefolk|El Cipitío||A boy with backward feet who eats ashes.
+sv|freedom|Independence Day|September 15|Bands, batons and flags.
+sv|holidaytable|Panes con pavo|December|Turkey sandwiches dripping with sauce.
+sv|lights|Día de los Farolitos|September 7|Towns glow with paper lanterns.
+sv|textiles|Añil||Indigo dye has come back as an art.
+sv|nationaldress|||White cotton with bright embroidery.
+sv|firejump|Bolas de fuego|August 31|Teams throw fireballs in Nejapa.
+ni|maskdance|El Güegüense|January|A masked comedy that mocks colonial rulers.
+ni|ghostlady|La Cegua||She appears to unfaithful men on dark roads.
+ni|littlefolk|Duendes||They leave gifts, then take children away.
+ni|freedom|Independence Day|September 14 and 15|Drumlines, and a battle remembered.
+ni|nationaldress|Huipil||White blouses and wide skirts spin on stage.
+ni|holidaytable|Nacatamal, gallina rellena|December 24|Steamed overnight.
+ni|epic|||A country that memorizes the poems of Rubén Darío.
+ni|circledance|Palo de Mayo|May|Bluefields dances around the maypole.
+cr|ghostlady|La Segua, La Llorona||Told to anyone riding home late.
+cr|freedom|Faroles|September 14|Children march with homemade lanterns.
+cr|pilgrimage|Romería|August 2|Crowds walk to the Virgin in Cartago.
+cr|textiles|Carretas||Painted oxcarts, each with its own song.
+cr|nationaldress|||Ruffled skirts and white shirts.
+cr|dap|"Pura vida"||Hello, goodbye, thanks and all is well.
+cr|hotcold|||Coffee on a hot day doesn't count.
+cr|horses|Tope|December 26|Riders parade through San José.
+pa|nationaldress|Pollera||Hand-stitched, with gold chains and beaded hair combs.
+pa|carnival|Carnaval|Before Lent|Two streets of Las Tablas compete for four days.
+pa|textiles|Mola||Guna women layer and cut cloth into pictures.
+pa|ghostlady|La Tulivieja||She searches the riverbanks for her child.
+pa|maskdance|Diablicos|Corpus Christi|Devils dance with castanets.
+pa|freedom|November holidays|November|Five patriotic days of drums and brass.
+pa|drum|||Congo drummers tell the story of escaped Africans.
+pa|maroons|Cimarrones, Congos||Towns on the Caribbean coast act out their ancestors' freedom.
+co|carnival|Carnaval de Barranquilla|Before Lent|Cumbia, marimondas and the funeral of Joselito.
+co|maskdance|Marimonda||Long nose, big ears and no respect.
+co|lights|Día de las Velitas|December 7|Candles line every sidewalk.
+co|nationaldress|Sombrero vueltiao||A woven hat with symbols of the Zenú.
+co|textiles|Mochila||Wayuu and Arhuaco bags tell clan stories.
+co|circledance|Cumbia||Women carry candles and the circle turns.
+co|maroons|San Basilio de Palenque||A town freed in the 1600s still speaks its own language.
+co|homegoing|Lumbalú||Palenque sings its dead home for nine nights.
+co|ghostlady|La Patasola||One leg, and no mercy for men in the forest.
+co|epic|Vallenato||An accordion carries the news.
+co|savings|Natillera||Friends save all year for December.
+co|freedom|Independence Day|July 20|Flags on every house.
+co|hair|||In Palenque, braids are said to have held maps and seeds.
+ve|nationaldress|Liqui liqui, joropo dress||For the plains and for weddings.
+ve|holidaytable|Hallacas|December|The whole family wraps them, with one job each.
+ve|maskdance|Diablos Danzantes|Corpus Christi|Devils in red masks kneel before the church.
+ve|drum|San Juan|June 24|Drums on the coast play all night.
+ve|ghostlady|La Sayona||She visits unfaithful husbands.
+ve|epic|Joropo||Harp, maracas and improvised verses.
+ve|savings|Susu, bolso||Coworkers take turns.
+ve|freedom|Independence Day|July 5|Parades and flags.
+ve|churchlife|Misas de aguinaldo|December|Dawn Mass, once reached on roller skates in Caracas.
+ec|dead|Día de los Difuntos|November 2|Bread babies and thick purple colada morada.
+ec|holidaytable|Fanesca|Holy Week|A soup with twelve grains and salt cod.
+ec|harvest|Inti Raymi|June|Dancers circle the square for the sun and the corn.
+ec|textiles|||Otavalo weavers sell ponchos and tapestries on Saturdays.
+ec|maskdance|Diablada de Píllaro|January 1 to 6|Horned masks fill the town.
+ec|nationaldress|||Embroidered blouses, gold beads and felt hats.
+ec|epic|||Marimba and verses keep Afro-Ecuadorian history in Esmeraldas.
+ec|sharedwork|Minga||The whole community turns out to work.
+ec|shaman|Limpia||Herbs, an egg and a puff of smoke clear bad air.
+ec|freedom|First Cry of Independence|August 10|The first call came in 1809.
+pe|harvest|Inti Raymi|June 24|Cusco welcomes the sun in Quechua.
+pe|textiles|||Andean cloth carries mountains, rivers and stars.
+pe|nationaldress|||Layered skirts and hats that show the village.
+pe|haircut|Rutuchi||Guests each cut a lock and leave a gift.
+pe|sharedwork|Minka||Today for you, tomorrow for me.
+pe|maskdance|La Diablada|February|Puno dances for the Virgin of Candelaria.
+pe|cookout|Pachamanca||Meat and potatoes cook in the ground with hot stones.
+pe|fusion|Chifa, Nikkei||Chinese and Japanese Peruvians shaped the national menu.
+pe|drum|Cajón||A wooden box became an instrument in Afro-Peruvian hands.
+pe|pilgrimage|Señor de los Milagros|October|Purple robes fill Lima.
+pe|freedom|Fiestas Patrias|July 28|Every house must fly the flag.
+pe|dead|Día de los Muertos|November 1|Bread babies and lunch at the grave.
+pe|luckyfood|||Grapes, lentils in your pocket and yellow everywhere.
+bol|dead|Todos Santos, Ñatitas|November 1, 2 and 8|Tables for souls, and flowers for decorated skulls.
+bol|carnival|Carnaval de Oruro|Before Lent|Devils, Morenada and thousands of dancers for the Virgin of the Mine.
+bol|maskdance|Diablada||Horned masks that took months to make.
+bol|nationaldress|Pollera, bowler hat||Worn with pride by cholitas.
+bol|haircut|Rutucha||The first cut earns gifts, or an animal.
+bol|sharedwork|Ayni||Help given will be returned.
+bol|luckydate|Alasitas|January 24|Buy a tiny house, car or diploma from Ekeko's market, and it may come true.
+bol|shaman|Yatiri||Coca leaves are read.
+bol|textiles|||Weavers of Jalq'a and Tarabuco tell stories in thread.
+bol|freedom|Independence Day|August 6|Marches and salteñas.
+bol|harvest|Willkakuti|June 21|Hands rise to the first sun of the Aymara new year.
+py|textiles|Ñandutí||Lace like a spider's web.
+py|nationaldress|Ao po'i||Fine embroidered cotton.
+py|pilgrimage|Caacupé|December 8|Pilgrims walk through the night.
+py|firejump|San Juan ára|June 24|Walk on coals, climb the greased pole, chase the burning ball.
+py|littlefolk|Pombero||Leave him tobacco and honey, and he'll leave you alone.
+py|fiesta|Kambá la Mercé|September|Afro-Paraguayan drums honor Our Lady of Mercy.
+py|freedom|Independence Day|May 14 and 15|Mother's Day falls on the same day.
+py|dead|||Crosses get a white cloth on the Day of the Cross.
+py|cureall|Pohã ro'yrã||Fresh herbs pounded for tereré.
+py|holidaytable|Chipa|Holy Week|Families bake it in the clay oven.
+cl|freedom|Fiestas Patrias|September 18|Empanadas, cueca and kites, for at least two days.
+cl|kites|Volantines|September|The sky fills in the national week.
+cl|nationaldress|Huaso||Short poncho, flat hat and spurs.
+cl|circledance|Cueca||A couple circles, handkerchiefs in the air.
+cl|harvest|We Tripantu|June 24|The Mapuche new year begins at the river.
+cl|shaman|Machi||Mapuche healers drum before a carved step pole.
+cl|cookout|Curanto||Shellfish and meat steam in a hole in Chiloé.
+cl|maskdance|La Tirana|July|Devils dance for the Virgin in the desert.
+cl|littlefolk|El Trauco||A forest dwarf from Chiloé.
+cl|luckyfood|Lentils|December 31|A spoonful at midnight brings money.
+cl|sharedwork|Minga||Neighbors once pulled whole houses with oxen.
+cl|textiles|||Mapuche silver and woven ponchos.
+ar|cookout|Asado|Sunday|The asador gets applause.
+ar|christmas|Nochebuena|December 24|Vitel toné, fireworks and summer heat.
+ar|fiesta|Friends' Day|July 20|Restaurants fill with old friends.
+ar|nationaldress|Gaucho||Poncho, wide trousers and a silver knife.
+ar|horses|Doma||Riders test wild horses at festivals.
+ar|circledance|Chacarera, tango||One in a ring, the other in an embrace.
+ar|pilgrimage|Luján|October|A long walk to the basilica.
+ar|altar|Gauchito Gil, Difunta Correa||Red flags and water bottles line the highways.
+ar|freedom|Independence Day|July 9|Locro and hot chocolate.
+ar|luckyfood|Ñoquis|29th of each month|Put money under the plate.
+ar|playcards|Truco||Half the game is lying.
+ar|fusion|||Italian, Spanish and Jewish kitchens share one street.
+uy|luckyfood|Ñoquis|29th of each month|A coin goes under the plate.
+uy|drum|Candombe||Three drums and an African heart.
+uy|carnival|Carnaval, Las Llamadas|January to March|One of the longest carnivals anywhere.
+uy|cookout|Asado||Wood, never gas.
+uy|horses|Semana Criolla|Holy Week|Gaucho riding fills the capital.
+uy|water|Iemanjá|February 2|Boats with candles and melon go out to sea.
+uy|nationaldress|Gaucho||Beret, scarf and boots.
+uy|freedom|Independence Day|August 25|Nostalgia Night parties come the night before.
+uy|playcards|Truco||Best played with a partner who reads your eyebrows.
+uy|epic|Payada||Two guitar poets duel in verse.
+mx,gt,hn,sv,ni,co,ve,ec,pe,bol,pa,cr|amulet|||Red bracelets, holy medals or a seed on a cord.
+ar,uy,py,cl|amulet|||A red ribbon on the crib, the car or the wrist.
+mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py|bargain|||Smile, offer less and walk away slowly.
+mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe|smoke|||Herbs or incense clear a house with heavy air.
+pe,bol,ec,co,ve,mx,pa|savings|Junta, pasanaku, susú||Friends draw numbers for the month's pot.
+gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol|shaman|Curandero||A healer cures fright with herbs and prayer.
+gt,hn,sv,ni,cr,pa,co,ve,py,uy,ar|trickster|Tío Conejo, Juan el Zorro||The small clever one beats the big one.
+%L|anthem|||Hands on hearts at school, on Monday mornings or patriotic days.
+%L|streetlights|||Play outside until someone yells your full name.
+%L|tiles|Dominó||Four friends, a small table and big claims.
+%L|sneeze|"Salud"||Health, money and love, for three sneezes.
+%L|palm|||The left hand receives, the right hand pays.
+%L|talkingabout|||A hot ear means someone is saying your name.
+%L|umbrella|||Not inside the house.
+%L|mirrorladder|||Seven years for a mirror, and never under a ladder.
+%L|feetbroom|||Sweep a single woman's feet, and she won't marry.

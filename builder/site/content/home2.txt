@@ -1,0 +1,355 @@
+qa,bh,ae,om,kw|guesttea|Karak||Strong milk tea with cardamom is poured for anyone who stops by.
+ye|guesttea|Shai adeni||Milky spiced tea, boiled in a pot.
+sa|guesttea|||Mint tea follows the coffee.
+bh,qa,kw,om,ae,ye|books|||The Quran sits on a high shelf and never on the floor.
+qa,bh,kw,ye,jo,ps,lb|babyname|Kunya||Parents become known as "father of" or "mother of" their oldest child.
+qa,bh,kw,om|elders|||Married sons often live in or right beside the family house.
+qa,bh,kw,om,ae,sa,ye,jo,ps,lb,sy|eldersfirst|||The oldest person, or the guest, is served first.
+qa,bh,kw,om,ae|cheekkiss|||Friends of the same sex greet with cheek kisses, and some families touch noses.
+qa,bh,kw|cureall|||Black seed, honey and warm milk.
+qa,bh,kw,om,ye|calligraphy|||Verses hang framed near the door or in the sitting room.
+qa,bh,kw,om,ye|bridegift|Mahr||The gift, often gold, belongs to the bride herself.
+qa,bh,kw|drum|Pearl divers' songs||Deep singing, clapping and clay jars recall months at sea.
+sa,ye,om,ae,kw,qa,bh|hair|||Henna, oils and sidr leaves are old ways to care for hair.
+qa,bh,kw,om,ae,sa,ye|refuse|||Hosts press food on you, and a first no is rarely believed.
+qa,bh,kw,om,ae,sa,ye|takeplate|||Covered dishes travel between neighbors, above all before sunset in Ramadan.
+qa,bh,kw,om,ae,sa,ye,jo,ps,lb,sy|kinterms|||Older people are called by words for aunt and uncle, related or not.
+qa,bh,ye,lb,ps|feet|||The sole of a shoe shouldn't point at anyone.
+bh,ye,ps|sweetnews|||A tray of sweets goes to neighbors when there's good news.
+qa,bh,kw,om|cupping|Hijama||Seen as a healing practice with roots in Islamic tradition.
+qa,bh,kw,om,ye,ps,lb,sy|newhome|||Verses are recited and a meal is served to neighbors.
+sa,ae,kw,qa,om|circledance|Sword dances||Men stand in rows, chant poetry and move with swords or canes.
+ye|circledance|Bara'||Men dance in step with curved daggers.
+qa,bh,kw,om,ae,ye|dream|||A good dream is told only to someone you trust.
+kw,bh,qa,sa,ye|losttooth|||Some children throw it at the sun and ask for a better one.
+sa,ye,om,qa,bh,kw|whistle|||Some elders say it calls the jinn.
+om,qa,bh,ye|savings|Jam'iyya||Friends pay in each month, and one takes the whole pot.
+qa,bh,kw|firstrice|Tahnik||A bit of softened date touches the newborn's lips.
+bh,ye,sa|tiles|||Dominoes slap the table at the coffeehouse.
+qa,bh,om,ye|rest|||Forty days at home, with rich food from her mother.
+ye|bread|Malawah||Flaky flatbread is torn and shared, never cut.
+ye|weeklymeal|||Friday lunch after prayers, with honey and bread to start.
+bh,qa,kw,om,ye|reuse|||Extra food goes to a neighbor, a worker or the birds.
+mv|books|||The Quran is kept high and handled with clean hands.
+mv|guesttea|Sai||Black tea comes with small fried snacks called hedhikaa.
+mv|elders|||Several generations often share one house and yard.
+mv|kinterms|Beybe and dhaththa||Words for older brother and older sister are used for neighbors too.
+mv|circledance|Bandiya jehun||Women dance with metal water pots, tapping them with rings.
+mv|drum|Bodu beru||Big drums start slow and end in wild dancing.
+mv|cureall|Dhivehi beys||Herbs and oils from island healers.
+mv|amulet|Fanditha||Written charms are asked for health, love and safe fishing.
+mv|textiles|Thundu kunaa||Fine reed mats are woven by women in the southern atolls.
+mv|calligraphy|Thaana||The script runs right to left, and old mosques are carved in coral stone.
+mv|takeplate|||Dishes go over the wall to neighbors in Ramadan.
+mv|floorlife|Joali||People talk in rope seats and swings outside the house.
+mv|nopraise|||Elders add "mashallah" so a compliment does no harm.
+mv|bowl|||Visitors are offered tuna, flatbread and something sweet.
+mv|hotcold|||Island healers sort foods and illnesses into hot and cold.
+mv|rest|||New mothers rest for about forty days with help from family.
+mv|bridegift|Rann||The bride names the amount, and it is hers.
+mv|playcards|Digu and thaasbai||Card games run late on the porch.
+mv|bigmama|Maama||Grandmother's house is where everyone eats.
+mv|repast|||Neighbors cook for the family and come to pray.
+mv|weeklymeal|||Friday breakfast of tuna, coconut and flatbread.
+mv|eldersfirst|||Plates go to grandparents before children.
+mv|newhome|||A prayer is read before the first night.
+mv|sweetnews|||Sweets and snacks go round the neighborhood.
+mv|eye|||Verses are read over a child who cries for no reason.
+mv|excuseme|||People are careful at old trees and empty beaches at dusk.
+mv|reuse|||Coconut palms give food, rope, roofs and brooms.
+mv|gifts|||Guests bring sweets or something for the children.
+mv|days|||Prayers are held on set days after a death.
+mv|shaman|Fanditha healer||Someone learned in verses and charms is asked for help.
+mv|oralhistory|Raivaru||Long sung poems were passed down by ear.
+mv|righthand|||Food, money and gifts go from the right hand.
+mv|gravevisit|||Families visit to pray, often on Eid.
+mv|smoke|||Scented smoke freshens clothes and rooms.
+mv|opening|||A prayer and snacks mark a new boat or shop.
+mv|jinn|Dhevi, jinni||Stories tell of spirits from the sea.
+tl|bowl|Bua malus||Betel leaf and areca nut are offered to a guest before any talk.
+tl|altar|||A home shelf holds saints, candles and photos of the dead.
+tl|elders|||Grandparents, parents and cousins often share a house.
+tl|eldersfirst|||Guests and elders eat before the family does.
+tl|kinterms|Tiu and tia||Used for any older man or woman.
+tl|babyname|||Baptism gives a saint's or Portuguese name, kept beside a family name.
+tl|easter|||Holy Week processions fill the roads with candles.
+tl|headwrap|Kaibauk||A crescent crown is worn with feathers for ceremonies.
+tl|handkiss|||Children kiss or press the hand of elders and priests.
+tl|rest|Tuur ahi||A new mother stays warm beside the fire.
+tl|month|Fase matan||Soon after birth, relatives gather to wash the baby's eyes and welcome it.
+tl|holidaytable|Katupa||Coconut rice is cooked in woven palm parcels.
+tl|cureall|||Leaves, roots and massage from a village healer.
+tl|gifts|Tais||Handwoven cloth is laid on the shoulders of a guest.
+tl|newhome|||A priest blesses the house and relatives share a meal.
+tl|dream|||The dead may visit in dreams to ask for something.
+tl|excuseme|||People ask leave before entering a sacred place.
+tl|oralhistory|Lia-na'in||"Owners of the word" keep the family's history and speak at ceremonies.
+tl|repast|||Relatives arrive with rice, animals and candles.
+tl|fasting|||Many Catholics skip meat on Fridays in Lent.
+tl|weeklymeal|||Sunday lunch follows Mass.
+tl|soup|Batar da'an||Corn, beans and pumpkin in one pot.
+tl|reuse|||Palm leaves become mats, baskets and roofs.
+tl|playcards|||Cards help pass the long nights of a wake.
+tl|bigmama|Avo||Grandparents are honored, and the crocodile is called avo too.
+tl|lights|||Candles burn along the graves on All Souls' Day.
+tl|feet|||Many people avoid stepping over someone who is sitting.
+tl|opening|||A blessing and shared food start a new work.
+tl|smoke|||Incense and fire smoke are part of blessings.
+tl|shoe|||Shoes often stay at the door of family homes.
+tl|circledance|Tebe||People hold hands, stamp and sing in a ring.
+tl|hotcold|||New mothers are kept away from cold food and water.
+cy|altar|||Icons and an oil lamp have their own corner.
+cy|amulet|||Crosses and blue beads are pinned on babies.
+cy|babyname|||A first child is often named after a grandparent.
+cy|bigmama|Yiayia||She feeds first and asks questions later.
+cy|billfight|||Letting a guest pay would be an embarrassment.
+cy|cookout|Souvla||Large cuts of meat turn slowly over charcoal on Sundays.
+cy|cureall|Zivania||The strong spirit is rubbed on sore backs and chests.
+cy|dream|||People ask an older aunt what a dream meant.
+cy|elders|||Grandparents often live next door or upstairs.
+cy|guesttea|Glyko||A spoon of preserved fruit and a glass of water greet a guest.
+cy|handkiss|||Many Orthodox people kiss the priest's hand.
+cy|kinterms|Thia and thios||Used for parents' friends too.
+cy|newhome|||A priest blesses the rooms with holy water.
+cy|nopraise|Ftou ftou||A small pretend spit follows a compliment.
+cy|palm|||An itchy palm means money is on the move.
+cy|playcards|Pilotta||The coffeehouse card game.
+cy|repast|||Coffee, olives, bread and wine after the burial.
+cy|soup|Trahanas||Dried wheat and yogurt soup warms the winter.
+cy|textiles|Lefkara lace||Women of one village made it famous.
+cy|takeplate|||Leftovers go home with whoever is leaving.
+cy|eyetwitch|||A twitching eye means you'll see someone soon.
+cy|talkingabout|||Hiccups mean someone is saying your name.
+cy|drum|Tamboutsia||A frame drum, once a farm sieve, goes with violin and lute.
+cy|nationaldress|Vraka||Baggy black trousers for men on festival days.
+cy|wethair|||Grandma will blame any cold on it.
+cy|refuse|||Say no, then eat anyway.
+cy|reuse|||Glass jars are filled with olives and sweets.
+cy|eldersfirst|||Grandfather often takes the head of the table.
+cy|gifts|||Bring pastries, never arrive with empty hands.
+cy|sweetnews|||Sweets are passed round on a name day.
+cy|oralhistory|Tsiattista||Rhymed verse duels are made up on the spot.
+cy|kimchi|||Halloumi, olives and pickles are made for the year.
+cy|gravevisit|||Families tend graves and light the oil lamp.
+cy|opening|||A priest blesses a new shop.
+tm|babyname|||Names often carry a wish, such as long life.
+tm|cureall|Chal||Fermented camel's milk is drunk for strength.
+tm|days|||Meals are given on the third, seventh and fortieth days.
+tm|doublefold|||Dumplings are folded together for guests.
+tm|elders|||The youngest son usually stays with his parents.
+tm|hair|||Braids once showed whether a woman was married.
+tm|kinterms|||Words for older brother and sister are used for strangers too.
+tm|nopraise|||A baby may wear charms sewn on a cap.
+tm|refuse|||A guest should at least taste the bread.
+tm|righthand|||Bread and tea are passed with the right hand.
+tm|sweetnews|||Whoever brings good news gets a small gift.
+tm|threshold|||Don't stand on it or shake hands across it.
+tm|oralhistory|||Children learn the names of seven forefathers.
+tm|circledance|Kushtdepdi||People step, turn and sing in a ring at weddings.
+tm|repast|||Neighbors cook in big pots for the mourners.
+tm|newhome|||A meal and a prayer welcome the family in.
+tm|cookout|||Lamb on skewers, or meat baked in hot sand.
+tm|clean|||Homes are scrubbed before Nowruz.
+tm|warmwater|||Green tea, hot, even in desert heat.
+tm|gravevisit|||Families also visit the shrines of holy people.
+tm|weeklymeal|||Friday is a day for visits and plov.
+tm|gifts|||Cloth and scarves are given at every big event.
+tm|feet|||Never step over bread or the eating cloth.
+tm,uz,tj,kg,kz|dream|||Elders say to tell only the good ones.
+tm,uz,tj,kg,kz|nightsweep|||Some say you sweep your luck out.
+tm,uz,tj,kg,kz|palm|||An itchy palm is said to mean money.
+uz,tj,kz,kg|babyname|||Names can carry a wish for strength, beauty or a long life.
+kz,kg,mn|oralhistory|||Children learn the names of seven generations of fathers.
+kz,kg,mn|kinterms|||Older people are called big brother or big sister.
+kz,kg|sweetnews|Suyunchu||Whoever brings good news first may ask for a gift.
+kz,kg|refuse|||Even if you can't stay, taste the bread.
+kz,kg|righthand|||Cups and bread are passed with the right hand.
+kz,kg|calligraphy|||Ram's-horn patterns are drawn on felt, wood and silver.
+kz,kg|gravevisit|||Families pray at graves before big holidays.
+uz|cureall|||Hot broth, herbs and melted sheep's tail fat.
+uz|elders|||The youngest son often stays with his parents.
+uz|repast|||Morning plov is served to hundreds of mourners.
+uz|nopraise|||Babies wear black and white beads.
+uz|bridegift|||Trays of bread, sweets and cloth arrive with the matchmakers.
+tj|elders|||Several generations share one courtyard.
+tj|babysees|||Family keep watch over a baby's first weeks.
+tj|doorguard|||Wild rue hangs above the door.
+bn|env|Duit raya|Hari Raya|Children get money in small envelopes, often green.
+bn|bowl|||A visitor is asked to eat as soon as they arrive.
+bn|calligraphy|Jawi||Malay in Arabic letters is used on signs across the country.
+bn|textiles|Jongsarat||Gold-thread cloth is woven for weddings and state events.
+bn|onedish|Ambuyat||Sago starch is twirled on bamboo forks from one shared bowl.
+bn|drum|Hadrah||Frame drums and chanting lead the groom in.
+bn|cureall|||Herbs, oils and roots from the forest.
+bn|elders|||Many households hold three generations.
+bn|eldersfirst|||Younger people wait for elders to begin.
+bn|guesttea|||Milk tea with small cakes called kuih.
+bn|kinterms|||Older people are called by words for aunt and uncle.
+bn|newhome|Doa selamat||Neighbors pray and eat together.
+bn|takeplate|Tapau||Hosts pack food for guests.
+bn|lights|||Oil lamps line the yard at the end of Ramadan.
+bn|hotcold|||Foods are sorted by how they act in the body.
+bn|floorlife|||Guests sit on mats for prayers and feasts.
+bn|cupping|Bekam||Offered by traditional clinics.
+bn|cashgift|||Guests slip an envelope into the couple's hands.
+bn|firstrice|||Relatives touch something sweet to a baby's lips.
+bn|repast|Tahlil||Neighbors gather to pray and eat after a death.
+bn|refuse|||Touch the dish with your right hand if you can't eat.
+bn|gifts|||Guests bring cakes or fruit, and avoid pork and alcohol.
+bn|merit|||Giving rises in the last ten days of Ramadan.
+bn|ricewaste|||Children are told the rice will cry.
+bn|whistle|||Not after dark, the old people say.
+bn|nailsnight|||Cut them in the daytime, elders say.
+bn|sweetnews|||Cakes go round to neighbors.
+bn|gravevisit|||Families clean graves around Ramadan and Hari Raya.
+bn|shaman|||Some still visit a traditional healer.
+bt|altar|Choesham||The best room holds the altar and seven bowls of water.
+bt|astro|||An astrologer reads a baby's birth chart.
+bt|clean|Losar||Houses are swept before the new year.
+bt|elders|||In many western families, the house passes to a daughter.
+bt|eldersfirst|||Monks, elders and guests are served first.
+bt|kinterms|||Older people are called big brother or big sister.
+bt|luckyfood|Losar||The day starts with a warm rice porridge.
+bt|meetsoul|||A rite calls the life force back after illness.
+bt|newhome|||Monks bless a house, and families repeat a blessing each year.
+bt|refuse|Meshu meshu||Cover your mouth, say no, then accept on the second or third offer.
+bt|shaman|Pawo and pamo||Village healers speak for local spirits.
+bt|kimchi|||Red chilies dry on every roof in autumn.
+bt|circledance|Tashi Lebey||Everyone joins the closing dance so good luck will last.
+bt|calligraphy|||Sacred texts are still copied and printed by hand.
+bt|excuseme|||Peaks, lakes and cliffs have their own deities.
+bt|drum|||Monks drum for masked dances at each valley's festival.
+bt|bridegift|||Couples are blessed with white scarves and piled-up gifts.
+bt|repast|||Neighbors bring rice, butter and help for weeks.
+bt|dream|||A lama may be asked what it meant.
+bt|soup|||Hot rice porridge with ginger and chili.
+bt|hotcold|||Traditional medicine balances hot and cold.
+bt|gifts|||A basket should not go back empty.
+bt|nopraise|||A bit of soot may be put on a baby's nose.
+bt|onedish|||Red rice and chili cheese are shared from common pots.
+bo|altar|Choesham||Seven water bowls are filled each morning.
+bo|astro|||An astrologer is asked about marriages and funerals.
+bo|elders|||Grandparents help raise the children and lead prayers.
+bo|eldersfirst|||Elders get the first cup.
+bo|kinterms|Acha and chola||Big sister and big brother, for anyone a bit older.
+bo|circledance|Gorshey||People join hands in a ring, often on Wednesdays or at festivals.
+bo|newclothes|Losar||The new dress or robe waits for the first morning.
+bo|nopraise|||A black smudge on the nose hides a baby from harm.
+bo|refuse|||Polite guests say no a few times before tea is poured.
+bo|repast|||Friends bring scarves, tea and money.
+bo|soup|Thukpa||Noodles with ginger and beef, or barley porridge.
+bo|textiles|||Rugs, and the striped apron many married women wear.
+bo|hotcold|Sowa Rigpa||Doctors read the pulse and balance hot and cold.
+bo|meetsoul|||A ceremony calls back a lost life force.
+bo|newhome|||Monks bless the rooms, and flags go up.
+bo|gifts|Khata||A white scarf is given at hello, goodbye and everything between.
+bo|lights|||Butter lamps are lit for the dead and on holy days.
+bo|savings|Kyidug||Mutual-aid groups help members with weddings and funerals.
+bo|threshold|||Step over it, never on it.
+bo|warmwater|||Hot water first thing in the morning.
+bo|dream|||Some families ask a lama about a strong one.
+bo|excuseme|||Mountains, springs and trees have owners you can't see.
+bo|rest|||New mothers are kept warm and fed rich broth.
+bo|oralhistory|Gesar||Bards sing one of the longest epics there is.
+bo|opening|||Incense, scarves and a blessing.
+il|newclothes|Rosh Hashanah||Many people put on something new, often white.
+il|luckydate|||Tuesday is a favorite wedding day, since "it was good" appears twice in its creation story.
+il|gravevisit|||Visitors leave a small stone, not flowers.
+il|cookout|Mangal|Independence Day|Smoke rises from every park.
+il|opening|||A mezuzah goes up on the doorpost of a new shop.
+il|oralhistory|Passover|Spring|The story of leaving Egypt is told to children at the table.
+il|sweetnews|||Candy is thrown at a bar mitzvah or before a wedding.
+il|tiles|Rummikub||The tile game was created by an Israeli family.
+il|coffee|||Strong black coffee for soldiers, farmers and hikers.
+il|elders|||Grandparents often live close and help every day.
+il|kinterms|||Small children call parents' friends aunt and uncle.
+il|handkiss|||Many touch the mezuzah and kiss their fingers.
+il|chess|||Parks and clubs are full of players.
+il|drum|||Darbukas come out on the beach on Fridays.
+il|takeplate|||Boxes of Shabbat food go home with soldiers and students.
+il|onedish|||Salads fill the table and bread does the work.
+il|gifts|||Books are a common gift, and wine for Shabbat.
+il|refuse|||Grandmothers don't accept the first no.
+il|reuse|||Bins for bottles and books to share stand on many streets.
+il|nationaldress|||No single outfit, but embroidered Yemenite and Ethiopian clothes shine at henna nights.
+il|playcards|Taki||A card game many children know.
+il|mirrors|||Mirrors are covered during the week of mourning.
+ps,jo,lb,sy|cureall|||Sage, thyme or mint tea for any stomach.
+ps|amulet|Khamsa||An open hand is worn or hung for protection.
+ps|elders|||Extended families often build one floor at a time.
+ps|smoke|||Incense is passed over guests and newborns.
+ps|guesttea|||Sweet tea with sage or mint.
+ps|books|||Bread and holy books are picked up, kissed and placed high.
+ps|firstcustomer|Istiftah||The first sale of the day brings a blessing.
+ps|reuse|||Old dresses give their embroidery to new ones.
+ps,lb,jo|calligraphy|||Verses and poems hang on the wall.
+ps,lb,jo|drum|Tableh||A hand drum turns any gathering into a party.
+ps,lb,jo,sy|dream|||Tell a good dream only to someone who loves you.
+ps,lb,jo,sy|soup|||Lentil soup with lemon.
+lb,jo|amulet|||A blue bead is pinned near the baby's heart.
+lb,jo|guesttea|||Tea with mint or sage after the meal.
+lb|elders|||Children often live at home until they marry.
+lb|reuse|||Yogurt tubs hold everything but yogurt.
+lb|smoke|||Incense is used in church and at home.
+ge|babyname|||Grandparents' and saints' names return.
+ge|cupreading|||Turkish-style coffee is read by a friend.
+ge|dream|||Mother asks what you saw before you leave.
+ge|refuse|||Leaving the table early takes real skill.
+ge|textiles|Blue tablecloth||Printed blue cloths dress the feast table.
+ge|takeplate|||Cheese bread is wrapped for the road.
+ge|nopraise|||A quiet pretend spit keeps harm away.
+ge|palm|||Itchy palms mean money.
+ge|elders|||Grandparents often raise the children.
+ge|drum|Doli||A hand drum pushes the dancers faster.
+ge|headwrap|Svan hat||A grey felt cap from the mountains.
+ge|reuse|||Every balcony has jars and grapevines.
+ge|oralhistory|||Toasts retell the stories of those who died.
+ge|opening|||A priest may bless a new business.
+ge|billfight|||A host would never let a guest pay.
+ge|guesttea|||Georgia grew tea for a whole region, and it's poured with jam.
+az|repast|Ehsan||Tea, halva and a meal are given in the person's name.
+az|circledance|Yalli||A chain dance led by someone with a scarf.
+az|bridegift|Khoncha||Decorated trays of sweets and gifts go to the bride.
+az|doublefold|Dushbara||Tiny dumplings, with as many as ten on one spoon.
+az|sneeze|Sabir||One sneeze means patience, so wait.
+az|billfight|||The host pays, and the argument is loud.
+az|amulet|||Blue beads and wild rue.
+az|refuse|||Say no once, then accept the tea.
+az|eldersfirst|||The oldest person starts.
+az|kinterms|||Older people are called aunt and uncle.
+az|nopraise|||People say "mashallah" after a compliment.
+az|cureall|||Honey, quince seed tea and broth.
+az|threshold|||Don't shake hands across it.
+az|dream|||Whisper a bad dream to running water.
+mn|altar|||The place of honor at the back holds the altar and family photos.
+mn|babyname|||Some children got names such as "No Name" to fool bad spirits.
+mn|elders|||The youngest son often kept the family hearth.
+mn|gifts|Khadag||A blue silk scarf shows respect.
+mn|handkiss|Zolgokh||The younger person supports the elder's arms from below.
+mn|hotcold|||Fatty meat broth warms the body.
+mn|merit|||Families give to the monastery at new year.
+mn|repast|||Visitors bring money, milk and tea.
+mn|righthand|||Give with the right, with the left hand at the elbow.
+mn|soup|Bantan||A creamy meat and flour soup for tired people.
+mn|textiles|Felt||Wool is beaten, rolled and pulled behind a horse.
+mn|refuse|||Take at least a sip of what you're handed.
+mn|sweetnews|||Milk sweets and candy for every guest.
+mn|playcards|||Cards and ankle-bone games on long winter nights.
+mn|doorguard|||Blue scarves and horseshoes hang inside the door.
+mm|altar|||A Buddha shelf with fresh flowers sits higher than people's heads.
+mm|amulet|||Tattoos and small charms guard the wearer.
+mm|bridegift|||The groom's parents ask formally with gifts.
+mm|eldersfirst|||A spoonful goes to the elders first.
+mm|hair|||Some days are said to be wrong for washing it.
+mm|hotcold|||New mothers eat only "hot" foods.
+mm|refuse|Ah-nar-de||Not wanting to trouble anyone makes people say no.
+mm|soup|Mohinga||Fish noodle soup from morning to night.
+mm|textiles|Acheik||Wavy silk patterns are woven with many shuttles.
+mm|zodiac|||Your sign is the animal for the weekday you were born.
+mm|cureall|||Ginger, tamarind and balm.
+mm|dream|||Dreams are read for lucky numbers.
+mm|repast|||The house stays open, with food and tea for a week.
+mm|takeplate|||Packets of tea leaf salad go home with you.
+mm|bowl|||"Have you eaten yet?" is a hello.
+mm|ricewaste|||Children are told to finish every grain.
+mm|leaveit|||Some wash hands and face with blessed water after a funeral.

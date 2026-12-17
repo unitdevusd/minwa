@@ -1,0 +1,279 @@
++dead
+ph|Undas|November 1 and 2|Families clean graves, light candles and share a meal at the cemetery.
+kh|Pchum Ben|15 days, around September or October|Families bring food to pagodas for up to seven generations of ancestors.
+la|Boun Khao Padap Din|Around August or September|Small parcels of food are left out for the dead before dawn.
+vn|Vu Lan|15th day of the seventh lunar month|A day to honor parents and make offerings to wandering souls.
+tw|Ghost Month|Seventh lunar month|Families and shops set out tables of food for visiting spirits.
+sg|Hungry Ghost Festival|Seventh lunar month|Tents go up for feasts and stage shows, with the front row left empty for spirits.
+my|Hungry Ghost Festival|Seventh lunar month|Chinese Malaysian families burn offerings and hold street opera.
+np|Gai Jatra|Around August|Families who lost someone that year walk in a procession with a cow, or a child dressed as one.
+tl|Loron Matebian|November 2|Families travel home to lay flowers and candles on graves.
+id|Galungan|Every 210 days|In Bali, ancestors' spirits are believed to visit. Tall bamboo poles line the roads.
+th|Sart Thai|Around September or October|Families make merit at temples for relatives who have died.
++shoe
+tw,vn,la,kh,mn|||Shoes come off before you step inside.
+th|||Off at homes, at temples and in some small shops.
+mm|||At pagodas, socks come off too.
+my,id,sg,bn|||Shoes wait outside the door of most homes.
+ph|||Many homes keep a pair of tsinelas, or slippers, for guests.
+hm|||Shoes come off at the door in many homes.
+bd,pk|||Shoes come off before stepping onto a carpet or into a prayer space.
+np,lk,bt|||Off at homes, and always at temples.
+mv|||Sandals stay at the step, even in many guesthouses.
+af,tj,uz,tm,kz,kg|||Shoes come off so the carpet stays clean for sitting, eating and praying.
+ir|||Hosts often offer slippers kept just for guests.
+az,ge,am|||Many hosts hand you slippers at the door.
+sa,ae,qa,kw,bh,om,ye,iq|||Guests slip off their shoes before the carpet, unless the host says otherwise.
++eye
+us|||Some families pass it down from Mediterranean, Latin American or Middle Eastern roots.
+ba||| Some elders say not to let just anyone admire a baby or touch your hair.
+ir|Cheshm zakhm||People say "mashallah" and burn esfand seeds after praise.
+af|Nazar||Blue beads and smoke from spand seeds guard children and homes.
+pk|Nazar||Parents say "mashallah" and may dab a black spot on a baby.
+bd|Nojor||A dot of kajal is placed off-center on a baby's forehead.
+np|Aankha lagne||Black kajal on a child's eyes is thought to turn away envy.
+lk|Aes vaha||Scary masks hang on new houses to draw away the envious eye.
+az|Göz dəymək||Blue eye beads hang in homes and cars.
+am|Char achk||A blue eye charm is pinned on babies or hung at home.
+ge|Avi tvali||Eye beads are common gifts for a new baby.
+uz,tj|Koz / Chashm||Beads and small charms are sewn on children's clothes.
+kz,kg,tm|Köz||Beads or owl feathers may be fixed to a child's hat or cradle.
+sy,lb,jo,ps,iq|Al-ayn||A blue bead or an open hand charm hangs by the door.
+il|Ayin hara||People say "bli ayin hara" after good news, or hang a hamsa.
+sa,ae,qa,kw,bh,om,ye|Al-ayn||People say "mashallah" when they praise something, so no envy sticks.
+cy|Mati||Olive leaves are burned and passed over someone who feels its effects.
+mn|||Compliments on a baby are played down so nothing bad takes notice.
++tree
+ph|Balete||Old balete trees are said to house spirits, so people ask leave to pass.
+th|Nang Ta-khian||A female spirit is said to live in the takhian tree. People leave dresses for her.
+kh|Neak ta||Guardian spirits live in old trees, rocks and hills.
+la|Phi||Certain forests are kept untouched because spirits live there.
+mm|Nats||Nat spirits guard trees, hills and water, with shrines beneath big trees.
+id|||In Bali, large banyans are wrapped in checkered cloth and given offerings.
+mn|Ovoo||Stone piles on high places honor the spirits of the land. You walk around them clockwise.
+bo|||Mountains and lakes are homes of protective deities, so people walk around them in prayer.
+bt|||Some peaks are never climbed, out of respect for the deities there.
+tw|||Very old trees are honored as tree gods and wrapped in red cloth.
+hm|||Spirits live in forests, water and hills, and are asked before land is used.
+tl|Lulik||Sacred trees, stones and springs are protected by strict local rules.
+np|||Peepal and banyan trees are worshipped and circled with thread.
+kg,kz|||Springs and lone trees are treated as holy places.
++bowl
+jp|Omotenashi||A host thinks ahead about what the guest will need.
+kr|||Side dishes are refilled before you ask.
+vn|||The host keeps placing the best pieces in your bowl.
+ph|Kain tayo||"Come eat" is said to anyone who walks in during a meal.
+th|Kin khao rue yang||"Have you eaten yet?" works as a hello.
+la,kh,mm|||Visitors are asked if they've eaten, then given a plate.
+id,my,bn|||Leaving without tasting anything may hurt the host's feelings.
+mn|||Travelers are given milk tea and food, even if nobody expected them.
+bo,bt|||Your cup is topped up after each sip.
+pk|Mehman nawazi||A guest is called a blessing from God.
+bd|||The host serves guests first and keeps adding rice.
+np|||Guests are treated as gods, following the saying "Atithi devo bhava".
+lk|||Even a short visit means tea and something sweet.
+af|Melmastia||Hosting a guest is a point of honor in Pashtun tradition.
+ir|Mehman navazi||Fruit, nuts, tea and sweets appear before the real meal.
+uz,tj,tm,kz,kg|||The table is set with bread and sweets as soon as a guest arrives.
+ge|||A saying calls a guest a gift from God.
+am|||The table is filled until no cloth shows.
+az|||Tea comes first, then far more food than anyone can finish.
+sy,lb,jo,ps,iq|||"Ahlan wa sahlan" is followed by coffee, food and more food.
+sa,ae,qa,kw,bh,om,ye|||By old custom, a traveler may be hosted for three days before being asked their business.
+il|Hachnasat orchim||Welcoming guests is counted as a good deed.
+cy|Kopiaste||"Come and join us" is called out to people passing a meal.
+us|Southern hospitality||In the South, guests are met with sweet tea and a full plate.
+ba|||"Did you eat?" comes before "How are you?" and you take a plate home.
++chop
+vn|||It looks like incense at an altar.
+tw|||It's called "foot-end rice", set out at funerals.
+sg,my|||Chinese families avoid it because it looks like joss sticks.
+aa|||One of the first table rules many kids learn.
++env
+vn|Lì xì|Tết|Elders give red envelopes after children wish them long life.
+tw|Hong bao|Lunar New Year|Amounts are even numbers, but never four.
+sg|Ang bao|Lunar New Year|Married people give them to children and single relatives.
+my|Ang pow|Lunar New Year|Malay families borrowed the idea, with green packets at Eid.
+ph|Ang pao|Lunar New Year|Chinese Filipino families give them, and many others now do too.
+id|Angpao|Lunar New Year|Chinese Indonesian families give red packets to the unmarried.
+th|Ang pao|Lunar New Year|Thai Chinese families hand them out on the visiting day.
+mn||Tsagaan Sar|Hosts give every visitor a small gift, and children do well.
+hm||Hmong New Year|Elders give money with words of blessing.
++four
+tw|||Hospitals often skip the fourth floor.
+sg,my|||Some buildings label the fourth floor "3A".
+vn|||Some people avoid it because of the Chinese word for death.
+aa|||Families may pass on a house number or phone number with a four.
++moon
+tw|Moon Festival||Families barbecue outside and eat mooncakes and pomelo.
+vn|Tết Trung Thu||Children carry lanterns and watch lion dances.
+sg,my|Mooncake Festival||Children walk with lanterns after dark.
+ph|||Chinese Filipinos play a dice game for mooncakes.
+th|||Thai Chinese families offer mooncakes to the moon.
+kh|Bon Sampeah Preah Khae||Families pray to the full moon and eat flattened rice with banana.
+la|That Luang Festival||Crowds gather at the great stupa on the full moon of the twelfth lunar month.
+aa|||Chinatowns hold street fairs, and families trade boxes of mooncakes.
++bath
+tw|||Beitou and other towns grew up around public hot springs.
+ge|||Tbilisi is known for its domed sulfur baths.
+sy,iq,ps|Hammam||The bathhouse was a place to prepare brides and share news.
+ir|Hammam||Bathhouses hosted celebrations, including the groom's bath.
+uz|Hammom||Old domed bathhouses served as neighborhood meeting places.
++grave
+am|Merelots|The day after major church feasts|Families burn incense and bring flowers to graves.
+ge||Easter|Families roll red eggs on graves and share food and wine there.
+ph|Undas|November 1 and 2|Cemeteries glow all night while families keep company with their dead.
+cy|||An oil lamp is kept burning at many graves.
+us||Memorial Day and Christmas|Some towns place small flags or candles at every grave.
+
+@New year
+=lny|C|lantern|The new year follows the moon|The first new moon of the season brings everyone home. Days are spent on food, visits and good wishes.
+cn|Spring Festival|January or February|The reunion dinner on the last night is the biggest family meal of the year.
+tw|Nongli Xinnian|January or February|Married daughters visit their parents on the second day.
+kr|Seollal|January or February|Families bow to elders, honor ancestors and eat rice cake soup.
+vn|Tết|January or February|Homes fill with peach or apricot blossom and kumquat trees.
+sg,my|Chinese New Year|January or February|Guests bring two mandarin oranges and leave with two.
+id|Imlek|January or February|Chinese Indonesian families gather, and the day is a national holiday.
+ph|Chinese New Year|January or February|Binondo, Manila's Chinatown, fills with dragon dances and tikoy cakes.
+th|Trut Jin|January or February|Thai Chinese families pay respects first, then visit and celebrate.
+mn|Tsagaan Sar|January to March|The "White Month" starts with visits to the oldest relatives.
+bo|Losar|February or March|Prayers, barley offerings and visits can last for two weeks.
+bt|Losar|February or March|Families play archery and darts and share special meals.
+np|Lhosar|December to March|Gurung, Tamang and Sherpa families each keep their own date.
+aa|Lunar New Year|January or February|Parades, lion dances and family dinners fill the weekend. Several states now mark it as a holiday.
+=nowruz|C|flower|The new year starts on the first day of spring|Nowruz, or "new day", arrives at the spring equinox. It has been kept for more than 3,000 years.
+ir|Nowruz|Around March 20|Families set a haft-sin table with seven items that start with S.
+af|Nawroz|Around March 20|Families make haft mewa, a drink of seven dried fruits and nuts.
+az|Novruz|Around March 20|Trays hold sprouted wheat, painted eggs and diamond-shaped pakhlava.
+tj|Navruz|Around March 20|Neighbors stir sumanak, a sweet wheat pudding, all night.
+uz|Navro'z|March 21|Women sing while stirring sumalak in a giant pot until dawn.
+kz|Nauryz|March 21 to 23|People share nauryz kozhe, a soup made with seven ingredients.
+kg|Nooruz|March 21|Homes are cleansed with juniper smoke, and horse games follow.
+tm|Nowruz|March 21 and 22|Families cook semeni and visit one another.
+tr|Nevruz|March 21|Bonfires and songs mark the day, especially in Kurdish communities.
+iq|Newroz|March 21|Kurds carry torches up the mountain in Akre and wear bright dress.
+sy|Newroz|March 21|Kurdish families picnic and dance around fires.
+in|Navroz|March, and August for many Parsis|Parsi families visit the fire temple and share sweet dishes.
+pk|Nowruz|March 21|Communities in Gilgit-Baltistan paint and tap eggs.
+aa|Nowruz|Around March 20|Iranian and Afghan American families set the table and hold parades and picnics.
+=april|C|water|The new year arrives in April|The sun enters a new sign, the old year is washed away, and a new one starts in the hottest season.
+th|Songkran|April 13 to 15|Scented water is poured on elders' hands, then the streets turn into a water fight.
+la|Pi Mai|Mid-April|Buddha images are bathed, and people throw water and flour.
+kh|Choul Chnam Thmey|Mid-April|Families bring food to pagodas, play games and wash their elders.
+mm|Thingyan|Mid-April|Days of water throwing end with prayer and good deeds.
+lk|Aluth Avurudda|April 13 or 14|The hearth is lit and the first meal eaten at times set by astrologers.
+in|Baisakhi, Vishu, Puthandu|Around April 14|Punjabis, Malayalis, Tamils and others each have their own way to start the year.
+bd|Pohela Boishakh|April 14|People wear red and white, join parades and eat fermented rice with fish.
+np|Naya Barsha|Mid-April|Bhaktapur pulls giant chariots through the streets.
+cn|Water-Splashing Festival|Mid-April|Dai people in Yunnan splash water as a blessing.
+my,sg|||Tamil, Malayali, Sikh and Thai communities mark their new year in temples.
+aa||April|Temples and community groups host water festivals, food fairs and Vaisakhi parades.
+=clean|C|broom|The house is cleaned before the new year|Dust from the old year goes out so luck can come in. Once the year starts, the broom rests.
+cn|||Sweeping on New Year's Day could sweep away luck.
+tw|||Families clean, then put brooms away for the first days.
+jp|Osoji|December|The year ends with a deep clean of homes, schools and offices.
+kr|||Homes are cleaned before Seollal so the year starts fresh.
+vn|||Nobody sweeps in the first days of Tết.
+sg,my|||Spring cleaning stops before New Year's Eve dinner.
+bo|||The kitchen is scrubbed on the 29th day of the last month.
+mn|Bituun||Homes and debts are cleaned up before the old year ends.
+ir|Khaneh tekani|March|"Shaking the house" means washing every rug and curtain.
+af,tj,uz,az|||Homes are washed from top to bottom before spring.
+kz,kg|||People say a clean home at Nauryz brings a healthy year.
+th|||Houses and temples are cleaned on the eve of Songkran.
+in||Before Diwali|Homes are cleaned and often repainted to welcome Lakshmi.
+np||Before Tihar|Homes are cleaned and lit so Laxmi will enter.
+il||Before Passover|Every crumb of leavened bread is hunted down.
+ba||New Year's Eve|The house must be clean and the trash out before midnight.
+us||Spring|"Spring cleaning" is a yearly ritual in many homes.
+aa|||Kids are put to work the week before Lunar New Year.
+=luckyfood|C|bowl|The first meal decides your year|What you eat as the year turns stands for what you hope to get.
+cn|||Dumplings look like old gold ingots, and fish sounds like "plenty".
+jp|Osechi|January 1|Each item in the stacked boxes has a meaning, such as black beans for health.
+kr|Tteokguk|January 1 or Seollal|A bowl of rice cake soup marks turning a year older.
+vn|Bánh chưng, bánh tét|Tết|Square or round sticky rice cakes are boiled overnight.
+tw|||Pineapple means fortune, and long mustard greens mean long life.
+sg,my|Yusheng|Lunar New Year|Everyone tosses a raw fish salad high and shouts wishes.
+ph|Media Noche|December 31|Round fruits, often twelve, stand for money in each month.
+bo|Guthuk|Two nights before Losar|A soup hides dough balls, and what's inside teases your character.
+mn|Buuz|Tsagaan Sar|Families make hundreds, even thousands, of steamed dumplings.
+il|||Apples dipped in honey ask for a sweet year at Rosh Hashanah.
+ir|Sabzi polo ba mahi|Nowruz|Herbed rice with fish stands for rebirth and life.
+lk|Kiribath|April New Year|Milk rice is the first food shared, often fed by hand.
+am|||The New Year table holds dried fruit, nuts, dolma and a large ham.
+ge|Gozinaki|New Year|Walnuts in honey are eaten for a sweet year.
+cy|Vasilopita|January 1|Whoever finds the coin in the cake has luck all year.
+us||January 1|In the South it's black-eyed peas, greens and cornbread. Elsewhere, pork and sauerkraut.
+ba||January 1|Black-eyed peas for luck, collard greens for money, cornbread for gold.
+aa|||Dumpling folding on New Year's Eve is a family production line.
+=midnight|C|fire|Noise chases the old year out|Bangs, bells and shouts at midnight scare off bad spirits and wake up good luck.
+cn|||Firecrackers come from a tale about scaring off a beast called Nian.
+tw|||Strings of firecrackers open the year and new shops.
+jp|Joya no Kane|December 31|Temple bells ring 108 times, once for each worldly desire.
+ph|||Families bang pots, blow horns and jump at midnight to grow taller.
+vn|Giao thừa||Fireworks and prayers mark the moment between years.
+kr||December 31|Crowds gather for the ringing of the Bosingak bell in Seoul.
+mm|||At Thingyan's start, a cannon or gun signals the water to begin.
+us|||A ball drops in New York, people count down, kiss and set off fireworks.
+ba|Watch Night|December 31|Churches pray and sing into the new year, with shouts of joy at midnight.
+aa|||Chinatown streets are ankle-deep in red firecracker paper.
+=firstfoot|B|door|The first visitor sets your luck for the year|Who steps in first matters, so some families choose that person ahead of time.
+vn|Xông đất|Tết|A successful, cheerful person with a matching zodiac sign is invited first.
+ge|Mekvle|January 1|The first-footer brings sweets and a wish for a sweet year.
+ba||January 1|Many elders want a man to be the first through the door.
+ir||Nowruz|A person with a "light foot" is asked to enter first.
+cn|||Cheerful, lucky visitors are welcomed early in the day.
+az||Novruz|The first guest of the year is thought to shape what comes.
+=newclothes|C|dress|You start the year in new clothes|Fresh clothes mean a fresh start.
+cn,tw|||Red is the favorite, and black is avoided.
+sg,my|||New clothes are bought weeks ahead, in bright colors.
+vn|||Families dress in áo dài for the first visits.
+kr|Seolbim||Children wear a new hanbok or outfit.
+ph|||Polka dots are worn at midnight because circles look like coins.
+ir,af,tj,uz|||Children get new outfits for Nowruz.
+th|||Flowered shirts are the look of Songkran.
+in||Diwali|New clothes are worn for prayers and visits.
+bd|||Red and white saris fill the streets on Pohela Boishakh.
+mn|Deel||A new or best deel is worn for Tsagaan Sar.
+ba||New Year's Eve and Easter|Church calls for a new outfit, shoes included.
+aa|||Grandma checks that everyone has on something red.
+=debts|C|coin|Pay what you owe before the year ends|Nobody wants to carry debt or anger into a new year.
+cn,tw|||Accounts are settled before New Year's Eve.
+vn|||Borrowing in the first days of Tết is avoided.
+kr|||Debts were traditionally cleared by the last day of the year.
+mn|||Quarrels and loans are settled before Tsagaan Sar.
+ir|||Nowruz visits are a time to end grudges.
+il||Before Yom Kippur|People ask forgiveness from those they've hurt.
+bd,in|Haal khata||Shopkeepers close old account books and open new ones with sweets.
+ba|||Bills get paid and money stays in your pocket at midnight.
+ph|||Wallets and rice jars should be full at midnight.
+=watchnight|C|book|The year turns in prayer|Instead of a party, or before one, people meet in prayer as one year becomes the next.
+ba|Watch Night|December 31|It recalls Freedom's Eve in 1862, when people waited for the Emancipation Proclamation.|National Museum of African American History and Culture
+jp|Hatsumode|First days of January|Millions visit a shrine or temple for the first prayer of the year.
+kr||January 1|People climb hills or go to the sea for the first sunrise.
+vn||Tết|Families pray at temples and bring home a lucky bud.
+id|Nyepi|March|Bali spends its new year in silence, with no lights, travel or work.
+th||December 31|Temples hold midnight chanting.
+il|Rosh Hashanah|September or October|The shofar, a ram's horn, is sounded in synagogue.
+us||December 31|Many churches hold a late service.
+cn,tw|||Crowds race to place the first incense of the year.
+=firejump|C|fire|People jump over fire for a fresh start|The flames take away sickness and bad luck. You leap, and leave the old year behind.
+ir|Chaharshanbe Suri|Last Tuesday night before Nowruz|Jumpers tell the fire, "Give me your red, take my yellow."
+az|Od Çərşənbəsi|Four Tuesdays before Novruz|Each Tuesday honors water, fire, wind or earth.
+tr|Nevruz, Hıdırellez|March and May|People jump over bonfires and make wishes.
+iq||Newroz|Kurdish families gather around large fires.
+tj,uz|||Jumping over a fire is part of some spring and wedding customs.
+am|Trndez|Mid-February|Newlyweds circle and jump over a church bonfire.
+ge|Chiakokonoba|Before Easter|People jump over fires to chase away bad spirits.
+in|Lohri|January|Punjabi families circle a bonfire and toss in sesame and popcorn.
+jp|||Some temple festivals include walking across hot coals.
+=picnic|C|tree|The whole town goes outdoors to welcome spring|Staying indoors on this day is a bad idea, or at least a waste.
+ir|Sizdah Bedar|13th day of Nowruz|Families picnic and throw sprouted greens into running water.
+af|Sizdah Bedar|13th day of Nawroz|People spend the day in gardens and fields.
+jp|Hanami|March to May|Friends and coworkers eat under cherry blossoms.
+kr|Beotkkot|March and April|Towns hold cherry blossom festivals.
+cn|||Families fly kites and walk outdoors around Qingming.
+tw|||Flower season fills Yangmingshan with visitors.
+az|||Spring outings follow Novruz.
+us||Spring|Washington, DC, celebrates cherry trees given by Japan in 1912.
+iq,sy||Newroz|Kurdish families head for the hills with food and music.

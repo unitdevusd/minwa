@@ -1,0 +1,260 @@
+import sys,json,re,os
+PROD=bool(os.environ.get('PROD'))
+from content import DATA,G,FA,ICX
+from codes import CODE
+DATA['CODE']=CODE
+FLG=json.load(open('flags.json'))
+def DBL(): # both flags side by side for each Asian American community
+    us=FLG['order'].index('us')
+    return ''.join('<symbol id="PREd%d" viewBox="0 0 124 40"><path fill="#fff" d="M0 0h124v40H0z"/><use href="#PREf%d" width="60" height="40"/><use href="#PREf%d" x="64" width="60" height="40"/></symbol>'%(FLG['order'].index(c),FLG['order'].index(c),us) for c in DATA['U'])+''.join('<symbol id="PREv%d" viewBox="0 0 60 84"><path fill="#fff" d="M0 0h60v84H0z"/><use href="#PREf%d" width="60" height="40"/><use href="#PREf%d" y="44" width="60" height="40"/></symbol>'%(FLG['order'].index(c),FLG['order'].index(c),us) for c in DATA['U'])
+src=open('../app.py').read().split("if __name__=='__main__':")[0]
+def r(o,n,c=1):
+    global src
+    assert src.count(o)==c,(src.count(o),o[:70]); src=src.replace(o,n)
+# no fake sign-in: the test version uses the viewer's own account
+i=src.index("    sc['Sign']="); src=src[:i]+src[src.index('\n',i)+1:]
+r("B('send','Send it for review')","B('send','{{sendT}}')")
+r("+B('toAdd','Add a custom or belief','s'))","+B('toAdd','Add a custom or belief','s')+IF('isAdmin',B('toReview','{{reviewT}}','s'))+IF('hasMyData','<div style=\"border-top: 1px solid #D8DBE0; padding-top: 12px; '+COL+'8px\">'+IF('wipeOff',LK('wipeAsk','Delete everything I’ve sent'),True)+IF('wipeOn','<div style=\"font-size: 16px; line-height: 23px\">This deletes your suggestions and reports, and can’t be undone. Anything already in the app stays, with no link to you.</div><div style=\"display: flex; gap: 8px\">'+B('wipeNo','Keep them','s','flex: 1')+B('wipeYes','Delete them','p','flex: 1')+'</div>')+'</div>')+ERR('hasNote','note'))")
+r("+IF('i.live',LK('i.view','See it in the app'))","+IF('i.live',LK('i.view','See it in the app'))+IF('i.canDrop',LK('i.dropIt','Remove'))")
+a=src.index("    pv=H(2,24,'Your privacy')"); b=src.index('\n',a)
+src=src[:a]+"""    pv=H(2,24,'Your privacy')+li('Looking around is open to everyone with the link','For now, only people the owner has invited can send suggestions.')+li('What we keep','What you send, when you sent it, and a private ID for your account. We don’t get your email or password.')+li('What others see','Other people see the custom and its source, never who added it. Admins can tell which suggestions came from the same account.')+li('Sources are public','If your source is a person, write “my grandmother”, not her name.')+li('You can delete it','Use “Delete everything I’ve sent” on the My suggestions page.')"""+src[b:]
+# report a page
+rep="""'<div style="'+COL+'8px">'+IF('repOff',LK('repAsk','Report a problem with this page'),True)+IF('repOn','<label style="'+COL+'7px; '+LAB+'">What’s wrong?<textarea value="{{rep}}" onChange="{{onRep}}" placeholder="The date is wrong. It’s in October." style="'+INP.replace('height: 50px; padding: 0 14px','height: 92px; padding: 12px 14px')+'; resize: none"></textarea></label>'+ERR('hasRepErr','repErr')+'<div style="display: flex; gap: 8px">'+B('repNo','Cancel','s','flex: 1')+B('repSend','Send report','p','flex: 1')+'</div>')+IF('repDone','<div role="status" style="font-size: 16px; line-height: 23px">Thanks. An admin will look at it.</div>')+'</div>'"""
+r("    sc['Page']=BACK(","    rp="+rep+"\n    sc['Page']=BACK(")
+r("+how+mo+'</div>') if web else ttl+how+note+mo)","+how+mo+rp+'</div>') if web else ttl+how+note+mo+rp)")
+r("H(1,h1,'Review suggestions')+tabs+","H(1,h1,'Review suggestions')+ERR('hasNote','note')+IF('hasReports','<div style=\"padding: 16px; border: 1px solid #858A92; border-radius: 8px; '+COL+'12px\">'+H(2,20,'Reported pages')+FOR('reports','p','<div style=\"border-top: 1px solid #D8DBE0; padding-top: 10px; '+COL+'2px\"><strong style=\"font-size: 16px; line-height: 22px; font-weight: 600\">{{p.name}}</strong><span style=\"font-size: 16px; line-height: 23px; overflow-wrap: anywhere\">{{p.note}}</span><span style=\"display: flex; gap: 20px\">'+LK('p.open','Open the page')+LK('p.done','Mark as done')+'</span></div>')+'</div>')+tabs+")
+r("IF('i.isNew','<div","IF('i.isDup','<div style=\"font-size: 15px; line-height: 21px\"><strong style=\"font-weight: 600\">Already there.</strong> {{i.dupT}}</div>')+IF('i.isNew','<div")
+r("+nb('toReview","+IF('isAdmin',nb('toReview")
+j=src.index("+IF('isAdmin',nb('toReview"); k=src.index(")",j+len("+IF('isAdmin',nb(")); src=src[:k+1]+")"+src[k+1:]
+r("width: 390px; height: %dpx; box-sizing","width: 100%; height: 100dvh; box-sizing"); r("overflow: hidden\">\\n'%H0+sym","overflow: hidden\">\\n'+sym")
+r("min-height: %dpx; font-family: \\'Public","min-height: 100dvh; font-family: \\'Public"); r("sans-serif\">\\n'%H0+sym+hdr","sans-serif\">\\n'+sym+hdr")
+r("width=\"%d\" height=\"%d\" viewBox=\"0 0 60 40\" style=\"display: block;","viewBox=\"{{%s.vb}}\" style=\"height: %dpx; width: auto; display: block;"); r("%(w,round(w*2/3),v,v)","%(v,round(w*2/3),v,v)")
+r("Source: {{r.src}}</div>')+","Source: {{r.src}}</div>')+IF('r.hasKept','<div style=\"font-size: 14px; line-height: 19px; color: #50555D\">{{r.kept}}</div>')+")
+r("+FG('r',fw)+","+PF('r',fw).replace('height: %dpx; width: auto'%round(fw*2/3),'width: %dpx; height: auto; align-self: flex-start'%fw)+")
+r('<span style="padding-left: 6px">{{p.label}}','<span style="padding-left: 6px; text-align: left">{{p.label}}')
+# culture profiles: any flag opens one
+i=src.index("def WHO("); src=src[:i]+"""def PF(v,w,x=''): return '<button type="button" onClick="{{%s.prof}}" aria-label="{{%s.profT}}" style="padding: 0; border: 0; background: transparent; cursor: pointer; flex-shrink: 0; align-self: flex-start; display: block; %s">%s</button>'%(v,v,x,FG(v,w))
+def SF(v,w): return '<span onClick="{{%s.prof}}" title="{{%s.profT}}" style="display: block; flex-shrink: 0; padding: 12px 4px; margin: -12px -4px; cursor: pointer">%s</span>'%(v,v,FG(v,w))
+def AV(v,s): return '<span aria-hidden="true" style="position: relative; display: block; flex-shrink: 0; width: %dpx; height: %dpx"><svg width="%d" height="%d" viewBox="{{%s.avb}}" style="display: block; border-radius: 50%%; box-shadow: 0 0 0 1px #C7CBD1; background: #F1F2F4"><use href="{{%s.home}}" width="60" height="40"></use><text x="20" y="28" text-anchor="middle" font-size="20" font-weight="700" fill="#1D2024">{{%s.ini}}</text></svg>'%(s,s,s,s,v,v,v)+IF(v+'.us2','<svg width="%d" height="%d" viewBox="0 0 40 40" style="position: absolute; right: -4px; bottom: -2px; display: block; border-radius: 50%%; box-shadow: 0 0 0 3px #FFFFFF"><use href="{{%s.usf}}" width="60" height="40"></use></svg>'%(round(s*.38),round(s*.38),v))+'</span>'
+"""+src[i:]
+r("""'<span style="display: inline-flex; align-items: center; gap: 6px; white-space: nowrap">'+FG(v,21)+""","""'<span style="display: inline-flex; align-items: center; gap: 6px; white-space: nowrap">'+'<span onClick="{{%s.prof}}" title="{{%s.profT}}" style="display: block; cursor: pointer; padding: 10px 5px; margin: -10px -5px">'%(v,v)+FG(v,21)+'</span>'+""")
+r("FG('p.fa',30),FG('p.fb',30)","SF('p.fa',30),SF('p.fb',30)")
+r("<span style=\"padding-top: 3px\">'+FG(k,24)+'</span>","'+PF(k,24,'padding: 3px 0 10px')+'")
+r("FG('a',66)+FG('b',66)","PF('a',66)+PF('b',66)")
+r("IF(k+'.known',FG(k,36))","IF(k+'.known',PF(k,36,'align-self: center; padding: 10px 0'))")
+r("'+FG('who',24)+'","'+PF('who',24,'align-self: center; padding: 10px 0')+'") if "'+FG('who',24)+'" in src else None
+r("LIST('hits','h','<span style","LIST('hits','h',IF('h.isC',SF('h',30))+'<span style")
+r("""'<span style="'+cb+'cursor: default; padding: 0 2px 0 16px">{{t.label}}</span>'""","""'<button type="button" onClick="{{t.prof}}" aria-label="{{t.profT}}" style="'+cb+'gap: 8px; padding: 0 2px 0 12px">'+FG('t',24)+'{{t.label}}</button>'""")
+r("BACK('toExplore','Explore')+(two","BACK('back','{{backT}}')+(two")
+r("    # compare\n","""    pi='<button type="button" onClick="{{x.open}}" style="width: 100%; display: flex; gap: 14px; padding: 13px 0; box-sizing: border-box; border: 0; border-top: 1px solid #D8DBE0; background: transparent; color: #1D2024; text-align: left; font-family: '+FF+'; cursor: pointer">'+ICN('x.ref',44)+'<span style="flex: 1; min-width: 0; '+COL+'3px"><span style="font-size: 17px; line-height: 22px; font-weight: 600">{{x.name}}</span>'+IF('x.hasT','<span style="font-size: 14px; line-height: 19px; color: #50555D">{{x.term}}</span>')+'<span style="font-size: 16px; line-height: 23px">{{x.how}}</span></span></button>'
+    hp='<div style="display: flex; align-items: center; gap: %dpx">'%(28 if web else 18)+AV('cul',132 if web else 92)+'<div style="flex: 1; min-width: 0; '+COL+'5px">'+H(1,44 if web else 30,'{{cul.a}}','; overflow-wrap: anywhere')+'<div style="font-size: 15px; line-height: 21px; color: #50555D">{{cul.count}}</div></div></div>'
+    ac='<div style="display: flex; flex-wrap: wrap; gap: 8px">'+B('cul.compare','Compare with another','s','padding: 0 16px')+IF('cul.hasKin','<button type="button" onClick="{{cul.kin.prof}}" style="min-height: 50px; padding: 0 16px; border-radius: 8px; background: #FFFFFF; color: #1D2024; border: 1px solid #858A92; font: 600 16px/21px '+FF+'; cursor: pointer; display: flex; align-items: center; gap: 9px">'+FG('cul.kin',24)+'{{cul.kin.a}}</button>')+IF('cul.hasAnc',B('cul.anc','See Black American ancestors','s','padding: 0 16px'))+'</div>'
+    tc='<div role="group" aria-label="Topic" style="display: flex; gap: 8px; %s">'%('flex-wrap: wrap' if web else 'overflow-x: auto; flex-shrink: 0; scrollbar-width: none; margin: 0 -20px; padding: 2px 20px')+CH('cul.topics','flex-shrink: 0; ',44)+'</div>'
+    sc['Culture']=BACK('back','{{backT}}')+hp+ac+tc+FOR('cul.groups','g','<section style="'+COL+'8px; %s">'%('padding-top: 12px' if web else 'padding-top: 4px')+H(2,26 if web else 22,'{{g.name}}')+'<div style="display: grid; grid-template-columns: %s">'%('repeat(auto-fit, minmax(min(100%, 420px), 1fr)); column-gap: 56px' if web else 'minmax(0, 1fr)')+FOR('g.items','x',pi)+'</div></section>')+IF('cul.none','<p style="margin: 0; font-size: 17px; line-height: 25px">Nothing here yet. '+LK('toAdd','Add it yourself')+'</p>')
+    # compare
+""")
+r('Families set out food for them.','{{feat.sub}}')
+# three-letter codes beside the flags; full names where people choose a culture
+CD="<span role=\"img\" aria-label=\"{{%s.p}}\" title=\"{{%s.p}}\" style=\"font-weight: 600; letter-spacing: 0.02em\">{{%s.c}}</span>"
+r("'<span>{{%s.p}}</span></span>'%v)","('"+CD+"</span>'%(v,v,v) if l=='m.who' else '<span>{{%s.p}}</span></span>'%v))")
+r("H(1,44 if web else 30,'{{cul.a}}','; overflow-wrap: anywhere')+'<div style=\"font-size: 15px; line-height: 21px; color: #50555D\">{{cul.count}}</div>","H(1,44 if web else 30,'{{cul.a}}','; overflow-wrap: anywhere')+'<div style=\"font-size: 15px; line-height: 21px; color: #50555D\">'+IF('cul.hasC','<strong style=\"font-weight: 700; color: #1D2024; padding-right: 10px\">{{cul.c}}</strong>')+'{{cul.count}}</div>")
+r("'+COL+'2px\">{{h.label}}<span","'+COL+'2px\"><span>{{h.label}}<span style=\"padding-left: 8px; font-size: 14px; color: #50555D\">{{h.code}}</span></span><span")
+r("<span style=\"min-width: 0\">{{m.p}}</span>","<span style=\"min-width: 0\">{{m.p}}<span style=\"display: block; font-size: 13px; line-height: 17px; font-weight: 500; color: #50555D\">{{m.code}}</span></span>")
+# one Back button, always in reach
+r("BACK('change','Change cultures')","LK('change','Change cultures','align-self: flex-start')")
+r("LAB='font-size: 16px;","BACK0=BACK\ndef BACK(go,x): return ''\nLAB='font-size: 16px;")
+# icons and flags once in the page, not in each template
+r("overflow: hidden\">\\n'+sym","overflow: hidden\">\\n'"); r("sans-serif\">\\n'+sym+hdr","sans-serif\">\\n'+hdr")
+r("    sym='<svg aria-hidden","    global SYM\n    SYM='<svg aria-hidden"); r("for i in range(7))+''.join('<symbol id=\"PREi","for i in range(7))+''.join('<symbol id=\"PREf%d\" viewBox=\"0 0 60 40\">%s</symbol>'%(FLG['order'].index(c),v) for c,v in FLG['svg'].items())+DBL()+''.join('<symbol id=\"PREi")
+r("['four','plus'])","['four','plus']+list(ICX))")
+r("def WHO(l,v='w'):","def WHO(l,v='w',_=0):")
+i=src.index("def WHO("); j=src.index('\n',i); line=src[i:j]; assert line.endswith("+'</span>'"); src=src[:i]+line[:-len("+'</span>'")]+"+IF(l[:-3]+'moreW','<span>{{'+l[:-3]+'moreW}}</span>')+'</span>'"+src[j:]
+r("grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 12px\">'+FOR('panel.items'","grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 12px; max-height: 308px; overflow-y: auto\">'+FOR('panel.items'")
+r("    flt='<div role","    tpc='<div role=\"group\" aria-label=\"Topic\" style=\"display: flex; gap: 8px; %s\">'%('flex-wrap: wrap' if web else 'overflow-x: auto; flex-shrink: 0; scrollbar-width: none; margin: 0 -20px; padding: 2px 20px')+CH('topics','flex-shrink: 0; ',44)+'</div><div style=\"font-size: 15px; line-height: 21px; color: #50555D\">{{countT}}</div>'\n    flt='<div role")
+r("'+T+sbox+sug+tg+flt+'","'+T+sbox+sug+tg+flt+'"); r("'+feat+'</div></div>'+rows","'+feat+'</div></div>'+tpc+rows"); r("+feat+flt+rows+'</div>'","+feat+flt+tpc+rows+'</div>'")
+r("    rows='<div style","    rows=IF('always','<div style"); 
+k=src.index("    rows=IF("); e=src.index('\n',k); src=src[:e]+",True)+IF('hasNext',B('nextRows','Show more','s'))"+src[e:]
+def bar(st,inner): return "IF('hasBack','<div style=\""+st+"\"><div style=\""+inner+"\">'+BACK0('back','Back')+'</div></div>')"
+r("+hdr+'<main ref=","+hdr+"+bar('position: sticky; top: 0; z-index: 5; background: #FFFFFF; border-bottom: 1px solid #D8DBE0','max-width: 1160px; margin: 0 auto; padding: 4px 40px; box-sizing: border-box; display: flex')+"+'<main ref=")
+r("overflow: hidden\">\\n'+'<div ref=\"{{box}}\"","overflow: hidden\">\\n'+"+bar('flex-shrink: 0; background: #FFFFFF; border-bottom: 1px solid #D8DBE0','padding: 3px 14px; display: flex')+"+'<div ref=\"{{box}}\"")
+r("{{'+k+'.a}}.","{{'+k+'.c}}."); src=re.sub(r'\{\{([a-z.]+)\.a\}\}',r'{{\1.p}}',src); r('How each place does it','How each culture does it')
+if PROD:
+    a=src.index("    pv=H(2,24,'Your privacy')"); b=src.index('\n',a)
+    src=src[:a]+"""    pv=H(2,24,'Your privacy')+li('Looking around needs no account','You only sign in to send a suggestion or a report.')+li('Signing in','You sign in with Google. We ask it only for your email address. Other visitors never see it.')+li('What we keep','Your email, your Google account ID, what you send and when you sent it. A cookie keeps you signed in for up to 30 days.')+li('What others see','Approved customs and their sources are public. We never show who added them.')+li('Sources are public','If your source is a person, write “my grandmother”, not her name.')+li('Who runs it','Cloudflare hosts Minwa. It handles visits, including IP addresses, to keep the site running and safe. We don’t use ads or tracking.')+li('You can delete it','Use “Delete everything I’ve sent” on the My suggestions page. It also deletes your account here.')"""+src[b:]
+    r("B('toAdd','Add a custom or belief','s')","IF('signedOut',B('signIn','Sign in with Google','s'))+IF('signedIn','<div style=\"font-size: 15px; line-height: 21px; color: #50555D; overflow-wrap: anywhere\">{{signedAs}}</div>'+LK('signOut','Sign out'))+B('toAdd','Add a custom or belief','s')")
+exec(src)
+IC.update(ICX)
+P='mw'
+T=[app(w,'explore',844).replace('PRE',P) for w in (0,1)]; SY=SYM.replace('PRE',P)
+L=open('../logic.js').read()
+def l(o,n,c=1):
+    global L
+    assert L.count(o)==c,(L.count(o),o[:80]); L=L.replace(o,n)
+a=L.index("constructor(p)"); b=L.index("renderVals()"); L=L[:a]+L[b:]
+L=L.replace('class Component extends DCLogic','class App extends Base')
+a=L.index("const C = ["); b=L.index("const all = base.map"); K=L[a:b]; L=L[:a]+"const C = [...C0];\n"+L[b:]
+K=K.replace("const C = [","const C0 = [",1); a=K.index("const G = {"); b=K.index("const base = ["); K=K[:a]+"const G = "+json.dumps(G,ensure_ascii=False)+";\nconst FA = "+json.dumps(FA,ensure_ascii=False)+";\n"+K[b:]
+K+='''const DATA = '''+json.dumps(DATA,ensure_ascii=False).replace('<','\\u003c')+''';
+const FN = '''+json.dumps([DATA['N'][c][0] for c in FLG['order']])+''';
+const unacc = t => t.normalize('NFD').replace(/[\\u0300-\\u036f]/g, '').replace(/đ/g, 'd').toLowerCase();
+for (const c in DATA.N) { const [a, p, k] = DATA.N[c], old = C0.find(x => x.a === a), ks = [p.toLowerCase().replace(/ \\(.*/, ''), ...(k ? k.split(',') : [])]; if (old) { old.p = a; old.pl = p; old.k = [...new Set([...old.k, ...ks])]; } else C0.push({ a, p: a, pl: p, k: ks }); }
+const unpack = (t, e) => t.split('\\n').forEach(l => { const f = l.split('|'), v = [f[1] || '', f[2] || '', f[3] || '', f[4] || '']; f[0].split(',').forEach(c => { const n = DATA.N[c][0]; if (!e[n]) e[n] = v; }); });
+base.forEach(c => { c.t = DATA.T[DATA.O[c.id]]; if (DATA.X[c.id]) unpack(DATA.X[c.id], c.e); });
+DATA.P.forEach(([id, kind, pic, name, intro, t, x]) => { const e = {}; unpack(x, e); base.push({ id, kind, pic, name, intro, t: DATA.T[t], e }); });
+const CAR = (c, n) => !!(c.e[n] && c.e[n][4]);
+DATA.U.forEach(u => { const n = DATA.N[u][0], m = n + ' American'; base.forEach(c => { if (c.e[n] && !c.e[m] && DATA.KEEP.includes(c.id)) c.e[m] = ['', '', CODE[n] + ' tradition: ' + c.e[n][2], '', n]; }); });
+const ownN = c => Object.keys(c.e).filter(n => !CAR(c, n));
+base.forEach(c => { c.h = unacc([c.name, c.kind, c.intro, c.t, ...new Set(Object.values(c.e).map(v => v[0] || ''))].join(' ')); });
+base.sort((x, y) => ownN(y).length - ownN(x).length);
+'''
+l("const all = base.map(c => c);","const all = base.map(c => ({ ...c }));")
+l("s = this.state;","s = { ...this.state, sug: this.sug() };")
+a=L.index("const go = (route"); b=L.index("\n",a); L=L[:a]+"const go = (route, more) => () => this.go(route, more);"+L[b:]
+l("const guess = g => { const w = words(g.name + ' ' + g.how); let best = null, n = 1; base.forEach","const guess = g => { const w = words(g.name + ' ' + g.how); let best = null, n = 1; all.filter(c => c.id !== 's' + g.id).forEach")
+l("const linkOf = g => s.link","const linkOf = g => g.st === 'Approved' ? g.link : s.link")
+a=L.index("s.sug.filter(g => g.st === 'Approved').forEach"); b=L.index("const fi = n"); L=L[:a]+"""const okd = s.sug.filter(g => g.st === 'Approved').sort((x, y) => (x.link !== 'new') - (y.link !== 'new') || x.okAt - y.okAt);
+okd.forEach(g => { const t = g.link === 'new' ? null : all.find(c => c.id === g.link), en = [g.scope === 'part' ? g.part : '', '', g.how, g.src];
+if (!t) all.push({ id: 's' + g.id, kind: g.kind, pic: g.pic, name: g.name, intro: '', e: { [g.who]: en } }); else if (t.e[g.who] && !CAR(t, g.who)) (t.x = t.x || []).push([g.who, en]); else t.e = { ...t.e, [g.who]: en };
+if (!C.some(c => c.a === g.who)) C.push({ a: g.who, p: g.who, k: [] }); });
+"""+L[b:]
+l("const type = (k, e) => ev => up({ [k]: ev.target.value,","const MAX = { name: 80, how: 400, part: 60, src: 200, cq: 40, rep: 400 };\nconst type = (k, e) => ev => up({ [k]: ev.target.value.slice(0, MAX[k] || 80),")
+l("rows: mine.map(n => ({ ...tag(n), title: tag(n).p + (cur.e[n][0] ? ': ' + cur.e[n][0] : ''), when: cur.e[n][1], hasWhen: !!cur.e[n][1], how: cur.e[n][2], src: cur.e[n][3] || '', hasSrc: !!cur.e[n][3] }))","rows: [...mine.filter(n => !/ American$/.test(n) || !mine.includes(n.replace(/ American$/, ''))).flatMap(n => mine.includes(us(n)) ? [n, us(n)] : [n]).map(n => [n, cur.e[n]]), ...(cur.x || [])].map(([n, v]) => ({ ...tag(n), title: tag(n).p + (v[0] ? ': ' + v[0] : ''), when: v[1], hasWhen: !!v[1], how: v[2], src: v[3] || '', hasSrc: !!v[3], kept: CAR(cur, us(n)) ? '' : '', hasKept: false })).map(x => x.vb === VB ? x : { ...x, vb: '0 0 60 84', flag: x.flag.replace(/d(\\d+)$/, 'v$1') })")
+a=L.index("const save = () =>"); b=L.index("const prev = {"); L=L[:a]+"""const whoNow = s.who || (find(cq) ? find(cq).a : cq.length > 2 ? cap : '');
+const send = () => { if (s.busy) return; const err = !s.name.trim() ? 'Say what it is first.' : !s.how.trim() ? 'Add a line on what happens.' : !whoNow ? 'Add the culture that does it.' : !s.scope ? 'Choose the whole country, or a tribe or region.' : s.scope === 'part' && !s.part.trim() ? 'Say which tribe or region.' : '';
+if (err) return up({ err }); this.submit({ kind: s.kind, pic: s.pic, name: s.name.trim(), how: s.how.trim(), who: whoNow, scope: s.scope, part: s.scope === 'part' ? s.part.trim() : '', src: s.src.trim() }); };
+"""+L[b:]
+l("const patch = (id, o) => up({ sug: s.sug.map(g => g.id === id ? { ...g, ...o } : g), ask: 0 });\n","")
+l("chosen = base.find(c => c.id === l);","chosen = all.find(c => c.id === l);")
+l(".map(id => base.find(c => c.id === id));",".map(id => all.find(c => c.id === id)), dup = chosen && g.st === 'Waiting' && !!chosen.e[g.who] && !CAR(chosen, g.who);")
+l("hits: fq.length < 2 ? [] : base.filter","hits: fq.length < 2 ? [] : all.filter"); l("hasHits: fq.length > 1 && base.some","hasHits: fq.length > 1 && all.some")
+l("src: g.src || 'None given. Check it yourself before you approve.'","src: g.src || (g.st === 'Waiting' ? 'None given. Check it yourself before you approve.' : 'None given.')")
+l("isNew, newT:","isDup: dup, dupT: dup ? chosen.name + ' already has ' + g.who + '. Approving adds a second entry.' : '', canDrop: g.st !== 'Approved', dropIt: () => this.dropItem(g.id), isNew, newT:")
+l("approve: () => patch(g.id, { st: 'Approved' }), undo: () => patch(g.id, { st: 'Waiting', why: '' })","approve: () => this.approve(g, l), undo: () => this.undo(g)")
+l("pick: () => patch(g.id, { st: 'Declined', why: w })","pick: () => this.decline(g, w)")
+l("result: g.st === 'Approved' ? 'On “' + (chosen ? chosen.name : g.name) + '”'","result: g.st === 'Approved' ? 'On “' + (chosen ? chosen.name : g.name) + '”'")
+l("up({ kind: g.kind, pic: g.pic, name: g.name, how: g.how, who: g.who, scope: g.scope, part: g.part, src: g.src }); go('add')();","up({ kind: g.kind, pic: g.pic, name: g.name, how: g.how, who: g.who, scope: g.scope, part: g.part, src: g.src, redo: g.id }); go('add')();")
+l("const shown = queue.filter(g => g.st === s.tab), r = s.route,","const shown = queue.filter(g => g.st === s.tab), r = s.route === 'review' && !this.admin ? 'explore' : s.route, waits = queue.filter(g => g.waiting).length, reports = this.admin ? this.reports() : [],")
+l("isSign: r === 'signin', ","")
+l("err: s.err, hasErr: !!s.err, send, prev, another: () => { up(blank); go('add')(); },","""err: s.err, hasErr: !!s.err, send, sendT: s.busy ? 'Sending…' : 'Send it for review', prev: s.route === 'sent' && s.last ? { ...prev, ...tag(s.last.who), name: s.last.name, how: s.last.how, ref: ico(s.last.pic), src: s.last.src, hasSrc: !!s.last.src, meta: s.last.kind + ', ' + scopeT(s.last) } : prev, another: () => { up(blank); go('add')(); },
+isAdmin: this.admin, reviewT: waits ? 'Review suggestions (' + waits + ')' : 'Review suggestions', note: s.note, hasNote: !!s.note,
+hasMyData: this.hasMine(), wipeOff: !s.wipe, wipeOn: s.wipe, wipeAsk: () => up({ wipe: true }), wipeNo: () => up({ wipe: false }), wipeYes: () => this.wipe(),
+rep: s.rep, onRep: type('rep', 'repErr'), repOff: !s.repOpen && s.repFor !== cur.id, repOn: s.repOpen, repDone: !s.repOpen && s.repFor === cur.id, repAsk: () => up({ repOpen: true, rep: '', repErr: '' }), repNo: () => up({ repOpen: false }), repErr: s.repErr, hasRepErr: !!s.repErr, repSend: () => this.report(cur),
+reports: reports.map(x => ({ name: x.name, note: x.note, open: go('page', { id: x.page }), done: () => this.reportDone(x) })), hasReports: reports.length > 0,""")
+a=L.index("step1: s.step === 1"); b=L.index("\n",a); L=L[:a]+L[b+1:]
+l("const fi = n => ['Japanese', 'Mexican', 'Indian', 'Chinese', 'Turkish', 'Finnish', 'Korean'].indexOf(n);","const fi = n => FN.indexOf(n);")
+l("(g.st === 'Approved' && fi(g.who) < 0 && g.who !== 'Asian American')","(g.st === 'Approved' && !C0.some(c => c.a === g.who))")
+l("const q = s.q.trim().toLowerCase();","const six = w => ({ who: w.slice(0, 6).map(n => typeof n === 'string' ? tag(n) : n), moreW: w.length > 6 ? '+' + (w.length - 6) + ' more' : '' });\nconst q = unacc(s.q.trim());")
+l("const starts = (t, q) => t.toLowerCase()","const starts = (t, q) => unacc(t)")
+l(".slice(0, 3);\nconst mem",".slice(0, 6);\nconst mem")
+l("(c.name + ' ' + c.kind + ' ' + c.intro).toLowerCase().includes(q)","(c.h || unacc(c.name + ' ' + c.kind + ' ' + c.intro)).includes(q)")
+l("who: (nameHit ? who : m).map(tag), ref","...six(nameHit ? who : m), ...(s.tags.length && new Set([...ownN(c), ...who]).size > who.length ? { moreW: 'and ' + (new Set([...ownN(c), ...who]).size - Math.min(6, (nameHit ? who : m).length)) + ' more' } : {}), ref")
+l("[['Chinese', 'Japanese'], ['Mexican', 'Indian'], ['Turkish', 'Finnish']]","[['African American', 'Asian American'], ['African American', 'Korean American'], ['Chinese American', 'Vietnamese American'], ['African American', 'Yoruba'], ['Jamaican', 'Akan'], ['Filipino American', 'Mexican']]")
+l("ok: (s.f","ok: (!s.tp || c.t === s.tp) && (s.f")
+l("who: o.w.map(tag), open","...six(o.w), open")
+l("const page = {","const us = n => n + ' American', fav = n => s.tags.length && s.tags.some(t => inTag(t, cur, n) || (CAR(cur, us(n)) && inTag(t, cur, us(n)))) ? 0 : 1;\nconst page = {")
+l("...(cur.x || [])].map(([n, v])","...(cur.x || [])].sort((x, y) => fav(x[0]) - fav(y[0])).map(([n, v])")
+l("rows: list.filter(c => c !== feat),","rows: list.filter(c => c !== feat).slice(0, s.n), always: true, hasNext: list.length - (feat ? 1 : 0) > s.n, nextRows: () => up({ n: s.n + 40 }), countT: list.length === 1 ? '1 custom or belief' : list.length + ' customs and beliefs', topics: ['All topics', ...DATA.T].map((l, i) => ({ label: l, pick: () => up({ tp: i ? l : '', n: 40 }), ...chip(i ? s.tp === l : !s.tp) })),")
+assert 'base.' not in L.split("const all = base.map")[1], [m for m in re.findall(r'.{30}base\..{20}',L)]
+L=L.replace('DRAWS',json.dumps(DR)).replace("'PRE'","'%s'"%P).replace('ISWEB','WIDE')
+L=L.replace("const P = 'mw', WEB = WIDE,","const P = 'mw',")
+l("if (s.tags.length) who = who.filter","if (!s.tags.length && !q) who = ownN(c); if (s.tags.length) who = who.filter")
+l("mine = Object.keys(cur.e);","mine = ownN(cur);")
+l("w: Object.keys(c.e).filter(n => mine.includes(n))","w: ownN(c).filter(n => mine.includes(n))")
+l("g.who === 'Asian American' ? 'whole community'","/ American$/.test(g.who) ? 'whole community'")
+l("s.who === 'Asian American' ? 'Whole community'","/ American$/.test(s.who) ? 'Whole community'")
+a=L.index("const tag = n =>"); b=L.index("\n",a); L=L[:a]+"""const VB = '0 0 60 40', tag = n => { const c = C.find(x => x.a === n) || { a: n, p: n }, h = n.replace(/ American$/, ''), d = h !== n && n !== 'Asian American' && fi(n) < 0 && fi(h) >= 0; return { a: c.a, p: c.p, vb: d ? '0 0 124 40' : VB, flag: '#' + P + (d ? 'd' + fi(h) : fi(n) < 0 ? 'blank' : 'f' + fi(n)), ini: d || fi(n) >= 0 ? '' : n.split(/\\s+/).map(w => w[0]).join('').slice(0, 2).toUpperCase() }; };"""+L[b:]
+l("{ flag: '#' + P + 'blank', ini: '' }","{ flag: '#' + P + 'blank', ini: '', vb: VB }")
+l(": n.split(/\\s+/).map(w => w[0]).join('').slice(0, 2).toUpperCase() }; };",": n.split(/\\s+/).map(w => w[0]).join('').slice(0, 2).toUpperCase(), prof: () => this.visit('culture', { cul: slug(n) }), profT: c.p + ' profile' }; };")
+l("{ flag: '#' + P + 'blank', ini: '', vb: VB }","{ flag: '#' + P + 'blank', ini: '', vb: VB, prof: null, profT: '' }")
+K+="""const slug = t => unacc(t).replace(/[^\\p{L}\\p{N}]+/gu, '-');
+const LEFT = ['American', 'Spanish', 'Chilean', 'Panamanian', 'Uruguayan', 'South African', 'Sudanese', 'South Sudanese', 'Sahrawi', 'Djiboutian', 'Eritrean', 'Zimbabwean', 'Comorian', 'Equatorial Guinean', 'São Toméan', 'Seychellois', 'Rwandan', 'Cape Verdean', 'Central African', 'Cuban', 'Puerto Rican', 'Bahamian', 'Ewe', 'Balanta', 'Kru', 'Guyanese', 'Curaçaoan', 'Aruban', 'Malagasy', 'Makua', 'Fon', 'Kongo', 'Martinican', 'African American', 'Taiwanese', 'Malaysian', 'Chinese', 'Singaporean', 'Uzbek', 'Jordanian', 'Palestinian', 'Emirati', 'Kuwaiti', 'Bahraini', 'Qatari', 'Omani', 'Timorese', 'Filipino', 'Nepali', 'Turkmen', 'Asian American', 'Turkish'];
+"""
+L=L.replace("open: go('page', { id: ","open: opn({ id: ").replace("view: go('page', { id: ","view: opn({ id: ")
+l("const go = (route, more) =>","const opn = more => () => this.visit('page', more);\nconst go = (route, more) =>")
+l("const bad = [a, b].find","""const who1 = C.find(c => slug(c.a) === s.cul) || { a: 'Not in the app yet' }, cn = who1.a, hn = cn.replace(/ American$/, ''), dbl = hn !== cn && cn !== 'Asian American' && fi(cn) < 0 && fi(hn) >= 0, kn = dbl ? hn : C.some(c => c.a === cn + ' American') ? cn + ' American' : '';
+const FAM = 'Family and community', home = t => (t === 'Latin American and Spanish traditions' && !G['Spanish-speaking cultures'].includes(cn)) || (t === 'Black American traditions' && cn !== 'African American') || (t === 'Asian American life' && (!/ American$/.test(cn) || cn === 'African American')) || (t === 'American life' && !/(^| )American$/.test(cn)) ? FAM : t;
+const has = s.route === 'culture' ? all.filter(c => c.e[cn] || (c.x || []).some(x => x[0] === cn)).map(c => { const v = c.e[cn] || c.x.find(x => x[0] === cn)[1]; return { t: home(c.t) || 'Added by people', name: c.name, ref: ico(c.pic), term: [v[0], v[1]].filter(Boolean).join(', '), hasT: !!(v[0] || v[1]), how: v[2], open: opn({ id: c.id }) }; }) : [];
+const gs0 = [...DATA.T, FAM, 'Added by people'].map(t => ({ name: t, items: has.filter(x => x.t === t) })).filter(g => g.items.length), ctp = gs0.some(g => g.name === s.ctp) ? s.ctp : '';
+const cul = { ...tag(cn), home: '#' + P + (dbl ? 'f' + fi(hn) : fi(cn) < 0 ? 'blank' : 'f' + fi(cn)), avb: (fi(dbl ? hn : cn) < 0 || LEFT.includes(dbl ? hn : cn) ? '0' : '10') + ' 0 40 40', us2: dbl, usf: '#' + P + 'f' + fi('American'), count: has.length === 1 ? '1 custom or belief' : has.length + ' customs and beliefs', hasKin: !!kn, kin: tag(kn || cn), none: !has.length,
+compare: go('compare', { a: cn, b: '', done: false }), hasAnc: cn === 'African American', anc: go('explore', { tags: ['Black American ancestors'], open: '', q: '', f: 'All', tp: '', n: 40, off: {} }), topics: ['All', ...gs0.map(g => g.name)].map((l, i) => ({ label: i ? l + ' ' + gs0[i - 1].items.length : l, pick: () => up({ ctp: i ? l : '' }), ...chip(i ? ctp === l : !ctp) })), groups: ctp ? gs0.filter(g => g.name === ctp) : gs0 };
+const top = this.trail[this.trail.length - 1], backT = !top ? 'Explore' : top.route === 'page' ? (all.find(c => c.id === top.id) || { name: 'Back' }).name : top.route === 'culture' ? (C.find(c => slug(c.a) === top.cul) || { a: 'Back' }).a : { compare: 'Compare', add: 'Add yours', mine: 'My suggestions', review: 'Review', sent: 'Add yours' }[top.route] || 'Explore';
+const bad = [a, b].find""")
+l("isPage: r === 'page',","isPage: r === 'page', isCulture: r === 'culture', cul, back: () => this.back(), backT, hasBack: this.trail.length > 0 || !['explore', 'compare', 'add'].includes(r),")
+l("r === 'explore' || r === 'page' ? 0","r === 'explore' || r === 'page' || r === 'culture' ? 0")
+l("({ label: t, note:","({ ...(G[t] || FA[t] ? { isC: false } : { ...tag(t), isC: true }), label: t, note:")
+l("tags: s.tags.map(t => ({ label: t,","tags: s.tags.map(t => ({ ...tag(t), label: t,")
+S=open('shell.html').read()
+def z(o,n):
+    global S
+    assert S.count(o)==1,(S.count(o),o[:60]); S=S.replace(o,n)
+z("if (h.startsWith('page-'))","if (h.startsWith('culture-')) { try { return { route: 'culture', cul: decodeURIComponent(h.slice(8)) }; } catch (e) { return { route: 'explore' }; } } if (h.startsWith('page-'))")
+z("id: 'dead', tp: '',","id: 'dead', cul: '', ctp: '', tp: '',")
+z("this.docs = {}; this.ok = [];","this.trail = []; this.docs = {}; this.ok = [];")
+z("  hash() { const t = tidy(location.hash); if (this.state.route === t.route && (!t.id || t.id === this.state.id)) return;","""  mark() { const s = this.state, e = {}; for (const k of ['route', 'id', 'cul', 'ctp', 'tags', 'off', 'open', 'q', 'tp', 'f', 'n', 'a', 'b', 'done', 'tab']) e[k] = s[k]; e.y = innerWidth >= 820 ? scrollY : this.box ? this.box.scrollTop : 0; this.trail.push(e); if (this.trail.length > 60) this.trail.shift(); }
+  visit(route, more) { this.go(route, { ...(route === 'culture' ? { ctp: '' } : {}), ...more }); }
+  put(e) { const { y, route, ...rest } = e; this.hop = true; this.go(route, rest); setTimeout(() => { if (this.box) this.box.scrollTop = y; scrollTo(0, y); }); }
+  back() { const e = this.trail.pop(); if (e) this.put(e); else this.go('explore', { tags: [], q: '' }); if (!e) this.trail = []; }
+  hash() { const t = tidy(location.hash); if (this.state.route === t.route && (!t.id || t.id === this.state.id) && (!t.cul || t.cul === this.state.cul)) return; for (let i = this.trail.length - 1; i >= 0; i--) { const e = this.trail[i]; if (e.route === t.route && (!t.id || t.id === e.id) && (!t.cul || t.cul === e.cul)) { this.trail.length = i; return this.put(e); } }""")
+z("    this.land = true; this.setState({ route,","    const was = this.state, m = more || {}; if (!this.hop && (route !== was.route || (route === 'page' && m.id !== was.id) || (route === 'culture' && m.cul !== was.cul))) this.mark(); this.hop = false; this.land = true; this.setState({ route,")
+z("route === 'page' ? 'page-' + this.state.id :","route === 'page' ? 'page-' + this.state.id : route === 'culture' ? 'culture-' + encodeURIComponent(this.state.cul) :")
+l("up(msg ? { msg, done: false } : { done: true, msg: '' });","if (msg) return up({ msg, done: false }); if (!s.done) this.mark(); up({ done: true, msg: '' }); if (this.box) this.box.scrollTop = 0;")
+l("pick: () => { up({ a: x[0], b: x[1], msg: '', done: true });","pick: () => { this.mark(); up({ a: x[0], b: x[1], msg: '', done: true }); scrollTo(0, 0);")
+l("const find = x => C.find(c => [c.a.toLowerCase(), ...c.k].includes(clean(x)));","const find = x => { const w = clean(x), q = unacc(w); return C.find(c => unacc(c.a) === q || unacc(c.pl || c.p) === q) || (m => m.length === 1 ? m[0] : undefined)(C.filter(c => c.k.includes(w))); };")
+l("pick: () => up({ [k]: x.a, msg: '' })","pick: () => up({ [k]: x.p, msg: '' })")
+l("label: x[0] + ' and ' + x[1]","label: tag(x[0]).p + ' and ' + tag(x[1]).p")
+l("compare: go('compare', { a: cn,","compare: go('compare', { a: who1.p || cn,")
+l("{ a: 'Not in the app yet' }","{ a: 'Not in the app yet', p: 'Not in the app yet' }")
+l("{ ...tag(t), isC: true }), label: t,","{ ...tag(t), isC: true }), label: G[t] || FA[t] ? t : tag(t).p,")
+l("({ ...tag(t), label: t,","({ ...tag(t), label: G[t] || FA[t] ? t : tag(t).p,")
+l("aria: 'Remove filter: ' + t,","aria: 'Remove filter: ' + (G[t] || FA[t] ? t : tag(t).p),")
+l("({ ...tag(c.a), label: c.a,","({ ...tag(c.a), label: c.p,")
+l("up({ a: x[0], b: x[1], msg: '', done: true })","up({ a: tag(x[0]).p, b: tag(x[1]).p, msg: '', done: true })")
+l("' already has ' + g.who +","' already has ' + tag(g.who).p +")
+l("x.k.some(n => n.startsWith(w))).slice(0, 3);","x.k.some(n => n.startsWith(w))).slice(0, 6);")
+# a different featured custom each visit
+l("const feat = !q && s.f !== 'Customs' ? list.find(c => c.id === 'dead') : null;","""const turn = this.deal(), feat = q ? null : list.filter(c => turn.has(c.id)).sort((x, y) => turn.get(x.id) - turn.get(y.id))[0] || null; this.shown = feat ? feat.id : '';
+if (feat) feat.sub = (feat.intro.match(/^.*?[.!?](?=\\s|$)/) || [feat.intro])[0];""")
+l("feat || { name: '', ","feat || { name: '', sub: '', ")
+K+="""const RECENT = 'minwa-featured', recent = () => { try { const x = JSON.parse(localStorage.getItem(RECENT)); return Array.isArray(x) ? x : []; } catch (e) { return []; } };
+"""
+z("  mark() {","""  deal() { if (!this.turns) { const ids = base.filter(c => c.intro && ownN(c).length > 7).map(c => c.id), old = recent(); for (let i = ids.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [ids[i], ids[j]] = [ids[j], ids[i]]; } ids.sort((x, y) => old.indexOf(x) - old.indexOf(y)); this.turns = new Map(ids.map((x, i) => [x, i])); this.last = ids.length; } return this.turns; }
+  saw() { if (!this.shown) return; try { localStorage.setItem(RECENT, JSON.stringify([...recent().filter(x => x !== this.shown), this.shown].slice(-60))); } catch (e) {} }
+  mark() {""")
+z("this.hop = false; this.land = true;","if (route === 'explore' && !this.hop && this.shown) { this.deal().set(this.shown, this.last++); this.shown = ''; } this.hop = false; this.land = true;")
+z("if (this.land) {","if (this.state.route === 'explore') this.saw(); if (this.land) {")
+K=K.replace("for (const c in DATA.N) { const [a, p, k] = DATA.N[c],","const CODE = {};\nfor (const c in DATA.N) { const [a, p, k] = DATA.N[c],",1)
+a=K.index("ks = [p.toLowerCase()"); K=K[:a]+"cd = CODE[DATA.N[c][0]] = DATA.CODE[c], ks = [cd.toLowerCase(), p.toLowerCase()"+K[a+len("ks = [p.toLowerCase()"):]
+l("return { a: c.a, p: c.p, vb:","return { a: c.a, p: c.p, c: CODE[c.a] || c.p, code: CODE[c.a] || '', vb:")
+l("ini: '', vb: VB, prof: null, profT: '' }","ini: '', vb: VB, prof: null, profT: '', c: '' }")
+l("count: has.length === 1","hasC: !!CODE[cn], count: has.length === 1")
+if PROD:
+    l("sendT: s.busy ? 'Sending…' : 'Send it for review'","sendT: s.busy ? 'Sending…' : this.me ? 'Send it for review' : 'Sign in with Google and send', signedOut: !this.me, signedIn: !!this.me, signedAs: 'Signed in as ' + (this.email || 'you') + '.', signIn: () => this.signIn(), signOut: () => this.signOut()")
+    a=S.index("  async connect() {"); b=S.index("\n}\nconst plan2",a)
+    S=S[:a]+"""  async signIn() {
+    this.setState({ note: '', err: '', repErr: '' });
+    try { await (await BACKEND).signIn(); return true; }
+    catch (e) { const c = (e && e.code) || ''; const m = /popup-closed|cancelled-popup/.test(c) ? 'You closed the sign-in window. Try again when you’re ready.' : /popup-blocked/.test(c) ? 'Your browser blocked the sign-in window. Allow pop-ups for this site, then try again.' : 'Sign-in didn’t work. Check your connection and try again.'; this.setState({ note: m, err: m, repErr: m }); return false; }
+  }
+  async signOut() { try { await (await BACKEND).signOut(); this.go('explore'); } catch (e) { this.setState({ note: 'That didn’t work. Try again.' }); } }
+  async connect() {
+    let api; try { api = await BACKEND; } catch (e) { return this.setState({ note: NOTE }); }
+    const db = this.db = api.db; let stop = [];
+    const bad = () => this.setState({ note: NOTE });
+    db.collection('approved').onSnapshot(sn => { this.ok = sn.docs.map(d => { const g = d.data(); return { ...clean1(d.id, g), link: str(g.link, 60) || 'new', okAt: +g.okAt || 0 }; }); this.draw(); }, bad);
+    api.onUser(u => {
+      stop.forEach(f => f()); stop = []; this.docs = {}; this.me = u ? u.uid : null; this.email = u ? u.email : ''; this.admin = !!(u && u.admin);
+      if (this.admin) stop.push(db.collection('sug').onSnapshot(sn => { this.docs = {}; sn.docs.forEach(d => { this.docs[d.id] = d.data(); }); this.draw(); }, bad));
+      else if (u) stop.push(db.doc('sug/' + u.uid).onSnapshot(d => { this.docs = d.exists ? { [u.uid]: d.data() } : {}; this.draw(); }, bad));
+      this.draw();
+    });
+  }"""+S[b:]
+    z("  async submit(g) {\n","  async submit(g) {\n    if (!this.me && !(await this.signIn())) return;\n")
+    z("if (this.state.busy) return; this.setState({ busy: true });","if (this.state.busy) return; if (!this.me && !(await this.signIn())) return; this.setState({ busy: true });")
+    a=S.index("  why(e) {"); b=S.index("\n",a); S=S[:a]+"  why(e) { return !this.db || !this.me ? 'You need to sign in to send this.' : 'It didn’t send. Check your connection and try again.'; }"+S[b:]
+    z("await this.mineRef().delete(); this.setState({ wipe: false });","await this.mineRef().delete(); this.setState({ wipe: false }); await (await BACKEND).forget();")
+    S=S.replace(" window.claude?.hot?.snapshot?.(() => ({ ...this.state, busy: false }));","")
+    a=S.index("const hot = window.claude?.hot;"); b=S.index("\n}\n</script>",a); S=S[:a]+"boot(null);"+S[b:]
+    S=re.sub(r'<meta name="claude:search"[^>]*>\n','',S)
+OUT='index.prod.html' if PROD else 'index.html'
+html=S.replace('/*LOGIC*/',K.replace('DRAWS','')+L.strip()).replace('<!--SYM-->',SY).replace('<!--T0-->',T[0]).replace('<!--T1-->',T[1])
+open(OUT,'w').write(html); print(len(html), 'Sign' in html, re.findall(r"s\.signed|signNext|patch\(g",html))

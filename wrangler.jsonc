@@ -1,0 +1,14 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "minwa",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-06-01",
+  "keep_vars": true,
+  "preview_urls": false,
+  // The pages. Only /api/ runs code, so browsing stays free and keeps working even if the daily limit is reached.
+  "assets": { "directory": "public", "not_found_handling": "single-page-application", "run_worker_first": ["/api/*"] },
+  // Cloudflare creates this database on the first deploy.
+  "d1_databases": [{ "binding": "DB", "database_name": "minwa" }],
+  // Who can approve and decline. Separate more than one with commas.
+  "vars": { "ADMIN_EMAILS": "waitheguy@gmail.com" }
+}

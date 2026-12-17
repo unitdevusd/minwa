@@ -1,0 +1,482 @@
+%A|righthand|||The left hand is for other things, so don't greet, give or eat with it.
+%A|kinterms|||Every older person is an aunt, uncle, mother or father.
+%A|eldersfirst|||Elders eat first, or get the best pieces.
+%A|sharedwork|||Neighbors farm, build and harvest together, and the host cooks.
+%A|onedish|||A shared bowl, and you eat from the part in front of you.
+%A|bowl|||A visitor is offered water, then food.
+%A|bargain|||The first price is a greeting.
+%A|nopraise|||Too much praise for a baby makes elders uneasy.
+%A|dream|||Elders are asked what a dream about the dead means.
+%A|elders|||Old people are cared for at home.
+%A|oralhistory|||Family lines are kept by memory and song.
+%A|hair|||Braiding takes all day, and the pattern can say who you are.
+%A|bigmama|||Grandmothers raise, teach and settle things.
+%A|peoplehood|||Your family name tells people your town and your story.
+%A|cureall|||Leaves, bark and bitter drinks come before the clinic.
+%A|nationaldress|||Families order matching cloth for big days.
+%A|newhome|||Prayers and shared food come before moving in.
+%C|kinterms|||Auntie, uncle, granny and godmother, related or not.
+%C|bowl|||Nobody visits without being fed.
+%C|bigmama|||Granny's house is the center of everything.
+%C|takeplate|||Foil comes out before you find your keys.
+%C|hair|||Plaits, locks, cornrows and opinions.
+%C|elders|||Grandparents often raise the children and keep the house.
+%C|wethair|||Night dew and rain on your head will give you a cold.
+%C|cureall|Bush tea||There's a leaf for everything, boiled first thing in the morning.
+%C|christmas|||Houses are painted, curtains changed, and cooking takes days.
+%C|churchlife|||Sunday best, and a pew that belongs to your family.
+%C|tiles|Dominoes||Slammed, never placed.
+%C|eldersfirst|||Good evening first, to every elder in the room.
+%C|handkiss|||Walk in without greeting and you'll hear about it.
+%C|streetlights|||Be inside before dark, or before your mother calls twice.
+%C|cookout|||Beach, river or yard, with one person guarding the pot.
+%C|peoplehood|||"Who you belong to?" places you in seconds.
+%C|clean|||Everything is scrubbed and new curtains go up before the year ends.
+%C|feetbroom|||Sweep someone's feet and they may never marry.
+%E|palm|||One palm means money coming, the other money going.
+%E|repast|||Wake, nine-night or set-up: food, hymns, dominoes and stories.
+%E|handgames|||Ring games under the moon, such as Brown Girl in the Ring.
+%E|sleepparalysis|||An old woman sheds her skin and sits on your chest.
+%E|streetlights|||Be in before dark.
+%E|soup|||Saturday is soup day.
+%E|comingofage|||Twenty-one means a key and a party.
+%S|eye|Mal de ojo||Babies wear a jet or red bead against a strong look.
+%S|amulet|Azabache||A small black stone, often shaped like a fist.
+%S|days|Novena||Nine nights of prayer after a death, with coffee.
+%S|woodknock|Toca madera||Say it, then find a table.
+%S|comingofage|Quinceañera|15th birthday|A dress, a waltz and a whole year of planning.
+%S|purse|||Money runs away from a bag on the floor.
+%S|coffee|||Small, sweet and offered at any hour.
+%S|cheekkiss|||One kiss for everyone in the room.
+%S|hotcold|||Don't go from the stove to the fridge.
+%S|rest|La cuarentena||Forty days of soup, rest and warm feet.
+%S|midnight|||Firecrackers, pots and a bucket of water out the door.
+%S|nose|||Lips point faster than fingers.
+yor,ibo,aka,gaa,ewe,fon,efi,kon,mbu,kro,men,tem,til,tik,bal,ser|firstsip|Libation||A little drink is poured for the ancestors before anyone else.
+mdk,wol,ful,bam,hau|iftar|Ramadan||Dates and porridge first, then a big shared bowl.
+tem,men,yor|iftar|Ramadan||Muslim families eat together, and neighbors send food.
+mdk,wol,bam|eidadha|Tabaski||New robes, a ram and visits to ask forgiveness.
+ful,hau,yor,tem,men,ser|eidadha|||A ram is shared with family and neighbors.
+mdk,wol,ful,bam,tem,men,yor,ser|eidfitr|||Prayer, new clothes and coins for children.
+hau|eidfitr|Sallah||Horsemen in bright robes ride before the emir at the Durbar.
+mdk,wol,ful,bam,hau,tem|fasting|Ramadan||Days of fasting, nights of visiting.
+ibo,ewe,efi,kon,mbu,kro,mlg|christmas|||City families travel home to the village.
+yor|christmas|||Jollof, rams or turkey, and carols at church.
+aka,gaa|christmas|Bronya||Children greet neighbors with "Afehyia pa".
+ibo,yor,aka,gaa,ewe,efi,kon,mbu,kro,til|churchlife|||Services run long, with dancing up to the offering.
+aka,ewe,gaa,ibo,yor,fon,kon,efi|watchnight|December 31||Crossover service: pray the old year out.
+yor|babyname|Ìsọmọlórúkọ|8th day|Honey, salt, water and kola are tasted, and elders each give a name.
+aka,gaa,ewe|babyname|Outdooring|8th day|The baby is carried outside for the first time and named.
+wol|babyname|Ngente|7th day|The name is whispered, hair is shaved, and lakh porridge is served.
+mdk|babyname|Kulliyo|7th day|An elder shaves the head and a griot calls out the name.
+hau,ful,bam|babyname|Naming day|7th day|A ram, prayers and kola nuts.
+ibo|babyname|||Names are sentences, such as Chukwuemeka, "God has done well".
+fon,efi,til,tik,men,tem,kon,ser|babyname|||Names remember a grandparent, a wish or what was happening that day.
+kro,bal,mbu,mak,mlg|babyname|||Relatives choose a name that honors an ancestor or an event.
+mdk,wol,ful,hau,bam|haircut|7th day||The baby's head is shaved at the naming.
+yor|handkiss|Ìdọ̀bálẹ̀||Boys lie flat and girls kneel to greet elders.
+hau,ibo,ful|handkiss|||Lower yourself a little when you greet an older person.
+aka,gaa,ewe|handkiss|||Greet from right to left, elders first.
+wol,mdk,ser,bam|handkiss|||Long greetings ask after everyone, one by one.
+kro,aka,gaa|dap|Snap handshake||The handshake ends with a finger snap.
+yor|drum|Dùndún||The talking drum copies the tones of speech.
+aka|drum|Atumpan||Royal drums speak names and proverbs.
+ewe|drum|Agbadza, atsiagbekor||A lead drum directs every step.
+gaa|drum|Kpanlogo||Born in Accra in the 1960s, now taught worldwide.
+wol,ser|drum|Sabar||Played with one hand and one stick.
+mdk,bam|drum|Djembe, dundun||Each ceremony has its own rhythm.
+ibo|drum|Ekwe, udu||A slit log and a clay pot talk to each other.
+fon|drum|||Each spirit has its own beat.
+efi|drum|Ekpe drums||The sound of the society's unseen leopard.
+kon|drum|Ngoma||The drum and the dance share one name.
+mbu|drum|Ngoma, hungu||Drums and a musical bow, a relative of Brazil's berimbau.
+til,tik|drum|||Royal drums call people to the palace.
+men,tem|drum|Sangbai||For society dances and weddings.
+hau,ful|drum|Kalangu||The hourglass talking drum praises guests.
+aka|trickster|Ananse||The spider won all the world's stories from the sky god.
+ewe|trickster|Ayiyi||A spider who is too clever for his own good.
+yor|trickster|Ìjàpá||The tortoise cheats everyone and gets caught.
+ibo|trickster|Mbe||The tortoise cracked his shell falling from a feast in the sky.
+efi|trickster|||Tortoise stories are told after supper.
+hau|trickster|Gizo||The spider and his wife Koki.
+wol,ser|trickster|Leuk||The hare beats the hyena every time.
+mdk,bam|trickster|||Hare and hyena, round after round.
+men,tem|trickster|||Spider stories for moonlit nights.
+mak|trickster|||A small hare fools the big animals.
+mbu|trickster|Kandimba||The clever hare of Angola.
+kro|trickster|||Spider wants the food and not the work.
+jm|trickster|Anansi||"Jack Mandora, me no choose none" ends the story.
+ht|trickster|Bouki and Ti Malis||Greedy Bouki loses to clever Ti Malis.
+tt,gd,bb,ag,lc,vc,kn,bz,gy,dm,vi|trickster|Anansi, Compère Lapin||The spider or the rabbit always has a plan.
+bs|trickster|B'Rabby and B'Bouki||Old-story time began with a rhyme.
+sr|trickster|Anansi tori||Told at wakes, with songs in between.
+cw,aw|trickster|Kompa Nanzi||The spider fools the king and the tiger.
+mq,gp|trickster|Compère Lapin||Rabbit outwits Tiger and the master.
+pr|trickster|Juan Bobo||A fool who somehow comes out ahead.
+cu|trickster|||The little turtle jicotea tricks everyone.
+dr|trickster|||Juan Bobo and Pedro Animal.
+yor|call|Àlọ́ o||The storyteller calls, and children answer "Àlọ̀!"
+hau|call|"Ga ta, ga ta nan ku"||"Here she is." "Let her come, so we can hear."
+aka,ewe,gaa|call|||Listeners interrupt a story with a song.
+wol,mdk|call|"Léebóon!" "Lippóon!"||The set words that open a Wolof tale.
+ht|call|"Krik?" "Krak!"||No answer, no story.
+tt,gd,lc,dm,mq,gp,vc|call|"Crick?" "Crack!"||The audience has to prove it's awake.
+jm|call|||Hymns are lined out, and the church sings them back.
+bs|call|Rhyming||Sponge fishermen's songs, led by one voice.
+cu|call|Coro-pregón||The singer calls, the chorus answers, the rumba lifts.
+pr|call|Bomba||The dancer challenges the drummer, who must answer.
+dr|call|Palos||Long drums and a singer lead the crowd.
+gar|call|||Women answer the lead singer at a dügü.
+yor|savings|Èsúsú||The likely source of the word "susu".|Essence
+ibo|savings|Isusu||Women's groups have funded shops and school fees.
+aka,gaa,ewe|savings|Susu||A collector walks the market each day.
+wol,ser|savings|Tontine, natt||Meetings are also parties.
+mdk,men,tem|savings|Osusu||Each member takes a turn at the pot.
+hau,ful|savings|Adashi||Often run by women at home.
+til,tik|savings|Njangi||The monthly meeting comes with food and fines for lateness.
+kon|savings|Kitemo, likelemba||Friends at work or church take turns.
+mbu|savings|Kixikila||Market women trust it more than banks.
+mak|savings|Xitique||A gift and a party go with each turn.
+fon,bam|savings|Tontine||It pays for cloth, weddings and stock.
+kro|savings|Susu||Found in every market.
+jm|savings|Pardna||The banker holds the hand until your draw.
+ht|savings|Sòl, min||It can have over a hundred members.|Stabroek News
+tt,gd,lc,vc,dm,ag,kn|savings|Sou-sou||Everyone throws a hand.
+bb|savings|Meeting turn||Usually led by an older woman everyone trusts.|Ethnology journal
+bs|savings|Asue||It has put many children through school.
+gy|savings|Box hand||Mothers pay school fees with it.|Stabroek News
+dr|savings|San||Neighbors draw numbers for a turn.
+sr|savings|Kasmoni||Popular with Surinamese families everywhere.
+cw,aw|savings|Sam||Coworkers put in each payday.
+bz|savings|Syndicate||One big payout before Christmas.
+vi|savings|Susu||A habit shared with the other islands.
+cu|savings|||Friends form a rotating pot to buy what's hard to find.
+aka|homegoing|Ayie||Huge weekend funerals in red and black, with drums, donations and dancing.
+gaa|homegoing|Fantasy coffins||A fisherman may be buried in a fish, a pilot in a plane.
+yor|homegoing|||When someone old dies, the family throws a party with a live band.
+ibo|homegoing|Ikwa ozu||A second burial sends the person home properly.
+ewe|homegoing|||Drumming goes on through the night.
+til,tik|homegoing|Cry-die||A celebration held months or years later.
+mlg|homegoing|Famadihana||Families rewrap their ancestors in new cloth and dance with them.
+jm|homegoing|||A glass hearse, a sound system and a program with color photos.
+tt,gy,bb,bs|homegoing|||A brass band, church hats and a full choir.
+gar|homegoing|||Punta is danced at the ninth-night wake.
+ht|homegoing|||Brass bands play as the coffin dances down the road.
+sr|homegoing|Dede oso||Bearers dance with the coffin so the spirit won't find its way back.
+mlg|gravevisit|||Tombs may be finer than the houses.
+ht|dead|Fèt Gede|November 1 and 2|People bring rum with hot peppers to the spirits of the dead.
+mq,gp|grave|La Toussaint|November 1|Cemeteries glow with candles at dusk.
+gar|dead|Dügü||Families fly home for days of drumming and food for the ancestors.
+mlg|dead|||The dead give blessings, scold and visit in dreams.
+yor|dead|Egúngún||Masked dancers in layers of cloth bring the ancestors back.
+aka|dead|Adae||The stools of past leaders are fed and greeted.
+ser,bal|dead|||Ancestors are given food at family shrines.
+lc,dm,tt,gd|dead|All Saints' Night|November 1|Candles are lit along the graves.
+jm|days|Nine-night||On the last night a table is set for the spirit, and nobody eats before midnight.
+tt,gd,dm,gy,ag,bz,lc,vc|days|Nine-night||Prayers, coffee, rum and singing until morning.
+ht|days|Dènye priyè||Nine nights of prayer end with the last prayer.
+gar|days|Beluria||A wake with punta and stories on the ninth night.
+yor,hau,ful,mdk,wol,bam,tem|days|||Prayers are held on the third, seventh or eighth, and fortieth days.
+aka,ewe,gaa|days|One-week||Family gathers a week later to plan the funeral.
+aka|white|||White is for someone who lived long and well. Red and black show grief.
+yor,ewe,fon|white|||White marks spirits, priests and peaceful deaths.
+kon|white|||White is the color of the dead and the other world.
+jm,tt,ht|white|||White is common at the funeral of an elder.
+jm|afterbirth|Navel string tree||The cord is buried with a new tree, and the tree belongs to the child.|Jamaica Gleaner
+aw,cw|afterbirth|||The navel string ties a person to the land.|Aruba Today
+ibo|afterbirth|||The cord is buried under a palm or fruit tree that is yours for life.
+yor,aka,ewe,fon,men,til|afterbirth|||It's buried carefully, so the child stays tied to home.
+tt,bb,gy,gd,lc,vc,dm,ag,kn,ht,gar,bz,vi|afterbirth|Navel string||"My navel string is buried there" means that's home.
+yor,ibo|rest|Omugwo, ojojo omo||Grandmother moves in to bathe the baby and cook pepper soup.
+hau|rest|Wankan jego||Forty days of hot baths and spiced porridge.
+aka,ewe,fon,efi,til,men,wol,mdk|rest|||Hot baths, massage and soup for the new mother.
+mak,mlg|rest|||Mother and baby stay in and stay warm.
+jm,tt,bb,gy,gd,lc,vc,ag,kn,dm,bz,bs|rest|||Nine days in, or forty, with the head tied and no cold water.
+ht|rest|||Leaf baths, warm drinks and closed windows.
+yor|moneydance|Spraying||Guests press bills on the couple's foreheads.
+ibo,efi|moneydance|Spraying||Crisp notes fall while the couple dances.
+aka,gaa,ewe|moneydance|||Notes are pinned or waved while the band plays.
+wol,mdk|moneydance|||Guests press money on griots who sing their praises.
+yor|bridegift|Eru ìyàwó||Yams, kola, honey and cloth, unpacked with jokes.
+ibo|bridegift|Ime ego||The list is long, and the talks are private.
+aka|bridegift|Knocking||The groom's family "knocks" with drinks and asks for the "flower".
+hau,ful|bridegift|Kayan lefe||Suitcases of cloth and shoes, or cattle.
+ewe,gaa,fon,efi,til,tik,men,tem,kon,mbu,kro,bal,ser,mak|bridegift|||Two families meet, and gifts seal it.
+wol,mdk,bam|bridegift|Kola||Kola nuts are shared to announce it.
+mlg|bridegift|Vodiondry||A symbolic piece of mutton, now often money.
+yor|doorgames|Alága||Two hired women tease, sing and charge the groom's side.
+hau,ibo,efi|doorgames|||Friends of the bride ask for money before he may see her.
+ibo|sharedcup|Palm wine||The bride carries a cup through the crowd to find her groom.
+yor,ibo,aka,gaa|kingqueen|||The couple sits on thrones, with beads and crowns.
+aka|textiles|Kente||Each pattern has a name and a message. Adinkra cloth is stamped with symbols.
+ewe|textiles|Kete||Woven with animals, hands and proverbs.
+yor|textiles|Adìrẹ, aṣọ òkè||Indigo resist cloth, and woven strips for weddings.
+bam|textiles|Bogolan||Mud-dyed cloth, painted with signs of protection.
+kon|textiles|Raffia velvet||Cut-pile cloth once used as money.
+til,tik|textiles|Ndop||Blue and white royal cloth.
+fon|textiles|Appliqué||Cloth pictures tell the story of the kings.
+tem,men|textiles|Gara, country cloth||Dyed with indigo and kola, or woven thick for gifts.
+hau|textiles|||Kano's dye pits are more than five hundred years old.
+efi|textiles|Ukara||Indigo cloth with nsibidi signs for Ekpe members.
+ibo|textiles|Akwete, isiagu||Woven by women, and the lion's-head top for titled men.
+mlg|textiles|Lamba||A cloth for life, marriage and burial.
+wol,mdk,ful,ser|textiles|||Indigo, starch and a shine beaten in with wooden clubs.
+mak|textiles|Capulana||A printed cloth that does everything.
+aka|calligraphy|Adinkra||Symbols such as sankofa, "go back and get it", now seen across the diaspora.
+efi,ibo|calligraphy|Nsibidi||An old system of signs, carried to Cuba by Ekpe members.
+kon|calligraphy|||Drawn signs on the ground open a ceremony.
+ht|calligraphy|Vèvè||Cornmeal drawings call each spirit.
+mdk,wol,hau,ful|calligraphy|Ajami||Local languages written in Arabic letters.
+yor|headwrap|Gèlè||Tied high and sharp for parties.
+aka,gaa,ewe|headwrap|Duku||A headwrap for church and market.
+ibo,efi|headwrap|||Two wrappers, coral beads and a tall headtie.
+hau|headwrap|||Caps with fine embroidery, and turbans for title holders.
+wol,ser,mdk|headwrap|Moussor||Folded to match the gown.
+til,tik|headwrap|||Beaded and feathered hats show rank.
+ful|headwrap|Tengaade||A cone hat of grass and leather for herders.
+jm|headwrap|Bandana||Red plaid for heritage days, and a wrap for church mothers.
+ht|headwrap|Mouchwa||Each color may honor a different spirit.
+sr|headwrap|Angisa||The fold carries a message, such as "let them talk".
+mq,gp,dm,lc|headwrap|Tèt anlè||The number of points tells whether the heart is taken.
+tt,gd,bb,ag,bs,vi,kn,vc,bz|headwrap|||Worn at Spiritual Baptist services, or for heritage days.
+cu|headwrap|||White headwraps for new Santería initiates.
+ful|facepaint|||Young Wodaabe men paint their faces for the Gerewol dance.
+ibo|facepaint|Uli||Women drew curving designs with plant dye.
+mak|facepaint|Mussiro||A white bark paste smooths the skin.
+mlg|facepaint|Masonjoany||A yellow paste against the sun.
+yor|maskdance|Gẹ̀lẹ̀dẹ́||Men in masks honor the power of mothers.
+ibo|maskdance|Mmanwu||Masquerades are spirits, not costumes.
+efi|maskdance|Ekpe||The leopard society's masked runner. In Cuba it became Abakuá.
+men|maskdance|Sowei||A black helmet mask worn by women.
+tem|maskdance|||Society masks dance in town at holidays.
+bam|maskdance|Chiwara||Antelope dancers praise good farmers.
+mdk|maskdance|Kankurang||A bark-covered figure guards boys at initiation.
+til,tik|maskdance|||Beaded elephant masks at royal events.
+fon|maskdance|Zangbeto||Haystack figures spin through town as night guards.
+kon|maskdance|||White-faced masks speak for the ancestors.
+tt|maskdance|Midnight Robber||He scares you with a speech, then takes your coin.
+pr|maskdance|Vejigante|July, Loíza|Coconut-shell masks at the festival of Santiago.
+wol,ser|wrestle|Làmb||The national sport, with drums and charms.
+hau|wrestle|Dambe, kokawa||Boxing with one wrapped fist, and wrestling.
+ibo|wrestle|Mgba||Village heroes are made in the ring.
+mdk,bam,bal|wrestle|||Held after harvest, with drums.
+mlg|wrestle|Moraingy||Bare-fisted fights to music.
+mbu|wrestle|Engolo||A kicking game some link to capoeira.
+mq|wrestle|Danmyé||A fight and a dance with drums.
+cu|wrestle|Maní||A fighting game the enslaved played in a ring.
+yor|mancala|Ayò||Elders play fast under a tree.
+aka|mancala|Oware||A gold-dust king's game and a child's game.
+ibo|mancala|Okwe||Played in holes in the ground.
+wol,mdk,men,tem|mancala|Wure, wori, warri||Same seeds, same arguments.
+ewe,fon|mancala|Adi||Carved boards are passed down.
+hau,ful|mancala|Dara||Often scooped out of sand.
+mbu|mancala|Kiela||Four rows and long thinking.
+mak|mancala|Ntxuva||Played by men in the shade.
+mlg|mancala|Katra||Beside fanorona, the island's own board game.
+bb,ag|mancala|Warri||It came with the enslaved, and Antigua has produced champions.
+tt,gd,lc,vc,dm,sr,jm|mancala|Warri, awari||Once played at wakes.
+ibo|harvest|Iri ji|August|No one eats new yam before the elder offers it.
+aka|harvest|Odwira||New yams, cleansing and a royal parade.
+gaa|harvest|Homowo|August|"Hooting at hunger", with kpokpoi sprinkled for the ancestors.
+ewe|harvest|||Yam festivals reunite families.
+yor,efi,fon,til,tik|harvest|||New yam or corn is blessed first.
+men,tem,bal,kro|harvest|||New rice is cooked for the ancestors.
+bb|harvest|Crop Over||The last canes once came in on a decorated cart.
+gar|harvest|Cassava bread||Grated, squeezed and baked together.
+vi,ag|harvest|||Fairs show off yams, fruit and livestock.
+mdk|epic|Sunjata||Griots have sung the founding of Mali for over seven hundred years.
+bam,wol,ful,ser|epic|||Families of griots keep the names of kings.
+yor|epic|Ìjálá||Hunters chant the praises of animals and Ogun.
+kon,mbu|epic|||Queen Nzinga and the old kingdoms live on in stories.
+cu,pr,dr|epic|Décima||Ten-line verses are made up on the spot.
+tt|epic|Calypso||The newspaper you can dance to.
+mdk|dozens|Sanankuya||Certain families must tease each other, and nobody may be offended.
+bam,wol,ser,ful|dozens|Joking cousins||Last names decide who can insult whom, and it keeps the peace.
+jm|dozens|Tracing||A match of curses with an audience.
+tt|dozens|Picong||Sharp teasing, often in song.
+bb,gy,ag,gd|dozens|||Ragging somebody is a sign of love.
+ewe,ibo,efi|water|Mami Wata||A beautiful water spirit who gives wealth and takes it back.
+yor|water|Yemọja, Ọ̀ṣun||Osun's festival in August brings people to her river.
+wol|water|Mame Coumba Bang||The spirit of Saint-Louis is given milk and cakes.
+kon|water|Simbi||Spirits of springs and pools.
+mbu|water|Kianda||Luanda's fishermen feed the sea spirit.
+gaa,fon,aka|water|||No fishing on the day that belongs to the sea, or to the river god.
+jm|water|River Mumma||She guards the deep pool and a golden table.
+ht|water|Lasirèn||A mermaid who can take you under and send you back wise.
+tt|water|Mama D'Leau||Half woman, half snake, she protects the river.
+gy|water|Fairmaid||She combs her hair on the riverbank.
+sr|water|Watramama||The rivers have their own mothers.
+cu|water|Yemayá||Blue, white and the sea at Regla.
+dm,lc,gd,mq,gp|water|Maman Dlo||Don't take her comb.
+bz,gar|water|||Old stories warn about river spirits.
+tt,gd,lc|ghostlady|La Diablesse||She hides one cow foot under a long dress.
+dm,mq,gp|ghostlady|Ladjablès||She leads men off the path at night.
+jm|ghostlady|White Witch of Rose Hall||The most famous ghost story on the island.
+pr,dr|ghostlady|||The Ciguapa of Dominican tales has long hair and backward feet.
+bz|ghostlady|Xtabai||She waits under the ceiba tree.
+cu,ht|ghostlady|||A woman in white on an empty road.
+gar|ghostlady|Agayuma||She takes the shape of someone you love.
+jm|bottletree|||Bottles and bright objects are hung to keep duppies off.
+tt,ag,bs|bottletree|||A blue bottle in the garden guards crops from thieves and bad eyes.
+kon|bottletree|||Shining objects on graves and trees hold spirits, a likely root of the custom.
+wol,ser|reddrink|Bissap||Cold hibiscus for guests.
+hau,yor|reddrink|Zobo||Hibiscus with ginger and cloves.
+bam,mdk|reddrink|Dabileni, wonjo||Sold in bags at every corner.
+aka,gaa|reddrink|Sobolo||Hibiscus with ginger and pineapple.
+jm,tt,bb,gd,lc,vc,ag,kn,dm,gy,bs,bz,vi|reddrink|Sorrel|Christmas|Hibiscus, ginger, clove and rum.
+ht|reddrink|||Hibiscus and cherry drinks at the holidays.
+ibo|reddrink|Kola||Red or white kola nut opens any serious talk.
+tt|secondline|||Steel bands pull a crowd behind them.
+ht|secondline|Rara|Lent|Bamboo trumpets lead a walking crowd.
+cu|secondline|Comparsa||The conga line picks up everyone.
+pr|secondline|Parranda|December|Singers wake friends at midnight, and each house joins the next.
+bs|secondline|||People rush behind the Junkanoo band.
+tt,gd|lineup|||Every soca hit comes with instructions.
+jm|lineup|||A new dance is born every week, and the whole street knows it.
+pr,dr,cu|lineup|||Rueda, merengue and salsa steps are called out loud.
+ht|lineup|Kompa||Two steps, close and slow, all night.
+aka,gaa,yor,ibo|lineup|Azonto, shaku shaku, azuma||Everyone drops the same step.
+jm|circledance|Kumina, dinki mini||Dances that comfort the bereaved and call the ancestors.
+ht|circledance|Yanvalou||The wave of the spirits moves down the spine.
+cu|circledance|Rumba||A ring of people, three drums and a pair of sticks.
+pr|circledance|Bomba||Dancers step into the ring one at a time.
+gar|circledance|Punta||Fast hips, still shoulders.
+sr|circledance|Kawina||Call, drums and circling feet.
+tt,gd|circledance|Big Drum, bélé||Carriacou dances each African nation in turn.
+mq,gp,dm,lc|circledance|Bèlè, gwoka||Drummer and dancer answer each other.
+cw,aw|circledance|Tambú||Once banned, now the sound of the new year.
+kon,mbu|circledance|||Couples step into the ring and bump bellies, an ancestor of samba.
+ewe,aka,gaa,yor,ibo,wol,ser,mdk,bam,men,tem,kro,fon|circledance|||The ring moves together, and one dancer steps in to shine.
+vi,ag|circledance|Quadrille, bamboula||Old set dances with a drum's heart.
+jm|freedom|Emancipation and Independence|August 1 and 6|Bells, drums and yellow, green and black.
+ht|freedom|Independence Day|January 1|The first Black republic, won in 1804.
+tt,bb,gd,lc,vc,kn,dm,ag,gy,bs|freedom|Emancipation Day|August 1 or nearby|It marks the end of slavery in British colonies in the 1830s.
+vi|freedom|Emancipation Day|July 3|In 1848, the enslaved on St. Croix took their freedom.
+sr|freedom|Keti Koti|July 1|"The chains are cut", marked with parades in koto dress.
+cw|freedom|Tula Day|August 17|It honors the 1795 uprising.
+mq|freedom|Abolition Day|May 22|In 1848, an uprising ended slavery.
+gp|freedom|Abolition Day|May 27|Drums and speeches.
+pr|freedom|Abolition Day|March 22|Slavery ended there in 1873.
+dr|freedom|Independence Day|February 27|The last day of carnival month.
+cu|freedom|October 10||In 1868, a planter freed those he enslaved and rose against Spain.
+aw|freedom|Himno y Bandera|March 18|A day for the flag and the song.
+bz|freedom|Independence Day|September 21|The end of three weeks of events.
+gar|freedom|Settlement Day|November 19|Boats reenact the arrival in Belize in 1832.
+aka,gaa,ewe|freedom|Independence Day|March 6|Ghana was the first sub-Saharan colony to win freedom, in 1957.
+yor,ibo,hau,efi|freedom|Independence Day|October 1|Green and white.
+wol,ser|freedom|Independence Day|April 4|Parades in Dakar.
+ht|luckyfood|Soup joumou|January 1|Pumpkin soup once denied to the enslaved is freedom in a bowl.
+cu,pr,dr|luckyfood|Twelve grapes|Midnight|One for each bell.
+tt,bb,gd,vc,vi|luckyfood|||Black-eyed peas, pork or cook-up for New Year.
+gy|luckyfood|Cook-up rice|Old Year's Night|Black-eyed peas bring luck.
+mq,gp|luckyfood|||Pork, pigeon peas and yam.
+cw,aw|midnight|Pagara||Long strings of firecrackers burn off bad luck.
+sr|midnight|Pagara|December 31|Red firecracker ribbons run down the street.
+jm|midnight|||Fireworks in Kingston, and church before that.
+jm,bb,tt,gy,ag,gd,bs,kn,vc,lc,dm,bz,vi|watchnight|Old Year's Night|December 31|Be in church when the year turns, and have money in your pocket.
+ht,gar|watchnight|December 31||Church, then soup or drums until morning.
+jm,tt,bb,bs,gy,gd,ag|dream|||Dream of fish and somebody's pregnant. Dream of a wedding and expect a funeral.
+ht,cu,pr,dr,cw,aw|dream|||A dream can give you a lottery number.
+jm|holidaytable|Bun and cheese|Easter|Spiced bun with a thick slice of cheese.
+tt|holidaytable|Pastelles, black cake|Christmas|Parang singers sing in Spanish for rum and ham.
+gy|holidaytable|Pepperpot|Christmas morning|Meat in cassava sauce with fresh plait bread.
+cu,dr,pr|holidaytable|Lechón|Christmas Eve|The pig roasts all day, and everyone has advice.
+bb|holidaytable|Great cake, jug-jug|Christmas|Fruit soaked in rum for months.
+cw,aw|holidaytable|Ayaka||Cornmeal and meat, wrapped in banana leaf.
+gd,lc,vc,ag,kn,dm,bz,vi,bs|holidaytable|Black cake|Christmas|Ham, black cake and ginger beer.
+mq,gp|holidaytable|Matoutou|Easter|Crab on the beach.
+sr|holidaytable|Pom||No birthday without pom.
+ht|holidaytable|Griot||Fried pork, pikliz and plantains.
+gy,tt|easter|||Kites fill the sky on Easter Monday in Guyana. In Tobago, goats race.
+ht,dr,cu,pr|easter|Semana Santa||Processions, beans and beach.
+jm,bb,bs,bz|easter|||An egg white in a glass of water on Good Friday shows your future.
+gy,tt,sr|lights|Divali|October or November|Deyas line yards and roads in Indian Caribbean communities.
+gy,tt,sr|holi|Phagwah|March|Powder, water and chowtal singing.
+gy,tt,sr|eidfitr|||Sawine and an open house for neighbors of every faith.
+bs,lc,vc,dm,gd|lights|Festival of Lights||Lanterns and boat lights brighten December.
+tt,jm,bb,gy,gd,vc,ag|firstcustomer|Hansel||The first sale or gift sets the luck.
+aka,yor,ibo,hau,ewe,gaa,wol,mdk|firstcustomer|||Sellers let the first buyer win, so the day goes well.
+jm,ht,dr,pr,cu,tt|purse|||A bag on the floor stays empty.
+jm,tt,bb,ht,gy|haircut|||Cut a child's hair before it talks, and it may talk late.
+jm|babysees|||A baby who smiles at nothing is seeing a duppy.
+tt,gy,bb,gd,ag,ht|babysees|||Babies and dogs see spirits.
+jm|leaveit|||Turn around three times, or walk in backward, so the duppy can't follow.
+tt,gd,bb,gy,lc|leaveit|||Enter your house backward after midnight.
+ht,gar|leaveit|||Wash with leaves before you go in.
+tt|eye|Maljo||A child gets blue beads, or is brushed with sweet broom.
+ht|eye|Maldjok||A safety pin or red thread protects the baby.
+jm,gy,bb,gd,lc,ag,vc,dm,bz,bs|eye|Bad eye||Praise a baby, then touch it or say "God bless".
+mq,gp,cw,aw,sr|eye|||Blue, jet or red beads guard babies.
+yor,ibo,hau,wol,mdk,ful,bam,aka,ewe|eye|||A jealous look or mouth can bring harm.
+wol,mdk,ful,bam,hau,ser|amulet|Gris-gris||Verses or herbs are sewn into leather.
+tem,men,fon,kon,ewe|amulet|||Small bundles of medicine are worn or hung.
+yor|amulet|||Beads and charms from a diviner.
+jm,gy,tt|amulet|Guard||Beads, a ring or a Bible under the pillow.
+ht|amulet|||A small packet wrapped in cloth and ribbon.
+yor,ibo,aka,ewe,fon,hau|whistle|||Whistling at night calls snakes or spirits.
+jm,tt,gy,bb|whistle|||Night whistling calls a duppy or jumbie.
+yor,ibo,aka,hau,wol|nightsweep|||You sweep your wealth out the door.
+jm,ht,tt,gy,cu,pr,dr|nightsweep|||You may sweep out the luck.
+yor,ibo,aka,efi|eyetwitch|||The upper lid brings good news, the lower one tears.
+jm,tt,ht,gy|eyetwitch|||One eye means joy, the other bad news.
+yor,ibo,aka,gaa,wol,hau|palm|||Money is on the way.
+cu,pr,dr,ht|palm|||Scratch it on wood and wait for money.
+wol,ser|tree|Baobab||Griots were once laid to rest inside them.
+yor,ibo,fon|tree|Iroko||Nobody cuts one without asking.
+aka,ewe|tree|||Sacred groves are never cleared.
+jm,cu,ht,bz,tt|tree|Ceiba||The silk cotton tree is home to spirits.
+mlg|tree|Baobab||Some are wrapped in cloth and given honey and rum.
+bal,mbu,kon,mak|tree|||Certain trees shelter the ancestors.
+yor,fon,aka,ewe,ibo,kon,til|altar|||A family shrine holds the names of those who came before.
+ht,cu,pr,dr|altar|||Candles, flowers, water and a saint.
+hau,ful,wol,mdk|guesttea|Ataya, shayi||Three rounds of strong green tea: bitter, sweet, sweeter.
+bam,ser|guesttea|||Three small glasses and a long talk.
+ful|bowl|||Milk is the first thing offered.
+ibo|refuse|Oji||Kola comes first. "He who brings kola brings life."
+yor,aka,wol,mdk|refuse|||Refusing food hurts the host, so taste a little.
+jm,tt,ht,gy,bb|refuse|||"You too proud to eat my food?"
+mlg|feet|||Don't step over someone's legs.
+yor,ibo,aka,hau,efi|feet|||Stepping over a child can stop it growing.
+jm,tt,gy,bb,ht|feet|||Don't step over a child. They'll stop growing unless you step back.
+mlg|luckydate|Vintana||A diviner chooses the day to build, marry or bury.
+fon,yor,aka|luckydate|||A diviner or calendar picks the day.
+mlg|lny|||The royal bath festival, Fandroana, once opened the year.
+mlg|shaman|Tromba||Spirits of old kings speak through someone.
+yor,fon,ewe,aka,ht,cu|shaman|||Spirits "ride" a person during the drumming.
+mlg|doorguard|||Northeast is the ancestors' corner.
+jm,gy,tt|doorguard|||A horseshoe, or salt by the door, stops the old higue.
+kon,fon,ewe|doorguard|||A figure or buried bundle protects the gate.
+cu,pr|doorguard|||Eleguá, a saint or a bundle of herbs.
+mlg|chess|Fanorona||A board game found across the island.
+mlg|righthand|||Give with the right hand, or both.
+jm|cookout|Jerk||Pimento wood, scotch bonnet and a drum pan. Maroons cooked it first.
+wol,mdk,hau|cookout|Dibi, suya||Grilled meat, onions and pepper on paper.
+aka,yor,ibo|cookout|||Suya, kebabs and a speaker.
+jm,tt,ht,cu,pr,dr,gy|barber|||Politics, football, cricket and a fresh cut.
+yor,ibo,aka,wol|barber|||Hand-painted signs show every style.
+hau,ful,mdk,wol,bam|tattoo|Henna, lip marks||Patterns on hands, feet and gums.
+yor,ibo,aka,fon,ewe,til|tattoo|||Face marks once showed family and town.
+jm|soulfood|||Run-down, mackerel and green banana. Salt fish became the national dish.
+ht,bb,tt,gy,ag,bs,cu,dr,pr|soulfood|||Salt cod, pig feet and provisions became favorites.
+sr|soulfood|Heri heri||Root vegetables and salt fish, eaten on Keti Koti.
+gar|soulfood|||Cassava bread, coconut and fish.
+jm,tt,bb,gy|stones|Jacks||Bounce the ball, and grab the jacks before it drops.
+aka,ewe,yor,ibo,gaa|handgames|Ampe||Girls jump, clap and land a foot.
+jm,tt,bb|doubledutch|||Skipping with a long rope and rhymes.
+tt|playcards|All fours||Signals across the table are an art.
+jm,gy,bb,ht|playcards|||Cards go on until somebody quits.
+cu,pr,dr|playcards|Brisca||Spanish cards and loud partners.
+gy,tt,jm,bb,ag|kites|||Children build them from paper and bamboo.
+jm,tt,bb,gy,ht|hotcold|||Washout and cooling tea clear the heat from your blood.
+jm,ht,gy,tt,bb|sharedwork|Day-for-day, konbit||Today my field, tomorrow yours.
+tt|sharedwork|Gayap||Food, drink and a finished house.
+dr|sharedwork|Convite||Neighbors clear land with songs.
+gar,sr,cu,pr|sharedwork|||Boats, fields and roofs are a group job.
+jm,tt,ht,cu,pr,dr,bb,gy|nationaldress|||Bandana, karabela, guayabera or madras on heritage days.
+lc,dm,gd,mq,gp,ag|nationaldress|Wob dwiyet, madras||Madras cloth, white lace and gold.
+sr|nationaldress|Koto||A layered dress made wide on purpose.
+gar|nationaldress|||Yellow, white and black.
+cu,pr,dr,ht,tt,cw,aw|fiesta|||Each town's saint gets a procession, music and food.
+jm,bb,bs,ag,gy,vc|reunion|||Cousins fly in at Christmas with barrels and stories.
+ibo,aka,yor,ewe,til|reunion|||Everyone goes home to the village once a year.
+jm,tt,ht,gy,bb,gd|gifts|The barrel||Relatives abroad ship food, shoes and school supplies.

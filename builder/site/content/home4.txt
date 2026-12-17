@@ -1,0 +1,366 @@
+%N|righthand|||Eat, give and greet with the right hand.
+%N|kinterms|||Khalti, amm and lalla: older people get a family title.
+%N|eldersfirst|||The oldest person reaches into the dish first.
+%N|eidfitr|||Cookies, new clothes and coins for children.
+%N|eidadha|||A sheep is shared with family, neighbors and the poor.
+%N|iftar|||Dates, milk and soup, then the long meal.
+%N|fasting|Ramadan||Streets are quiet by day and full by night.
+%N|jinn|||Say "bismillah" before pouring hot water down a drain.
+%N|eye|||A hand, an eye or a blue bead keeps envy away.
+%N|nopraise|||"Mashallah" goes with every compliment.
+%N|bread|||Bread is never thrown away or stepped on.
+%N|haircut|7th day||A lamb, a name and sometimes a shaved head.
+%N|henna|||The bride's hands are painted the night before.
+%N|ululate|||Women's trills announce the bride.
+%N|days|||Prayers mark the third and fortieth days.
+%N|shoe|||Shoes come off before the rug.
+%N|calligraphy|||Verses on walls, buses and shop doors.
+%N|onedish|||One big plate in the middle, and you eat from your side.
+%N|repast|||Neighbors cook for the grieving family for three days.
+%N|gravevisit|||Families visit graves at the holidays.
+%N|refuse|||Say no once, then accept the tea.
+%N|oralhistory|||Grandmothers hold the old tales, told only after dark.
+%N|coffee|||Coffeehouses are for news, chess and football.
+%N|wethair|||Cold air on wet hair will make you ill.
+%H|coffee|||Beans are roasted in front of guests, and the smoke is fanned toward you.
+%H|onedish|||Everyone tears from one round of flat bread.
+%H|righthand|||Wash, then eat with the right hand.
+%H|eldersfirst|||Elders sit, eat and bless first.
+%H|kinterms|||Older people are called mother, father, aunt or uncle.
+%H|handkiss|||Bow a little, or kiss the hand or knee of an elder.
+%H|rest|||Forty days of rest, porridge and visitors.
+%H|nopraise|||Praise for a baby comes with a blessing.
+%H|repast|||A tent goes up, and neighbors feed everyone.
+%H|days|||The fortieth day brings prayers and a meal.
+%H|smoke|||Frankincense burns with coffee and prayer.
+%H|henna|||Hands and feet are painted for weddings.
+%H|ululate|||High trills greet the couple.
+%H|nationaldress|||White cotton with bright woven borders.
+%H|elders|||Parents live with, or near, their children.
+%H|eye|||A jealous eye can make a child sick.
+%H|oralhistory|||Children learn their fathers' names for many generations.
+%H|amulet|||A cross, a verse or a leather pouch is worn at the neck.
+%H|bowl|||A guest must eat, then eat more.
+%H|hair|||Fine braids change with age and marriage.
+%H|dream|||Dreams are told to an elder in the morning.
+%H|sweetnews|||Popcorn or candy is tossed and shared.
+%H|bargain|||Nobody pays the first price.
+%H|sharedwork|||Neighbors harvest together for food and songs.
+%B|kinterms|||Every elder is a mother, father, aunt or uncle.
+%B|eldersfirst|||Elders are greeted and served first.
+%B|righthand|||Give with the right hand, with the left touching the arm.
+%B|bowl|||A guest is fed before being asked why they came.
+%B|onedish|||Hands are washed together, then everyone shares.
+%B|elders|||Looking after your parents is not a question.
+%B|bigmama|||Grandmothers raise the children and tell the stories.
+%B|dream|||A visit from an ancestor in a dream is taken seriously.
+%B|sharedwork|||Fields and houses are done as a group, then everyone eats.
+%B|bridegift|||Families negotiate gifts, money or livestock, with jokes and patience.
+%B|repast|||Neighbors sleep at the house until the burial is done.
+%B|hair|||Braids take an afternoon and a lot of gossip.
+%B|oralhistory|||Clan names and praise names carry the history.
+%B|nopraise|||Too much praise for a baby invites trouble.
+%B|cureall|||Roots, bark and leaves from someone who knows.
+%B|rest|||A new mother is bathed, fed and kept at home.
+%B|circledance|||A ring, a drum and one dancer at a time.
+%B|churchlife|||Choirs in uniform, and services that take all morning.
+%B|christmas|||Everyone travels home to the village.
+%B|headload|||Water, wood and shopping, hands free.
+%B|peoplehood|||Your clan name tells people who you may marry.
+%B|bargain|||Haggling is half the fun of the market.
+%B|call|||A story starts only when the listeners answer.
+%B|marketwomen|||Women sell food, cloth and news.
+eg|coffee|Ahwa||Backgammon, tea with mint and a water pipe.
+eg|april|Sham el-Nessim|Monday after Coptic Easter|Families picnic by the Nile with salted fish and colored eggs.
+eg|month|Sebou|7th day|The baby is placed in a sieve, and loud noises teach it to be brave.
+eg|christmas||January 7|Copts break a long fast after midnight church.
+eg|ramdrum|Mesaharati|Ramadan|A drummer calls each family by name before dawn.
+eg|procession|Zaffa||Drums, horns and a belly dancer lead the couple in.
+eg|lights|Fanous|Ramadan|Colored lanterns hang in every street.
+eg|dream|||Dream books are still sold on the street.
+eg|firstcustomer|Istiftah||The first coin of the day is kissed.
+ma|guesttea|Atay||Mint tea is poured from high up, three glasses for a guest.
+ma|weeklymeal|Couscous|Friday|After prayers, seven vegetables and the whole family.
+ma|henna|||Two nights of patterns, with songs and milk and dates.
+ma|kingqueen|Amariya||The bride is lifted and carried on a throne, and changes outfit many times.
+ma|bath|Hammam||Black soap, a rough glove and an hour of talk.
+ma|doorguard|Khamsa||A hand on the door turns back envy.
+ma|pilgrimage|Moussem||Fairs at the tombs of saints, with horse charges and music.
+ma,dz|lny|Yennayer|January 12 or 13|The Amazigh new year, with couscous and wishes for rain.
+dz|weeklymeal|Couscous|Friday|Every region swears by its own sauce.
+dz|textiles|||Kabyle women weave symbols their grandmothers painted on walls.
+dz|guesttea|||Tuareg tea in the south: three rounds, each sweeter.
+tn|weeklymeal|Couscous|Sunday|With fish on the coast.
+tn|doorguard|||Fish and hands are painted on blue doors.
+tn|bath|Hammam||The bride goes with her friends before the wedding.
+tn|kimchi|Oula|Summer|Families dry peppers, harissa and couscous for the year.
+ly|guesttea|||Thick green tea with foam, then with peanuts.
+ly|onedish|Bazin||Barley dough in a ring of stew, eaten by hand.
+ly|procession|||Cars, drums and singing follow the bride.
+mr|guesttea|Ataya||Three glasses: bitter as life, strong as love, gentle as death.
+mr|nationaldress|Melhfa, daraa||Bright wraps for women and wide blue robes for men.
+mr|epic|||Griots play the tidinit and the ardin.
+eh|guesttea|||Tea is never hurried in the tent.
+eh|nationaldress|Melhfa, daraa||Made for wind and sun.
+eh|epic|||Hassaniya poets recite about rain, camels and home.
+sd|coffee|Jabana||Ginger coffee from a clay pot, sold by women under trees.
+sd|smoke|Dukhan||Brides sit over scented wood smoke before the wedding.
+sd|sacredfire|Jirtig||Red silk, beads and milk bless the couple.
+sd|circledance|||Men jump and women dance the bridal dance.
+sd|drum|||Sufi drummers circle at sunset on Fridays in Omdurman.
+sd|mirrors|||Mourners may put away mirrors and scent.
+et|coffee|Buna||Three rounds: abol, tona and baraka, the blessing.
+et|lny|Enkutatash|September 11|Girls sing and hand out yellow daisies.
+et|christmas|Genna|January 7|White robes, candles and a hockey-like game.
+et|easter|Fasika||Fifty-five days of fasting end with doro wat.
+et|fasting|||Orthodox Christians go without meat and dairy on about 180 days a year.
+et|water|||Lake and river spirits are treated with care.
+et|righthand|Gursha||Feeding someone a bite by hand is love.
+et|harvest|Irreecha|September or October|Oromo crowds thank God at the lake with fresh grass.
+et|savings|Equb||Coworkers and neighbors draw names for the pot.
+et|calligraphy|Ge'ez||An ancient script still used in church books.
+et|circledance|Eskista||The shoulders do the dancing.
+et|pilgrimage|Lalibela||Pilgrims walk for days to churches cut from rock.
+er|coffee|Bun||Three rounds, with popcorn.
+er|christmas|Lidet|January 7|Church through the night, then a feast.
+er|easter|Fasika||The long fast ends after midnight.
+er|savings|Ekub||Women often run it.
+er|circledance|Guayla||A slow circle that speeds up with the drum.
+er|fasting|||Long fasts with lentils and greens.
+so|epic|Gabay||A nation of poets, where verses can start or stop a feud.
+so|savings|Hagbad, ayuuto||Women fund shops and weddings.
+so|smoke|Uunsi||Scented smoke for clothes, hair and home after dinner.
+so|iftar|||Sambusa, dates and watermelon.
+so|eidfitr|Ciid||Halwa, perfume and visits.
+so|eidadha|||Meat is shared three ways.
+so|fasting|Ramadan||Night prayers fill the mosque.
+so|bridegift|Yarad, meher||Camels or money, and a gift for the bride herself.
+so|jinn|||Prayer and incense keep them away.
+so|guesttea|Shaah||Spiced tea with milk.
+dj|eidfitr|||New clothes and visits.
+dj|eidadha|||Goats are shared with neighbors.
+dj|iftar|||Samosas and soup at sunset.
+dj|fasting|Ramadan||The city wakes at night.
+dj|epic|||Afar and Somali poets praise and tease.
+dj|jinn|||Salt lakes and empty places belong to them.
+dj|wrestle|||Afar men dance with curved daggers.
+dj|savings|||Women's groups share a pot.
+ke|guesttea|Chai||Milk, ginger and plenty of sugar.
+ke|comingofage|||Maasai warriors leap high in the adumu and later shave their long hair.
+ke|savings|Chama||Investment clubs buy land and matatus.
+ke|cookout|Nyama choma||Grilled goat, kachumbari and a long Sunday.
+ke|trickster|Sungura||The hare tricks the lion, the elephant and the king.
+ke|moneydance|||Guests line up with gifts, dancing all the way.
+ke,tz,ug|textiles|Kanga||A printed cloth with a proverb along the hem.
+tz|guesttea|||Spiced tea and fried mandazi.
+tz|trickster|Sungura||Told in Swahili at bedtime.
+tz|eidfitr|||Zanzibar's parks fill for four nights.
+tz|drum|Ngoma||The word means drum, dance and party.
+tz|mancala|Bao||Coffeehouse masters plan many moves ahead.
+tz|savings|Upatu||Market women pay in daily.
+tz|lny|Mwaka Kogwa|July|In Makunduchi, men fight with banana stems and end the year's quarrels.
+ug|handkiss|||Many girls and women kneel to greet elders.
+ug|bridegift|Kwanjula||The bride's family hides her while speakers joke and bargain.
+ug|textiles|Barkcloth||Beaten from fig bark for burials and kings.
+ug|mancala|Omweso||Once played at royal courts.
+ug|nationaldress|Gomesi||Pointed shoulders and a wide sash.
+ug|drum|||Royal Buganda drums announced the king.
+ug|savings|||Circle members visit each other's homes with gifts.
+rw|bridegift|Gusaba||A debate between two clever speakers decides the day.
+rw|circledance|Intore||Warriors leap in grass manes.
+rw|dayofremembrance|Kwibuka|April 7|One hundred days honor those killed in the 1994 genocide.
+rw|babyname|Kwita izina||Neighbors and children suggest names at a party. Baby gorillas get one too.
+rw|textiles|Imigongo, peace baskets||Spiral art and tightly woven lids.
+rw|sharedcup|||Friends once drank sorghum beer from one pot through long straws.
+bi|drum|Ingoma||Royal drummers leap and carry drums on their heads.
+bi|sharedcup|||Banana beer, one pot and many straws.
+bi|bridegift|||Speeches, beer and a cow.
+bi|babyname|Kuvamukiriri||The baby is brought outside and named.
+bi|textiles|||Coiled baskets with sharp patterns.
+mw|maskdance|Gule Wamkulu||Nyau dancers appear as animals and spirits.
+mw|trickster|Kalulu||The hare always has a plan.
+mw|mancala|Bawo||Played under mango trees.
+mw|moneydance|Perekani-perekani||Guests throw cash to music at weddings.
+mw|textiles|Chitenje||A wrap, a baby carrier and a gift.
+mw|pounding|Nsima||Maize porridge, at every meal.
+zm|comingofage|Chisungu||Older women teach a bride-to-be in songs and clay figures.
+zm|maskdance|Makishi||Masked figures bring boys back from initiation.
+zm|rain|Kuomboka|March or April|The Lozi king moves by royal barge from the flood plain.
+zm|trickster|Kalulu||The hare outruns them all by thinking.
+zm|pounding|Nshima||No meal counts without it.
+zm|textiles|Chitenge||For work, weddings and funerals.
+zm|savings|Chilimba||Two or more friends swap paydays.
+zw|shaman|Bira||Mbira music calls the ancestors through the night.
+zw|bridegift|Roora||A go-between carries the messages and takes the blame.
+zw|pounding|Sadza||Stiff maize and greens.
+zw|handkiss|||Clap softly with cupped hands when greeting or receiving.
+zw|trickster|Tsuro||Hare and Baboon never learn.
+zw|kinterms|Mutupo||People greet each other by clan animal.
+zw|savings|Mukando||Grocery clubs split food at Christmas.
+zw|dead|Kurova guva||A year later, the spirit is welcomed home as a guardian.
+bw|bridegift|Bogadi||Cattle, paid in even numbers.
+bw|trickster|Mmutla||Hare stories around the fire.
+bw|circledance|||San healers dance until dawn around the fire.
+bw|textiles|||Baskets called "forehead of the zebra" and "tears of the giraffe".
+bw|savings|Motshelo||A group pot with a year-end party.
+bw|cookout|Seswaa||Beef boiled and pounded by men at big events.
+na|nationaldress|||Herero women wear wide Victorian-style dresses with a horned hat.
+na|facepaint|Otjize||Himba women cover skin and hair with red ochre and butterfat.
+na|circledance|||San healing dances last the night.
+na|cookout|Braai, kapana||Grilled meat straight from the fire.
+na|altar|Okuruwo||A holy fire links Himba families to their ancestors.
+za|bridegift|Lobola||Families bargain in cattle or cash, through uncles.
+za|comingofage|Ulwaluko||Xhosa boys spend weeks apart and come home as men.
+za|cookout|Braai|September 24|Heritage Day is also called Braai Day.
+za|savings|Stokvel||Groups save for groceries, funerals and property.
+za|shaman|Sangoma||Healers throw bones and speak with ancestors.
+za|stepping|Gumboot dance||Miners turned boots into drums.
+za|anthem|Nkosi Sikelel' iAfrika||One anthem in five languages.
+za|textiles|Ndebele painting, shweshwe||Bold house walls and printed cotton.
+za|freedom|Freedom Day|April 27|The first vote for everyone came in 1994.
+za|handgames|||Girls clap, stamp and sing ibeshu steps.
+za|carnival|Kaapse Klopse|January 2|Minstrel troupes march through Cape Town.
+za|circledance|Indlamu||High kicks that shake the ground.
+ls|nationaldress|Basotho blanket||Worn at births, weddings and on horseback.
+ls|headwrap|Mokorotlo||A cone hat that is also on the flag.
+ls|horses|||Races in the mountains in winter.
+ls|comingofage|Lebollo||Young people return in new blankets.
+ls|textiles|Litema||Patterns are scratched into mud walls by women.
+ls|bridegift|Bohali||Paid in cattle, over years.
+sz|comingofage|Umhlanga|August or September|Thousands of young women bring reeds to the queen mother.
+sz|harvest|Incwala|December or January|The king tastes the first fruits.
+sz|bridegift|Lobola||Cattle, smeared with blessings and songs.
+sz|nationaldress|Emahiya||Red, black and white cloth with the shield.
+sz|shaman|Sangoma||Healers train for years.
+ss|wrestle|||Matches between villages draw huge crowds.
+ss|drum|||Dancers leap straight up.
+ss|tattoo|||Forehead lines once marked manhood and people.
+ss|bridegift|||Long talks settle the number of cattle.
+ss|freedom|Independence Day|July 9|The world's newest country, since 2011.
+ss|epic|||Songs tell of oxen, courage and love.
+km|bridegift|Grand mariage||A huge wedding that makes a man an elder.
+km|facepaint|Msindanu||A yellow sandalwood paste for skin.
+km|eidfitr|Ide||Whole villages pray together.
+km|iftar|||Soup, banana and fish.
+km|fasting|Ramadan||Nobody eats in the street.
+km|eidadha|||Visits from house to house.
+km|textiles|Shiromani||A printed wrap for women.
+mu|lights|Divali|October or November|Clay lamps in every window, and sweets for neighbors of every faith.
+mu|circledance|Sega||Sand, skirts and a goatskin drum. It was born among the enslaved.
+mu|maroons|Le Morne|February 1|A mountain where runaways hid is now a world heritage site.
+mu|lny|||Firecrackers, red and wax cakes.
+mu|eidfitr|||Biryani is shared with the street.
+mu|pilgrimage|Maha Shivaratri|February or March|Thousands walk to the sacred lake.
+mu|fusion|Dholl puri||Indian, Creole, Chinese and French on one plate.
+sc|circledance|Moutya||Once banned, danced beside fire-warmed drums.
+sc|rootwork|Gris-gris||Herbalists were feared and visited quietly.
+sc|fusion|||Creole curries with breadfruit and grilled fish.
+sc|heritage|Festival Kreol|October|A week for the language and food.
+sc|trickster|Soungoula||A clever trickster from Creole tales.
+cv|anthem|Morna||Songs of sodade, the ache of missing home.
+cv|circledance|Batuku||Women beat rhythm on cloth and sing back.
+cv|carnival|Mindelo Carnival|Before Lent|Costumed groups and street drummers.
+cv|onedish|Cachupa||Slow corn and bean stew, fried the next day.
+cv|savings|Totocaixa||Coworkers pool paychecks.
+cv|month|Sete|7th night|Family stays up to guard the new baby.
+cv|reunion|||Emigrants fly home for the island's saint.
+st|maskdance|Tchiloli||Islanders perform an old tale of Charlemagne in masks.
+st|okra|Calulu||Smoked fish, okra and greens.
+st|rootwork|Djambi||Drums call spirits to heal.
+st|fiesta|||Each town has its saint and parade.
+ga|maskdance|Fang, Punu||White-faced masks honor ancestors.
+ga|rootwork|Bwiti||Night ceremonies use music, fire and a sacred root.
+ga|epic|Mvett||A harp-zither and a storyteller last until dawn.
+ga|pounding|||Cassava sticks and plantain.
+cg|maskdance|||Teke disk masks in red, white and black.
+cg|lineup|Rumba||A Congo River dance on the world heritage list.
+cg|nationaldress|La Sape||Elegant men treat dressing as an art.
+cg|pounding|Fufu||Cassava with smoked fish.
+cg|savings|Likelemba||Friends take turns.
+cf|call|||Forest peoples sing in many interlocking voices.
+cf|pounding|Gozo||Cassava with peanut and greens.
+cf|comingofage|||Dances mark the end of forest camps.
+cf|savings|Kelemba||Women's groups in the market.
+td|horses|||Races fill N'Djamena's track.
+td|iftar|||Millet porridge and dates.
+td|eidfitr|||Riders and robes.
+td|eidadha|||Meat for every neighbor.
+td|fasting|Ramadan||Tea and prayers until late.
+td|facepaint|Gerewol||Wodaabe men paint up for a beauty contest judged by women.
+td|hair|Chébé||Powder and oil keep long braids strong.
+td|guesttea|||Red hibiscus or strong green tea.
+td|savings|Paré||Women pool market money.
+ne|facepaint|Gerewol|September|Wodaabe men dance in a line with painted faces.
+ne|wrestle|Kokowa||The national championship gives a sword to the winner.
+ne|iftar|||Millet, milk and dates.
+ne|eidfitr|||Visits and new robes.
+ne|eidadha|Tabaski||Mutton is dried on sticks around fires.
+ne|fasting|Ramadan||The call to prayer sets the day.
+ne|guesttea|||Tuareg tea in three rounds.
+ne|headwrap|Tagelmust||Tuareg men veil the face with indigo cloth.
+ne|savings|Foyandi||Women meet weekly.
+bf|maskdance|Bwa, Mossi||Plank and leaf masks dance for rain and funerals.
+bf|dozens|Rakiré||Mossi and Samo people tease each other without mercy.
+bf|drum|Balafon, djembe||Music families pass it down.
+bf|textiles|Faso dan fani||Handwoven cotton, worn with pride.
+bf|eidfitr|||Neighbors of every faith visit.
+bf|eidadha|Tabaski||Plates go to Christian neighbors, who send some back at Christmas.
+bf|fasting|||Muslims and Catholics often respect each other's fasts.
+bf|pounding|Tô||Millet dough with okra sauce.
+bf|savings|Tontine||It pays for cloth and school.
+ci|maskdance|Zaouli||A Guro dancer's feet move faster than the eye.
+ci|pounding|Foutou, attiéké||Plantain and cassava in every form.
+ci|carnival|Popo Carnaval|April or May|Bonoua celebrates with costumes and bands.
+ci|textiles|Kita, Korhogo||Woven strips and painted cloth.
+ci|harvest|Yam festival||Akan and Baoulé families bless the first yams.
+ci|dozens|Toukpè||Allied peoples joke and must forgive.
+ci|okra|Sauce gombo||Beside rice, foutou or placali.
+ci|savings|Tontine||Every office has one.
+gq|maskdance|Balélé||Dances at Christmas and Independence Day.
+gq|epic|Mvet||Fang storytellers sing with a harp-zither.
+gq|pounding|||Cassava and malanga.
+gq|dead|Abira||A ceremony clears the community of bad spirits.
+gq|fiesta|||Spanish-era saints and African drums.
+ke,tz,ug,za,zw,zm,mw,na,bw,ls,sz,ss,rw,bi,ga,cg,cf,ci,bf,gq|watchnight|December 31||Overnight prayers carry people into the new year.
+za,zw,sz,ls,bw,na,zm,mw,ke,ug|firstsip|||A little beer or water is poured out for the ancestors.
+za,zw,sz,ls,bw,mw,zm|whistle|||Elders say whistling at night calls snakes or witches.
+za,sz,zw,ls|littlefolk|Tokoloshe||Raise your bed on bricks so he can't reach you.
+ke,ug,tz,rw,bi,zm,mw,zw|twins|||Twins get special names, songs or rites.
+ci,bf,ga,cg,gq,cf|twins|||Twins are thought to have special power.
+za,bw,zw,ls,sz,ke,ug,tz|barber|||Painted signs, clippers and politics.
+ke,tz,ug,rw,bi,mw,zm,zw,mu,sc,st,cv,km,ga,cg|babyname|||Names remember a grandparent, a season or a hope.
+za,ls,sz,bw,na,ss,td,ne,bf,ci,gq,cf|babyname|||Names can tell what was happening when you were born.
+ke,ug,tz,za,zw,bw,mw,zm,gq,cg,ga,ci,cf|homegoing|||Funerals draw hundreds, with choirs, speeches and shared meals.
+%B|wethair|||Keep the baby covered, because cold wind brings illness.
+%B|streetlights|||Home before dark, or a switch is waiting.
+%B|takeplate|||A visitor doesn't leave with empty hands.
+%B|reuse|||Tins, tires and wire become lamps, sandals and toys.
+%B|fieldsong|||Songs keep time for digging, pounding and rowing.
+%B|drum|||Drums open every celebration.
+%B|feet|||Don't step over a person who is sitting or lying down.
+%B|handkiss|||Greet first, and take your time about it.
+%N|weeklymeal|Friday lunch||After prayers, everyone eats at the grandparents' house.
+%N|savings|||Friends and neighbors pay into a pot and take turns.
+%N|cureall|||Cumin, sage, black seed, honey and olive oil.
+%N|elders|||Parents grow old with their children around them.
+%N|takeplate|||A dish goes next door, and it never comes back empty.
+%N|drum|||Hand drums and clapping carry every wedding.
+%N|tiles|||Dominoes clack in the café until late.
+%N|babyname|||A grandparent's or a prophet's name is a common choice.
+%N|sweetnews|||Sweets for a birth, an exam or a new job.
+%N|newhome|||Salt, milk or a sacrifice before moving in, then a meal.
+%N|cashgift|||Money in an envelope helps the couple start out.
+%N|bargain|||Tea first, then the price.
+%N|bowl|||A stranger is fed first and asked questions later.
+%N|hotcold|||Don't drink cold water when you're sweating.
+%H|cureall|||Garlic, ginger, black seed and holy water or verses.
+%H|wrapgift|||A gift is put aside, not opened in front of the giver.
+%A|repast|||Neighbors cook, sit and sleep over until the burial is done.
+%A|rest|||A new mother is bathed, fed and kept from work.
+%A|marketwomen|||Women sell food, cloth and news, and run the stalls.
+%A|fieldsong|||Songs keep time for planting, pounding and rowing.
+%A|takeplate|||A guest leaves with something in hand.
+%A|call|||A story starts only when the listeners answer.
+%A|reuse|||Tins, cloth and rubber get a second life.
+%A|streetlights|||Night is for stories, and children stay near the fire.
+%A|drum|||Nothing begins until the drum does.

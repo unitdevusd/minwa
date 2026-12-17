@@ -1,0 +1,402 @@
+#cn
+lny|Chinese New Year parade|January or February|San Francisco's parade goes back to the 1800s. Its golden dragon needs a huge crew.
+env|Red envelopes|Lunar New Year|Married relatives give them out, and kids compare at the cousins' table.
+moon|Mid-Autumn Festival|September or October|Chinatowns hold street fairs, and mooncake tins get passed between families.
+gravevisit|Ching Ming|Early April|Families bring roast pork, oranges and tea to the cemetery, often one that Chinese groups started.
+homegoing|Funeral band|| In San Francisco's Chinatown, a brass band may lead the funeral car past the places the person loved.
+month|Red egg and ginger party|About one month|A banquet hall, dyed red eggs and the baby's Chinese name on the invitation.
+teaceremony||Wedding day|Often done in red before or after a white-dress ceremony.
+liondance||New Year and openings|Local kung fu schools bring the lion to shops, schools and weddings.
+opening|||A lion dance, a ribbon and rows of flower stands with good wishes.
+organizations|Family and district associations||Groups shared by last name or home county found people rooms, jobs and loans.
+towns|Chinatown||San Francisco's is the oldest in the country. New York, Boston, Chicago, Philadelphia and many others have one too.
+saturday|Chinese school|Weekends|Reading, writing and a lot of copied characters.
+twonames|||Some families carry a "paper name" taken to get past the exclusion laws, and a real one kept at home.
+dayofremembrance|Exclusion Act anniversary|May 6|It marks the 1882 law that barred most Chinese workers for decades.
+heritage|Golden Spike day|May 10|Descendants of railroad workers gather in Utah, where the lines met in 1869.
+fusion|||Chop suey, egg foo young and orange chicken were built for American kitchens.
+weeklymeal|Dim sum||Grandparents hold the table while everyone else parks.
+tiles|Mahjong||Family tables, community centers and an American version with its own card.
+dragonboat|||Teams race on city rivers and lakes from Boston to Portland.
+christmas|||Many Chinese restaurants stay open, and the dining room is full.
+cutfruit||After dinner|Orange wedges come with the check, or from Mom.
+billfight|||The winner paid on the way to the restroom.
+careers|||Weekend classes, piano and a drive to the library.
+holidaytable|||Turkey stuffed with sticky rice at Thanksgiving.
+zodiac|||Kids learn their animal from the calendar the grocery store gives away.
+#tw
+lny||January or February|Community centers hold banquets, and families make hot pot at home.
+fusion|Bubble tea||Taiwanese shops in California helped make it an American habit.
+heritage|Taiwanese American Heritage Week|May|Night markets, concerts and talks in several cities.
+organizations|||Hometown, alumni and church groups kept newcomers connected.
+potluck|||Summer camps and conferences bring families together year after year.
+merit|||Buddhist volunteer groups show up after fires and floods.
+saturday|||Traditional characters, bopomofo and sometimes Taiwanese Hokkien.
+towns|||San Gabriel Valley and Flushing have whole blocks of Taiwanese food.
+#jp
+dead|Obon|July and August|Buddhist temples hold bon odori in the street, and everyone is welcome to join the circle.
+circledance|Bon odori|Summer|Temples hold practice nights so newcomers can learn the steps.
+doublefold|Mochitsuki|December|Families and temples pound and shape rice for the new year.
+luckyfood|Ozoni|New Year's Day|Soup with mochi, then an open house with trays of food all day.
+dayofremembrance|Day of Remembrance|February 19|It marks the 1942 order that sent about 120,000 people of Japanese descent to camps.
+pilgrimage|Camp pilgrimages||Families visit Manzanar, Tule Lake, Minidoka and other sites.
+organizations|Kenjinkai||Clubs for people from the same prefecture held picnics and helped in hard times.
+savings|Tanomoshi||Pooled money helped start farms and shops when banks wouldn't lend.
+towns|Little Tokyo and Japantown||Los Angeles, San Francisco and San Jose still have one.
+heritage|Nisei Week|August|A Los Angeles festival that began in 1934.
+starlovers|Tanabata|August|Little Tokyo hangs giant paper streamers.
+drum|Taiko||Groups formed here from the late 1960s, and many began at temples.
+fusion|||Spam musubi, California rolls and teriyaki plates.
+kinterms|Issei, Nisei, Sansei, Yonsei||Each generation counted from the first to arrive has its own name.
+cashgift|Koden|Funerals|Families give money in an envelope and keep a careful list so it can be returned in kind.
+playcards|Hanafuda||A favorite with grandparents, above all in Hawaii.
+twonames|||Many use an American first name and a Japanese middle name.
+saturday|Japanese school|Saturdays|Some schools are over a hundred years old.
+lights|Toro nagashi|August|Lanterns are floated for family and for peace.
+reuse|Mottainai||Grandma washes foil and saves every rubber band.
+shoe|||Slippers by the door and a spot to sit.
+gravevisit||Memorial Day and Obon|Families clean the stones and leave flowers.
+#kr
+lny|Seollal|January or February|Kids bow, elders hand over an envelope, and lunch is rice cake soup.
+env|Sebaetdon|Seollal|A good bow in hanbok is worth more.
+hundred|Baek-il|100 days|Rice cakes and a photo set up in the living room.
+choose|Doljabi|First birthday|Doctor's stethoscope, pencil, thread, money, and sometimes a golf ball.
+birthdaysoup|Miyeok-guk||Mom calls to ask if you had your seaweed soup.
+savings|Gye||Many first shops were opened with gye money.
+churchlife|Korean church||A Sunday service, a full lunch and the news from everyone.
+saturday|Hangul school|Saturdays|Often held in church classrooms.
+towns|Koreatown||Los Angeles has the largest. Others are in New York, New Jersey, Georgia and Texas.
+dayofremembrance|Sa-i-gu|April 29|It marks the 1992 Los Angeles unrest, when many Korean-owned shops burned.
+heritage|Korean American Day|January 13|It marks the arrival of the first large group in Hawaii in 1903.
+fusion|||Korean tacos, kimchi fries and budae jjigae.
+cookout|LA galbi||Thin-cut short ribs on a park grill, with rice from the cooker.
+kimchi|Kimjang|Late fall|A second fridge in the garage holds the jars.
+moon|Chuseok|September or October|Church halls make songpyeon, and cities hold festivals.
+bath|Jjimjilbang||Korean spas stay open late, and all kinds of neighbors come.
+organizations|||Grocers, dry cleaners and beauty supply owners formed their own associations.
+opening|||Rice cakes are handed to the neighbors.
+pour|||Two hands on the bottle, even at a backyard barbecue.
+nationaldress|Hanbok||Worn at first birthdays, weddings and Seollal.
+careers|||Hagwon after school, and orchestra on Saturday.
+shoe|||The garage door is full of sandals.
+#vn
+lny|Tết|January or February|Little Saigon fills with flower markets, firecrackers and áo dài.
+env|Lì xì|Tết|Kids give a wish for long life first, then get the envelope.
+firstfoot|Xông đất|Tết morning|Someone with good luck is asked to walk in first.
+altar|Bàn thờ||A shelf with photos, fruit and incense, in almost any size of home.
+teaceremony|Đám hỏi||Red boxes of gifts arrive at the bride's house in a line of relatives.
+moneydance|||Couples go table to table to thank guests and collect envelopes.
+moon|Tết Trung Thu|September or October|Children parade with lanterns in the shopping center.
+dayofremembrance|Black April|April 30|Many families mark the fall of Saigon in 1975 and those lost leaving by sea.
+anthem|||The old South Vietnam anthem is sung under the yellow flag with three red stripes, which many use as their heritage flag.
+towns|Little Saigon||The one in Orange County, California, is the largest. Houston and San Jose have big ones.
+fusion|Viet-Cajun crawfish||Gulf Coast families added garlic butter and citrus to the boil.
+pilgrimage|Marian Days|August|Tens of thousands of Vietnamese Catholics camp in Carthage, Missouri.
+coffee|Cà phê sữa đá||Slow drip, sweet milk, ice and a long talk.
+coining|Cạo gió||Green oil and a coin, for any cold.
+saturday|Việt ngữ|Weekends|Classes at temples and churches.
+soup|Phở and cháo||Phở on weekends, cháo when you're sick.
+nationaldress|Áo dài||Worn for Tết, weddings and graduation photos.
+organizations|Nail salons||The trade grew from a small class of refugee women in the 1970s. Friends trained friends.
+twonames|||Last name first at home, last name last at school.
+reuse|||The cookie tin is full of thread.
+buddha|Phật Đản|May|Temples hold a weekend of flowers, chanting and free vegetarian food.
+#ph
+christmas|Simbang Gabi|December 16 to 24|Parishes take turns hosting the nine Masses, often in the evening here.
+lights|Parol|December|Star lanterns hang in windows, and some towns hold lantern parades.
+comingofage|Debut|18th birthday|Eighteen roses, eighteen candles and a practiced waltz.
+gifts|Balikbayan box||A big box is filled for months, then shipped to family.
+sharedwork|Bayanihan||Community centers take the word as their name.
+onedish|Kamayan||Food down the middle of the table on banana leaves, no plates.
+doublefold|Lumpia||Titas roll hundreds at a time for any party.
+handkiss|Mano po||Kids greet every elder before they can play.
+kinterms|Tito and tita||So is everyone from church.
+heritage|Filipino American History Month|October|It recalls Filipino sailors who landed at Morro Bay, California, in 1587.
+dayofremembrance|Delano grape strike|September|Filipino farmworkers led by Larry Itliong walked out in 1965, and Mexican workers joined.
+towns|Little Manila||Stockton had an early one. Los Angeles has Historic Filipinotown, and Daly City has a large community.
+lineup|||Line dancing starts as soon as dinner ends.
+stepping|Pilipino Culture Night|Spring|College students stage tinikling and their own stories.
+careers|Nursing||Generations of nurses, many trained for American hospitals.
+takeplate|Baon||Foil is ready before you say goodbye.
+moneydance|||Guests pin bills on the couple during a slow song.
+fiesta|Santo Niño|January|Parishes hold a procession and Sinulog dancing.
+fusion|||Sisig tacos, ube everything and spaghetti with hot dogs.
+churchlife|||Choir, prayer groups and a lot of food after.
+excuseme|Tabi-tabi po||Some still say it in an American backyard.
+organizations|||Hometown clubs raise money for schools and storms back home.
+longnoodles|Pancit||No birthday without it.
+repast|Pasiyam|Nine nights|Prayers on a video call, with food at the house.
+cookout|||Barbecue on sticks, and rice in a cooler.
+cutfruit|||Mangoes by the box in summer.
+#in
+lights|Diwali|October or November|Temples, schools and city squares hold celebrations, and many homes light up for days.
+holi|Holi|March|Campuses and parks sell out of white T-shirts.
+circledance|Garba|Navratri, in the fall|Thousands dance in expo halls in New Jersey, Texas and Georgia.
+raksha|||Rakhis are mailed across states.
+merit|Langar||Gurdwaras serve free meals to anyone who walks in.
+towns|Little India||Edison and Jersey City, New Jersey, Devon Avenue in Chicago and Jackson Heights in Queens.
+procession|Baraat||A horse, a dhol and a hotel driveway.
+henna|Mehndi||The night before, with snacks and cousins' dances.
+sacredfire|Saat pheras||Planners ask the fire marshal about the flame.
+freedom|India Day Parade|August|New York's fills Madison Avenue each year.
+heritage|Nagar Kirtan|November|Yuba City, California, hosts one of the largest Sikh parades outside India.
+organizations|||Motel owners, doctors and state language groups built their own associations.
+careers|||Spelling bees have become a family sport.
+comingofage|Arangetram||A dancer's first full solo show, often the summer before college.
+newhome|Griha pravesh||Milk boils over on a new stove.
+opening|Car puja||A new car gets a coconut, a red mark and limes under the tires.
+guesttea|Chai||Served within minutes, with snacks in steel bowls.
+fusion|||Masala fries, curry pizza and paneer tacos.
+stepping|Bhangra teams||College teams compete across the country.
+saturday|Sunday school|Weekends|Language, scripture and classical dance at the temple.
+babyname|||Families look for a name that works in both languages.
+repast|||Friends take turns sending vegetarian meals.
+billfight|||Uncles give the waiter a card in advance.
+shoe|||Temples have whole rooms of racks.
+kinterms|||Every family friend is auntie or uncle.
+#pk
+eidfitr|Chaand raat|Night before Eid|Banquet halls and malls fill with bangles, henna and last-minute clothes.
+iftar||Ramadan|Mosques, colleges and late-night pancake houses.
+freedom|Independence Day parades|August|Green and white fill the street in New York, Chicago and Houston.
+towns|||Devon Avenue in Chicago and Hillcroft in Houston.
+henna|Mehndi||Cousins practice dances for weeks.
+fusion|||Halal smash burgers and tandoori wings.
+saturday|||Quran class and Urdu on weekends.
+guesttea|Chai||Any visit, any hour.
+doorgames|Joota chupai||The shoe price is now quoted in dollars.
+#bd
+april|Pohela Boishakh|April 14|Red and white saris, street fairs and hilsa fish in New York.
+dayofremembrance|Language Day|February 21|Flowers are laid at temporary monuments, sometimes at midnight.
+towns|Banglatown||Hamtramck, Michigan, and Jackson Heights, Queens.
+organizations|||District clubs, and taxi and vendor groups.
+fusion|||Fuchka carts next to taco trucks.
+saturday|||Bangla songs, dance and letters.
+eidadha|||Families go to farms together, or send money home.
+#np
+dashain|Dashain|September or October|Elders press tika on foreheads in living rooms and rented halls.
+lights|Tihar|October or November|Groups go house to house singing deusi bhailo.
+doublefold|Momo||Weekend folding, and momo festivals in New York.
+towns|||Jackson Heights, Queens, and the Dallas area.
+savings|Dhukuti||Friends help each other start shops.
+circledance|Teej|August or September|Women in red rent a hall and dance.
+#bt
+dashain||September or October|Many Bhutanese American families are Nepali-speaking and came as refugees from 2008.
+towns|||Columbus, Akron, Pittsburgh and Harrisburg have large communities.
+sharedwork|||Community gardens grow mustard greens and chilies.
+freedom|Citizenship day||Community groups hold classes and celebrate new citizens together.
+#lk
+april|Aluth Avurudu and Puthandu|April 13 or 14|Cricket, tug of war and oil cakes in a city park.
+towns|||Staten Island, New York, has a cluster of restaurants and a temple.
+buddha|Vesak|May|Temples light lanterns and give away food.
+fusion|||Lamprais and hoppers at weekend pop-ups.
+#mv
+eidfitr|Kuda Eid||A small community, so students and families often share a meal at a local mosque.
+reunion|||Friends in different states meet up for holidays.
+#af
+nowruz|Nowruz|Around March 20|Haft mewa, a bowl of seven dried fruits and nuts, and picnics.
+towns|Little Kabul||Fremont, California. Northern Virginia and Sacramento have big communities too.
+kites|Gudiparan bazi||Parks in California hold kite days.
+eidfitr|||Trays of cookies and dried fruit for three days of visitors.
+savings|||Friends fund a first apartment or a car.
+bread|Naan||Long loaves bought hot and eaten in the car.
+fusion|||Bolani at the farmers market.
+#hm
+lny|Hmong New Year|November and December|Fresno and St. Paul host some of the largest, with ball tossing and dress shows.
+takraw|Pov pob|Hmong New Year|Ball tossing was a way to meet someone to marry.
+meetsoul|Hu plig||A soul-calling is held for babies, after illness or after an accident.
+shaman|Txiv neeb||Some hospitals let shamans visit patients.
+textiles|Story cloth||Refugees stitched the war and the river crossing.
+heritage|Hmong festival|Around July 4|Families travel to St. Paul for soccer, food and cousins.
+homegoing|||Funerals can last several days, with the qeej played day and night.
+towns|Hmongtown||Markets in St. Paul sell herbs, papaya salad and stuffed chicken wings.
+organizations|Clans||Eighteen clans still help settle problems and plan weddings.
+strings|Khi tes||Relatives tie white strings and a wish on your wrist.
+fusion|||Purple sticky rice and egg rolls at school fundraisers.
+sharedwork|||Farmers' markets in Minnesota and California rely on Hmong growers.
+gifts|||Fabric, silver and a new outfit each year from Mom.
+dayofremembrance|Veterans remembrance day|May 14|Families honor those who served in the Secret War in Laos.
+#la
+april|Pi Mai Lao|April|Water, sand stupas and parades at temples.
+strings|Baci||Strings for a baby, a wedding, a new job or a trip.
+merit|||New Year food sales pay for the temple roof.
+onedish|Khao niao||Everyone reaches into one basket of sticky rice.
+towns|||Temples anchor communities in California, Texas, Minnesota, Illinois and Tennessee.
+circledance|Lam vong||At every wedding and party, in a slow circle.
+dayofremembrance|||Groups teach about the bombs left in Laos from the war.
+cookout|||Beef jerky, sausage and papaya salad.
+#kh
+april|Choul Chnam Thmey|April|Long Beach has hosted a parade, and temples celebrate for days.
+dayofremembrance|Day of remembrance|April 17|Families mourn those lost under the Khmer Rouge.
+organizations|Donut shops||Families trained each other, and today many California shops are Cambodian-owned.
+towns|Cambodia Town||Long Beach, California. Lowell, Massachusetts, is another center.
+dragonboat|Water festival|August|Lowell races boats on the Merrimack River.
+fusion|The pink box||California donut shops made it famous, many of them Cambodian-run.
+stepping|Classical dance||Survivors rebuilt the art by teaching children here.
+strings|||Red string from a monk stays on until it falls off.
+#th
+april|Songkran|April|Hollywood's Thai Town closes a boulevard.
+merit|Wat food fair|Weekends|Wat Thai of Los Angeles is known for its food stalls.
+towns|Thai Town||Los Angeles named one in 1999.
+lights|Loy Krathong|November|Floats go out on park lakes, then get collected.
+spirithouse|||Restaurants keep a small one, with red soda.
+fusion|||Pad thai became many Americans' first Thai dish.
+#mm
+april|Thingyan|April|Water play, mohinga and dance teams in a parking lot.
+towns|||Fort Wayne and Indianapolis, and the Bay Area in California.
+merit|||Monasteries in ordinary houses feed visitors.
+heritage|Ethnic new years||Karen, Chin, Kachin and Rohingya communities also hold their own days.
+textiles|Karen weaving||Refugee weavers in Minnesota and New York teach it to girls.
+fusion|||Tea leaf salad found fans in San Francisco.
+#my
+lny|Open house|New Year, Eid and Deepavali|Friends of every background are invited.
+fusion|||Roti canai and laksa pop-ups.
+weeklymeal|||Flushing is where homesick students go to eat.
+twonames|||Families answer, "So are you Malay or Malaysian?"
+#sg
+freedom|National Day|August 9|Clubs meet for chicken rice, songs and red shirts.
+lny|Lohei|Lunar New Year|The salad is tossed as high as it can go.
+fusion|||Kaya toast for brunch.
+#id
+freedom|Independence Day|August 17|Sack races and cracker-eating contests in the park.
+towns|||South Philadelphia and Southern California have large communities.
+churchlife|||Many congregations serve nasi bungkus after the service.
+eidfitr|Lebaran||Ketupat and a line of people asking each other's forgiveness.
+savings|Arisan||A lunch group with a draw.
+textiles|Batik||Worn for church, consulate events and weddings.
+#bn
+eidfitr|Hari Raya||A small community, so students often join Malaysian and Singaporean open houses.
+refuse|||Touch the dish politely if you can't eat.
+#tl
+churchlife|||A very small community. Students and families often share Mass with Portuguese, Filipino or Indonesian parishes.
+textiles|Tais||A handwoven scarf is given to honored guests.
+#mn
+lny|Tsagaan Sar|January or February|Community halls fill with towers of pastry and steamed buuz.
+wrestle|Naadam|Summer|Denver, the Bay Area, Chicago and Virginia hold wrestling and archery.
+saturday|||Language, dance and horsehead fiddle.
+towns|||Denver and Arlington, Virginia. Kalmyk families settled in New Jersey in the 1950s.
+#bo
+lny|Losar|February or March|Families dress up, visit the temple and share fried khapse.
+dayofremembrance|March 10||Marches remember the 1959 uprising.
+saturday|Sunday school|Weekends|Tibetan letters, songs and dance.
+towns|||Jackson Heights, Queens, and Minneapolis and St. Paul.
+doublefold|Momo||Every family event ends with folding.
+prayerflags|||Strung across porches, yards and fire escapes.
+heritage|Lhakar|Wednesdays|Some speak, dress and eat Tibetan on this day.
+#ir
+nowruz|Nowruz|Around March 20|A haft-sin table at home, at school and in the office.
+firejump|Chaharshanbe Suri|Tuesday night before Nowruz|Beach fire pits in Southern California fill up.
+picnic|Sizdah Bedar|13th day of the new year|Families take over whole parks.
+solstice|Yalda|December 20 or 21|Pomegranates, Hafez and staying up late.
+towns|Tehrangeles||Westwood, Los Angeles, has Persian bookstores and ice cream.
+freedom|Persian Parade|April|Floats go down Madison Avenue in New York.
+refuse|Taarof||It confuses every American guest.
+wish|||Goldfish, sprouts and a wish knotted in the grass.
+cupreading|||Aunts still turn the cup over.
+#iq
+organizations|Corner stores||Many Chaldean families in Detroit began with one.
+towns|||Metro Detroit, and El Cajon, California.
+churchlife|Chaldean churches||Mass in Aramaic keeps the language alive.
+holidaytable|Kleicha||Date cookies at Christmas and at Eid.
+guesttea|Chai||Cardamom tea in small glasses.
+fusion|||Masgouf grilled in a Michigan backyard.
+#sy
+towns|Little Syria||A neighborhood in lower Manhattan from the 1880s.
+churchlife|||Early families founded Orthodox, Melkite and Maronite churches.
+coffee|||Served at every visit, and at condolences.
+textiles|Peddling||Many first arrivals sold lace and cloth door to door.
+fusion|||Newer families opened bakeries and sweet shops.
+#lb
+fiesta|Mahrajan|Summer|Church festivals with grape leaves, music and dabke.
+towns|||Dearborn, Michigan, and older communities in Ohio, Massachusetts and the South.
+circledance|Dabke||The line starts as soon as the drum does.
+fusion|Delta kibbe||Lebanese families in Mississippi made it a local dish.
+handkiss|Sitto and jiddo||Grandparents keep the old names for generations.
+weeklymeal|||Sunday at Sitto's, with more than anyone can eat.
+#jo
+towns|||Yonkers, New York, the Bay Area and Chicago.
+onedish|Mansaf||Served at weddings, graduations and reconciliations.
+bridegift|Jaha||Elders still come to ask formally for the bride.
+circledance|Dabke||Banquet halls need the floor space.
+#ps
+textiles|Tatreez||Circles meet to stitch the patterns of each village.
+towns|||Paterson, New Jersey, has a street named Palestine Way. Bridgeview, Illinois, is another center.
+dayofremembrance|Nakba Day|May 15|Families tell where they came from.
+circledance|Dabke||Youth troupes perform at weddings and protests.
+holidaytable|Maqluba||Everyone watches the pot get flipped.
+oralhistory|||Some keep the key to a house left in 1948.
+#il
+freedom|Israel parade|Spring|Schools and synagogues march up Fifth Avenue.
+weeklymeal|Shabbat dinner|Friday night|Friends become the family for people far from home.
+saturday|Hebrew school|Afternoons and weekends|Hebrew clubs and scouts keep the language going.
+lights|Hanukkah|December|Public menorahs, and sufganiyot from Israeli bakeries.
+fusion|||Shakshuka and hummus bowls at brunch.
+#sa
+iftar||Ramadan|Student clubs cook together near campus.
+coffee|Gahwa||Dates and light coffee for any visitor.
+freedom|National Day|September 23|University clubs put on green shirts and sword dances.
+#ye
+organizations|Corner stores||Yemeni families run many of New York's bodegas.
+coffee|Yemeni coffeehouses||Open late, with adeni chai and honeycomb bread.
+dayofremembrance|Bodega strike|February 2|In 2017, store owners in New York closed for a day to protest a travel ban.
+towns|||Dearborn, Michigan, where many came to work in auto plants.
+onedish|Mandi||Rice and lamb on one big tray.
+#om
+eidfitr|||Students gather for shuwa-style lamb and halwa.
+smoke|||Frankincense burns in the apartment before guests arrive.
+#ae
+freedom|National Day|December 2|Student clubs set up tents, coffee and dance on campus.
+henna|||Booths at campus nights.
+#qa
+freedom|National Day|December 18|Student clubs share coffee, dates and games.
+#bh
+freedom|National Day|December 16|Red and white, sweets and music with other Gulf students.
+#kw
+freedom|National and Liberation Days|February 25 and 26|Student unions hold large gatherings.
+weeklymeal|Diwaniya||Friends meet one evening a week to talk and play cards.
+#tr
+freedom|Turkish Day Parade|May|Marching bands and flags in New York.
+towns|||Paterson, New Jersey, and Sunnyside, Queens.
+guesttea|Çay||Two-part teapots come over in the suitcase.
+cupreading|||Coffee cups are turned over after brunch.
+backgammon|Tavla||Cafés keep a board behind the counter.
+eye|Nazar||A blue bead in the car, the shop and the baby's crib.
+#ge
+towns|||Brooklyn has Georgian bakeries with a round clay oven.
+bread|Khachapuri||Cheese bread has become a brunch favorite.
+freedom|Independence Day|May 26|Dance schools and choirs perform.
+firstsip|Supra||A toastmaster leads, even in a rented hall.
+#am
+dayofremembrance|Genocide remembrance|April 24|Marches and church services are held across the country.
+towns|Little Armenia||Glendale and Hollywood. Fresno and Watertown, Massachusetts, are older centers.
+saturday|Armenian school|Saturdays|Letters, songs and history.
+harvest|Blessing of grapes|August|Churches bless the grapes, then hold a picnic.
+cupreading|||Grandma reads the grounds.
+churchlife|||The church hall is where weddings, dance and bingo happen.
+doublefold|Manti||Tiny dumplings, folded by many hands.
+#az
+nowruz|Novruz|Around March 20|Dancers, sprouted wheat and shekerbura pastries.
+guesttea|||Tea in pear-shaped glasses, with jam.
+freedom|Republic Day|May 28|Community groups hold concerts.
+#cy
+easter|Flaounes|Orthodox Easter|Families bake the cheese breads by the dozen.
+towns|||Astoria, Queens, has Cypriot clubs.
+eye|Mati||A blue eye pin for a new baby.
+backgammon|Tavli||Played loudly at the club.
+#kz
+nowruz|Nauryz|March 21 to 23|Friends make nauryz kozhe, a seven-part drink.
+guesttea|||Tea with milk, and baursak fried at home.
+#uz
+onedish|Plov||Weekend pots feed the whole building in Brooklyn.
+towns|||Brooklyn, and Rego Park in Queens, home to many Bukharian Jews.
+nowruz|Navruz|Around March 21|Women stir sumalak and sing.
+headwrap|Do'ppi||Worn at weddings and holidays.
+#kg
+nowruz|Nooruz|March 21|Felt hats, komuz music and games.
+towns|||Chicago and New York have Kyrgyz community centers.
+headwrap|Kalpak||The white felt hat comes out for parades.
+#tj
+nowruz|Navruz|Around March 21|Community groups share sumanak and dance.
+onedish|Qurutob||Eaten by hand from one wooden bowl.
+#tm
+nowruz|Nowruz|March 21 and 22|A small community, which often celebrates with Uzbek and Turkish neighbors.
+textiles|||A family carpet usually makes the trip.

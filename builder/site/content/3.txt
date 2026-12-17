@@ -1,0 +1,558 @@
+@Business and community
+=savings|C|coin|Friends pool money and take turns|Everyone puts in each month, and one person takes the pot. It has started many shops and bought many homes.
+ba|Susu||West African and Caribbean roots. A trusted person holds "the hand".
+kr|Gye||Friends, alumni and business owners run circles.
+ph|Paluwagan||Coworkers and neighbors draw lots for their turn.
+vn|Hụi, họ||Members may bid for an early turn.
+cn|Hui||Village and family circles helped people start out.
+tw|Biaohui||Members bid for the pot.
+jp|Tanomoshi, mujin||Old credit circles helped immigrants open businesses.
+id|Arisan||The monthly draw is also a social event.
+in|Chit fund, kitty party||From registered funds to friends over lunch.
+pk|Committee, BC||Families, shops and offices run them.
+np|Dhikuti||Long used by Thakali traders.
+lk|Seettu||Neighbors and coworkers take turns.
+kh|Tontine||Widely used among Cambodian families at home and abroad.
+ir|||Families run interest-free loan circles.
+sa,ae,kw,jo,lb,ps|Jam'iyya||Relatives and coworkers rotate a monthly sum.
+aa|||Many immigrant stores, donut shops and salons began this way.
+=opening|C|lantern|A new business gets a blessing|The first day needs noise, flowers, food or prayer.
+cn,tw|||Lion dancers grab lettuce at the door to bring wealth.
+sg,my|||Pineapples are rolled through the door for luck.
+kr|Gosa||Owners bow to a pig's head, or a cake or photo of one now.
+jp|||Flower stands line the front, and a lucky cat waves inside.
+vn|||An altar to the god of wealth sits on the floor facing the door.
+th|||Monks bless the shop, and Nang Kwak beckons customers.
+kh,la,mm|||Monks are invited to chant and are offered food.
+in|Puja||Coconuts are broken and account books are blessed.
+np|||Tools, machines and books are blessed at Dashain and Tihar.
+pk,bd|Milad, Quran khwani||Verses are read and sweets are given out.
+ph|||A priest sprinkles holy water, and coins may be scattered.
+id|Tumpeng||A cone of yellow rice is cut for the first guest of honor.
+lk|||A lamp is lit and milk boiled over at a lucky time.
+bt|||Monks perform rites and raise flags.
+us|||A ribbon is cut and the first dollar is framed.
+ba|||The pastor prays over the doors, and family fills the room.
+aa|||Lion dance, ribbon cutting and a wall of congratulation flowers.
+=firstcustomer|B|coin|The first sale sets the day|Make the first customer happy, even at a discount, and money follows.
+ph|Buena mano||The first bills may be tapped on the goods.
+vn|Mở hàng||Sellers want a cheerful first buyer who doesn't haggle.
+in|Bohni||The first money may be touched to the forehead.
+pk|Bohni||Shopkeepers avoid giving credit on the first sale.
+bd|Bouni||The first sale of the day is never refused lightly.
+np|Bohani||The first customer is asked to buy something, even small.
+tr|Siftah||Some toss the first coin down or touch it to the chin.
+lb,sy,jo,iq|Istiftah||The first sale is welcomed with a blessing.
+az|||Sellers thank God for the first sale.
+th|||The first bills may be tapped over the goods.
+id|Penglaris||Sellers brush the first money over their wares.
+kr|Magasuri||The first sale shows how the day will go.
+us|||Owners frame the first dollar they earn.
+aa|||Market vendors may give the first buyer a better price.
+=sharedwork|C|house|Neighbors show up to help for free|A house, a harvest or a wedding is too much for one family, so everybody comes.
+ph|Bayanihan||Neighbors once carried whole bamboo houses on their shoulders.
+id|Gotong royong||Villages build, clean and cook together.
+my|Rewang||Neighbors cook for a wedding all night.
+kr|Pumasi, dure||Farmers traded labor at planting time.
+jp|Yui||Villages re-thatch each other's roofs.
+kz,kg|Asar, ashar||Friends build a house together.
+uz,tj,af|Hashar||Neighbors clean streets, dig canals and build.
+tr|İmece||Villagers share farm work and cooking.
+in|Shramdaan||People give their labor for public good.
+np|Parma||Farm families trade days of work.
+bd|||Neighbors move houses and repair banks after floods.
+bt|||Communities repair temples and paths together.
+la,kh,th,mm,vn|||Neighbors take turns planting and harvesting rice.
+hm|||Clan members share farm work, funeral duties and costs.
+tl|||Families rebuild sacred houses together.
+us|Barn raising||Amish neighbors raise a barn in a day.
+ba|||Church members build, cook, drive and raise money for each other.
+aa|||Family and district associations helped newcomers find jobs and housing.
+=billfight|C|coin|Everyone fights to pay the bill|Grabbing the check shows love. Letting go too soon looks bad.
+cn|||People slip the waiter a card early.
+tw,sg,my|||Expect tugging, shouting and secret payments.
+kr|||The oldest or the host pays, then someone else buys coffee.
+vn|||Whoever invites usually pays.
+ph|||"Ako na!" means "I've got it!"
+ir|||Offers are made several times, and you must insist.
+in,pk,bd|||Friends take turns, and nobody keeps exact count.
+lb,sy,jo,ps,iq|||Hosts pay before dessert so guests can't.
+sa,ae,kw,qa,om,bh|||The one who invites would be hurt if you paid.
+tr|||Splitting the bill is jokingly called "German style".
+am,ge|||The host wouldn't hear of it.
+aa|||Someone always slips away and pays before the check comes.
+ba|||"Put your money away" settles it.
+=refuse|C|tea|Say no before you say yes|A polite person refuses once or twice. A polite host keeps offering.
+ir|Ta'arof||Shopkeepers may say "It's nothing". You still pay.
+cn|||Gifts and food are refused a few times first.
+tw,jp,kr,vn|||A first "no, thank you" may not be final.
+in,pk,bd|||The host will serve you again anyway.
+af,tj|||Guests hold back, and hosts insist.
+ph|Hiya||People may hold back until asked again.
+am|||A host asks until you give in.
+iq,jo,sy,lb,ps|||Hosts swear that you must eat.
+aa|||Kids are coached to say no twice before taking money from relatives.
+=bargain|C|coin|The price is a conversation|At markets, the first number is where the talk begins.
+in,pk,bd,np,lk|||Walk away slowly and the price may drop.
+th,la,kh,vn,mm|||Smiles work better than arguing.
+id,my,ph|||Buying several things earns a discount.
+tr|||Tea is served while you talk about carpets.
+ir,af,uz|||Bazaars expect polite back-and-forth.
+sy,lb,jo,iq,ye,sa,om,ps|||The souk is for talk as much as trade.
+cn|||Markets expect bargaining, while stores don't.
+=cards|C|hello|Give and take with two hands|Both hands show care, for a card, a gift, a drink or money.
+jp|Meishi koukan||Read the card before you put it away.
+kr|||One hand may support the other arm instead.
+cn,tw,sg|||Cards, gifts and tea are passed with both hands.
+vn,hm|||Use both hands with elders.
+np,bt,bo|||Both hands, or the right hand touched by the left.
+mn|||The right hand gives while the left supports the elbow.
+th|||A small wai or bow goes with it.
+lk|||Betel leaves are offered with both hands.
+aa|||Grandparents notice, even if nobody else does.
+=organizations|C|house|Our own groups opened doors|When banks, clubs and unions shut people out, communities built their own.
+ba|||Churches, lodges, fraternities, sororities, HBCUs, Black banks and chambers built wealth and leaders.
+aa|||Family associations, merchant groups, temples, churches and chambers helped newcomers get started.
+us|||Volunteer clubs, rotary lunches and fire halls tie towns together.
+cn|Huiguan||Hometown associations help people far from home.
+kr|||Hometown, school and church ties shape business.
+in|||Trade and community groups fund schools and temples.
+ph|||Hometown associations send help back after storms.
+am,lb|||Diaspora churches and clubs keep language alive.
+
+@Food and table
+=bread|C|bread|Bread is sacred|A piece on the ground is picked up, kissed and put somewhere high.
+tr|||Dropped bread is kissed and touched to the forehead.
+am|Lavash||Thin bread is baked in a ground oven and never thrown away.
+ge|Shoti||Canoe-shaped loaves come from a deep clay oven.
+az|||People may swear an oath on bread.
+uz|Non||Round loaves are never placed upside down.
+tj,tm|||Bread is torn by hand, not cut.
+kz,kg|||Leaving food unfinished is fine, but never waste bread.
+af|Naan||Dropped bread is kissed and moved aside.
+ir|Sangak, barbari||Wasting bread is thought shameful.
+sy,lb,jo,ps,iq|||Old bread is left for birds or neighbors, not in the trash.
+il|Challah||Two braided loaves are blessed on Friday night.
+cy|||Decorated breads mark weddings and feasts.
+pk|||Roti is treated as a gift from God.
+=ricewaste|B|bowl|Every grain of rice counts|Farmers, gods or your future spouse will know if you leave some.
+jp|||Seven gods are said to live in each grain.
+kr,tw|||Kids are told to think of the farmer's sweat.
+cn|||Children are told each leftover grain is a mark on a future spouse's face.
+sg,my,aa|||The same warning still works on kids.
+th|Mae Phosop||The rice goddess deserves thanks after a meal.
+la,kh|||Rice has a spirit that should not be insulted.
+id|Dewi Sri||Wasted rice makes the rice goddess cry.
+vn|||Rice is called "heaven's pearl".
+ph|||Dropped rice is picked up with respect.
+in,np,bd,lk|||Food is linked to the goddess of plenty, so it isn't wasted or stepped on.
+mm|||People say thanks before eating and avoid waste.
+=righthand|C|hand|Eat and give with the right hand|The left hand is for other jobs.
+in,pk,bd,np,lk,mv|||Food, money and gifts go from the right hand.
+af,tj|||Guests share one dish using the right hand.
+id,my,bn|||Using the left is rude, even for pointing.
+sg|||Good manners in Malay and Indian homes.
+sa,ae,qa,kw,bh,om,ye,iq,jo|||Rice and meat are shaped into a bite with the right hand.
+sy,lb,ps|||Greetings and food favor the right hand.
+ph|Kamayan||A feast on banana leaves is eaten by hand.
+mm|||Many eat rice and curry with their fingers.
+=eldersfirst|C|bowl|Nobody eats before the elders|Wait for the oldest person to lift a spoon.
+kr|||Wait until they start, and don't finish long before them.
+cn,tw|||The best seat and best piece go to the eldest.
+vn|Mời||Younger people invite each elder to eat, by name.
+jp|Itadakimasu||Everyone says thanks together before the first bite.
+sg,my|||Children call each elder before eating.
+in,np,pk,bd|||Elders and guests are served first.
+kh,la,th|||The eldest takes the first portion.
+kz,kg|||The head of a sheep is given to the most honored guest.
+mn|||The oldest person cuts or tastes the meat first.
+uz,tj,af,tm|||Elders sit farthest from the door.
+hm|||Elders and men once ate first at ceremonies.
+ba|||Elders' plates get fixed first, and somebody blesses the food.
+aa|||Grandma gets the fish cheek.
+=pour|C|tea|Never pour your own drink|Watch your neighbor's cup, and they'll watch yours.
+jp|||Keep others' glasses full.
+kr|||Turn your head away when drinking with elders.
+cn|||Tap two fingers on the table to thank whoever pours tea.
+tw,sg,my|||The finger tap works here too.
+vn|||Younger people fill elders' glasses.
+la,kh|||One glass may go around the circle.
+bt,bo|||Hosts refill after every sip.
+ge|Tamada||A toastmaster leads toasts to peace, family and the dead.
+am|Tamada||Nobody drinks without a toast.
+az|||Tea is kept coming until you lay the spoon across the glass.
+mn|||The same bowl is refilled and passed back.
+aa|||Flip the teapot lid when it needs hot water.
+=guesttea|C|tea|Tea is the first thing offered|Saying yes to a cup is saying yes to the visit.
+cn,tw|||Tea is brewed in small pots and poured many times.
+jp|||Green tea and a small sweet are set in front of you.
+kr|||Barley tea, ginseng or coffee, with fruit.
+vn|||A tiny cup of green tea starts every talk.
+in|Chai||Milk tea with spices comes at any hour.
+pk|||Doodh patti, and pink tea in Kashmiri homes.
+bd|Cha||Roadside tea stalls are where news spreads.
+np|Chiya||Milk tea comes morning and afternoon.
+lk|||Ceylon tea, often with a piece of jaggery.
+af|||Green or black, with sugared almonds.
+ir|||Held with a sugar cube between the teeth.
+tr|||Tulip glasses, all day long.
+az|||Served in pear-shaped glasses with jam.
+uz,tj|||The first cups are poured back into the pot three times.
+kz,kg,tm|||A half-full bowl means stay longer. A full one hints it's time to go.
+mn|Suutei tsai||Salty milk tea comes before any talk.
+bo,bt|||Butter tea is salty, rich and always topped up.
+my|Teh tarik||Tea is "pulled" between cups to make it foam.
+sg|||Kopi or teh at the kopitiam.
+iq|||Strong tea in small glasses.
+mm|||Teahouses serve sweet milk tea and free plain tea.
+th|||Cold water or iced tea greets guests.
+us|Sweet tea||In the South, it's iced and very sweet.
+aa|||Boba runs are how friends catch up.
+=coffee|C|tea|Coffee is a ceremony of its own|How it's poured, held and refused all mean something.
+sa,ae,qa,om|Gahwa||Light, cardamom-scented coffee is poured with the left hand and served with the right.
+kw,bh,jo|Gahwa||Shake the small cup side to side when you've had enough.
+ye|||Coffee trade grew from the port of Mocha. Many also drink qishr, made from the husks.
+tr|||Foam on top is a must. A bride-to-be may serve the groom a salty one.
+sy,lb,ps,iq|||Cardamom coffee welcomes guests and marks grief.
+am,cy|||Brewed in a small long-handled pot.
+vn|||Dripped slowly over condensed milk.
+id,tl|||Grown in the hills and served strong and sweet.
+us|||Free refills and "let's get coffee" mean let's talk.
+=cupreading|B|tea|Your fortune is in the cup|Turn it over, let it cool, and someone will read the shapes.
+tr|||"Don't believe in fortunes, but don't go without one."
+sy,lb,jo,ps,iq|||Neighbors read cups over morning coffee.
+am,cy,az|||A road means travel, and a bird means news.
+ir|||Coffee and tea leaves are both read.
+il|||Many families have an aunt who reads coffee.
+in,cn|||Some people read tea leaves.
+=iftar|C|moon|The fast ends together at sunset|During Ramadan, the day's first bite is shared, often with strangers.
+sa,ae,qa,kw,bh,om,ye|||Dates and water come first, and mosques set out meals for all.
+iq,sy,lb,jo,ps|||Lentil soup, salads and stuffed sweets fill the table.
+tr|||Lines form for warm Ramadan pide bread.
+ir|||Zoolbia and bamieh sweets go with tea.
+af,tj,uz,tm,kz,kg,az|||Neighbors invite each other in turns.
+pk|||Pakoras, fruit chaat and rose drinks are musts.
+in|||Streets near old mosques turn into night food markets.
+bd|||Puffed rice, chickpeas and fritters are mixed in one big bowl.
+id|Buka puasa||Old friends plan reunions around it.
+my,sg,bn|||Ramadan bazaars open before sunset.
+mv|||Fish dishes, melon juice and short eats.
+ph,th,kh,mm,lk|||Muslim communities share rice porridge and sweets.
+ba|||Black Muslim communities break the fast together, often with bean pie.
+aa|||Mosques host open iftars for neighbors of every faith.
+=fasting|C|moon|Going without is a form of prayer|Skipping food for a day, or some foods for weeks, clears the mind.
+sa,ae,qa,kw,bh,om,ye,iq,sy,lb,jo,ps,tr|Ramadan||Adults fast from dawn to sunset for a month.
+ir,af,pk,bd,az,uz,tj,tm,kz,kg|Ramadan||Adults fast from dawn to sunset for a month.
+id,my,bn,mv,sg|Ramadan||Many children try a half-day fast first.
+in|||Navratri, Ekadashi, Karva Chauth, Ramadan, and Jain fasts all have their own rules.
+np|Teej||Women fast for their husbands and families, and dance in red.
+il|Yom Kippur||No food or drink for about 25 hours.
+am,ge,cy|Lent||Church tradition gives up meat and dairy before Easter.
+mm,th,la,kh|||Some people keep extra rules on holy days, such as no food after noon.
+ph|||Meat is off the table on Fridays in Lent.
+ba|Daniel fast|January|Many churches start the year with fruits, vegetables and prayer.
+us|||Many Christians give something up for Lent.
+kr|||Temple food skips meat, garlic and onion.
+=weeklymeal|C|pot|One meal a week is for everybody|Same table, same people, plenty of leftovers.
+ba|Sunday dinner||After church, the family meets at Big Mama's for chicken, greens and mac and cheese.
+us|||Sunday roast, pizza night or pancakes on Saturday.
+il|Shabbat dinner||Candles are lit before sunset on Friday.
+aa|||Weekend dim sum, or everyone at the grandparents' house.
+sg|||Sunday lunch with the grandparents.
+lb,sy,jo,ps,iq|||Friday or Sunday lunch lasts all afternoon.
+sa,ae,qa,kw,bh,om|||Friday lunch is at the family elder's home.
+ph|||Sunday lunch after Mass.
+cy,ge,am|||Sunday lunch stretches into the evening.
+cn,tw|||Grandparents cook enough for twice the crowd.
+in|||Sunday lunch may be the only meal everyone sits for.
+=doublefold|C|bowl|Many hands fold the dumplings|Folding is the real party. Lumpy ones belong to whoever made them.
+cn|Jiaozi||Families in the north fold on New Year's Eve.
+tw|||Dumplings, zongzi and rice cakes are made in batches.
+kr|Mandu, songpyeon||Pretty songpyeon means a pretty daughter, or so they say.
+jp|Gyoza||A favorite family cooking night.
+mn|Buuz||Everyone folds for days before Tsagaan Sar.
+np,bo,bt|Momo||Friends fold and steam by the hundred.
+uz,kz,kg,tj|Manti||Steamed and eaten by hand.
+af|Mantu, ashak||Women fold together before a feast.
+tr|Mantı||Tiny ones prove a cook's skill.
+ge|Khinkali||Count the top knots to see who ate most.
+am|||Little boat-shaped manti are baked crisp.
+sg,my,id,ph|||Wontons, siomay and lumpia bring the cousins to the table.
+vn|||Families wrap spring rolls for every big day.
+aa|||Cousins are paid in dumplings.
+=onedish|C|pot|Everyone eats from the same dish|Sharing a plate means trusting each other.
+sa,ae,qa,kw,bh,om,ye|||A tray of rice and lamb sits in the middle of the floor.
+jo|Mansaf||Lamb in dried yogurt sauce is eaten standing around a tray.
+iq,sy,lb,ps|||Small plates cover the table, and nobody orders alone.
+af,tj,uz|Palaw, osh||A mountain of rice is shared by hand.
+kz,kg|Beshbarmak||The name means "five fingers".
+kr|||Stews bubble in the center of the table.
+cn,tw|||Dishes spin on a turntable, and hot pot keeps all talking.
+jp|Nabe||One pot in winter warms the whole family.
+vn,th,la,kh,mm|||All dishes come at once, with rice for each person.
+ph|Boodle fight||Food covers banana leaves from end to end.
+id|Tumpeng, megibung||In Bali, groups eat from one platter.
+mv,lk|||Family feasts are served from shared platters.
+in,pk,bd|||Breads are torn and dipped into shared curries.
+tl|||Community feasts serve everyone from big pots.
+aa|||Nobody gets their own entree.
+=takeplate|C|pot|Nobody leaves without a plate|Foil and old tubs are love in container form.
+ba|||Wrap a plate in foil, and one for whoever's at home.
+ph|Balot, pabaon||The host packs food before you can say no.
+aa|||Butter tubs and takeout containers never hold what they say.
+lb,sy,ps,jo|||Refusing leftovers will not work.
+in,pk,bd|||Steel tiffins go home full, and come back with something in them.
+kr|||Moms send kimchi and side dishes by the box.
+vn|||Parents pack fruit, rice and dried fish for the trip back.
+us|||Thanksgiving leftovers are the best part.
+ir,am,tr|||A dish is never returned empty.
+=soup|C|pot|There's a bowl for every sickness|Grandmothers knew what to make before anyone called a doctor.
+us|||Chicken noodle soup, crackers and ginger ale.
+ba|||Chicken soup, hot toddies and ginger ale.
+cn|Congee||Plain rice porridge with ginger.
+tw|||Porridge, or herbal chicken soup.
+kr|Juk||Rice porridge with pine nuts, abalone or pumpkin.
+jp|Okayu||Soft rice with a sour plum.
+vn|Cháo hành||Porridge with green onion and perilla makes you sweat.
+ph|Arroz caldo||Ginger rice porridge with chicken.
+th|Khao tom||Rice soup with garlic.
+hm|||Boiled chicken with fresh herbs.
+il|||Chicken soup with matzo balls.
+in|Khichdi, rasam||Rice and lentils, or a peppery broth.
+pk,bd|Yakhni, khichuri||Broth or soft rice and lentils.
+ir|||Barley or noodle soup.
+id|Bubur||Rice porridge or clear chicken soup.
+kh|Borbor||Rice porridge with dried fish or salted egg.
+aa|||Congee, pho and 7UP.
+=sweetnews|C|cake|Good news comes with sweets|A new job, a baby or an exam? Someone will hand you dessert.
+in|Muh meetha karo||"Make your mouth sweet", people say.
+pk,bd|Mithai, mishti||Boxes go to every neighbor.
+np,lk|||Sweets are fed by hand.
+tr|||Ashura pudding, lokma and baklava are given out.
+ir,af|||Buying the sweets is called giving "shirini".
+sy,lb,jo,ps,iq|||Trays of baklava, or rice pudding for a birth.
+sa,ae,kw,qa,om|||Halwa, dates and chocolates are sent around.
+uz,tj,az|||Halva and candies fill the table.
+kr|||Sticky rice cake or taffy helps students "stick" to a pass.
+jp|||Red bean rice marks happy days.
+cn,tw|||Wedding candy or cakes announce a marriage.
+us|||Donuts show up at the office.
+=soulfood|C|pot|Hard times made the best recipes|Cooks turned scraps and memory into food people now cross town for.
+ba|Soul food||Greens, cornbread, catfish, okra and sweet potato pie carry West African and Southern history.
+us|||Chili, gumbo, meatloaf and casseroles stretched a budget.
+kr|Budae jjigae||"Army stew" began with canned meat after the Korean War.
+aa|||Spam musubi, budae jjigae and chop suey tell stories of war and work.
+ph|Sisig||Started with parts of the pig nobody else wanted.
+vn|Cơm tấm||Broken rice was once the cheap kind.
+jp|Okonomiyaki||Grew popular when rice was scarce after the war.
+in|Vada pav||A cheap snack for Mumbai's mill workers.
+=cookout|C|fire|Somebody is in charge of the grill|Smoke, music and folding chairs mean the day is going well.
+ba|The cookout||Ribs, potato salad from someone trusted, spades and line dances.
+us|||Burgers on July 4 and tailgates before the game.
+kr|||Pork belly is grilled at the table and wrapped in lettuce.
+mn|Khorkhog||Mutton is cooked with hot stones, which are then held for health.
+ge|Mtsvadi||Skewers cook over grapevine coals.
+am|Khorovats||The men argue over the fire.
+az,tr,ir|||Kebabs at picnics are a weekend ritual.
+ph|Lechon||A whole pig turns over coals for fiestas.
+id|||Whole suckling pig or satay for feasts.
+cn,sg|||Roast pork and satay bring a crowd.
+iq|Masgouf||River carp is grilled by an open fire.
+uz,tj,kz,kg|Shashlik||Any day off is a reason.
+aa|||Kalbi, hot dogs and rice cookers plugged in at the park.
+=cutfruit|C|bowl|A plate of cut fruit means "I love you"|Some parents don't say it. They peel oranges.
+aa|||It appears at your elbow while you study.
+cn,tw,sg|||Every meal ends with fruit.
+kr|||Guests are served apple and pear, peeled in one ribbon.
+vn|||A bowl of peeled pomelo says more than words.
+jp|||Melon is cut for guests.
+ir|||Guests get a plate, a knife and a pile of fruit.
+th,la,kh|||Fruit comes with salt, sugar and chili.
+=kimchi|C|pot|Families make a winter's worth of food in a day|Relatives turn up with knives and aprons, and go home with jars.
+kr|Kimjang|November|Hundreds of cabbages are salted, stuffed and shared.
+jp|Miso, umeboshi||Families make miso in winter and salt plums in June.
+cn|||Cured meats hang from balconies before the new year.
+vn|||Pickled onions and mustard greens are made for Tết.
+in|Achaar|Summer|Mango pickles dry on rooftops.
+am,ge,az,tr|||Jars of pickles, jam and tomato sauce line the cellar.
+ir,iq|Torshi||Vegetables are pickled in vinegar.
+sy,lb,ps,jo|Mouneh||Olives, stuffed eggplants and dried herbs are stored for winter.
+us|||Canning and jam-making with the harvest.
+ba|||Grandmothers put up peaches, okra and chow-chow.
+=holidaytable|C|bread|A holiday isn't real without that dish|Ask who made it before you take any.
+us||Thanksgiving|Turkey, stuffing, cranberry sauce and pumpkin pie.
+ba||Thanksgiving, Christmas|Dressing, candied yams, mac and cheese, and sweet potato pie, not pumpkin.
+aa||Thanksgiving|Turkey sits beside egg rolls, rice, kimchi or biryani.
+ph||Christmas|Ham, queso de bola, bibingka and puto bumbong.
+cn,tw,sg||Dragon Boat Festival|Sticky rice wrapped in leaves.
+kr||Chuseok|Songpyeon steamed on pine needles.
+in||Diwali|Laddoo, barfi, chakli and more.
+pk,bd||Eid|Sweet vermicelli starts the morning.
+id,my,bn||Eid|Ketupat rice cakes and beef rendang.
+lb,sy,ps,jo||Eid and Easter|Ma'amoul cookies stuffed with dates or nuts.
+il||Hanukkah|Latkes and jelly donuts fried in oil.
+ge||Christmas and New Year|Walnut turkey and cheese bread.
+am||Christmas Eve, January 5|Fish, rice and spinach.
+cy||Easter|Cheese-filled flaounes.
+vn||Tết|Sticky rice cake, pickles and candied fruit.
+
+@Manners and respect
+=bow|C|hello|Hello doesn't need a handshake|A bow, pressed palms or a hand on the heart says it all.
+jp|Ojigi||A deeper, longer bow shows more respect.
+kr|Insa||Bow to elders first, then shake with two hands.
+th|Wai||The higher the hands, the greater the respect.
+la|Nop||Palms meet at the chest with a small bow.
+kh|Sampeah||Hand height changes for friends, elders, monks and kings.
+mm|||Palms are joined for monks and elders.
+in|Namaste||Also vanakkam, namaskar, sat sri akal and adaab.
+np|Namaste||Palms together, for hello and goodbye.
+lk|Ayubowan||"May you live long", with palms together.
+bt|||A slight bow with hands open and palms up.
+id|Sembah||Palms together in Java, Bali and Sunda.
+my,bn|Salam||A light touch of hands, then the hand goes to the heart.
+af,pk,tj,uz|||The right hand rests on the heart.
+ir|||A hand on the heart and a small bow.
+mn|Zolgokh||At the new year, the younger person supports the elder's arms.
+bo|||A white scarf, or khata, is offered with both hands.
+cn|Gongshou||Fist in palm is used at New Year and by martial artists.
+us|||A firm handshake, eye contact and "How are you?"
+=dap|C|hand|A nod says "I see you"|No words needed, even between strangers.
+ba|The nod, the dap||Down for respect, up for friends. The dap grew among Black soldiers in Vietnam.
+us|||Fist bumps, high fives and the two-finger wave from a truck.
+aa|||A small nod to the other Asian person in the room.
+tr|||A nod with a hand on the chest greets from afar.
+ph|||A quick lift of the eyebrows means hello, or yes.
+in|||A side-to-side head wobble can mean yes, fine or I hear you.
+=handkiss|C|hand|Elders get the first greeting|You go to them, and you bow, kneel or bring their hand to you.
+ph|Mano||The elder's hand is touched to your forehead.
+id,my,bn,sg|Salim||The elder's hand is brought to the nose, lips or forehead.
+tr|||Kiss the hand, then touch it to your forehead.
+in|Pranam||Touch their feet and receive a blessing.
+np|Dhog||Younger relatives bow to the feet.
+bd|Salaam, pranam||Feet or hands are touched at festivals and before exams.
+lk|||Children kneel with betel leaves for parents and teachers.
+kr|Sebae|New Year|A full bow earns a blessing and money.
+hm|Pe||Men kneel and bow in thanks at weddings and funerals.
+vn|||Children fold their arms and bow.
+th,la,kh,mm|||Children bow to the floor before parents on special days.
+az|||Elders are kissed on the hand or cheek.
+sa,ae,kw,qa,om,bh,ye|||Kiss the forehead, nose or shoulder of an elder.
+jo,iq,sy,lb,ps|||Kiss a grandparent's hand and then your own forehead.
+ba|||Speak to every elder when you walk in, or hear about it.
+aa|||Go around the room and greet every auntie before you sit.
+=kinterms|C|hello|Everyone older is an auntie or uncle|Calling an elder by first name sounds wrong, related or not.
+aa|||Auntie and uncle cover all your parents' friends.
+ba|||Miss Brenda, Mr. James, Auntie, Deacon, Mother Jones. "Play cousins" count too.
+in|||Aunty, uncle, bhaiya, didi, and special words for each side.
+pk,bd|||Apa, bhai, khala and chacha are used for strangers too.
+np|||Dai, didi, bhai and bahini are used with everyone.
+lk|||Akka, aiya, nangi and malli.
+ph|Kuya, ate||Also tito, tita, lolo and lola, for anyone.
+vn|||You pick your own word for "I" by age and relation.
+cn,tw|||Each aunt and uncle has an exact title.
+sg,my|||The food seller and the bus driver are uncle or auntie.
+kr|||Hyung, oppa, noona and unni depend on who's talking.
+jp|||Older siblings are called by title, not name.
+th|Phi, nong||Older and younger, for coworkers too.
+la,kh,mm|||Family words are used with shopkeepers and strangers.
+id|||Bapak, ibu, mas, mbak, kak.
+ir,af,tj,uz|||Uncle and auntie are polite for strangers.
+tr|Abi, abla||Big brother and big sister, for nearly anyone.
+hm|||Clan ties decide what you call each other.
+us|||"Sir" and "ma'am" are taught young in the South.
+=feet|B|shoe|The head is high and the feet are low|Don't touch heads, and watch where your feet point.
+th|||Never point feet at people or Buddha images.
+la|||Don't touch anyone's head or step over them.
+kh|||Duck a little when passing elders who are seated.
+mm|||Sit with your feet tucked back at pagodas.
+lk|||Never sit with feet toward a Buddha statue.
+in|||If your foot touches a person or book, you apologize with a gesture.
+np,bt,bo|||Feet stay away from altars, the hearth and people.
+id|||A child's head is touched gently, and soles aren't shown.
+my,bn|||Pass in front of elders with a lowered hand and back.
+sa,ae,kw,iq,jo,sy,om|||Showing the sole of your shoe is insulting.
+hm|||Ask before touching a child's head.
+mn|||Don't point your feet at the hearth.
+=books|B|book|A book is never put on the floor|Paper holds knowledge, so it's treated like something holy.
+in|||Touch a book to your forehead if your foot brushes it.
+np|||Students pray over their books at Saraswati Puja.
+bd|||Books are kept off the floor and away from feet.
+pk|||Sacred writing goes on the highest shelf.
+lk|||Children start writing at a lucky time, guided by an elder.
+cn|||Paper with writing was once burned with respect, not thrown out.
+th|||Teachers are honored with flowers once a year.
+mm|||Books are stored high, above the head.
+sa,ir,af,id,my,tr,bn|||The Quran is wrapped, shelved high and kissed.
+il|||A dropped prayer book is picked up and kissed.
+ba|||Nothing goes on top of the Bible.
+bo,bt|||Scriptures are wrapped in cloth and carried over the head.
+=pointing|C|hand|Don't point with one finger|Use an open hand, a thumb or even your lips.
+my,id,bn|||The right thumb points, with fingers folded.
+ph|||Lips point the way.
+hm,la|||Lips or chin will do.
+jp,kr,cn,tw|||An open hand is kinder.
+th,kh,mm,vn|||Pointing is for things, never people.
+in,np,lk,bd|||Use the whole hand or the chin.
+mn|||An open right hand is polite.
+=cheekkiss|C|heart|A kiss on each cheek, or the air near it|The count and who goes first depend on where you are.
+lb|||Three kisses.
+sy,jo,ps,iq|||Two or more, between people of the same sex.
+tr|||One on each side, for friends and family.
+am,ge|||One is enough.
+az,ir,af,tj|||Two or three among relatives and close friends.
+il,cy|||Common among friends.
+sa,ye|||Several, starting on one side.
+ph|Beso||A quick cheek touch among friends and titas.
+=nose|C|hello|Friends touch noses|Two people, one breath. It says we're equals.
+ae,qa,bh,kw|||Men may tap noses once or more.
+om,sa,ye|||Bedouin and Gulf men greet this way.
+=threshold|B|door|Don't step on the threshold|Step over it. Spirits, owners or luck live there.
+mn|||Stepping on it is like stepping on the owner's neck.
+th|||A household spirit is said to live there.
+la,kh|||Doorways are respected because spirits guard them.
+cn|||Temple thresholds are high, so step over.
+tw|||Right foot first, over the beam.
+jp|||Stepping on the sill is like stepping on the family head.
+kr|||Standing or sleeping on it blocks luck.
+kz,kg|||Never greet or hand things over across it.
+vn|||Sitting in the doorway blocks luck and business.
+np,in|||Women may decorate it, and nobody should stand on it.
+id,my|||Sitting in the doorway may keep away a marriage match.
+bd,pk|||Don't sit there at dusk.
+ir|||Standing between two doors is thought unlucky.
+=elders|C|house|Parents live with their children|Home has three generations, plus opinions.
+in,pk,bd,np,lk|||A son's family often stays with his parents.
+cn,tw|||Caring for parents is the first duty.
+kr|||The eldest son once took charge, and now siblings share.
+jp|||Some homes are built for two generations.
+vn,kh,la,th,mm|||Often the youngest child stays.
+ph|||Grandparents help raise the kids.
+af,ir,iq,sa,ye,sy,jo|||Elders are heard first in family matters.
+kz,kg|||The youngest son traditionally inherits the family home.
+hm|||Sons carry on the household and its ceremonies.
+am,ge,az|||Grandparents run the kitchen and the stories.
+ba|||Grandmothers hold families together, and nobody's put in a home lightly.
+aa|||A downstairs bedroom for the grandparents sells the house.
+=gifts|B|env|Some gifts send the wrong message|A kind gift can sound like an insult or a curse.
+cn|||No clocks (they sound like a funeral), no split pears, no green hats.
+tw|||No umbrellas, fans or knives.
+sg,my,aa|||If someone gives a clock, pay them a coin for it.
+jp|||Avoid sets of four or nine, and potted plants for hospital visits.
+kr|||Shoes may make your love walk away.
+vn|||Skip black items, sharp things and handkerchiefs.
+th,la|||Handkerchiefs mean tears.
+ph|||A wallet needs a coin in it. Shoes may "step on" the friendship.
+us|||Give a knife with a penny so it won't cut the friendship.
+ir|||Knives and scissors need a coin in return.
+in|||Add one rupee to a cash gift so it's an odd number.
+tr|||A knife isn't passed hand to hand.
+ge,am,az|||Flowers come in odd numbers. Even is for funerals.
+kz,kg,uz|||Even numbers of flowers are for mourning.
+=wrapgift|C|env|Open the gift later|Ripping it open in front of the giver can look greedy.
+cn,tw,vn,th|||Set it aside with thanks.
+jp|||The wrapping matters as much as what's inside.
+kr|||Ask before opening.
+in,np,lk,bd|||Guests leave first, then the paper comes off.
+id,my,sg,ph|||The giver may say "It's nothing much".
+bt|||Opening it right away is thought rude.
+aa|||The thank-you call is listened to by your mom.

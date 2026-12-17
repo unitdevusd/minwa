@@ -1,0 +1,101 @@
+@Latin American and Spanish traditions
+=threekings|C|star|The Three Kings bring the gifts|Children leave out shoes, and something for the camels.
+es|Reyes Magos|January 5 and 6|Parades throw candy, and the ring cake hides a bean and a figure.
+mx|Día de Reyes|January 6|Whoever finds the baby in the rosca buys tamales in February.
+pr|Día de Reyes|January 6|Children put grass in a box for the camels.
+dr,cu|Día de Reyes|January 6|Shoes or grass are left out the night before.
+ar,uy,py|Reyes Magos|January 6|Water and grass wait by the shoes.
+ve,co,ec,pe,bol,cl,gt,hn,sv,ni,cr,pa|Día de Reyes|January 6|Mass, sweet bread and the end of the Christmas season.
+ph|Three Kings|Early January|It closes one of the longest Christmas seasons in the world.
+gq|Reyes|January 6|A Spanish custom kept with street dancing.
+=posadas|C|door|Knock and ask for shelter|Neighbors sing Mary and Joseph's search for a room, and one door finally opens.
+mx|Las Posadas|December 16 to 24|Songs at the door, then a piñata, punch and tamales.
+gt|Posadas|December 15 to 24|Turtle-shell drums and candles lead the figures from house to house.
+sv,hn|Posadas|December 16 to 24|A different home hosts each night.
+ni|La Gritería|December 7|"What causes such joy?" people shout, and homes hand out sweets.
+cr,pa|Posadas|December|Parish and school groups go singing.
+co,ec,ve|Novena de Aguinaldos|December 16 to 24|Nine nights of prayers, carols and fried treats.
+ph|Panunuluyan|December 24|The search for an inn is acted out in the streets.
+us|Las Posadas|December|Held across the Southwest, with San Antonio's on the River Walk.
+=pinata|C|star|Break the piñata|Blindfold, stick, song and a pile of children.
+mx|Piñata||Seven points stand for the seven deadly sins.
+gt,hn,sv,ni,cr,pa|Piñata||No birthday without one.
+co,ve,ec,pe,bol,pr,dr,cu|Piñata||Often pulled open with ribbons.
+es|Piñata|First Sunday of Lent|Once broken at a masked ball.
+ph|Pabitin, pukpok palayok||Children grab treats from a lowered frame, or break a clay pot.
+us|Piñata||Now at birthday parties everywhere.
+ar,uy,cl|Piñata||A giant balloon full of candy is popped.
+=serenata|C|note|A song under the window|Love, birthdays and Mother's Day all begin with someone else's guitar at midnight.
+mx|Serenata, Las Mañanitas||Mariachis wake Mom at dawn on May 10.
+co,ec,ve|Serenata||Trios sing for birthdays, apologies and new love.
+gt,hn,sv,ni,cr|Serenata||Friends bring guitars or a marimba.
+pe,bol|Serenata||The city's birthday also gets a midnight song.
+cl|Esquinazo||Music surprises a guest at the door.
+es|La Tuna||University musicians in capes sing beneath balconies.
+py|Serenata||Harp and guitar, in Guaraní.
+ph|Harana||A young man sings with friends while the family listens.
+pr,dr,cu|Serenata||Boleros after dark.
+ar,uy|Serenata||Folk songs at midnight for a friend.
+=oldyear|C|fire|Burn the old year|Stuff it with rags, put a face on it, and let it go at midnight.
+ec|Año Viejo|December 31|Painted dummies burn in every street, while "widows" beg for coins.
+co|Año Viejo|December 31|A rag man is stuffed with what you want to leave behind.
+pe|Muñecos|December 31|Dolls of politicians burn best.
+ve,pa,hn,gt,ni,cr|Año viejo|December 31|A dummy full of fireworks says goodbye.
+mx|El Viejo|December 31|In Veracruz, people dance with the old man, then burn him.
+uy|Judas|December 24|Children ask for coins "for Judas" before he burns.
+cl|Monos|December 31|Cloth figures burn in the northern towns.
+ar|Momos|December 31|La Plata's neighborhoods build huge figures.
+cu|Muñeco|December 31|Burned, or a bucket of water is thrown out the door.
+py|Judas kái|June and Easter|Straw figures burn at feasts.
+=corn|C|bowl|Corn raised us|Ground, pressed, wrapped, grilled. Everyone claims theirs is the original.
+mx|Tortillas, tamales||Many Indigenous stories say people were made of corn.
+gt|Tortillas, tamales||The Maya book Popol Vuh says the first people were shaped from corn dough.
+sv|Pupusas||They even have their own national day in November.
+hn|Baleadas, tortillas||Corn and wheat, always with beans.
+ni|Nacatamal||Sunday breakfast with coffee.
+cr|Tamales|December|The whole family wraps them at Christmas.
+pa|Tortilla, carimañola||Fried for breakfast.
+co|Arepa||Every region has one, and every region is right.
+ve|Arepa||Split, stuffed and eaten at any hour.
+ec|Humitas, mote||Fresh corn steamed in its own husk.
+pe|Choclo, chicha morada||Giant kernels with cheese, and a purple drink.
+bol|Api||Hot purple corn on cold mornings.
+py|Sopa paraguaya, chipa||The "soup" is a corn and cheese bread.
+cl|Pastel de choclo||Corn crust over meat and olives.
+ar|Locro, humita|May 25|Thick corn stew for the national day.
+ba|Cornbread, grits||From Native American cooks to every Sunday table.
+us|Corn on the cob, cornbread||Summer, and Thanksgiving.
+=mate|C|tea|One gourd, one straw, everyone|You drink it all, hand it back and don't touch the straw.
+ar|Mate||The server is the cebador. "Thank you" means you've had enough.
+uy|Mate||The thermos lives under your arm.
+py|Tereré||Ice-cold, with herbs pounded in a mortar.
+cl|Mate||Kept in the south and in the countryside.
+bol|Mate||Shared in the lowlands near Argentina and Paraguay.
+sy,lb|Yerba mate||Families who returned from Argentina brought it home.
+=pachamama|B|flower|Mother Earth eats too|Before you drink, pour a little out. Before you plant, ask.
+pe|Pago a la tierra|August|Coca leaves, sweets and corn beer are buried for Pachamama.
+bol|Challa|August, and Carnival Tuesday|Homes, cars and shops are sprinkled and decorated.
+ec|Pachamama||Nature has rights in the national constitution.
+ar,cl|Pachamama|August 1|In the north, food and drink go into a hole in the ground.
+co|Madre Tierra||Peoples of the Sierra Nevada make payments to keep the world in balance.
+gt|Madre Tierra||Maya ceremonies offer candles, resin and flowers before planting.
+mx|Tonantzin||Farmers bless seeds and ask rain for the fields.
+=sobremesa|C|tea|Nobody gets up after the meal|The plates are empty, and the real conversation begins.
+es|Sobremesa||Coffee, then one more hour, then dinner is close.
+mx|Sobremesa||Coffee, pan dulce and family stories.
+ar,uy|Sobremesa||Politics, soccer and more coffee.
+co,ve,ec,pe,cl,py,bol|Sobremesa||Leaving early needs an excuse.
+gt,hn,sv,ni,cr,pa|Sobremesa||Coffee and sweet bread keep people seated.
+cu,dr,pr|Sobremesa||Coffee, dominoes and louder voices.
+gq|Sobremesa||Talk goes on in Spanish, Fang and Bubi.
+ba|||The kitchen table is where the family really talks.
+=compadres|C|hand|Godparents are family now|Once you baptize someone's child, you're compadres for life.
+mx|Compadrazgo||There are godparents for baptisms, weddings, cakes and even the sound system.
+gt,hn,sv,ni,cr,pa|Compadres||You can ask them for anything.
+co,ve,ec|Compadres||Padrinos stand up at every milestone.
+pe,bol|Compadrazgo||Godparents sponsor the first haircut, roof and graduation.
+ar,uy,py,cl|Padrinos||In Argentina, the president can be godparent to a seventh son or daughter.
+es|Padrinos||They bring the cake and the gifts at Easter.
+cu,dr,pr|Compadres||The word is also a way to say "friend".
+ph|Ninong and ninang||Wedding couples may have a dozen, and they owe Christmas gifts.
+ba|Godmama, godfather||Chosen early and never off duty.

@@ -1,0 +1,523 @@
+@Weddings
+=henna|C|hand|Hands are painted with henna before a wedding|Family and friends gather to sing, eat and stain the bride's hands. A dark stain is a good sign.
+in|Mehndi||The groom's name may be hidden in the design.
+pk|Mehndi||Families dress in yellow and green and compete in dance.
+bd|Gaye holud||Henna goes along with a turmeric ceremony.
+np|||Mehndi is popular in the Terai, and women also wear it in the month of Shrawan.
+lk|||Muslim and Tamil brides wear henna.
+af|Takht-e khina||The couple sit on decorated seats while henna is placed in their palms.
+ir|Hana-bandan||The couple's families share a henna night.
+tr|Kına gecesi||Sad songs are sung until the bride cries, then everyone dances.
+az|Xına gecəsi||Women of both families meet the night before.
+iq,sy,jo,ps,lb|Laylat al-henna||Women sing while henna is passed around.
+sa,ae,qa,kw,bh,om,ye|Laylat al-henna||The bride is honored with a night of henna, song and gifts.
+il|Hina||Moroccan, Yemenite and other Mizrahi Jewish families hold a henna night.
+my,bn|Berinai||The couple's fingertips are stained before the big day.
+id|Malam bainai||Minangkabau brides in West Sumatra have their nails reddened.
+sg|||Malay and Indian brides each have a henna night.
+aa|||A mehndi party is often the most relaxed night of the wedding week.
+=teaceremony|C|tea|The couple serve tea to their elders|Kneeling or bowing with a cup of tea, the couple thank their parents and join each other's family.
+cn|Jing cha||Elders drink, then give red envelopes or gold.
+tw|Feng cha||Sweet tea is served, and guests tuck envelopes in the empty cups.
+vn|||The couple offer tea to both families before the altar.
+sg,my|||Each relative is served in order of age.
+kr|Pyebaek||The couple bow, offer wine and catch dates and chestnuts in a cloth.
+th|Yok nam cha||Thai Chinese couples serve tea to elders.
+id|Teapai||Chinese Indonesian couples serve tea before the reception.
+aa|||Many couples do a tea ceremony in the morning and a white-dress ceremony later.
+=reddress|C|dress|The bride wears red|Red means joy, luck and new life, so white waits its turn.
+cn|Qipao, qun kwa||Gold dragons and phoenixes are stitched on the cloth.
+tw,sg|||Many brides change into red for the tea ceremony.
+vn|Áo dài||A red áo dài is often worn with a round headpiece.
+in|Lehenga, sari||Red is the classic choice, especially in the north.
+pk|||Deep red is traditional for the main day.
+bd|Benarasi||A red silk sari is the classic bridal look.
+np|||Red saris, red beads and red sindoor mark a bride.
+tr|Bindallı||Red or purple velvet is worn on henna night, and a red sash goes on the white dress.
+am|||Traditional Armenian brides wore red.
+aa|||Brides often plan two or three outfits.
+=doorgames|C|door|The groom has to pay or play to reach the bride|Her friends block the way. He needs cash, courage and a sense of humor.
+cn|Chuangmen||Bridesmaids set silly tests until enough red envelopes appear.
+sg,my|Gatecrash||Tasks often include sour, sweet, bitter and spicy foods.
+tw|||The groom answers questions and does push-ups.
+th|Khan maak||Gold and silver chains block the path, each with a toll.
+la|||Family members stop the groom with questions and a drink.
+in|Joota chupai||The bride's side steals his shoes and sells them back.
+pk|Joota chupai||Sisters of the bride bargain hard for the shoes.
+bd|Gate dhora||Younger relatives block the gate until he pays.
+np|Jutta lukaune||Shoe stealing is part of the fun.
+kr|Ham||The groom's friends shout "Buy the box!" and bargain with the bride's family.
+tr|||Children may block the wedding car until coins are handed over.
+iq,az,tj,uz|||Someone stands at the door or holds a rope until a gift is given.
+us|||Friends decorate, or play tricks with, the couple's car.
+aa|||Door games are now a favorite part of wedding videos.
+=strings|C|knot|Strings on the wrist tie in blessings|White or colored threads hold good wishes, or the soul itself, in place.
+th|Sai sin||Elders tie white thread on the couple and wish them well.
+la|Baci||Guests tie strings for weddings, births, trips and farewells.
+kh|Chang dai||Guests tie red or white threads on the couple.
+hm|Khi tes||White strings protect babies, newlyweds and the sick.
+in|Mauli, raksha||A red and yellow thread is tied during prayers.
+np|Doro||Priests tie a sacred thread at Janai Purnima.
+lk|Pirith nool||Monks bless a white thread during chanting.
+bo,bt|Sungdü||A blessed cord from a lama is worn until it falls off.
+mm|||Blessed threads are tied on at pagodas.
+il|||A red string is worn on the left wrist by some.
+=glass|C|bowl|Something gets broken on purpose|A crack and a cheer mark the end of one life and the start of another.
+il|||The groom steps on a glass, and guests shout "Mazel tov!"
+am|||The couple break plates at the doorway.
+id|Wiji dadi||A Javanese groom steps on an egg, and the bride washes his foot.
+in|||Some Bengali and Punjabi customs include breaking or kicking over a pot.
+ir|||Some couples break an egg or a plate for luck.
+ge|||A groom may break a plate as he enters the home.
+cy|||Plates were once smashed at wedding parties.
+=moneydance|C|coin|Money is pinned on the newlyweds|Guests dance, pin or shower cash to give the couple a start.
+ph|||Guests pin bills on the couple as they dance.
+tr|Takı||Gold coins and bills are pinned on in front of everyone.
+cy|||Guests pin money on the couple during a dance.
+us|Dollar dance||Common in Polish American and some Midwestern weddings.
+ba|||Nigerian American and other families "spray" the couple with bills. Elsewhere, guests fill a money tree.
+in|||Garlands may be made of crisp banknotes.
+pk|||Notes are strung into a garland for the groom.
+lb|||Guests toss bills during the zaffe.
+af|||Guests place money on the dancers.
+=procession|C|drum|The groom arrives with a band|The whole neighborhood should know there's a wedding.
+in|Baraat||He may come on a horse, or in a car, with dancers ahead.
+pk|Barat||Drummers and dancing relatives lead the way.
+np|Janti||A traditional band walks with the groom's party.
+bd|Borjatri||The groom's party arrives together and is welcomed with sweets.
+lb,sy,jo,ps|Zaffe||Drummers and dancers lead the couple in.
+iq|Zaffa||Cars, drums and horns fill the street.
+my,sg,bn|Kompang||Hand drums and palm flower sprays greet the couple.
+id|||In many regions, music and dancers walk the groom to the bride.
+th|Khan maak||Long drums and gift trays head for the bride's house.
+kh|Hai goan chamnoun||A line of guests carries trays of fruit and gifts at dawn.
+uz,tj|Karnay||Long brass horns announce the wedding.
+ba|Second line||In New Orleans, a brass band leads guests with umbrellas and handkerchiefs.
+aa|||A baraat may stop traffic outside a hotel.
+=ululate|C|hello|Joy has its own sound|Women raise a high, rolling call at weddings and good news.
+lb,sy,jo,ps|Zaghareet||Older women often sing a rhyme before the call.
+iq|Halahil||The call starts as soon as the bride appears.
+ye,om,ae,sa,kw,qa,bh|||It is heard at weddings and births.
+il|Kululu||Mizrahi families call out at weddings and bar mitzvahs.
+in|Ululudhvani||Bengali, Assamese, Odia and some southern families do it at weddings and prayers.
+bd|Uludhoni||Hindu families call out at key moments of a wedding.
+lk|||Some Tamil ceremonies include the call.
+=bridegift|C|ring|The groom's family brings gifts|Trays, gold or money show respect for the family who raised the bride.
+cn|Caili||Gifts and money are given at the engagement, often in lucky numbers.
+tw|||Twelve gifts are a traditional set.
+vn|Đám hỏi||Red lacquer boxes of betel, tea, cakes and fruit are carried in.
+th|Sin sod||Money and gold are shown to guests, and sometimes returned.
+la,kh|||An agreed gift is given to the bride's family.
+jp|Yuino||Families exchange symbolic items tied with paper cords.
+kr|Ham||A box of silk and a letter is sent to the bride.
+tl|Barlake||Families exchange animals, cloth and other goods.
+id|Seserahan||Decorated trays carry clothes, jewelry and food.
+my,bn|Hantaran||Both families exchange an odd number of gift trays.
+ph|Pamamanhikan||The groom and his parents visit with food to ask for her hand.
+kz,kg|Kalym||Livestock or money was traditionally given.
+tm|||Gifts and bright cloth bundles are brought by the groom's side.
+pk,bd,af,ir,iq,jo,sa,ae|Mahr||The groom promises a gift that belongs to the bride alone.
+hm|||Go-betweens from both families settle the marriage at a table.
+aa|||Some families keep a small, symbolic version.
+=sacredfire|C|fire|The couple walk around what is sacred|Circles and steps make the promise real.
+in|Saptapadi||Hindu couples take seven steps by the fire. Sikh couples circle the holy book four times.
+np|||The couple circle the fire as priests chant.
+bd|Saat paak||A Hindu bride is carried around the groom seven times.
+lk|Poruwa||Buddhist couples stand on a decorated platform and have their fingers tied.
+il|||The bride may circle the groom three or seven times under the chuppah.
+am,ge,cy|||The priest leads the crowned couple around the altar table.
+ba|Jumping the broom||Couples leap over a decorated broom together.
+=broom|C|broom|Newlyweds jump over a broom|The sweep clears the past, and the jump lands both in a new life.
+ba|||Enslaved couples were denied legal marriage and used the broom to make vows public. Many couples bring it back with pride.
+us|||Some families in Appalachia and the South kept the custom, also known among Welsh and Romani people.
+=mirror|C|moon|The couple see each other in a mirror|The first look as husband and wife comes by reflection.
+ir|Ayeneh va shamdan||A mirror and two candlesticks sit at the head of the wedding spread.
+af|Ayina mosaf||The couple look in a mirror under a shawl and read a verse.
+pk,in|Arsi mushaf||In Muslim weddings, a mirror is set between the couple.
+bd|||The groom is asked what he sees, and is expected to flatter her.
+az|||A mirror is carried ahead of the bride to light her way.
+tj|||The couple look in a mirror so their life will be bright.
+=sharedcup|C|tea|They drink from the same cup|One cup, two people, one life.
+jp|San-san-kudo||The couple take three sips from each of three sake cups.
+kr|Hapgeunrye||They drink from two halves of one gourd.
+cn|Jiaobei||Couples link arms and drink.
+il|||The couple sip wine under the chuppah.
+am,ge,cy|||They share wine during the church service.
+ph|||Unity candles, a cord and a veil join the couple in church.
+us|||The couple link arms for a toast.
+=kingqueen|C|star|They are king and queen for a day|Thrones, crowns and grand clothes are for everyone on their wedding day.
+my,bn|Bersanding||The couple sit on a raised dais as "raja sehari", or royalty for a day.
+id|Pelaminan||Couples sit on a carved stage, often in gold headdresses.
+sg|||Malay couples sit on the dais while guests give blessings.
+kr|||Common people could wear court-style robes on this day.
+am,ge,cy|||Crowns are placed on the couple in church.
+lb,sy,jo,ps,iq|Kosha||The couple sit on decorated seats above the dance floor.
+in|||A groom may wear a turban with a veil of flowers or beads.
+th,kh|||Couples change through several royal-style outfits.
+=cashgift|C|env|Wedding guests bring an envelope|Cash is practical, and the amount says a lot.
+jp|Goshugi||New, crisp bills go in a decorated envelope, in an amount hard to split in two.
+kr|Chugui-geum||Names and amounts are written in a guest book.
+cn,tw|||Lucky numbers are in. Four is out.
+vn,kh|||The invitation envelope is often reused for the gift.
+sg|||People look up the going rate for each hotel.
+my,id|||Money is pressed into the parents' hands or placed in a box.
+th|||The invitation envelope comes back with cash.
+us|||Many couples make a gift registry, or ask for money toward a trip.
+aa|||Guests stop at the red envelope box before the bar.
+=bouquet|C|flower|Something old, something new|Small charms and games carry luck from one couple to the next.
+us|||Something old, new, borrowed and blue. Then the bouquet flies.
+ba|||Family heirlooms and a seat of honor for those who have passed.
+ph|||Bouquet and garter games are common, along with dove releases.
+kr|||A chosen friend catches the bouquet and is expected to marry soon.
+il|||Guests lift the couple on chairs.
+tr|||Names of single friends are written under the bride's shoe.
+cy|||Single friends write their names on the bride's shoe.
+=dough|C|bread|Something sticks to the new home's door|If it sticks, so will the marriage.
+ps,lb,sy,jo|||The bride presses dough with leaves or flowers above the door.
+af,tj|||Sweets are showered on the bride as she enters.
+in|||The bride tips over a pot of rice with her foot to bring plenty.
+np|||She steps in with her right foot.
+tr|||Honey or butter may be rubbed above the door.
+kz|Shashu||Candies and coins are thrown over the couple.
+kg|Chachyla||Sweets are tossed, and children race for them.
+
+@Babies and birthdays
+=month|C|egg|A baby's first month is a milestone|Once, reaching this day was never certain. Now it's a reason for a feast.
+cn|Manyue|30 days|Red eggs are handed out to share the joy.
+tw|Manyue|30 days|Friends get oil rice, eggs or a cake.
+sg,my|Full moon|30 days|Families send boxes of red eggs and sticky rice.
+vn|Đầy tháng|One month|Families thank the twelve midwives who shape a child.
+hm|Hu plig|Third day|The soul is called home and the baby gets a name.
+id|Selapanan|35 days|Javanese families shave the hair and share a meal.
+th|Tham khwan duean|One month|The first hair is cut to welcome the soul.
+kr|Samchil-il|21 days|A straw rope on the gate once warned visitors to stay away.
+jp|Omiyamairi|About 30 days|Grandparents and parents bring the baby to a shrine.
+aa|Red egg and ginger party|About one month|A restaurant banquet introduces the baby.
+=hundred|C|cake|One hundred days is a party|A hundred stands for fullness and long life.
+kr|Baegil|100 days|White rice cakes are shared with a hundred people.
+cn|Bairi|100 days|Babies get silver locks to keep them safe.
+jp|Okuizome|About 100 days|A pretend first meal includes a stone for strong teeth.
+tw|Shou xian|Four months|A string of cookies is hung on the baby to stop drooling.
+vn|||Some families mark a hundred days with a small meal.
+bo|||Purification comes a few days after birth, with scarves and barley.
+aa|||A themed party with rice cakes and a photo wall.
+=choose|C|game|The baby picks a future|Objects are laid out, and whatever the baby grabs hints at a career.
+kr|Doljabi|First birthday|Thread, money, a brush, and now microphones and gavels.
+cn|Zhuazhou|First birthday|Books, coins, an abacus and food are set out.
+vn|Thôi nôi|First birthday|A tray holds a mirror, scissors, pen and clay.
+tw|Zhuazhou|First birthday|Parents add modern tools and laugh at the choice.
+jp|Erabitori|First birthday|Babies also carry a large mochi on their back.
+am|Agra hadig|First tooth|A cloth covers the child's head, grain is poured, then the child chooses.
+in,bd|||At the first rice ceremony, Bengali babies pick from a pen, soil, a book and gold.
+np|Pasni||Books, clay and jewelry are offered after the first rice.
+aa|||The choosing table is a big moment at Korean and Chinese American parties.
+=firstrice|C|bowl|The first spoon of food is a ceremony|Rice or something sweet is fed by elders, one by one.
+in|Annaprashan|About six months|Relatives each feed a spoon of sweet rice.
+bd|Mukhe bhaat|Six or seven months|An uncle or grandfather often gives the first bite.
+np|Pasni|Five or six months|Family members feed the baby with a gold coin or leaf.
+lk|||Milk rice is fed at a lucky time.
+bt|||Families offer butter and porridge early on.
+jp|Okuizome|About 100 days|The eldest guest touches food to the baby's lips.
+sa,ae,om,ye,pk,id,my|Tahnik|After birth|A taste of softened date is rubbed on the baby's gums.
+=tooth|C|tooth|The first tooth gets a party|Boiled wheat looks like little teeth, and everyone gets some.
+am|Agra hadig||Boiled wheat is sprinkled on a veil held over the child's head.|USC Dornsife Magazine
+tr|Diş buğdayı||Cooked wheat is shared with neighbors.
+lb,sy|Snayniyeh||Sweet wheat is served with nuts and sugar.
+jo,ps,iq|||Families share sweet boiled wheat.
+az|Hədik||Whole wheat and beans are cooked and sent to neighbors.
+ge|||Boiled wheat with honey is also made for special days.
+cy|||Boiled wheat is shared with family.
+=losttooth|C|tooth|A lost tooth goes somewhere special|Roof, mouse, crow or fairy. Nobody just throws it out.
+us|Tooth fairy||It goes under the pillow and turns to money overnight.
+ba|Tooth fairy||Cash appears under the pillow, and the cousins compare.
+jp|||Lower teeth go on the roof, upper teeth go under the floor.
+kr|||It's thrown on the roof for a magpie to bring a new one.
+cn,tw|||Upper teeth go low and lower teeth go high so new ones grow straight.
+vn|||Children throw them to the roof or under the bed for the mouse.
+ph|||A mouse is asked to swap it for a stronger one.
+in,np,bd,lk|||It's buried, thrown on a roof or given to a mouse or squirrel.
+th,la,kh,id,my|||Upper teeth go under, lower teeth go up on the roof.
+mn|||It's wrapped in fat and given to a dog.
+kz,kg|||It's hidden in fat or bread for a dog or mouse.
+tr|||It's buried where parents hope the child will study or work.
+lb,jo,iq,sy,ps|||Children throw it toward the sun and ask for a better one.
+mx|Ratón Pérez||A little mouse leaves a coin.
+aa|||Some kids get the tooth fairy and the roof.
+=haircut|C|hello|The first haircut has witnesses|The hair from birth goes, and the child steps into the next stage.
+mn|Daah urgeeh|Age two to five|Each guest snips a lock and gives a gift.
+in|Mundan|First or third year|The head is shaved, often at a temple or river.
+np|Chudakarma|Early childhood|Boys' heads are shaved, leaving a small tuft.
+pk,bd,id,my,bn,mv|Aqiqah|Often the seventh day|Hair is shaved, its weight given in silver, and a meal is shared.
+sa,ae,qa,kw,bh,om,ye,jo,iq|Aqiqah|Often the seventh day|Families share meat to give thanks for the child.
+il|Upsherin|Age three|Some Jewish boys get their first haircut and start learning letters.
+lk|||Hair is cut at a time picked by an astrologer.
+th,kh|||A topknot was once cut in a grand ceremony near age eleven or thirteen.
+ba|||Many families wait until after the first birthday, then head to the barber.
+us|||A curl is taped in the baby book.
+=firststeps|C|shoe|First steps are freed or tested|A child learning to walk gets a little help from tradition.
+kz|Tusau kesu||A cord around the ankles is cut so the child walks well through life.
+kg|Tushoo kesüü||Children race, and the winner cuts the cord.
+uz,tm|||Elders cut a thread between the feet with a wish.
+az,tr|||A ribbon tied to the ankles is cut by someone quick.
+jp|Issho mochi|First birthday|A one-year-old walks with about 4 pounds of mochi on their back.
+vn|||A sticky cake and silly rhyme help with first steps.
+bd,in|||Tiny anklets jingle with each step.
+=rest|C|house|A new mother stays in and stays warm|For weeks she rests, eats special food and avoids the cold while family helps.
+cn|Zuo yuezi|30 days|Ginger, pork trotters and red dates, and no cold water.
+tw|Zuo yuezi|30 days|Many go to a center that cooks and cares for them.
+kr|Sanhujori|Three weeks or more|Seaweed soup comes with nearly every meal.
+vn|Ở cữ|About a month|Mothers keep warm and avoid wind.
+hm||30 days|Boiled chicken with herbs is the main meal.
+th,la|Yu fai|Up to a month|Mothers rest near a fire and drink herbal teas.
+kh|Ang pleung|Several days|The bed is set above warm coals.
+my,bn,sg|Pantang|About 44 days|A masseuse, hot stones and belly wraps help recovery.
+id||40 days|Jamu drinks and massage are part of the routine.
+ph|||Guarding against "binat", or relapse, means no baths or chores too soon.
+mm|||Turmeric and warmth are used in the first weeks.
+in||40 days|Sweets with ghee, nuts and ginger build strength.
+pk,bd|Chilla / Chollish|40 days|The mother stays home with the baby.
+ir,af,tj,uz,tm,kz,kg|Chilla|40 days|Mother and baby are kept from crowds and strangers.
+tr|Kırk|40 days|A special bath marks the end.
+az|Qırx|40 days|Mother and baby stay away from others who are in their forty days.
+lb,sy,jo,iq,sa,ae|Nifas|40 days|Relatives cook and keep her company.
+cy,ge|||Forty days end with a blessing at church.
+jp|Satogaeri||Many women go to their parents' home to give birth and rest.
+mn|||Mutton soup is served, and visitors are limited.
+ba|||Elders say to stay in the house six weeks and keep your feet warm.
+aa|||A mom or mother-in-law flies in with soup recipes.
+=nopraise|B|baby|Praising a baby can invite trouble|Spirits or envy might be listening, so people say the opposite or add a protective word.
+th|||Elders may call a baby "ugly" so spirits lose interest.
+vn|||Babies once got ugly nicknames for safety.
+cn|||Humble nicknames such as "Dog's leftovers" kept bad luck away.
+ph|Pwera usog||You say it, or dab a little saliva, after praising a child.
+in,bd|||A black dot spoils the child's perfect look.
+pk,af,tj|||"Mashallah" must follow any compliment.
+id,my,bn|||Saying "masya Allah" keeps praise safe.
+tr|Maşallah||A pin with the word goes on the baby's clothes.
+ir,iq,sy,lb,jo,ps|||Say "mashallah", or the parents will worry.
+sa,ae,qa,kw,bh,om,ye|||Praise without "mashallah" makes people uneasy.
+mn|||Some children are named "Nobody" or "Not This One" to confuse spirits.
+kz,kg|||Elders say "tfu, tfu" to push back bad luck.
+il|||"Pu, pu, pu" follows a compliment.
+hm|||Praise may make a spirit want to keep the child.
+la|||A baby may be called unattractive to keep spirits away.
+=babyshower|C|baby|The baby gets a party before birth|Gifts, games and blessings surround the mother.
+us|Baby shower||Games, diaper cakes, and lately gender reveals.
+ba|Baby shower||Men, women and all the cousins come, with plenty of food.
+in|Godh bharai, seemantham|Seventh month|Her lap is filled with fruit, and bangles chime for the baby.
+bd|Shaadh|Seventh month|She eats everything she's been craving.
+np|Dahi chiura||Curd and beaten rice are given late in pregnancy.
+lk|||Tamil families hold a bangle ceremony.
+id|Tujuh bulanan|Seventh month|She is bathed with flower water and changes cloth seven times.
+my|Lenggang perut|Seventh month|A midwife rocks her gently with cloths.
+ir|Sismooni||Her family supplies the baby's things.
+il|||Many wait until after birth, to avoid tempting fate.
+aa|||Often held with two menus and three generations.
+=babyname|C|book|A name is chosen with care|Stars, scripture, elders or the day of the week may all have a say.
+in|Namkaran||The first letter may come from the baby's birth star.
+np|Nwaran|11th day|A priest whispers the name in the baby's ear.
+bt,bo|||A lama often gives the name, and families may not share a surname.
+mm|||The first letter can show which day of the week you were born.
+th|||Everyone has a formal name and a short nickname for life.
+cn,tw|||The strokes and elements in each character are weighed.
+kr|||Siblings and cousins may share one syllable.
+jp|Meimeishiki|Seventh night|The name is brushed on paper and hung up.
+hm|Npe laus||A married man receives an added elder name from his in-laws.
+pk,bd,id,my,bn,mv,af|Adhan||The call to prayer is spoken in the newborn's ear.
+tr,az,iq,sy,jo,sa,ae,om|Adhan||The call to prayer is said softly in the ear before the name.
+il|Brit milah, simchat bat|Eighth day for boys|Many are named after a relative who has died.
+lk|||An astrologer gives the lucky letters.
+ph|||Nicknames such as Bong, Baby or Jun-Jun last a lifetime.
+ba|||Names honor elders, Africa, faith or pure creativity.
+us|||Juniors and IIIs carry a family name on.
+aa|||Many have an English name and a heritage name.
+=afterbirth|C|tree|The placenta is buried near home|It ties a person to the land or family.
+id|Ari-ari||In Java and Bali it's buried by the house with a lamp.
+my|||It's washed, wrapped and buried.
+hm|||It's buried under the house, where the soul returns after death.
+ph|||It may be buried with a pencil or book for a bright child.
+kh,la,th|||It's buried in a lucky spot, or near the steps.
+tl|||It may be hung in or buried under a tree.
+np|||Some families bury it deep where nothing can disturb it.
+mn|Toono nutag||Burying it marks a person's lifelong homeland.
+jp|Heso no o||The umbilical cord is kept in a small wooden box.
+=longnoodles|C|bowl|Long noodles mean a long life|Slurp them whole. Cutting them is like cutting your years.
+cn|Changshou mian|Birthdays|One endless noodle fills the bowl.
+tw|Mian xian|Birthdays|Thin noodles come with pig trotters.
+ph|Pancit|Birthdays|No party is complete without it.
+jp|Toshikoshi soba|December 31|Easy-to-cut soba also means letting go of the old year.
+kr|Janchi guksu|Weddings|"When will you feed us noodles?" means "When will you marry?"
+sg,my|||Served at birthdays and Lunar New Year.
+aa|||Noodles come out before the cake.
+=birthdaysoup|C|bowl|Birthdays come with a set dish|The food says happy birthday before anyone sings.
+kr|Miyeokguk||Seaweed soup honors the mother, who ate it after birth.
+us|||Cake, candles, a secret wish and a song.
+ba|||Stevie Wonder's "Happy Birthday" follows, or replaces, the old song.
+in|||Sweets go to the temple, school or office, and cake is fed by hand.
+cn,tw|||Peach-shaped buns are served to older people.
+vn|||Many families care more about the death day than the birthday.
+ph|||Pancit, spaghetti and lechon if there's money.
+aa|||Grocery-store sheet cake, or a fruit cream cake from the Asian bakery.
+=sixty|C|cake|Turning sixty is a rebirth|The zodiac cycle starts over, and so do you.
+kr|Hwangap||A grand table and deep bows, though seventy is now more common.
+jp|Kanreki||Red hats and vests recall baby clothes.
+cn|Da shou||Big birthdays begin at sixty.
+vn|Mừng thọ||Families honor elders at 60, 70, 80 and beyond.
+th|Sae yid||The fifth twelve-year cycle is marked with merit-making.
+tw|||Children host a banquet.
+in|Shashtiabdapurthi||Couples in the south renew their wedding vows.
+hm|||Children may host a blessing to lengthen a parent's life.
+=comingofage|C|star|One day you're declared grown|A dress, a robe or a scripture marks the change.
+jp|Seijin no Hi|January|New adults wear kimono and meet in town halls.
+kr|||Adults are given roses, perfume and a kiss in a modern custom.
+ph|Debut|Age 18|Eighteen roses, eighteen candles and a waltz.
+il|Bar and bat mitzvah|Age 12 or 13|A teen reads from the Torah, then everyone dances.
+in|Upanayana||Some Hindu boys receive a sacred thread.
+np|Bratabandha, Gunyo Cholo||Boys take the thread, and girls receive a sari set.
+mm|Shinbyu||Boys dress as princes, then become novice monks for a while.
+th,la,kh|||Young men may spend weeks or months as monks.
+lk|||Families celebrate when a girl comes of age.
+us|Sweet sixteen|Age 16|A party, and maybe a driver's license. Prom and graduation follow.
+ba|Cotillion||Debutantes are presented in white after months of service and lessons.
+mx|Quinceañera|Age 15|A church service, a court of friends and a waltz.
+aa|||Debuts, quinces with cousins, bar mitzvahs and big graduation leis.
+cn|Guan and ji li||Some young people are reviving ancient capping rites.
+
+@Farewells and ancestors
+=white|B|flower|White is the color of mourning|The dead are sent off in white, so white flowers and cards need care.
+cn,tw|||Avoid white envelopes and white flowers as gifts.
+kr|||Mourners once wore undyed hemp, and now many wear black.
+vn|Khăn tang||Family members tie a white band around the head.
+in|||Guests usually wear white to Hindu funerals.
+np|||Sons wear white for thirteen days, and some for a year.
+lk|||White flags line the road to a funeral.
+kh|||Family members wear white.
+sg,my|||Plain white or dark clothes, never red.
+jp|||The dead are dressed in white, while guests wear black.
+aa|||Families may have to explain why nobody should bring white flowers to a birthday.
+=days|C|candle|Grief is counted in days|Prayers on set days help the soul travel and the family heal.
+jp|Shijukunichi|49th day|Prayers come every seventh day until the 49th.
+kr|Sasipguje|49th day|Buddhist families hold a service for the soul's next life.
+cn,tw|Zuo qi|49 days|Rites are held each seventh day.
+vn||49th and 100th days|Families hold memorial meals.
+bo,bt||49 days|Prayers guide the spirit to its next birth.
+th||7, 50 and 100 days|Monks are invited to chant.
+kh||7th and 100th days|Families make offerings for the soul.
+mm||7th day|Monks are fed so the spirit can move on.
+lk||7 days, 3 months, 1 year|Almsgivings are held for monks.
+ph|Pasiyam|9 and 40 days|Nine nights of prayer, then a meal on the 40th day.
+id|Tahlilan|3, 7, 40, 100 and 1,000 days|Neighbors gather to pray and eat.
+my,bn|Tahlil||Neighbors gather to recite prayers for several nights.
+in||13 days|Hindu families end the main mourning with a feast.
+np|Kriya|13 days|Sons keep strict rules on food and dress.
+pk|Chehlum|40th day|Families recite the Quran and share food.
+ir,af|Chehelom|3rd, 7th and 40th days|Guests gather again, and at one year.
+iq,sy,lb,az|Arba'een|40th day|A memorial is held with food and prayer.
+tr|Mevlit|7th, 40th and 52nd days|Poems and prayers are read, and sweets are given.
+am|Karasunk|40th day|A church service and meal are held.
+ge|Ormotsi|40th day|A feast with toasts sends the soul on.
+cy|Mnemosyno|40 days|Sweetened wheat is blessed and shared.
+kz,kg|||Meals are held on the 7th and 40th days, and a large ash at one year.
+il|Shiva, shloshim|7 and 30 days|Family sit at home on low seats while others bring food.
+tl|Kore metan|One year|Black clothes come off in a ceremony.
+hm|||A funeral may last several days and nights, with the qeej pipes guiding the soul.
+=homegoing|C|note|A funeral can be a celebration|Tears and joy share the room. A life is praised, sung and danced home.
+ba|Homegoing||Choirs, testimonies, printed programs and fine clothes honor someone going home to God.
+ph|Lamay||A wake lasts days, with food, cards and stories through the night.
+id|Ngaben||Balinese cremations have tall towers, music and crowds.
+tw|||Some families hire marching bands or performers.
+hm|||Guests cook, play music and stay up around the clock.
+cn|||An elder's long life may be honored as a "happy funeral".
+vn|||Brass bands or traditional music play.
+lk|||Drummers lead Buddhist funeral processions.
+us|||A "celebration of life" with photos, favorite songs and bright clothes.
+=repast|C|pot|Neighbors feed the grieving|Nobody in mourning should have to cook.
+ba|Repast||After burial, the church serves fried chicken, greens and cake.
+us|||Casseroles arrive with names taped to the dish.
+il|Se'udat havra'ah||The first meal is brought by friends, often eggs and lentils.
+kr|Yukgaejang||Funeral guests are served spicy beef soup.
+tr|||Neighbors cook for days, and helva is made for the dead.
+ir,af|Halva||Sweet halva and dates are passed around.
+iq,sy,lb,jo,ps|||Bitter coffee is served, with food from relatives.
+sa,ae,qa,kw,bh,om,ye|Azza||Guests visit for three days with condolences.
+pk,bd,in|||The family's stove stays cold, so others bring food.
+am|Hokejash||A meal is shared in the name of the soul.
+ge|Kelekhi||Guests toast the dead in a set order.
+kz,kg|||Relatives arrive with food, and seven flatbreads may be fried.
+ph|||Visitors give "abuloy", money to help with costs.
+id,my|||Neighbors arrive with rice and money.
+aa|||Trays of food cover every table, plus cut fruit.
+=paper|C|fire|Paper gifts are burned for the dead|What turns to smoke here arrives there.
+cn|||Money, clothes, houses and even phones are made of paper.
+tw|||Each kind of paper money is for a certain god, ghost or ancestor.
+vn|Vàng mã||Paper goods are burned on death days and at Tết.
+sg,my|||Metal bins are set out in the seventh month.
+hm|||Folded spirit money shaped like boats is burned.
+th,id,ph|||Chinese families burn paper at graves and festivals.
+aa|||Chinatown shops still sell paper suits and cars.
+=gravevisit|C|flower|Families clean the graves|Weeds come out, flowers go in, and lunch is often served right there.
+cn|Qingming|Early April|Families sweep tombs and leave food and tea.
+tw|Qingming|Early April|Families tidy graves and eat thin rolled pancakes.
+kr|Beolcho, seongmyo|Before Chuseok|Grass is cut, then everyone bows.
+jp|Ohaka-mairi|Equinox weeks and Obon|Stones are washed with water.
+vn|Tảo mộ|Before Tết|Ancestors are invited home for the holiday.
+sg,my|Cheng Beng|Early April|Colored paper is laid on the tombs.
+id|Nyekar, ziarah|Before Ramadan|Families scatter petals and pray.
+ph|Undas|Late October|Graves are scrubbed and repainted.
+ir||Last Friday of the year|Graves are washed with rosewater.
+af,tj,uz,az|||Families visit before Nowruz or on Eid.
+tr|Arife|The day before Eid|Families water the graves and pray.
+iq,sy,lb,jo,ps||Eid morning|Many visit after the Eid prayer.
+am|Merelots||Incense is burned at the stone.
+ge||Easter|Red eggs and wine are shared at the grave.
+tl||November 2|Villages empty out to tend family graves.
+us|Decoration Day, Memorial Day|May|Flowers and flags are placed on graves.
+ba|||Families clean church cemeteries at homecoming. In 1865, freed people in Charleston honored Union dead in an early Decoration Day.
+aa||Spring|Families bring roast pig, oranges and tea to the cemetery.
+=altar|C|candle|Ancestors have a place in the house|A shelf, a photo and a cup of tea keep them in the family.
+vn|Bàn thờ||The altar sits in the best spot in the house.
+cn|||Tablets or photos are given incense and fruit.
+tw|||Many homes light incense morning and night.
+jp|Butsudan||The first rice of the day is placed at the family altar.
+kr|Jesa, charye||Food is set out in strict order on death days and holidays.
+hm|Xwm kab||A gold and silver paper altar is renewed each new year.
+sg,my,th|||Chinese families keep tablets and burn joss sticks.
+id|Sanggah||Balinese family compounds have their own temple.
+la,kh|||Small shrines or photos receive rice and incense.
+ph|||Photos and candles sit beside saints.
+in|||Garlanded photos of grandparents hang on the wall.
+mx|Ofrenda|November|Photos, food and marigolds guide them home.
+ba|||Framed photos, funeral programs and the family Bible keep names alive.
+aa|||A shelf in the living room holds photos, oranges and incense.
+=firstsip|C|water|The first sip goes to the ones who came before|Some is poured out or set aside before anyone eats or drinks.
+ba|Libation||Water or drink is poured while names are called, at Kwanzaa, weddings and gatherings.
+mn|||Drops of milk or vodka are flicked to the sky, earth and ancestors.
+ph|Atang, alay||Ilocano families set aside a plate for spirits.
+hm|Laig dab||Ancestors are called to eat before the family does.
+kr|Gosurae||A bit of food is tossed for spirits before eating outdoors.
+ge|||A toast is always raised to those who have died.
+id|Canang, segehan||Balinese families put out small offerings each day.
+th,la|||Rice is given to monks at dawn.
+np,in|||A portion is set aside for gods, crows or cows before eating.
+jp|||Fresh rice and tea go to the family altar first.
+bo|||A drop of drink is flicked into the air as an offering.
+kz,kg|||Bread is fried so the smell reaches the ancestors.
+=leaveit|C|water|Don't bring the funeral home|You wash, change or take the long way so sorrow doesn't follow.
+ph|Pagpag||Stop somewhere else before going home, so the spirit won't follow.
+jp|Kiyome no shio||A pinch of salt is sprinkled before you enter.
+kr|||Some families scatter salt at the door.
+il|||Hands are washed when leaving the cemetery.
+cn|||Guests get a candy and a coin, to be used before home.
+sg,my|||Guests take red thread and wash with flower water.
+in,np|||People bathe before going in.
+vn|||Some step over a small fire or smoke.
+hm|||Water or a small fire is used to part from the spirit.
+th|||Guests rinse their hands or face with herbal water.
+=mirrors|B|moon|Mirrors are covered after a death|So the soul won't be trapped, or so the living won't think of looks.
+il|||Mirrors stay covered during shiva.
+ba|||Elders cover mirrors, and may stop the clock.
+us|||An old practice in the South and Appalachia.
+cn|||Mirrors are covered so nobody sees the coffin reflected.
+ph|||Mirrors are covered during a wake at home.
+in|||Some families cover or turn mirrors.
+ge,am|||Some older families cover mirrors in a house of mourning.

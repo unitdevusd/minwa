@@ -1,0 +1,520 @@
+@Luck and signs
+=nightsweep|B|broom|Don't sweep at night|You might sweep the luck, or the goddess of wealth, right out the door.
+in|||Lakshmi visits at dusk, so the broom rests.
+np,bd,pk|||Sweeping after dark sends money away.
+ph|||Grandparents will stop you mid-sweep.
+id,my|||Sweeping at night chases off fortune.
+vn|||The rule is strictest during Tết.
+tr,az,ir|||Wealth leaves with the dust.
+th|||Good luck goes out with the dirt.
+ba|||Don't sweep trash out the door after dark.
+=feetbroom|B|broom|Don't let a broom touch your feet|Brooms move more than dirt.
+ba|||Spit on the broom, or you'll go to jail, stay single or have bad luck.|BET
+us|||Swept feet mean you'll never marry. Don't take an old broom to a new house.
+in|||Stepping on a broom insults the goddess of wealth.
+th|||Being hit with a broom brings misfortune.
+ph|||If your feet are swept, you won't marry.
+tr|||A broom passed over you stops you from growing or marrying.
+mm|||A broom shouldn't be pointed or raised at anyone.
+aa|||Grandma still makes you step back.
+=nailsnight|B|moon|Don't cut your nails at night|Reasons run from lost luck to hungry rats.
+jp|||You won't be with your parents when they die.
+kr|||A mouse may eat the clippings and turn into you.
+in,np,bd,pk|||It drives away luck.
+ph|||It invites bad luck or a death in the family.
+id,my|||It may shorten a life.
+th|||It disturbs the spirits.
+tw,vn|||Ghosts may come.
+tr,az|||It shortens your life.
+=whistle|B|note|Don't whistle at night|Something may whistle back.
+jp|||It calls snakes or thieves.
+kr|||It calls snakes and ghosts.
+hm|||Spirits will follow the sound.
+th,la|||Spirits take it as an invitation.
+vn,tw|||Ghosts may answer.
+tr|||It calls the devil.
+ph|||Whistling may wake bad spirits.
+mn|||Whistling indoors brings wind and misfortune.
+kz,uz|||Whistling indoors empties the house of money.
+id,my|||Night whistling may call something unseen.
+aa|||A rule you follow even if you don't believe it.
+=umbrella|B|water|Never open an umbrella indoors|Rain belongs outside, and so does bad luck.
+us|||Bad luck rains down on the house.
+ba|||Elders will make you take it back outside.
+cn,tw|||The word sounds like "scatter", and ghosts hide underneath.
+ph|||A centipede or lizard may drop from the ceiling.
+kr,vn,th,hm|||It's said to invite ghosts.
+aa|||One rule both sides of the family agree on.
+=luckynumbers|B|game|Some numbers are lucky|People pay extra for the right phone number, plate or address.
+cn,tw|||Eight sounds like getting rich, and six means smooth.
+sg,my|||License plates full of eights cost more.
+vn|||Nine stands for lasting, and eight for wealth.
+th|||Nine sounds like moving forward.
+kr|||Three and seven feel lucky.
+jp|||Seven and eight are favorites.
+in|||Cash gifts end in one, such as 101 or 501.
+pk,bd|||786 stands for the opening words of the Quran.
+il|||Eighteen spells "life", so gifts come in multiples.
+us|||Seven is lucky.
+ba|||Dream books once matched dreams to lucky numbers.
+ir|||Seven appears in stories, spreads and sayings.
+aa|||A house number with an eight sells faster.
+=thirteen|B|game|Thirteen is trouble|Especially on a Friday.
+us|||Many tall buildings skip the 13th floor.
+ba|||Friday the 13th gets extra prayer.
+ph|||Thirteen at a table or in a photo is avoided.
+il|||Here it's a good number. It's the age of a bar mitzvah.
+in|||Some buildings and hotels skip it.
+=palm|B|hand|An itchy palm means money|Which hand matters, and families argue about it.
+ba|||Right hand, money's coming. Left hand, money's leaving. Some families say the reverse.
+us|||Scratch the left on wood to keep the money coming.
+in,np,bd,pk|||One side brings money, the other spends it.
+tr|||Right for money in, left for money out in many homes.
+ph|||Scratch it and money comes.
+lb,sy,jo,iq|||One palm receives and the other pays.
+lk|||The right palm brings money for men.
+=eyetwitch|B|eye|A twitching eye is a message|Left or right, good or bad, depends on who you ask.
+cn,tw|||"Left eye, money. Right eye, trouble."
+in,np|||For men the right is good, and for women the left.
+bd,lk,pk|||It may warn of bad news.
+kr|||A shaking eyelid hints something is coming.
+vn|||The time of day changes the meaning.
+tr|||One eye brings good news, the other bad.
+hm|||Upper lid or lower lid changes the answer.
+ph|||It may mean a visitor or news.
+ba|||Right for good news, left for bad, in many families.
+ir,iq|||A guest or news is on the way.
+=talkingabout|B|hello|Someone is talking about you|Your body gets the news first.
+us|||Burning ears mean gossip.
+ba|||Left ear for spite, right ear for love. A dropped fork means company's coming.
+jp|||One sneeze is praise, two is criticism.
+cn,tw|||Sneezing means someone misses you.
+kr|||Itchy ears mean someone's talking.
+in,np,bd|||Hiccups mean someone's thinking of you.
+tr,az|||Ringing ears mean your name came up.
+ph|||Bite your tongue and someone's talking about you.
+vn|||Sneezes and hot ears mean gossip.
+ir|||Hiccups or a hot ear mean you're being mentioned.
+aa|||Mom calls right after you sneeze.
+=sneeze|B|hello|A sneeze means stop and wait|One sneeze before leaving the house can delay the whole trip.
+ir|Sabr||One sneeze says be patient. A second one clears you to go.
+af|||Wait a moment before you start.
+in|||Sit, drink some water and then go.
+np,bd,pk|||A sneeze as you leave is a warning.
+us|||"Bless you!" is said to the sneezer.
+tj,uz|||People pause before doing what was planned.
+=cat|B|eye|A cat crosses your path|Some cats bring bad luck, and some bring customers.
+us|||A black cat is bad luck, except to those who own one.
+ba|||Some drivers turn around or mark an X on the windshield.
+in,np,bd,pk|||Wait for someone else to pass first.
+tr|||People hold a lock of hair or say a prayer.
+jp|Maneki-neko||A beckoning cat statue brings in money.
+th|||Si Sawat cats and lucky cat figures bring good fortune.
+ph|||A black cat means turn back.
+id|||Hitting a cat with your car brings bad luck.
+cy|||People joke there are more cats than people.
+=mirrorladder|B|moon|Break a mirror, pay for seven years|Some accidents cost more than others.
+us|||Seven years of bad luck. Don't walk under ladders either.
+ba|||Some bury the pieces to break the spell.
+in|||Broken glass or mirrors shouldn't stay in the house.
+cn|||A broken mirror stands for a broken marriage.
+ph|||Cracked mirrors are thrown out quickly.
+ir|||A broken dish may mean bad luck just passed you by.
+tr|||Broken glass takes the evil eye with it.
+=purse|B|coin|Keep your purse off the floor|Money on the floor walks out the door.
+ba|||"A purse on the floor is money out the door."|Revolt
+ph|||It chases money away.
+cn,tw|||Wealth will leak away.
+vn|||A bag on the ground loses money.
+th|||A purse is near the head, so it stays high.
+in|||Money is a form of the goddess, so it's never on the floor.
+aa|||Someone will pick it up for you.
+=splitpole|B|tree|Don't split the pole|If two friends walk on opposite sides of a post, they'll fall out.
+ba|||Go back around, or say "bread and butter".|USC Folklore Archives
+us|||"Bread and butter" saves the friendship.
+=woodknock|B|tree|Knock on wood|You said something good out loud. Now protect it.
+us|||Knock twice, and cross your fingers.
+ba|||Knock on wood, or say "I rebuke that".
+tr|||Pull your earlobe and knock three times.
+ir|||Knock on wood or a table.
+lb,sy,jo|||People say "touch wood" and knock.
+in,lk,my,sg|||"Touch wood", said in English.
+ph|||Knock on real wood three times.
+ge,am,az|||Knock, and pretend to spit three times.
+il|||"Bli ayin hara", without the evil eye.
+aa|||Two systems of luck, both respected.
+=zodiac|B|star|Your birth year has an animal|It says something about you, your year and who you should marry.
+cn|Shengxiao||Your own animal year calls for red underwear.
+tw|||Dragon years bring more babies.
+kr|Tti||People ask your animal to guess your age.
+jp|Eto||The last animal is a wild boar.
+vn|||The cat takes the place of the rabbit.
+mn|||Animals join with elements and colors.
+bo,bt|||Animals pair with wood, fire, earth, iron and water.
+th|||Pilgrims visit the temple of their birth animal.
+sg,my|||Predictions fill the newspapers each new year.
+kz,kg|Mushel||Every twelve-year turn is thought risky, so you give something away.
+hm|||Elders count years with animals.
+ph|||Chinese Filipino predictions make the evening news.
+aa|||The paper placemat was everyone's first lesson.
+=astro|B|star|The stars help choose a match|Before a wedding, someone compares charts, signs or blood types.
+in|Kundli||Charts are matched for points before families agree.
+np,lk|||An astrologer's yes may matter as much as the couple's.
+bd|||Some Hindu families match charts.
+kr|Saju, gunghap||Birth year, month, day and hour are compared. Many also ask for your MBTI.
+cn,tw|Bazi||Eight characters from the birth time are read.
+jp|||Blood type is said to show your character.
+vn|||Zodiac signs that clash worry parents.
+th|||The day of the week you were born says a lot.
+mm|Mahabote||Your weekday has an animal and a direction.
+us|||"What's your sign?"
+id|Weton||Javanese families add up birth days from two calendars.
+=luckydate|B|star|Big days need a lucky date|Weddings, moves and openings wait for the right day, or even minute.
+cn,tw|||An almanac lists what each day is good for.
+in|Muhurat||The ceremony may start at 4:17 in the morning.
+np,lk|||Astrologers set the exact time.
+bt,bo|||A monk or astrologer is asked first.
+mm|||Weddings avoid the months of Buddhist Lent.
+th|||Number nine times are popular, such as 9:09.
+kr|Son eomneun nal||Movers charge more on "days without harm".
+vn|||No weddings in the seventh lunar month.
+kh,la|||Weddings pause during the rainy-season retreat.
+jp|Taian||Wedding halls fill up on "great peace" days.
+id,my|||Families consult an elder or calendar.
+us|||Wedding dates such as 7/7 sell out.
+aa|||The auspicious date decides the venue.
+=dream|B|fish|A dream tells you what's coming|Elders always know what it means.
+ba|||Dream of fish and someone's pregnant. The phone calls start right away.|Black Youth Project
+kr|||A pig means money. A birth dream, or taemong, hints at the baby.
+cn|||Fish and water are signs of wealth.
+vn|||People turn dreams into lottery numbers.
+th|||A dream of a snake means you'll meet your match.
+ph|||Losing a tooth in a dream warns of a death.
+kh,la,hm|||Dreams may be visits from ancestors or spirits.
+id|||Dreams of snakes hint at marriage.
+tr,ir,pk,iq,sa|||A good dream is shared only with someone you trust.
+in,bd,np|||Dreams near dawn are said to come true.
+mn|||Tell a bad dream to running water.
+aa|||Grandma texts you to be careful today.
+=wish|C|star|Make a wish the right way|Candles, coins, stars, trees and eyelashes all take requests.
+us|||Birthday candles, first stars, wishbones and fountains.
+ba|||Hit the knuckles on a lucky penny, heads up only.
+jp|Ema, tanzaku||Wishes go on wooden plaques and bamboo branches.
+cn,tw|||Names and hopes are written on lanterns and ribbons.
+kr|||Small stones are stacked on paths to temples.
+tr,az|||Cloth strips are tied to a wishing tree.
+am,ge|||A piece of cloth is tied near a chapel or spring.
+kz,kg,uz,tm|||Rags flutter on trees near holy places.
+mn|||Blue silk scarves are tied to trees and stone piles.
+ir|||Green grass is knotted on the 13th day of Nowruz.
+in|||Threads are tied at shrines and untied when wishes come true.
+pk,bd|||Threads and locks hang at Sufi shrines.
+il|||Notes are tucked into the Western Wall.
+cy|||Ribbons hang on trees near old chapels.
+th|||Promise an offering, then come back and pay it.
+=amulet|B|knot|People wear something for protection|A small thing, close to the skin, keeps trouble away.
+th|Phra khrueang||Tiny Buddha images are worn and collected.
+jp|Omamori||Shrine charms for exams, safe driving and love.
+kr|Bujeok||Yellow paper with red writing.
+cn|||Jade is said to guard the wearer.
+tw|||Folded charms from temples hang in cars.
+ph|Anting-anting||Amulets said to give strength or stop harm.
+id|Jimat||Daggers, stones or written charms.
+my,bn|Azimat||Written verses kept in a pouch.
+in|Taveez, raksha||Lockets with prayers, or an iron ring.
+pk,bd,af|Taweez||Verses sewn in leather.
+tr|Muska||A triangle holding a prayer.
+ir,iq,sy|||Prayers kept in small silver cases.
+uz,tj,tm|Tumar||Triangular pendants sewn to clothes.
+hm|||Silver locks and necklaces keep the soul in place.
+bo,bt,np,mn|||Amulet boxes and blessed cords.
+il|Hamsa||A hand, often with an eye.
+kh,la|||Blessed strings, tiger teeth and sacred tattoos.
+ge,am|||A cross, worn from baptism.
+lk|Yantra, suraya||Metal cases with blessed writing.
+us|||A rabbit's foot, horseshoe or lucky socks.
+ba|||A mojo hand, dime anklet or a piece of red flannel in older Southern tradition.
+=smoke|C|fire|Smoke clears the air of bad energy|Wave it around the person, the baby or the whole house.
+ir|Esfand||Wild rue seeds pop on hot coals.
+af|Spand||Children carry smoking tins through the street for coins.
+tj|Hazorispand||Used after illness or a bad day.
+uz|Isiriq||Vendors walk the bazaars with smoke.
+tm|Yuzarlik||Bunches hang in homes, cars and shops.
+az,tr|Üzərlik||Burned when someone feels envied.
+pk,in|||Chilies, mustard seeds or salt are circled and burned.
+bd,np|Dhup||Evening incense is carried through the rooms.
+kz,kg|Adyraspan, archa||Wild rue or juniper cleans the home.
+mn,bo,bt|||Juniper smoke is offered at dawn.
+sa,ae,om,ye,kw,qa,bh|Bakhoor||Scented wood perfumes guests and clothes.
+iq,sy|||Incense is circled over a child's head.
+kr,cn|||Mugwort is burned or hung for health.
+am,ge,cy|||Church incense is carried through the house.
+us|||Many Native nations smudge with sage, cedar or sweetgrass.
+ba|||Some families burn sage or pray and anoint doors with oil.
+hm|||A shaman's incense opens the way to spirits.
+=moonpoint|B|moon|Don't point at the moon|It might come down and cut your ear.
+cn,tw|||Wake up with a cut behind your ear? You pointed.
+hm|||The moon will slice your ear.
+vn,kh,la|||Children are warned to bow or say sorry.
+id|||Pointing at a rainbow may cost you a finger.
+th|||Point at a rainbow and your finger may fall off.
+aa|||Kids still check their ears.
+=eclipse|B|moon|Something is eating the sun|When the sky goes dark, people make noise or stay inside.
+cn|||A heavenly dog bites the sun or moon.
+kr|||Fire dogs try to bring back the light.
+vn|||A frog, or a bear, swallows the moon.
+th,la,kh|Rahu||A demon swallows the moon, so people make noise.
+in|||No cooking or eating, and pregnant women stay in.
+np,lk|||People fast, then bathe after it ends.
+bd,pk|||Pregnant women avoid knives and scissors.
+id|Batara Kala||People once beat rice mortars to scare the giant.
+ph|Bakunawa||A sea serpent eats the moon, so bang the pots.
+mn|||A noisy crowd scares off the sky beast.
+tr,iq|||People fired guns or beat drums in the past.
+am|||Dragons were said to block the light.
+aa|||An uncle tells you not to look, or go out.
+=houseluck|B|house|Where you put the bed matters|Doors, mirrors, stairs and water should let luck in and keep it there.
+cn|Feng shui||Feet shouldn't point at the door.
+tw,sg|||A master may be hired before buying.
+my|||Many new homes are planned with it in mind.
+kr|Pungsu||Mountains behind and water in front is best.
+vn|Phong thủy||Direction depends on your birth year.
+jp|Kaso||The northeast is the demon's gate.
+in|Vastu||The kitchen goes southeast, and prayer goes northeast.
+np,lk|||Vastu rules shape many homes.
+ph|||Stairs shouldn't end on a multiple of three: oro, plata, mata.
+th|||Never sleep with your head to the west.
+id|||Balinese homes follow mountain and sea directions.
+mm|||Sleep with your head to the east or south.
+aa|||Buyers ask about the stairs facing the front door.
+=northhead|B|house|Don't sleep with your head to the north|That's how the dead are laid.
+jp|||The Buddha lay with his head to the north.
+in|||It's said to steal sleep and health.
+kr|||The north is for the dead.
+np,lk,bd|||South or east is better.
+tw,cn|||Feet toward the door is the bigger problem.
+=ghostlady|B|mask|A woman in white walks at night|Nearly every country has her. Nobody wants to give her a ride.
+ph|White Lady||Balete Drive in Quezon City is her street.
+id|Kuntilanak||Her laugh is loud when she's far, soft when she's near.
+my,sg|Pontianak||The smell of frangipani gives her away.
+th|Mae Nak||She waited for her husband even after death.
+jp|Yurei||Long black hair and a white robe.
+kr|Cheonyeo gwisin||A maiden who died before marriage.
+cn,tw|||Wronged women return in white or red.
+in|Churel||Look at her feet. They point backward.
+pk|Pichal peri||Backward feet, again.
+bd|Petni, shakchunni||She waits in trees.
+kh|Ap||A floating head glows at night.
+la|Phi Kasu||A floating head hunts after dark.
+vn|Ma||Children are warned about the river and banana trees.
+us|||A hitchhiker who vanishes from the back seat.
+ba|||Haints and boo hags ride you while you sleep.
+aa|||Cousins tell these stories in the dark at sleepovers.
+=sleepparalysis|B|eye|Something is sitting on your chest|You wake up and can't move. Many cultures have a name for who's there.
+jp|Kanashibari||Bound by metal.
+kr|Gawi nullim||Pressed by scissors.
+cn,tw|Gui ya shen||"Ghost pressing on the body."
+vn|Bóng đè||Pressed by a shadow.
+th|Phi am||A widow ghost.
+la|Phi am||A spirit sits on the sleeper.
+hm|Dab tsog||A pressing spirit that comes at night.
+kh|Khmaoch sangkat||The ghost pushes you down.
+ph|Bangungot||Bite your thumb or wiggle a toe to wake up.
+id|Ketindihan||Someone is lying on you.
+bd|Boba||The spirit that makes you speechless.
+tr|Karabasan||A spirit-like creature from Turkish folk tradition.|Transcultural Psychiatry, 2020
+ir|Bakhtak||If you grab its nose, it must tell you where treasure is.
+pk|||Recite a prayer before sleeping.
+us|||An old hag, in southern stories.
+ba|||"The witch is riding you."
+=babysees|B|baby|Babies see what we can't|A baby laughs at an empty corner, and the adults go quiet.
+hm|||A fright may shake a child's soul loose, so it's called back.
+ph|Usog||A stranger's greeting may make a baby ill.
+cn,tw|Shou jing||A scared child is taken for a soul-calming rite.
+vn|||Babies may be carried with garlic or a knife for safety.
+th,la|||Baby powder or soot on the forehead confuses spirits.
+jp|||A child's nighttime crying once called for a worm-sealing prayer.
+ba|||A child born with a veil, or caul, can see spirits.
+in,bd|||A black thread or bit of iron guards the crib.
+mn|||Soot is drawn on the nose at night so spirits see a rabbit.
+id,my|||Babies laughing alone are playing with spirit siblings.
+us|||A caul was once kept by sailors for luck.
+
+@Home and spirits
+=doorguard|C|door|Something guards the front door|A sign, a color or a face tells trouble to keep walking.
+cn|Menshen||Paper generals stand on each door.
+tw|||Door gods are painted on temple doors.
+jp|||Lion dogs, rope and, in Okinawa, shisa on the roof.
+kr|||Poems for spring are pasted on gates, and salted fish with thread hangs inside.
+vn|||A small mirror hangs above the door.
+il|Mezuzah||A scroll in a case is touched on the way in.
+in|Toran||Mango leaves, or a lemon with seven green chilies.
+np|||Pictures of snake gods are pasted up at Nag Panchami.
+lk|||Demon masks face the street.
+bt|||Bold painted symbols on walls keep gossip and evil away.
+bo|||Yak horns, scripture and painted signs sit over doors.
+th,la,kh|||Cloths with sacred drawings hang over the entrance.
+mm|||Branches of thabyay leaves bring victory and safety.
+ph|||Palms blessed on Palm Sunday stay on the door all year.
+tr,az|||A horseshoe or blue bead hangs outside.
+ir,iq,sy,lb,jo,ps,ye|||Verses, hands or beads sit over the entrance.
+kz,kg,uz,tm|||Wild rue, chili peppers or horns hang at the door.
+us|||A horseshoe, points up, so luck won't run out.
+ba|Haint blue||In the Lowcountry, many Gullah Geechee families painted porch ceilings blue to keep spirits out.|Historic New England
+aa|||Good-fortune signs hang upside down, because "upside down" sounds like "arrived".
+hm|||Woven bamboo stars and bracelets mark a home under protection.
+=bottletree|C|tree|Bottles in a tree catch spirits|Light draws them in, and morning sun finishes them off.
+ba|||Blue glass bottles on branches trap wandering spirits. It's a Gullah tradition with African roots.|Beaufort.com
+us|||Southern gardens picked up the look.
+=newhome|C|house|A new home needs a first ritual|Bread, rice, milk or a kettle goes in before the couch.
+in|Griha pravesh||Milk boils over, and a cow or coconut may bless the steps.
+lk|||Milk is boiled until it spills in a new clay pot.
+np|||Priests, fire and a feast open the house.
+us|||Bread, salt and a casserole from the neighbors.
+ba|||Pray over each room, and leave the old broom behind.
+il|Hanukkat habayit||Bread, salt and a mezuzah.
+cn,tw|||A full rice bin and lights in every room.
+sg,my|||Roll a pineapple and turn on the taps.
+kr|Jipdeuri||Guests bring tissue and detergent so luck unrolls and bubbles.
+jp|||Hand soba noodles or towels to the neighbors.
+vn|||A stove or a lit coal goes in first.
+ph|||Rice, salt and coins go first, and coins are scattered in the living room.
+id|Selamatan||Neighbors pray and share a meal.
+th|Khuen ban mai||Monks chant and tie thread around the house.
+kh,la,mm|||Monks bless the home before the first night.
+tr,az|||A mirror, Quran and bread or sugar go in first.
+ir,af|||A mirror, water and a holy book go in first.
+am,ge|||Bread, salt and wine, and a priest's blessing.
+kz,kg,uz|||The eldest steps in first, and a feast follows.
+sa,ae,iq,jo,sy|||An animal may be slaughtered and the meat shared.
+mn|||A new ger is blessed with milk, poems and scarves.
+aa|||Boil a kettle, roll oranges, then assemble furniture.
+=kitchengod|B|pot|A god lives in the kitchen|He sees everything, so he gets something sweet before he reports.
+cn|Zao Jun||Honey on his lips keeps the report sweet.
+tw|Zao Jun||He goes up a week before the new year and returns on the fourth day.
+vn|Ông Táo||Carp are set free so he can ride to heaven.
+kr|Jowangsin||A bowl of fresh water was set by the stove.
+jp|Kojin||A guardian of the hearth.
+sg,my|||Sticky candy is offered.
+mn,kz|||Fire is never stepped over, poked with a knife or given trash.
+id|||Offerings are set on the stove in Balinese homes.
+in,np|||The kitchen is kept pure, and the first bread goes to a cow or the fire.
+=spirithouse|C|house|Spirits have a small house outside|Give them a nice one, and they won't move into yours.
+th|San phra phum||A tiny temple gets flowers, incense and red Fanta.
+la|Ho phi||Rice and flowers are offered at small shrines.
+kh|||Golden shrines stand in front of homes and shops.
+mm|||A coconut with a red cloth hangs for the house spirit.
+vn|||A small shrine on the ground serves the earth god.
+jp|Inari||Little shrines with fox statues sit among houses.
+id|||Balinese gates and corners have their own shrines.
+ph|||Small shrines of saints stand in gardens.
+my,sg|Datuk Kong||Red roadside shrines honor local guardian spirits.
+tw|Tudigong||The earth god has a shrine in every neighborhood.
+=excuseme|B|hello|Ask the spirits before you pass|Forest, old tree or dark corner, just say excuse me.
+ph|Tabi-tabi po||"Excuse me, passing through."
+id|Permisi||Say it at old trees, rivers and empty houses.
+my,bn|||Ask leave from the grandparent of the land before going into the woods.
+th,la|||Ask before camping or stopping in the woods.
+tw|||Knock on the hotel room door before going in.
+sg,aa|||Knock first, and leave a light on.
+mm,kh|||Hunters and farmers ask the local spirit.
+jp|||Bow at the gate before you walk into a shrine.
+ye,om,iq,sa|||Say God's name before pouring hot water outside, so you won't hurt a jinn.
+hm|||Call the children by name when leaving the woods, so no soul stays behind.
+=jinn|B|fire|Unseen beings live beside us|Made of fire, they marry, eat and can be good or bad.
+sa,ae,qa,kw,bh,om,ye|Jinn||Empty wells, ruins and deserts are theirs.
+iq,sy,lb,jo,ps|Jinn||Old houses may have a tenant.
+ir|Jenn||Bathhouses were a favorite spot in stories.
+af,pk,bd|Jinn||Trees and empty roads at dusk are avoided.
+tr,az|Cin||People call them "the three-letter ones" to avoid the name.
+id,my,bn|Jin||A healer may be called to make peace.
+mv|Dhevi, jinni||Stories tell of spirits from the sea.
+uz,tj,kz,kg,tm|||Spirits are blamed for sudden illness.
+=littlefolk|B|hat|Small tricksters hide your things|They live under the floor, in the woods or on your roof.
+ph|Duwende||Don't throw water out at night without warning them.
+id|Tuyul||A small bald child who steals money for its owner.
+my|Toyol||Scatter beans to keep it busy.
+kr|Dokkaebi||Goblins with clubs who love wrestling and jokes.
+jp|Zashiki-warashi||A child spirit that brings luck to a house.
+th|Kuman thong||A golden boy figure is given toys and red soda.
+us|||Gremlins and leprechauns take the blame.
+tw|||Mischievous mountain spirits lead hikers astray.
+la,kh|||Little spirits play with people's belongings.
+=water|B|water|Something in the water pulls you under|A story that keeps children out of rivers.
+jp|Kappa||It loves cucumbers and sumo.
+cn,tw|Shui gui||A drowned ghost looks for a replacement.
+kr|Mul gwisin||A water ghost grabs swimmers.
+th,la|Phaya Naga||A great serpent lives in the Mekong.
+kh|Naga||The people are said to come from a naga princess.
+vn|Ma da||Never swim alone at noon.
+ph|Siyokoy, sirena||Mermen and mermaids guard the deep.
+id|Nyi Roro Kidul||The Queen of the South Sea dislikes green clothes.
+in,np,lk|Naga||Serpents guard water and treasure.
+bd|||River spirits ask for fish.
+ba|Mami Wata, Simbi||Water spirits from West and Central Africa live on in Gullah and Louisiana stories.
+tl|||The crocodile is called grandfather, and the island is its body.
+hm|Zaj||The dragon rules lakes and rivers.
+=dragon|B|star|Dragons bring rain and good luck|They don't burn villages. They water the fields.
+cn|||The sign of emperors, rivers and power.
+tw|||Carved on every temple roof.
+vn|||People are said to descend from a dragon and a fairy.
+kr|||A carp that climbs the falls becomes one.
+jp|||Sea gods and shrine guardians.
+bt|Druk||"Thunder Dragon" is the country's own name, and it's on the flag.
+bo|||A thunder voice in the clouds.
+hm|||Stitched and cast in silver for protection.
+id|||Carved on kris blades and temple steps.
+sg,my|||Dragon year babies are thought lucky.
+aa|||The parade dragon needs dozens of volunteers.
+=meetsoul|C|egg|The soul can wander off and be called home|Fear, sickness or a long trip can loosen it.
+hm|Hu plig||An egg, chicken and incense call the soul back through the door.|St. Olaf College Hmong project
+la|Su khwan||Thirty-two souls are tied in with string.
+th|Tham khwan||Done for babies, monks, patients and even new cars.
+kh|Hau pralung||Nineteen souls are called.
+cn,tw|||Parents call a child's name and wave their shirt.
+vn|||Three souls and seven or nine spirits make up a person.
+mm|Leippya||The soul is a butterfly that travels in dreams.
+ph|Kaluluwa, kuyog||Call the person's name at the place they were scared.
+id|Semangat||Rice is scattered to call back strength.
+mn|||A lama or shaman calls the soul by name.
+kr|||A shaman calls back a soul lost at sea.
+kg,kz|Kut||A healer returns the life force to a frightened child.
+=shaman|B|drum|Someone can talk to the spirits|Many say they were chosen, often after an illness.
+kr|Mudang||She dances in bright robes at a gut ritual.
+mn|Böö, udgan||The drum is the horse that carries the spirit.
+hm|Txiv neeb||A bench becomes a horse to the spirit world.
+jp|Itako, yuta||Blind mediums in the north and priestesses in Okinawa.
+tw|Tangki||A god speaks through a medium at temples.
+sg,my|Tangki, bomoh||Mediums and healers are asked for help.
+id|Dukun||Healer, matchmaker and advisor.
+ph|Babaylan, albularyo||Once community leaders, often women.
+np|Jhankri||The drum, beads and porcupine quills mark the healer.
+kz,kg|Baqsy, bakshy||Healing with music, prayer and fire.
+in|Theyyam and others||In Kerala, a dancer becomes a god for a night.
+mm|Nat kadaw||Spirit spouses dance at nat festivals.
+th,la|||Mediums give advice for new ventures.
+bo|||The state oracle enters a trance.
+tl|Matan-dook||A seer finds the cause of illness.
+ba|||Rootworkers, conjure women and praying mothers.
+=floorlife|C|house|Life happens on the floor|Eat, sleep, study and nap on the same warm floor.
+kr|Ondol||Heat runs under the floor.
+jp|Tatami, kotatsu||Straw mats, futons and a heated table.
+af,tj|Toshak||Cushions line the walls.
+ir|||Meals are spread on a cloth called a sofreh.
+in,bd,np,lk|||Family meals on mats, legs crossed.
+th,la,kh,mm|||Mats are rolled out for guests and meals.
+mn,kz,kg|||The place across from the door is for honored guests.
+sa,ae,qa,kw,om,ye,bh|Majlis||Cushioned rooms for talk, coffee and news.
+id,my,ph|||Reed mats and shared rooms when family visits.
+vn|||A bamboo bed serves as sofa, table and bed.
+uz,tm|||Quilts are stacked to show a ready home.
+aa|||Everyone has a couch and sits on the floor against it.
+=reuse|C|pot|Nothing useful gets thrown out|Bags in bags. Jars with no label. Cookie tins full of thread.
+aa|||The dishwasher is a drying rack, and the cookie tin has needles.
+ba|||Grease in the coffee can, bags under the sink and Cool Whip bowls in the fridge.
+ph|||Ice cream tubs hold frozen fish.
+in,pk,bd,np,lk|||Old saris turn into quilts, curtains and rags.
+jp|Mottainai||"What a waste" is a way of life.
+cn,vn,kr,tw|||Bags, boxes and ribbons are saved for next time.
+us|||Coffee cans and butter tubs remember the Depression.
+ir,tr,am|||Glass jars wait for jam season.
