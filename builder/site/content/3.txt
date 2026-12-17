@@ -442,7 +442,7 @@ ba|||Speak to every elder when you walk in, or hear about it.
 aa|||Go around the room and greet every auntie before you sit.
 =kinterms|C|hello|Everyone older is an auntie or uncle|Calling an elder by first name sounds wrong, related or not.
 aa|||Auntie and uncle cover all your parents' friends.
-ba|||Miss Brenda, Mr. James, Auntie, Deacon, Mother Jones. "Play cousins" count too.
+ba|||Elders are Miss Brenda or Mr. James, not just their first name. Close family friends become aunties, uncles and "play cousins".
 in|||Aunty, uncle, bhaiya, didi, and special words for each side.
 pk,bd|||Apa, bhai, khala and chacha are used for strangers too.
 np|||Dai, didi, bhai and bahini are used with everyone.

@@ -1,0 +1,44 @@
+# Softer wording for single American groups. code|id|text. No text = take it out.
+cn|careers|
+kr|careers|
+jp|reuse|
+vn|reuse|
+kr|shoe|
+jp|shoe|
+cn|cutfruit|
+ph|cutfruit|
+in|billfight|
+bn|refuse|
+hm|gifts|
+cn|billfight|Relatives may argue over the check.
+cn|env|Often given to kids at Lunar New Year.
+cn|zodiac|Some learn their animal from a restaurant placemat or a store calendar.
+cn|weeklymeal|Some families meet for dim sum on weekends.
+cn|holidaytable|Turkey on Thanksgiving, sometimes with sticky rice stuffing.
+in|careers|Indian American kids have won many national spelling bees.
+in|guesttea|Often offered to guests, with a snack.
+in|opening|Some families bless a new car with a coconut, and limes under the tires.
+in|newhome|Some families boil milk over on the stove for luck.
+in|kinterms|Family friends are often called auntie or uncle.
+in|holi|Campuses and parks hold big color parties.
+pk|guesttea|Often offered to guests.
+vn|altar|Some homes keep a shelf with photos, fruit and incense.
+vn|firstfoot|Some families ask someone with good luck to walk in first.
+vn|coining|Some families still use green oil and a coin for a cold.
+vn|env|Kids often give a wish before they get the envelope.
+kr|pour|Some people still pour with two hands for older relatives.
+kr|birthdaysoup|Some moms still make it, or call to ask if you had any.
+kr|kimchi|Some families keep a second fridge for it. Most people buy it.
+kr|hundred|Some families set up rice cakes and a photo at home.
+ph|handkiss|Some kids still greet their grandparents this way.
+ph|longnoodles|A favorite at birthday parties.
+ph|kinterms|Used for relatives and close family friends.
+ph|gifts|Some families fill a big box for months, then ship it to relatives.
+ir|refuse|Some older relatives still do it, which can confuse guests.
+ir|cupreading|Some aunts still read the cup for fun.
+am|cupreading|Some grandmothers read the grounds.
+tr|cupreading|Some friends still turn the cup over after coffee.
+lb|weeklymeal|Some families meet at Grandma's on Sundays.
+lb|handkiss|Some families still say Sitto and Jiddo for Grandma and Grandpa.
+tr|eye|Some people keep a blue bead in the car or by the crib.
+om|smoke|Some people burn it at home before guests arrive.

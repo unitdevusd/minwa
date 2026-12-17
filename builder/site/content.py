@@ -19,6 +19,23 @@ for c in ASIA: a=N[c].split('|'); N[c+'u']=a[0]+' American|'+a[0]+' America'+('|
 for k,e in OWN.items():
     t=P[k]['e'] if k in P else X.setdefault(k,{})
     for c,v in e.items(): t[c+'u']=v
+# Asian American lines: only what is listed in aa.txt, so nothing is claimed for everyone that isn't
+_t=lambda l:l.rstrip('\n').replace("'",'’')
+AA=dict(_t(l).split('|') for l in open('content/aa.txt') if l[0]!='#')
+for k in list(P)+[k for k in X if k not in P]:
+    e=P[k]['e'] if k in P else X[k]
+    if 'aa' in e:
+        if k in AA: e['aa']=list(e['aa']); e['aa'][2]=AA.pop(k)
+        else: del e['aa']
+assert not AA,AA.keys()
+for l in open('content/amfix.txt'):
+    if l[0]=='#': continue
+    c,k,v=_t(l).split('|'); e=P[k]['e'] if k in P else X[k]; assert c+'u' in e,(c,k)
+    if v: e[c+'u']=list(e[c+'u']); e[c+'u'][2]=v
+    else: del e[c+'u']
+# everyday American life, which Asian Americans share with everyone else
+AMER='midnight babyshower bouquet losttooth comingofage homecoming harvest halloween freedom love cookout potluck takeplate superbowl fridaynight prom graduation tipping streetlights kabaddi doubledutch handgames playcards lineup wish woodknock anthem reunion groundhog coffee weeklymeal soup birthdaysoup cashgift dap opening thirteen repast'.split()
+assert all('us' in P[k]['e'] for k in AMER)
 def pack(e):
     g={}
     for c,v in e.items(): g.setdefault('|'.join(v+['']*(4-len(v))).rstrip('|'),[]).append(c)
@@ -29,7 +46,7 @@ _q=lambda l:_re.sub(r'(^|[\s(|])"',r'\1“',l).replace('"','”').replace("'",'�
 for l in open('content/titles.txt'): # plain titles, checked by the owner
     i,t,n=_q(l.rstrip('\n')).split('|'); assert i in P,i; P[i]['name']=t
     if n: P[i]['intro']=n
-DATA=dict(KEEP=sorted(KEEP),U=ASIA,N={c:v.split('|') for c,v in N.items()},T=T,X={k:pack(e) for k,e in X.items()},O={k:T.index(t) for k,t in IDT.items()},P=[[i,p['kind'],p['pic'],p['name'],p['intro'],T.index(p['topic']),pack(p['e'])] for i,p in P.items()])
+DATA=dict(AMER=AMER,KEEP=sorted(KEEP),U=ASIA,N={c:v.split('|') for c,v in N.items()},T=T,X={k:pack(e) for k,e in X.items()},O={k:T.index(t) for k,t in IDT.items()},P=[[i,p['kind'],p['pic'],p['name'],p['intro'],T.index(p['topic']),pack(p['e'])] for i,p in P.items()])
 nm=lambda s:[N[c].split('|')[0] for c in s.split()]
 EA='cn tw jp kr mn bo hm';SE='vn th la kh mm my sg id ph bn tl hm';SA='in pk bd np lk bt mv af';CA='kz uz tm kg tj';WA='ir iq sy lb jo ps il sa ye om ae qa bh kw tr';CU='ge am az cy'
 G={'Asian cultures':nm(' '.join(dict.fromkeys((EA+' '+SE+' '+SA+' '+CA+' '+WA+' '+CU+' aa').split()))),'East Asian cultures':nm(EA),'Southeast Asian cultures':nm(SE),'South Asian cultures':nm(SA),'Central Asian cultures':nm(CA+' af mn'),'West Asian and Middle Eastern cultures':nm(WA+' '+CU),'Asian American cultures':nm('aa '+' '.join(c+'u' for c in ASIA)),'American cultures':nm('us ba aa '+' '.join(c+'u' for c in ASIA)),'Black American ancestors':nm(AFR),'African cultures':nm(' '.join([AFR,BAF,HORN,NAF])),'Caribbean cultures':nm(CAR),'African diaspora cultures':nm('ba '+CAR),'Spanish-speaking cultures':nm('es '+LAT+' cu dr pr gq'),'European cultures':['Finnish','Spanish','Turkish','Greek','Georgian','Armenian','Cypriot'],'Latin American cultures':nm(LAT+' cu dr pr')}

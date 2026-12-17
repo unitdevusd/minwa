@@ -51,7 +51,7 @@ holidaytable|The dish every holiday needs|
 bow|Greetings without a handshake|
 dap|Greeting each other with a nod|
 handkiss|Greet the elders first|
-kinterms|Every older person is an auntie or uncle|
+kinterms|Elders are called auntie, uncle, Miss or Mister|
 feet|Don't touch heads or point your feet at people|The head is seen as the highest part of a person, and the feet as the lowest.
 cheekkiss|People greet with a kiss on the cheek|
 nose|People greet by touching noses|

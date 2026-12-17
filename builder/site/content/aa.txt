@@ -1,0 +1,94 @@
+# Every Asian American line. Anything not listed here is left out. id|text
+moon|Chinatowns hold street fairs, and some families trade boxes of mooncakes.
+lny|Cities hold parades and lion dances. Big family dinners are common among Chinese, Korean and Vietnamese Americans.
+nowruz|Iranian and Afghan American communities hold picnics and parades.
+april|Thai, Lao, Cambodian and Sikh American communities hold water festivals, food fairs and parades.
+henna|Common at South Asian and Muslim American weddings.
+teaceremony|Some Chinese and Vietnamese American couples add one to a white-dress wedding.
+reddress|Most wear white. Some change into a red dress for the reception.
+doorgames|Some Chinese and Vietnamese American wedding parties do it for fun.
+procession|Common at Indian American weddings, often outside a hotel.
+cashgift|Cash in an envelope is common, and so is a gift registry.
+month|Some Chinese American families hold a banquet.
+hundred|Some Korean American families throw a small party.
+choose|Often the highlight of a Korean American first birthday.
+rest|Some new moms get soup and help from their own mom.
+babyshower|Games, gifts and cake, like any other American shower.
+babyname|Often an English first name, sometimes with a family-language middle name.
+birthdaysoup|Cake and candles. Some families add noodles or seaweed soup.
+comingofage|Sweet sixteens, driver's licenses and graduation. Some Filipino Americans have a debut at 18.
+repast|Friends and neighbors bring food.
+gravevisit|Some families visit in spring with flowers and food.
+altar|Found in some homes, mostly where grandparents live.
+savings|Some immigrant families used it to open a shop or buy a house.
+opening|A ribbon cutting, sometimes with a lion dance.
+sharedwork|Family associations once helped newcomers find jobs and housing.
+organizations|Family associations, merchant groups, temples, churches and chambers helped newcomers get started.
+billfight|A running joke in a lot of families, because it really happens.
+guesttea|Tea at dim sum, or boba with friends.
+iftar|Mosques often invite neighbors of every faith.
+weeklymeal|Dinner at the parents' house, takeout or weekend dim sum.
+doublefold|Some families fold dumplings together on holidays.
+onedish|Common at home and at family-style restaurants.
+takeplate|Leftovers go home in foil, like after any American holiday.
+soup|Chicken noodle soup, congee or pho.
+soulfood|Spam musubi and chop suey tell stories of war and work.
+cookout|Burgers and hot dogs, sometimes with Korean short ribs.
+cutfruit|A lot of people remember a parent bringing some during homework.
+holidaytable|Turkey on Thanksgiving. Some tables add egg rolls, rice or kimchi.
+kinterms|Some families call their parents' friends auntie and uncle.
+elders|Some grandparents live with the family. Others live on their own.
+zodiac|Many know their animal from restaurant placemats.
+luckydate|Some families check a calendar before setting a wedding date.
+houseluck|Some home buyers ask about feng shui.
+newhome|A housewarming party, sometimes with a blessing first.
+dragon|Dragon dances are part of Lunar New Year parades.
+reuse|Butter tubs and cookie tins get a second life, as in many American homes.
+harvest|Turkey, football and family. Some tables add rice or egg rolls.
+lights|Diwali nights are held in many towns and schools.
+holi|Holi parties are common on college campuses.
+raksha|Kept by some South Asian American families.
+eidfitr|Muslim American families pray, then visit friends and eat.
+eidadha|Muslim American families often give through a charity.
+christmas|Trees, presents and movies. Some go out for Chinese food.
+dragonboat|City leagues draw people of every background.
+dayofremembrance|Marks the 1942 order that sent Japanese Americans to camps.
+heritage|It marks the first known Japanese immigrants in 1843 and Chinese workers on the railroad, finished in May 1869.
+halloween|Costumes, candy and pumpkins.
+reunion|Cousins, a big meal and questions about school and work.
+homecoming|Football and a dance. Some campuses also hold a culture night.
+churchlife|Korean, Filipino, Chinese and Vietnamese American churches often serve lunch after the service.
+merit|Some temples and gurdwaras serve free meals to anyone.
+liondance|Local troupes perform at Lunar New Year and store openings.
+lineup|The Cha Cha Slide and the Electric Slide.
+drum|Taiko and dhol groups play at colleges and festivals.
+spirituals|Railroad and cannery workers sang about hard work.
+nationaldress|Mostly for weddings, holidays and culture shows.
+barber|Many salons and nail shops are family businesses.
+rangoli|Some Indian American families make one for Diwali.
+cupping|Some get it done at a clinic or spa.
+coining|Some families still do it for a cold or sore muscles.
+cureall|Cold medicine and rest, and maybe a jar of Tiger Balm.
+morningmove|Some older people do tai chi in the park.
+playcards|Uno, poker or Big Two.
+tiles|Some families play mahjong on holidays.
+takraw|Hacky sack at school. Some older players kick a shuttlecock.
+tipping|Fifteen to twenty-five percent, like any other diner.
+potluck|Lasagna, salad, lumpia or fried rice.
+fridaynight|In the stands, on the field or in the band.
+superbowl|Wings, dip and the halftime show.
+prom|Photos with friends, dinner and the dance.
+graduation|Caps in the air, photos and a party. Leis are common in Hawaii and California.
+thetalk|Some families talk about hate crimes and how to stay safe.
+divinenine|Asian American fraternities and sororities date to the 1910s and 1920s.
+oralhistory|Some are only now asking how their grandparents got here.
+bigmama|Grandmothers often help raise the kids.
+saturday|Some kids go. Plenty never do.
+translate|Common for the kids of recent immigrants.
+twonames|Some use an English name at school and another with family.
+removeshoesparty|Shoes usually come off at the door.
+fusion|California rolls, Korean tacos and Spam musubi.
+towns|Chinatown, Koreatown, Little Saigon, Little Tokyo, Filipinotown and Little India.
+newroots|Obon with chili and bingo, Hmong New Year in Fresno and St. Paul, Songkran in Los Angeles, Vaisakhi in Yuba City.
+careers|Some parents push hard for good grades. Others are more relaxed.
+lei|Hawaii shared the lei, now common at graduations.
