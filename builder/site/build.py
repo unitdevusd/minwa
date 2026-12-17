@@ -74,9 +74,9 @@ r("    flt='<div role","    tpc='<div role=\"group\" aria-label=\"Topic\" style=
 r("'+T+sbox+sug+tg+flt+'","'+T+sbox+sug+tg+flt+'"); r("'+feat+'</div></div>'+rows","'+feat+'</div></div>'+tpc+rows"); r("+feat+flt+rows+'</div>'","+feat+flt+tpc+rows+'</div>'")
 r("    rows='<div style","    rows=IF('always','<div style"); 
 k=src.index("    rows=IF("); e=src.index('\n',k); src=src[:e]+",True)+IF('hasNext',B('nextRows','Show more','s'))"+src[e:]
-def bar(st,inner): return "IF('hasBack','<div style=\""+st+"\"><div style=\""+inner+"\">'+BACK0('back','Back')+'</div></div>')"
-r("+hdr+'<main ref=","+hdr+"+bar('position: sticky; top: 0; z-index: 5; background: #FFFFFF; border-bottom: 1px solid #D8DBE0','max-width: 1160px; margin: 0 auto; padding: 4px 40px; box-sizing: border-box; display: flex')+"+'<main ref=")
-r("overflow: hidden\">\\n'+'<div ref=\"{{box}}\"","overflow: hidden\">\\n'+"+bar('flex-shrink: 0; background: #FFFFFF; border-bottom: 1px solid #D8DBE0','padding: 3px 14px; display: flex')+"+'<div ref=\"{{box}}\"")
+def bar(st,inner,nm): return "IF('hasBack','<div style=\""+st+"\"><div style=\""+inner+"; align-items: center; gap: 12px\">'+BACK0('back','Back')+IF('hasDuo','<div role=\"group\" aria-label=\"{{duoT}}\" style=\"margin-left: auto; min-width: 0; display: flex; align-items: center; gap: 12px\">'+FOR('duo','v','<button type=\"button\" onClick=\"{{v.prof}}\" aria-label=\"{{v.p}}\" style=\"height: 44px; padding: 0; display: flex; align-items: center; gap: 6px; border: 0; background: transparent; color: #1D2024; font: 600 15px '+FF+'; white-space: nowrap; cursor: pointer\">'+FG('v',27)+'{{v."+nm+"}}</button>',2)+'</div>')+'</div></div>')"
+r("+hdr+'<main ref=","+hdr+"+bar('position: sticky; top: 0; z-index: 5; background: #FFFFFF; border-bottom: 1px solid #D8DBE0','max-width: 1160px; margin: 0 auto; padding: 4px 40px; box-sizing: border-box; display: flex','p')+"+'<main ref=")
+r("overflow: hidden\">\\n'+'<div ref=\"{{box}}\"","overflow: hidden\">\\n'+"+bar('flex-shrink: 0; background: #FFFFFF; border-bottom: 1px solid #D8DBE0','padding: 3px 14px; display: flex','c')+"+'<div ref=\"{{box}}\"")
 r("{{'+k+'.a}}.","{{'+k+'.c}}."); src=re.sub(r'\{\{([a-z.]+)\.a\}\}',r'{{\1.p}}',src); r('How each place does it','How each culture does it')
 if PROD:
     a=src.index("    pv=H(2,24,'Your privacy')"); b=src.index('\n',a)
@@ -234,13 +234,17 @@ l("ini: '', vb: VB, prof: null, profT: '' }","ini: '', vb: VB, prof: null, profT
 l("count: has.length === 1","hasC: !!CODE[cn], count: has.length === 1")
 # "What else they share" only makes sense for two cultures: it shows when a custom is opened from a comparison
 a=L.index("const more = all.filter("); e=L.index("\n",a)
-L=L[:a]+"""const two = s.pair && mine.includes(s.pair[0]) && mine.includes(s.pair[1]) ? s.pair : null;
+L=L[:a]+"""const two = s.pair && cur.e[s.pair[0]] && cur.e[s.pair[1]] ? s.pair : null;
 const both = two ? all.filter(c => c.id !== cur.id && c.e[two[0]] && c.e[two[1]]).sort((x, y) => (y.t === cur.t) - (x.t === cur.t) || ownN(x).length - ownN(y).length) : [];
 const moreT = two ? 'What else ' + tag(two[0]).p + ' and ' + tag(two[1]).p + ' cultures share' : '', moreN = 'See all ' + (both.length + 1), moreAll = two ? go('compare', { a: tag(two[0]).p, b: tag(two[1]).p, done: true, msg: '' }) : null;
 const more = both.slice(0, 5).map(c => ({ name: c.name, ref: ico(c.pic), top: c.t || '', open: opn({ id: c.id, pair: two }) }));"""+L[e:]
 l("page, more, hasMore: more.length > 0,","page, more, moreT, moreN, moreAll, hasMore: more.length > 0,")
+l("a, b, compare, done, entry: !done,","duo, hasDuo: duo.length > 0, duoT: 'Comparing ' + duo.map(x => x.p).join(' and '), a, b, compare, done, entry: !done,")
+l("nv = r === 'explore' || r === 'page' || r === 'culture' ? 0 : r === 'compare' ? 1 : r === 'review' ? 3 : 2","nv = r === 'page' && s.pair ? 1 : r === 'explore' || r === 'page' || r === 'culture' ? 0 : r === 'compare' ? 1 : r === 'review' ? 3 : 2")
+l("const shared = all.filter(","const duo = (s.route === 'page' && two ? two : s.route === 'compare' && done ? [a.a, b.a] : []).map(tag);\nconst shared = all.filter(")
 l("bt: c.e[b.a][2], open: opn({ id: c.id })","bt: c.e[b.a][2], open: opn({ id: c.id, pair: [a.a, b.a] })")
-l("const us = n => n + ' American', fav = n => s.tags.length","const us = n => n + ' American', fav = n => s.pair ? (s.pair.includes(n) || s.pair.includes(us(n)) ? 0 : 1) : s.tags.length")
+l("const us = n => n + ' American', fav = n => s.tags.length","const us = n => n + ' American', fav = n => s.pair ? (s.pair.includes(n) ? 0 : 1) : s.tags.length")
+l(".map(n => [n, cur.e[n]]), ...(cur.x || [])]",".map(n => [n, cur.e[n]]), ...(s.pair || []).filter(n => cur.e[n] && !mine.includes(n)).map(n => [n, cur.e[n]]), ...(cur.x || [])]")
 z("repOpen: false, ...(more || {}) });","repOpen: false, pair: null, ...(more || {}) });")
 if PROD:
     l("sendT: s.busy ? 'Sending…' : 'Send it for review'","sendT: s.busy ? 'Sending…' : this.me ? 'Send it for review' : 'Sign in with Google and send', signedOut: !this.me, signedIn: !!this.me, signedAs: 'Signed in as ' + (this.email || 'you') + '.', signIn: () => this.signIn(), signOut: () => this.signOut()")
