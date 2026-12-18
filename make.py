@@ -28,7 +28,7 @@ D='Compare cultures and see the customs and beliefs they share.'
 h=h.replace('<title>Minwa</title>','<title>Minwa: Compare cultures</title>\n<meta name="description" content="%s">\n<meta property="og:title" content="Minwa: Compare cultures">\n<meta property="og:description" content="%s">\n<meta property="og:type" content="website">\n<meta name="theme-color" content="#FFFFFF">\n<link rel="icon" href="/icon.svg" type="image/svg+xml">\n<link rel="apple-touch-icon" href="/apple-touch-icon.png">\n<link rel="manifest" href="/manifest.webmanifest">'%(D,D))
 # link previews need the full address: fill this in once the site has one, for example https://minwa.example
 SITE='https://minwa.org'
-if SITE: h=h.replace('<link rel="manifest"','<meta property="og:image" content="%s/share.png">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:url" content="%s/">\n<meta name="twitter:card" content="summary_large_image">\n<link rel="manifest"'%(SITE,SITE))
+if SITE: h=h.replace('<link rel="manifest"','<meta property="og:image" content="%s/share.png?v=2">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n<meta property="og:url" content="%s/">\n<meta name="twitter:card" content="summary_large_image">\n<link rel="manifest"'%(SITE,SITE))
 h=h.replace('<div id="app"></div>','<div id="app"></div>\n<noscript><p style="padding:24px;font:17px/25px system-ui">Minwa needs JavaScript to show its customs. Turn it on and reload the page.</p></noscript>')
 open('public/index.html','w').write(h)
 for f in ('icon.svg','icon-192.png','icon-512.png','apple-touch-icon.png','share.png'): shutil.copy('brand/'+f,'public/'+f)
