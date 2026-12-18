@@ -34,6 +34,7 @@ merit|||Buddhist volunteer groups show up after fires and floods.
 saturday|||Traditional characters, bopomofo and sometimes Taiwanese Hokkien.
 towns|||San Gabriel Valley and Flushing have whole blocks of Taiwanese food.
 #jp
+newroots|Obon festivals||Temple Obon festivals add American touches, like chili and bingo.
 dead|Obon|July and August|Buddhist temples hold Obon festivals with bon odori, taiko and food booths, and everyone is welcome to join the dancing.
 circledance|Bon odori|Summer|Temples hold practice nights so newcomers can learn the steps.
 sharedwork|Mochitsuki|Late December|Temple members and families gather to steam and pound rice into mochi for the new year.
@@ -204,6 +205,7 @@ savings|||Friends fund a first apartment or a car.
 bread|Naan||Long loaves bought hot and eaten in the car.
 fusion|||Bolani at the farmers market.
 #hm
+newroots|Hmong New Year|Late fall|Fresno and St. Paul hold some of the biggest Hmong New Year festivals anywhere.
 lny|Hmong New Year|November and December|Fresno and St. Paul host some of the largest, with ball tossing and dress shows.
 takraw|Pov pob|Hmong New Year|Ball tossing was a way to meet someone to marry.
 meetsoul|Hu plig||A soul-calling is held for babies, after illness or after an accident.
@@ -237,6 +239,7 @@ fusion|The pink box||California donut shops made it famous, many of them Cambodi
 stepping|Classical dance||Survivors rebuilt the art by teaching children here.
 strings|||Red string from a monk stays on until it falls off.
 #th
+newroots|Songkran|April|Thai Town in Los Angeles holds a Songkran street festival.
 april|Songkran|April|Hollywood's Thai Town closes a boulevard.
 merit|Wat food fair|Weekends|Wat Thai of Los Angeles is known for its food stalls.
 towns|Thai Town||Los Angeles named one in 1999.

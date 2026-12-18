@@ -90,7 +90,7 @@ AMKEEP=set(tuple(x.split(':')) for x in '''cn:lny vn:lny jp:luckyfood ir:firejum
 jp:savings kr:savings in:opening jp:sharedwork bt:sharedwork hm:sharedwork cn:organizations kr:organizations in:organizations ge:bread
 ye:coffee ye:iftar tr:iftar kr:cookout cn:holidaytable bt:elders ph:gifts th:spirithouse hm:shaman jp:lights bd:eidadha kh:dragonboat
 bt:dashain in:freedom pk:freedom jp:dayofremembrance kr:dayofremembrance ph:heritage kr:churchlife th:merit mm:merit jp:pilgrimage
-vn:pilgrimage lb:fiesta jp:drum ph:stepping in:stepping kh:stepping sy:textiles cn:twonames jp:fusion kr:fusion ph:fusion in:fusion in:careers'''.split())
+vn:pilgrimage hm:newroots lb:fiesta jp:drum ph:stepping in:stepping kh:stepping sy:textiles cn:twonames jp:fusion kr:fusion ph:fusion in:fusion in:careers'''.split())
 for _k in list(P)+list(X):
     _e=P[_k]['e'] if _k in P else X[_k]
     for _c in [c for c in list(_e) if c.endswith('u') and c[:-1] in _e and c!='us' and c[:-1] in N]:

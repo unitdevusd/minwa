@@ -841,7 +841,7 @@ vn|||Green eagle oil.
 th|||Ya dom inhalers and tiger balm.
 sg,my|||Axe oil and Tiger Balm.
 id|Jamu||Turmeric, tamarind and ginger in a bottle.
-in|Haldi doodh||Turmeric milk before it was a latte.
+in|Haldi doodh||Warm milk with turmeric for colds and coughs, long before cafés sold “turmeric lattes.”
 pk,bd|||Honey, black seed and ghee.
 sa,ae,om,ye|||Black seed, honey and frankincense water.
 kr|||Ginseng for dad, kimchi for all.
@@ -1184,7 +1184,6 @@ us|||Little Italy, Greektown, Little Havana and Pilsen.
 =newroots|C|lantern|Old festivals grew new roots|Same songs, new parking lots.
 aa|||Obon with chili and bingo, Hmong New Year in Fresno and St. Paul, Songkran (the Thai New Year water festival) in Los Angeles, Vaisakhi in Yuba City.
 hm||November and December|Ball tossing, pageants and papaya salad.
-jp|||Nisei Week (a Japanese American festival in Los Angeles) has run in Los Angeles since 1934.
 ba|||Juneteenth (the day marking the end of slavery in the US) began in Texas and is now a national holiday.
 =careers|C|book|School is a family project|One student sits the exam. Everyone prays, cooks and waits.
 aa|||Parents gave up a lot so the next generation could study.
