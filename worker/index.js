@@ -62,12 +62,14 @@ const merge = (a, b) => { for (const k in b) if (plain(b[k]) && plain(a[k])) mer
 async function login(req, env, url) {
   if (!env.GOOGLE_CLIENT_ID || !env.GOOGLE_CLIENT_SECRET) return page('Sign-in isn’t set up yet', 'You can still look around. Please try again later.');
   const state = rand(), nonce = rand(), proof = rand(48);
+  // Where to come back to on Minwa: a page name such as add or page-weddings, nothing else.
+  const back = /^[a-z0-9-]{0,80}$/.test(url.searchParams.get('back') || '') ? url.searchParams.get('back') || '' : '';
   const q = new URLSearchParams({ client_id: env.GOOGLE_CLIENT_ID, redirect_uri: url.origin + '/api/callback', response_type: 'code', scope: 'openid email', state, nonce, code_challenge: await sha(proof), code_challenge_method: 'S256', prompt: 'select_account' });
-  return new Response(null, { status: 302, headers: { ...SAFE, Location: (env.GOOGLE_AUTH_URL || 'https://accounts.google.com/o/oauth2/v2/auth') + '?' + q, 'Set-Cookie': setCookie(FLOW, [state, nonce, proof].join('.'), 600) } });
+  return new Response(null, { status: 302, headers: { ...SAFE, Location: (env.GOOGLE_AUTH_URL || 'https://accounts.google.com/o/oauth2/v2/auth') + '?' + q, 'Set-Cookie': setCookie(FLOW, [state, nonce, proof, back].join('.'), 600) } });
 }
 async function callback(req, env, url) {
-  const [state, nonce, proof] = cookie(req, FLOW).split('.'), code = url.searchParams.get('code');
-  const bad = why => { console.warn('sign-in failed:', why); return page('Sign-in didn’t work', 'Close this page and try again.', { 'Set-Cookie': setCookie(FLOW, '', 0) }); };
+  const [state, nonce, proof, back = ''] = cookie(req, FLOW).split('.'), code = url.searchParams.get('code');
+  const bad = why => { console.warn('sign-in failed:', why); return page('Sign-in didn’t work', 'Go back to Minwa and try again. Anything you wrote is still saved on this device.', { 'Set-Cookie': setCookie(FLOW, '', 0) }); };
   if (!code || !state || state !== url.searchParams.get('state')) return bad('state');
   const r = await fetch(env.GOOGLE_TOKEN_URL || 'https://oauth2.googleapis.com/token', { method: 'POST', body: new URLSearchParams({ code, client_id: env.GOOGLE_CLIENT_ID, client_secret: env.GOOGLE_CLIENT_SECRET, redirect_uri: url.origin + '/api/callback', grant_type: 'authorization_code', code_verifier: proof }) });
   if (!r.ok) return bad('token ' + r.status);
@@ -77,7 +79,8 @@ async function callback(req, env, url) {
   const t = rand();
   const u = await env.DB.prepare('INSERT INTO users (uid, google, email, at) VALUES (?, ?, ?, ?) ON CONFLICT (google) DO UPDATE SET email = excluded.email RETURNING uid').bind(rand(16), c.sub, c.email, now()).first();
   await env.DB.batch([env.DB.prepare('DELETE FROM sessions WHERE ends < ?').bind(now()), env.DB.prepare('INSERT INTO sessions (id, uid, ends) VALUES (?, ?, ?)').bind(await sha(t), u.uid, now() + STAY)]);
-  const res = page('You’re signed in', 'You can close this page and go back to Minwa.', {}, true);
+  // Same tab: go straight back to the page they were on, where anything they were sending goes out.
+  const res = new Response(null, { status: 302, headers: { ...SAFE, Location: '/?in=1' + (/^[a-z0-9-]{1,80}$/.test(back) ? '#' + back : '') } });
   res.headers.append('Set-Cookie', setCookie(COOKIE, t, STAY)); res.headers.append('Set-Cookie', setCookie(FLOW, '', 0)); return res;
 }
 function page(title, text, h = {}, done = false) {

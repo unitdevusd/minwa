@@ -22,18 +22,8 @@
     }; },
     collection: c => ({ onSnapshot: f => listen(() => f({ docs: now[c].map(x => snap(x.id, x.v)) })) })
   };
-  const signIn = () => {
-    const w = window.open('/api/login', 'minwa-sign-in', 'width=480,height=640');
-    if (!w) return Promise.reject({ code: 'popup-blocked' });
-    return new Promise((ok, no) => {
-      const ch = 'BroadcastChannel' in window ? new BroadcastChannel('minwa') : null; let idle = 0, busy = false;
-      const end = (f, v) => { clearInterval(t); if (ch) ch.close(); f(v); };
-      const check = async () => { if (busy) return; busy = true; try { await load(); if (now.me) end(ok); } catch (e) {} busy = false; };
-      if (ch) ch.onmessage = e => { if (e.data === 'in') check(); else if (e.data === 'failed') end(no, { code: 'failed' }); };
-      // Back on this page with the sign-in window closed, and still not signed in: it was cancelled.
-      const t = setInterval(async () => { if (!w.closed || !document.hasFocus()) { idle = 0; return; } if (++idle === 2 || idle === 4) await check(); if (idle > 4 && !now.me) end(no, { code: 'popup-closed' }); }, 700);
-    });
-  };
+  // Sign-in happens in this same tab, on every phone and computer: no pop-up windows to get lost.
+  const signIn = () => { location.assign('/api/login?back=' + encodeURIComponent(location.hash.replace(/^#/, ''))); return new Promise(() => {}); };
   // Coming back to the page picks up anything new.
   document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - at > 30000) load().catch(() => {}); });
   const api = {
