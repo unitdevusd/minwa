@@ -1,0 +1,45 @@
+yue|weeklymeal|Yum cha|Weekend mornings|Families meet over dim sum and tea.|
+yue|guesttea|||Tap two fingers on the table to thank whoever pours your tea.|
+yue|soup|Lou fo tong||A slow-boiled soup starts many family dinners.|
+yue|liondance|Southern lion||The lion with big eyes and a mirror on its forehead comes from Guangdong.|
+yue|epic|Cantonese opera||Troupes sing old stories in painted faces and silk robes.|
+yue|solstice|Dung zi|Around December 21|Families gather for a dinner some say matters as much as New Year.|
+yue|lny|Flower markets||Streets fill with flower stalls on the nights before New Year.|
+yue|teaceremony|||The couple serve tea to their elders and get red envelopes back.|
+tsn|organizations|District associations||Many of the first Chinese American community groups were started by Taishanese families.|
+tsn|fusion|Chop suey||The dish is often traced to Taishanese home cooking.|
+tsn|houseluck|Diaolou||Families who worked abroad sent money home to build tall, fortified houses.|
+hk|luckyfood|Poon choi|New Year|Layers of meat and seafood are packed into one big basin and shared.|
+hk|weeklymeal|Yum cha||Weekend dim sum with the whole family.|
+hk|coffee|Milk tea||Strong, silky milk tea is the drink of the local diner, the cha chaan teng.|
+hk|dragonboat|Tuen Ng||Crews race at beaches and harbors across the city.|
+hk|moon|Tai Hang fire dragon|Mid-Autumn|A dragon stuck with burning incense winds through the streets.|
+hk|four|||Many buildings skip floors with a four in them.|
+mo|fusion|Minchi||Ground meat, potatoes and soy sauce, a Macanese home dish.|
+mo|christmas|||Catholic families mix Portuguese and Chinese food and customs.|
+hok|lny|Jade Emperor's birthday|Ninth day of New Year|Families pray to the Jade Emperor, often with sugarcane on the altar.|
+hok|guesttea|Gongfu tea||Small cups of oolong are poured again and again.|
+hok|moon|Bo bing|Mid-Autumn|Families roll dice in a bowl to win mooncakes.|
+fzh|longnoodles|Taiping noodles||Noodles with duck eggs are served at birthdays and weddings.|
+fzh|towns|Little Fuzhou||East Broadway in Manhattan and Sunset Park in Brooklyn have large Fuzhounese communities.|
+teo|guesttea|Gongfu tea||The host fills three small cups in turn and keeps pouring.|
+teo|maskdance|Yingge dance||Dancers paint their faces and strike short sticks together.|
+teo|dead|Hungry Ghost Festival|Seventh lunar month|Offerings are laid out for wandering spirits.|
+hak|elders|Tulou||Whole clans once lived together in round earthen buildings.|
+hak|soulfood|Mei cai kou rou||Pork with preserved mustard greens comes from a people who moved often and kept food that lasts.|
+hak|fieldsong|Mountain songs||Singers answer each other across the hills.|
+hak|guesttea|Lei cha||Tea is pounded with herbs, nuts and seeds.|
+sha|luckyfood|Eight treasure rice|New Year|Sweet sticky rice with dried fruit ends the New Year meal.|
+sch|maskdance|Bian lian||Opera performers change masks in the blink of an eye.|
+sch|onedish|Hot pot||Everyone cooks in one bubbling, spicy pot.|
+sch|guesttea|Teahouses||Chengdu teahouses fill with people playing cards over long afternoons.|
+xia|dragonboat|||Races honor the poet Qu Yuan, who drowned in Hunan’s Miluo River.|
+xia|textiles|Xiang embroidery||Known for lifelike tigers and fine silk thread.|
+dbe|doublefold|Jiaozi|New Year’s Eve|Families fold dumplings together, sometimes with a coin hidden in one.|
+dbe|floorlife|Kang||Families once ate and slept on a heated brick bed.|
+dbe|kimchi|Suancai|Late autumn|Cabbage is pickled in big jars to last the winter.|
+bjg|lny|Temple fairs||Parks hold fairs with snacks, crafts and shows.|
+bjg|kites|Swallow kites||Kite makers still paint them by hand.|
+bjg|moon|Tu’er ye|Mid-Autumn|Clay rabbit figures are a gift for children.|
+hai|fusion|Hainanese chicken rice||Cooks from Hainan made it famous in Singapore and Malaysia.|
+hai|guesttea|Laoba tea||Old-style teahouses serve cheap tea and snacks all day.|
