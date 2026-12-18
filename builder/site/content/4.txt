@@ -330,7 +330,7 @@ ba|||"The witch is riding you."
 =babysees|B|baby|Babies see what we can't|A baby laughs at an empty corner, and the adults go quiet.
 hm|||A fright may shake a child's soul loose, so it's called back.
 ph|Usog||A stranger's greeting may make a baby ill.
-cn,tw|Shou jing||A scared child is taken for a soul-calming rite.
+cn,tw|Shou jing||A scared child is taken for a soul-calming rite (a small ceremony).
 vn|||Babies may be carried with garlic or a knife for safety.
 th,la|||Baby powder or soot on the forehead confuses spirits.
 jp|||A child's nighttime crying once called for a worm-sealing prayer.

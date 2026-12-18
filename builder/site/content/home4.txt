@@ -325,7 +325,7 @@ ke,tz,ug,za,zw,zm,mw,na,bw,ls,sz,ss,rw,bi,ga,cg,cf,ci,bf,gq|watchnight|December 
 za,zw,sz,ls,bw,na,zm,mw,ke,ug|firstsip|||A little beer or water is poured out for the ancestors.
 za,zw,sz,ls,bw,mw,zm|whistle|||Elders say whistling at night calls snakes or witches.
 za,sz,zw,ls|littlefolk|Tokoloshe||Raise your bed on bricks so he can't reach you.
-ke,ug,tz,rw,bi,zm,mw,zw|twins|||Twins get special names, songs or rites.
+ke,ug,tz,rw,bi,zm,mw,zw|twins|||Twins get special names, songs or rites (ceremonies).
 ci,bf,ga,cg,gq,cf|twins|||Twins are thought to have special power.
 za,bw,zw,ls,sz,ke,ug,tz|barber|||Painted signs, clippers and politics.
 ke,tz,ug,rw,bi,mw,zm,zw,mu,sc,st,cv,km,ga,cg|babyname|||Names remember a grandparent, a season or a hope.

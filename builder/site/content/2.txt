@@ -381,7 +381,7 @@ us|Sweet sixteen|Age 16|A party, and maybe a driver's license. Prom and graduati
 ba|Cotillion||Debutantes are presented in white after months of service and lessons.
 mx|Quinceañera|Age 15|A church service, a court of friends and a waltz.
 aa|||Debuts, quinces with cousins, bar mitzvahs and big graduation leis.
-cn|Guan and ji li||Some young people are reviving ancient capping rites.
+cn|Guan and ji li||Some young people are reviving ancient capping rites (coming-of-age ceremonies).
 
 @Farewells and ancestors
 =white|B|flower|White is the color of mourning|The dead are sent off in white, so white flowers and cards need care.
@@ -398,7 +398,7 @@ aa|||Families may have to explain why nobody should bring white flowers to a bir
 =days|C|candle|Grief is counted in days|Prayers on set days help the soul travel and the family heal.
 jp|Shijukunichi|49th day|Prayers come every seventh day until the 49th.
 kr|Sasipguje|49th day|Buddhist families hold a service for the soul's next life.
-cn,tw|Zuo qi|49 days|Rites are held each seventh day.
+cn,tw|Zuo qi|49 days|Rites (ceremonies) are held each seventh day.
 vn||49th and 100th days|Families hold memorial meals.
 bo,bt||49 days|Prayers guide the spirit to its next birth.
 th||7, 50 and 100 days|Monks are invited to chant.

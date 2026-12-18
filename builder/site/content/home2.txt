@@ -210,7 +210,7 @@ bt|elders|||In many western families, the house passes to a daughter.
 bt|eldersfirst|||Monks, elders and guests are served first.
 bt|kinterms|||Older people are called big brother or big sister.
 bt|luckyfood|Losar||The day starts with a warm rice porridge.
-bt|meetsoul|||A rite calls the life force back after illness.
+bt|meetsoul|||A rite (a small ceremony) calls the life force back after illness.
 bt|newhome|||Monks bless a house, and families repeat a blessing each year.
 bt|refuse|Meshu meshu||Cover your mouth, say no, then accept on the second or third offer.
 bt|shaman|Pawo and pamo||Village healers speak for local spirits.
