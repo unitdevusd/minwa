@@ -6,6 +6,7 @@
   "keep_vars": true, // keeps GOOGLE_CLIENT_SECRET, which is set in the Cloudflare dashboard
   "preview_urls": false,
   // The site's own address. www.minwa.org is sent to minwa.org by the worker.
+  "workers_dev": true, // keep minwa.waitheguy.workers.dev working alongside minwa.org
   "routes": [{ "pattern": "minwa.org", "custom_domain": true }, { "pattern": "www.minwa.org", "custom_domain": true }],
   // The pages. Only /api/ runs code, so browsing stays free and keeps working even if the daily limit is reached.
   "assets": { "directory": "public", "not_found_handling": "single-page-application", "run_worker_first": ["/api/*"] },
