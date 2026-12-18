@@ -3507,7 +3507,7 @@ vn|||Green eagle oil.
 th|||Ya dom inhalers and tiger balm.
 sg,my|||Axe oil and Tiger Balm.
 id|Jamu||Turmeric, tamarind and ginger in a bottle.
-in|Haldi doodh||Warm milk with turmeric for colds and coughs, long before cafés sold “turmeric lattes.”
+in|Haldi doodh||Warm milk with turmeric for colds and coughs, used long before cafés sold “turmeric lattes.”
 pk,bd|||Honey, black seed and ghee.
 sa,ae,om,ye|||Black seed, honey and frankincense water.
 kr|||Ginseng for dad, kimchi for all.
