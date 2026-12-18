@@ -3463,16 +3463,21 @@ cn|||Naxi hunters in Yunnan keep hawks.`],["gospel","Custom","note","Gospel choi
 za|Gospel||Mass choirs like Joyous Celebration fill stadiums, and gospel is one of the country’s best-selling sounds.
 yor,ibo|Praise and worship||Church bands and choirs play for hours, and gospel stars fill concert halls.
 aka|Gospel||Choirs and gospel singers are as popular as any pop star.
-jm|Gospel||Church choirs sing at Sunday service, and gospel concerts fill halls at Easter.`],["blues","Custom","note","The blues, singing about hard times","Songs that turn trouble into music.",11,`ba|The blues||Born in the Mississippi Delta, then plugged in on Chicago’s South Side.
+jm|Gospel||Church choirs sing at Sunday service, and gospel concerts fill halls at Easter.
+ke|Gospel||Gospel songs are some of the biggest hits on the radio.`],["blues","Custom","note","The blues, singing about hard times","Songs that turn trouble into music.",11,`ba|The blues||Born in the Mississippi Delta, then plugged in on Chicago’s South Side.
 ne|Desert blues||Tuareg guitar bands like Bombino play long, rolling songs about the desert and exile.`],["jazz","Custom","note","Jazz","Music built on swing and making it up as you go.",11,`ba|Jazz|Early 1900s|Born in New Orleans, from brass bands, blues and ragtime.
 us|Jazz||Often called America’s own classical music.
 cu|Afro-Cuban jazz||Cuban drummers like Chano Pozo brought their rhythms into jazz in the 1940s.
 jp|Jazz kissa||Quiet cafés where people come to listen to jazz records on big speakers.
-za|Township jazz||Players like Hugh Masekela mixed jazz with local rhythms.`],["hiphop","Custom","note","Hip hop","Rapping, DJing, breaking and graffiti.",11,`ba|Hip hop|1973|Born at block parties in the Bronx, and now heard all over the world.
+za|Township jazz||Players like Hugh Masekela mixed jazz with local rhythms.
+et|Ethio-jazz|1960s and 70s|Mulatu Astatke mixed jazz with Ethiopian scales.`],["hiphop","Custom","note","Hip hop","Rapping, DJing, breaking and graffiti.",11,`ba|Hip hop|1973|Born at block parties in the Bronx, and now heard all over the world.
 pr|Hip hop||Puerto Rican DJs, rappers and b-boys helped build it in the Bronx.
 jm|Toasting||Talking over records at sound systems, the style that came before rapping.
 aka|Hiplife||Rapping in Twi over highlife beats.
-kr|Hip hop||Rap contest shows on TV made rappers into stars.`],["drill","Custom","note","Drill","Dark, hard-hitting rap about street life.",11,`ba|Drill|2010s|It started on Chicago’s South Side.
+kr|Hip hop||Rap contest shows on TV made rappers into stars.
+wol,ser|Rap||Senegal’s rappers rap in Wolof, and a rap movement helped get young people voting in 2011.
+ke|Genge||Rappers mix Swahili, English and Sheng street slang.
+za|Hip hop||Rappers switch between English, Zulu and township slang.`],["drill","Custom","note","Drill","Dark, hard-hitting rap about street life.",11,`ba|Drill|2010s|It started on Chicago’s South Side.
 aka|Asakaa||Kumasi’s own drill, rapped in Twi.`],["rnb","Custom","note","R&B and soul","Love songs and church-trained voices.",11,`ba|R&B and soul||Motown in Detroit and Stax in Memphis, and singers like Aretha Franklin.
 jm|Rocksteady||It grew out of American soul and led to reggae.`],["rocknroll","Custom","note","Rock and roll","Loud guitars and a fast beat.",11,`ba|Rock and roll|1950s|Sister Rosetta Tharpe, Chuck Berry and Little Richard set the sound.
 us|Rock and roll||It became the sound of American teenagers.`],["house","Custom","note","House and techno","Dance music made with drum machines.",11,`ba|House and techno|1980s|Chicago house and Detroit techno were born in Black clubs.
@@ -3481,19 +3486,36 @@ kr|Noraebang||Song rooms open late, for coworkers and friends.
 ph|Videoke||Many homes have a machine, and parties run late.
 vn|Karaoke||A speaker comes out at every party.
 cn,tw|KTV||Private rooms with snacks for birthdays and work nights.
-th|Karaoke||A favorite at restaurants and parties.`],["soundsystem","Custom","note","Sound systems","Giant speaker stacks bring the party to the street.",11,`jm|Sound system||Crews play records outdoors, with a selector and a toaster.
+th|Karaoke||A favorite at restaurants and parties.
+us|Karaoke night||Bars hold karaoke nights with a sign-up sheet.
+id|Karaoke||Families and friends rent rooms by the hour.
+my,sg|KTV||Private rooms for birthdays and work nights.`],["soundsystem","Custom","note","Sound systems","Giant speaker stacks bring the party to the street.",11,`jm|Sound system||Crews play records outdoors, with a selector and a toaster.
 ba|Block parties||DJ Kool Herc brought the sound system to the Bronx.
 co|Picó||Hand-painted speaker towers play champeta on the Caribbean coast.`],["salsa","Custom","note","Salsa","Dance music with Cuban roots and big horn sections.",11,`cu|Son||Salsa grew from son and other Cuban styles.
 pr|Salsa||New York’s Puerto Rican musicians helped make it famous.
 co|Salsa||Cali calls itself the salsa capital of the world.
-ve|Salsa||A favorite at parties and on the radio.`],["cumbia","Custom","note","Cumbia","A dance rhythm that spread across Latin America.",11,`co|Cumbia||It was born on the Caribbean coast.
+ve|Salsa||A favorite at parties and on the radio.
+pa|Salsa||Panama’s Rubén Blades is one of salsa’s great singers.`],["cumbia","Custom","note","Cumbia","A dance rhythm that spread across Latin America.",11,`co|Cumbia||It was born on the Caribbean coast.
 mx|Cumbia sonidera||Sound crews play it at neighborhood dances.
 pe|Chicha||Cumbia played on electric guitars.
-ar|Cumbia villera||A tougher cumbia from Buenos Aires neighborhoods.`],["reggae","Custom","note","Reggae and dancehall","Music from Jamaica that went around the world.",11,"jm|Reggae and dancehall||Bob Marley took reggae worldwide, and dancehall rules the parties."],["reggaeton","Custom","note","Reggaeton","A dance beat with Caribbean roots.",11,`pr|Reggaeton||San Juan made it a worldwide hit.
+ar|Cumbia villera||A tougher cumbia from Buenos Aires neighborhoods.
+sv,gt,hn|Cumbia||It plays at every party and dance.
+pa|Cumbia panameña||Accordion and drums, with its own steps.`],["reggae","Custom","note","Reggae and dancehall","Music from Jamaica that went around the world.",11,`jm|Reggae and dancehall||Bob Marley took reggae worldwide, and dancehall rules the parties.
+ci|Reggae||Alpha Blondy made Ivorian reggae famous.
+za|Reggae||Lucky Dube became one of Africa’s biggest reggae stars.
+et|||Rastafarians honor Ethiopia, and some settled in Shashamane.`],["reggaeton","Custom","note","Reggaeton","A dance beat with Caribbean roots.",11,`pr|Reggaeton||San Juan made it a worldwide hit.
 pa|Reggae en español||Panama’s Spanish reggae came before reggaeton.`],["afrobeat","Custom","note","Afrobeat and Afrobeats","West African music that took over dance floors.",11,`yor|Afrobeat||Fela Kuti created Afrobeat in Lagos. Today’s Afrobeats stars fill stadiums.
 aka|Afrobeats||Ghanaian singers share the stage with Nigerian stars.`],["highlife","Custom","note","Highlife","Guitar and horn dance music.",11,`aka|Highlife||Born in Ghana, and played at weddings and funerals.
-ibo|Highlife||Eastern Nigeria has its own highlife bands.`],["rumba","Custom","note","Congolese rumba","Sweet guitars that made Africa dance.",11,"cg,kon|Rumba||It is shared by both Congos and is on UNESCO’s heritage list."],["kompa","Custom","note","Kompa","Haiti’s dance music.",11,"ht|Kompa||Couples dance close to it at every party."],["merengue","Custom","note","Merengue and bachata","The Dominican Republic’s two big dances.",11,"dr|Merengue and bachata||Merengue is fast. Bachata started as guitar songs of heartbreak."],["steelpan","Custom","note","Steel pan","Drums made from oil barrels.",11,"tt|Steel pan||Trinidad turned oil drums into an instrument, and steel bands compete at carnival."],["mariachi","Custom","note","Mariachi","Strolling bands in matching suits.",11,"mx|Mariachi||Bands play for birthdays, weddings and serenatas."],["tango","Custom","note","Tango","A close dance born by the river.",11,"ar,uy|Tango||It grew up in the ports of Buenos Aires and Montevideo."],["filmsongs","Custom","note","Film songs everyone sings","Songs from movies become everyone’s songs.",11,`in|Bollywood songs||Film songs play at every wedding and party.
-pk,bd,np,af|Bollywood songs||Hindi film songs are loved here too, and sung at weddings.`],["cupping","Custom","cup","Cupping to heal the body","Warm cups leave round marks on the skin, and people say they pull out what’s wrong.",12,`cn|Ba guan||Glass cups and a flame.
+ibo|Highlife||Eastern Nigeria has its own highlife bands.`],["rumba","Custom","note","Congolese rumba","Sweet guitars that made Africa dance.",11,`cg,kon|Rumba||It is shared by both Congos and is on UNESCO’s heritage list.
+ke,tz|Rumba||Congolese bands played in Nairobi and Dar es Salaam, and the sound shaped local music.`],["kompa","Custom","note","Kompa","Haiti’s dance music.",11,"ht|Kompa||Couples dance close to it at every party."],["merengue","Custom","note","Merengue and bachata","The Dominican Republic’s two big dances.",11,"dr|Merengue and bachata||Merengue is fast. Bachata started as guitar songs of heartbreak."],["steelpan","Custom","note","Steel pan","Drums made from oil barrels.",11,`tt|Steel pan||Trinidad turned oil drums into an instrument, and steel bands compete at carnival.
+gd,lc,ag,vc|Steel band||Steel bands play at carnival and Christmas.`],["mariachi","Custom","note","Mariachi","Strolling bands in matching suits.",11,"mx|Mariachi||Bands play for birthdays, weddings and serenatas."],["tango","Custom","note","Tango","A close dance born by the river.",11,`ar,uy|Tango||It grew up in the ports of Buenos Aires and Montevideo.
+fi|Finnish tango||Finland has its own slower, sadder tango, with a yearly festival in Seinäjoki.`],["filmsongs","Custom","note","Film songs everyone sings","Songs from movies become everyone’s songs.",11,`in|Bollywood songs||Film songs play at every wedding and party.
+pk,bd,np,af|Bollywood songs||Hindi film songs are loved here too, and sung at weddings.`],["zouk","Custom","note","Zouk","A smooth dance music from the French Caribbean.",11,`mq,gp|Zouk|1980s|Born in Martinique and Guadeloupe, and made famous by the band Kassav’.
+cv|Cabo love||Cape Verde’s own slow zouk fills the dance floors.`],["kizomba","Custom","note","Kizomba","A slow, close partner dance.",11,"mbu|Kizomba|1980s|It was born in Angola from semba."],["accordion","Custom","note","Accordion music","The accordion leads the dance.",11,`co|Vallenato||Accordion, a drum and a scraper tell stories from the coast.
+mx|Norteño||Accordion and twelve-string bajo sexto from the north.
+dr|Merengue típico||Old-style merengue is played on the accordion.
+us|Cajun music||Louisiana dance halls play accordion and fiddle.
+fi|Humppa||Fast accordion dance music for summer dance pavilions.`],["cupping","Custom","cup","Cupping to heal the body","Warm cups leave round marks on the skin, and people say they pull out what’s wrong.",12,`cn|Ba guan||Glass cups and a flame.
 tw|||Offered at night markets.
 kr|Buhang||Plastic pumps at home.
 vn|Giác hơi||For colds and sore backs.
