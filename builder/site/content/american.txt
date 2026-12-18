@@ -1,4 +1,5 @@
 #cn
+culturenight|Chinese Culture Night||Chinese student clubs put on lion dances, ribbon dances and skits.
 lny|Chinese New Year parade|January or February|San Francisco's parade goes back to the 1800s. Its golden dragon needs a huge crew.
 env|Red envelopes|Lunar New Year|Married relatives give them out, and kids compare at the cousins' table.
 moon|Mid-Autumn Festival|September or October|Chinatowns hold street fairs, and mooncake tins get passed between families.
@@ -61,6 +62,7 @@ playcards|Hanafuda||A favorite with grandparents, above all in Hawaii.
 twonames|||Some have an American first name and a Japanese middle name.
 saturday|Japanese school|Saturdays|Some schools are over a hundred years old.
 #kr
+culturenight|Korean Culture Night|Spring|Korean student clubs put on drumming, fan dances, K-pop covers and skits.
 lny|Seollal|January or February|Kids bow, elders hand over an envelope, and lunch is rice cake soup.
 env|Sebaetdon|Seollal|A good bow in hanbok (traditional Korean dress) is worth more.
 hundred|Baek-il|100 days|Rice cakes and a photo set up in the living room.
@@ -84,6 +86,7 @@ nationaldress|Hanbok||Worn at first birthdays, weddings and Seollal (the Korean 
 careers|||Hagwon after school, and orchestra on Saturday.
 shoe|||The garage door is full of sandals.
 #vn
+culturenight|Vietnamese Culture Night|Spring|Vietnamese student associations stage a play, fan dances and an áo dài fashion show.
 lny|Tết|January or February|Tết comes from Vietnam. The Vietnamese American part is Little Saigon's street fairs and parades, with flower markets and áo dài.
 env|Lì xì|Tết|Kids give a wish for long life first, then get the envelope.
 firstfoot|Xông đất|Tết morning|Someone with good luck is asked to walk in first.
@@ -119,7 +122,7 @@ heritage|Filipino American History Month|October|It recalls Filipino sailors who
 dayofremembrance|Delano grape strike|September|Filipino farmworkers led by Larry Itliong walked out in 1965, and Mexican workers joined.
 towns|Little Manila||Stockton had an early one. Los Angeles has Historic Filipinotown, and Daly City has a large community.
 lineup|||Line dancing starts as soon as dinner ends.
-stepping|Pilipino Culture Night|Spring|College students stage tinikling and their own stories.
+culturenight|Pilipino Culture Night (PCN)|Spring|Students spend months rehearsing folk dances like tinikling (dancing between clapping bamboo poles) and a play about growing up Filipino American.
 careers|Nursing||Generations of nurses, many trained for American hospitals.
 takeplate|Baon||Foil is ready before you say goodbye.
 moneydance|||Guests pin bills on the couple during a slow song.
@@ -133,6 +136,7 @@ repast|Pasiyam|Nine nights|Prayers on a video call, with food at the house.
 cookout|||Barbecue on sticks, and rice in a cooler.
 cutfruit|||Mangoes by the box in summer.
 #in
+culturenight|Culture shows||South Asian student groups put on shows with Bollywood, bhangra and classical dance.
 lights|Diwali|October or November|Temples, schools and city squares hold celebrations, and many homes light up for days.
 holi|Holi|March|Campuses and parks sell out of white T-shirts.
 circledance|Garba|Navratri, in the fall|Thousands dance in expo halls in New Jersey, Texas and Georgia.

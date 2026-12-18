@@ -275,7 +275,7 @@ am|||Dragons were said to block the light.
 aa|||An uncle tells you not to look, or go out.
 =houseluck|B|house|Where you put the bed matters|Doors, mirrors, stairs and water should let luck in and keep it there.
 cn|Feng shui||Feet shouldn't point at the door.
-tw,sg|||A master may be hired before buying.
+tw,sg|||Some home buyers hire a feng shui master (an expert in arranging a space for good luck) to check a place before they buy it.
 my|||Many new homes are planned with it in mind.
 kr|Pungsu||Mountains behind and water in front is best.
 vn|Phong thủy||Direction depends on your birth year.

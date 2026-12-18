@@ -1152,6 +1152,8 @@ hm|||Same clan? Then you can't date.
 am|||Last names ending in -ian or -yan start the talk, then which city your family came from.
 
 @Asian American life
+=culturenight|C|mask|Culture nights on campus|Once a year, a college student club puts on a big show of dances, songs, skits and fashion from their heritage. Friends and families fill the auditorium.
+aa|||Asian American student clubs at many colleges each put on their own culture night.
 =saturday|C|book|Saturday means language school|While friends watch cartoons, you copy characters.
 aa|||Chinese, Korean, Japanese, Hindi, Armenian or Vietnamese, plus a potluck.
 am,lb|||Community schools teach the alphabet and dance.

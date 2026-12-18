@@ -2,8 +2,6 @@
 organizations|Family associations, merchant groups, temples, churches and chambers helped newcomers get started.
 kinterms|Across almost every Asian American community, parents' friends are “auntie” and “uncle.”
 heritage|It marks the first known Japanese immigrants in 1843 and Chinese workers on the railroad, finished in May 1869.
-homecoming|Football and a dance. Some campuses also hold a culture night.
-thetalk|Some families talk about hate crimes and how to stay safe.
 divinenine|Asian American fraternities and sororities date to the 1910s and 1920s.
 saturday|Nearly every community runs weekend language schools, though plenty of kids never go.
 translate|Common for the kids of recent immigrants.
@@ -11,3 +9,4 @@ twonames|Some use an English name at school and another with family.
 removeshoesparty|In many homes, shoes come off at the door.
 fusion|California rolls, Korean tacos and Spam musubi.
 towns|Chinatown, Koreatown, Little Saigon, Little Tokyo, Filipinotown and Little India.
+culturenight|Asian American student clubs at many colleges each put on their own culture night.
