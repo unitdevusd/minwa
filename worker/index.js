@@ -132,6 +132,7 @@ async function api(req, env, url) {
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
+    if (url.hostname === 'www.minwa.org') { url.hostname = 'minwa.org'; return Response.redirect(url.toString(), 301); }
     if (!url.pathname.startsWith('/api/')) return env.ASSETS.fetch(req);
     try { return await api(req, env, url); }
     catch (e) { if (!(e instanceof Fail)) console.error(e && e.stack || e); return json({ error: e instanceof Fail ? e.message : 'server error' }, e instanceof Fail ? e.status : 500); }
