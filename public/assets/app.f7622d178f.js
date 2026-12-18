@@ -2507,7 +2507,7 @@ bh,qa,kw,om,ye|||Extra food goes to a neighbor, a worker or the birds.
 mv|||Coconut palms give food, rope, roofs and brooms.
 tl|||Palm leaves become mats, baskets and roofs.
 cy|||Glass jars are filled with olives and sweets.
-il|||Bins for bottles and books to share stand on many streets.
+il|||Wire cages on the sidewalk collect empty bottles. Street shelves hold free books: take one, leave one.
 ps|||Old dresses give their embroidery to new ones.
 lb|||Yogurt tubs hold everything but yogurt.
 ge|||Every balcony has jars and grapevines.
