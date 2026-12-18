@@ -102,3 +102,20 @@ cy:churchlife cy:dayofremembrance mm:dayofremembrance az:dayofremembrance tr:eye
 for _c,_k in AMSAME:
     _e=P[_k]['e'] if _k in P else X[_k]
     assert _c+'u' in _e,(_c,_k); del _e[_c+'u']
+# links from a line to the page that explains a custom it mentions (made by matching custom names, see content/links.json)
+import json as _json
+_skip={'lentils','couscous','halva','tamales','emancipation','cheese','turban','boba','doro','griot','koto','himba','xhosa','maasai','herero','mossi','puja','dhaka','diablos'}
+_fix={'henna':'henna'}
+def _name(c):
+    if c in N: return N[c].split('|')[0]
+    if c.endswith('u') and c[:-1] in N: return N[c[:-1]].split('|')[0]+' American'
+    return c
+DATA['LK']={}
+for _k,_g in _json.load(open('content/links.json')).items():
+    _p,_c=_k.split('|')
+    if _p not in P: continue
+    _g=[[t,_fix.get(t.lower(),g)] for t,g in _g if t.lower() not in _skip and g in P]; _g=[x for x in _g if x[1]!=_p]
+    if _g: DATA['LK'].setdefault(_p,{})[_name(_c)]=_g
+# package the pages again now that every change above is applied
+DATA['P']=[[i,p['kind'],p['pic'],p['name'],p['intro'],T.index(p['topic']),pack(p['e'])] for i,p in P.items()]
+DATA['X']={k:pack(e) for k,e in X.items()}

@@ -143,7 +143,6 @@ dj|iftar|||Samosas and soup at sunset.
 dj|fasting|Ramadan||The city wakes at night.
 dj|epic|||Afar and Somali poets praise and tease.
 dj|jinn|||Salt lakes and empty places belong to them.
-dj|wrestle|||Afar men dance with curved daggers.
 dj|savings|||Women's groups share a pot.
 ke|guesttea|Chai||Milk, ginger and plenty of sugar.
 ke|comingofage|||Maasai warriors leap high in the adumu and later shave their long hair.
@@ -229,11 +228,11 @@ ls|textiles|Litema||Patterns are scratched into mud walls by women.
 ls|bridegift|Bohali||Paid in cattle, over years.
 sz|comingofage|Umhlanga|August or September|Thousands of young women bring reeds to the queen mother.
 sz|harvest|Incwala|December or January|The king tastes the first fruits.
-sz|bridegift|Lobola||Cattle, smeared with blessings and songs.
+sz|bridegift|Lobola||Cattle are given to the bride’s family, with songs and blessings.
 sz|nationaldress|Emahiya||Red, black and white cloth with the shield.
 sz|shaman|Sangoma||Healers train for years.
 ss|wrestle|||Matches between villages draw huge crowds.
-ss|drum|||Dancers leap straight up.
+ss|drum|||Drums drive dances where young men leap straight up.
 ss|tattoo|||Forehead lines once marked manhood and people.
 ss|bridegift|||Long talks settle the number of cattle.
 ss|freedom|Independence Day|July 9|The world's newest country, since 2011.
@@ -248,7 +247,7 @@ km|textiles|Shiromani||A printed wrap for women.
 mu|lights|Divali|October or November|Clay lamps in every window, and sweets for neighbors of every faith.
 mu|circledance|Sega||Sand, skirts and a goatskin drum. It was born among the enslaved.
 mu|maroons|Le Morne|February 1|A mountain where runaways hid is now a world heritage site.
-mu|lny|||Firecrackers, red and wax cakes.
+mu|lny|||Firecrackers, red decorations and wax cake (a sticky sweet).
 mu|eidfitr|||Biryani is shared with the street.
 mu|pilgrimage|Maha Shivaratri|February or March|Thousands walk to the sacred lake.
 mu|fusion|Dholl puri||Indian, Creole, Chinese and French on one plate.
@@ -283,7 +282,7 @@ cf|comingofage|||Dances mark the end of forest camps.
 cf|savings|Kelemba||Women's groups in the market.
 td|horses|||Races fill N'Djamena's track.
 td|iftar|||Millet porridge and dates.
-td|eidfitr|||Riders and robes.
+td|eidfitr|||Horse riders in fine robes parade in some towns.
 td|eidadha|||Meat for every neighbor.
 td|fasting|Ramadan||Tea and prayers until late.
 td|facepaint|Gerewol||Wodaabe men paint up for a beauty contest judged by women.
@@ -314,7 +313,7 @@ ci|carnival|Popo Carnaval|April or May|Bonoua celebrates with costumes and bands
 ci|textiles|Kita, Korhogo||Woven strips and painted cloth.
 ci|harvest|Yam festival||Akan and Baoulé families bless the first yams.
 ci|dozens|Toukpè||Allied peoples joke and must forgive.
-ci|okra|Sauce gombo||Beside rice, foutou or placali.
+ci|okra|Sauce gombo||Beside rice, foutou (pounded plantain or yam) or placali.
 ci|savings|Tontine||Every office has one.
 gq|maskdance|Balélé||Dances at Christmas and Independence Day.
 gq|epic|Mvet||Fang storytellers sing with a harp-zither.

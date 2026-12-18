@@ -167,7 +167,7 @@ jp|||Blood type is said to show your character.
 vn|||Zodiac signs that clash worry parents.
 th|||The day of the week you were born says a lot.
 mm|Mahabote||Your weekday has an animal and a direction.
-us|||"What's your sign?"
+us|||“What’s your sign?” is a classic dating question.
 id|Weton||Javanese families add up birth days from two calendars.
 =luckydate|B|star|Big days need a lucky date|Weddings, moves and openings wait for the right day, or even minute.
 cn,tw|||An almanac lists what each day is good for.
@@ -206,7 +206,7 @@ tr,az|||Cloth strips are tied to a wishing tree.
 am,ge|||A piece of cloth is tied near a chapel or spring.
 kz,kg,uz,tm|||Rags flutter on trees near holy places.
 mn|||Blue silk scarves are tied to trees and stone piles.
-ir|||Green grass is knotted on the 13th day of Nowruz.
+ir|||Green grass is knotted on the 13th day of Nowruz (the New Year on the first day of spring).
 in|||Threads are tied at shrines and untied when wishes come true.
 pk,bd|||Threads and locks hang at Sufi shrines.
 il|||Notes are tucked into the Western Wall.
@@ -302,7 +302,7 @@ jp|Yurei||Long black hair and a white robe.
 kr|Cheonyeo gwisin||A maiden who died before marriage.
 cn,tw|||Wronged women return in white or red.
 in|Churel||Look at her feet. They point backward.
-pk|Pichal peri||Backward feet, again.
+pk|Pichal peri||A spirit woman whose feet point backward.
 bd|Petni, shakchunni||She waits in trees.
 kh|Ap||A floating head glows at night.
 la|Phi Kasu||A floating head hunts after dark.
@@ -312,7 +312,7 @@ ba|||Haints and boo hags ride you while you sleep.
 aa|||Cousins tell these stories in the dark at sleepovers.
 =sleepparalysis|B|eye|Something is sitting on your chest|You wake up and can't move. Many cultures have a name for who's there.
 jp|Kanashibari||Bound by metal.
-kr|Gawi nullim||Pressed by scissors.
+kr|Gawi nullim||Literally “pressed by scissors”: being pinned down in your sleep.
 cn,tw|Gui ya shen||"Ghost pressing on the body."
 vn|Bóng đè||Pressed by a shadow.
 th|Phi am||A widow ghost.
@@ -371,7 +371,7 @@ lk|||Milk is boiled until it spills in a new clay pot.
 np|||Priests, fire and a feast open the house.
 us|||Bread, salt and a casserole from the neighbors.
 ba|||Pray over each room, and leave the old broom behind.
-il|Hanukkat habayit||Bread, salt and a mezuzah.
+il|Hanukkat habayit||Bread, salt and a mezuzah (a small scroll case on the doorframe).
 cn,tw|||A full rice bin and lights in every room.
 sg,my|||Roll a pineapple and turn on the taps.
 kr|Jipdeuri||Guests bring tissue and detergent so luck unrolls and bubbles.
@@ -418,7 +418,7 @@ tw|||Knock on the hotel room door before going in.
 sg,aa|||Knock first, and leave a light on.
 mm,kh|||Hunters and farmers ask the local spirit.
 jp|||Bow at the gate before you walk into a shrine.
-ye,om,iq,sa|||Say God's name before pouring hot water outside, so you won't hurt a jinn.
+ye,om,iq,sa|||Say God's name before pouring hot water outside, so you won't hurt a jinn (unseen spirits in Islamic belief).
 hm|||Call the children by name when leaving the woods, so no soul stays behind.
 =jinn|B|fire|Unseen beings live beside us|Made of fire, they marry, eat and can be good or bad.
 sa,ae,qa,kw,bh,om,ye|Jinn||Empty wells, ruins and deserts are theirs.
@@ -460,7 +460,7 @@ vn|||People are said to descend from a dragon and a fairy.
 kr|||A carp that climbs the falls becomes one.
 jp|||Sea gods and shrine guardians.
 bt|Druk||"Thunder Dragon" is the country's own name, and it's on the flag.
-bo|||A thunder voice in the clouds.
+bo|||Thunder is said to be a dragon’s voice in the clouds.
 hm|||Stitched and cast in silver for protection.
 id|||Carved on kris blades and temple steps.
 sg,my|||Dragon year babies are thought lucky.

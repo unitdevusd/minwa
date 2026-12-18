@@ -25,7 +25,7 @@ vn|||An altar to the god of wealth sits on the floor facing the door.
 th|||Monks bless the shop, and Nang Kwak beckons customers.
 kh,la,mm|||Monks are invited to chant and are offered food.
 in|Puja||Coconuts are broken and account books are blessed.
-np|||Tools, machines and books are blessed at Dashain and Tihar.
+np|||Tools, machines and books are blessed at Dashain (Nepal’s biggest Hindu festival) and Tihar.
 pk,bd|Milad, Quran khwani||Verses are read and sweets are given out.
 ph|||A priest sprinkles holy water, and coins may be scattered.
 id|Tumpeng||A cone of yellow rice is cut for the first guest of honor.
@@ -174,7 +174,7 @@ aa|||Grandma gets the fish cheek.
 jp|||Keep others' glasses full.
 kr|||Turn your head away when drinking with elders.
 cn|||Tap two fingers on the table to thank whoever pours tea.
-tw,sg,my|||The finger tap works here too.
+tw,sg,my|||Tap two fingers on the table to say thanks when someone pours.
 vn|||Younger people fill elders' glasses.
 la,kh|||One glass may go around the circle.
 bt,bo|||Hosts refill after every sip.
@@ -270,7 +270,7 @@ cn|Jiaozi||Families in the north fold on New Year's Eve.
 tw|||Dumplings, zongzi and rice cakes are made in batches.
 kr|Mandu, songpyeon||Pretty songpyeon means a pretty daughter, or so they say.
 jp|Gyoza||A favorite family cooking night.
-mn|Buuz||Everyone folds for days before Tsagaan Sar.
+mn|Buuz||Everyone folds for days before Tsagaan Sar (the Mongolian Lunar New Year).
 np,bo,bt|Momo||Friends fold and steam by the hundred.
 uz,kz,kg,tj|Manti||Steamed and eaten by hand.
 af|Mantu, ashak||Women fold together before a feast.
@@ -328,7 +328,7 @@ aa|||Congee, pho and 7UP.
 in|Muh meetha karo||"Make your mouth sweet", people say.
 pk,bd|Mithai, mishti||Boxes go to every neighbor.
 np,lk|||Sweets are fed by hand.
-tr|||Ashura pudding, lokma and baklava are given out.
+tr|||Ashura (a Shia day of mourning) pudding, lokma and baklava are given out.
 ir,af|||Buying the sweets is called giving "shirini".
 sy,lb,jo,ps,iq|||Trays of baklava, or rice pudding for a birth.
 sa,ae,kw,qa,om|||Halwa, dates and chocolates are sent around.
@@ -347,7 +347,7 @@ vn|Cơm tấm||Broken rice was once the cheap kind.
 jp|Okonomiyaki||Grew popular when rice was scarce after the war.
 in|Vada pav||A cheap snack for Mumbai's mill workers.
 =cookout|C|fire|Somebody is in charge of the grill|Smoke, music and folding chairs mean the day is going well.
-ba|The cookout||Ribs, potato salad from someone trusted, spades and line dances.
+ba|The cookout||Ribs, potato salad from someone trusted, spades (a card game) and line dances.
 us|||Burgers on July 4 and tailgates before the game.
 kr|||Pork belly is grilled at the table and wrapped in lettuce.
 mn|Khorkhog||Mutton is cooked with hot stones, which are then held for health.
@@ -385,7 +385,7 @@ ba||Thanksgiving, Christmas|Dressing, candied yams, mac and cheese, and sweet po
 aa||Thanksgiving|Turkey sits beside egg rolls, rice, kimchi or biryani.
 ph||Christmas|Ham, queso de bola, bibingka and puto bumbong.
 cn,tw,sg||Dragon Boat Festival|Sticky rice wrapped in leaves.
-kr||Chuseok|Songpyeon steamed on pine needles.
+kr||Chuseok|Songpyeon (half-moon rice cakes) steamed on pine needles.
 in||Diwali|Laddoo, barfi, chakli and more.
 pk,bd||Eid|Sweet vermicelli starts the morning.
 id,my,bn||Eid|Ketupat rice cakes and beef rendang.
@@ -413,7 +413,7 @@ my,bn|Salam||A light touch of hands, then the hand goes to the heart.
 af,pk,tj,uz|||The right hand rests on the heart.
 ir|||A hand on the heart and a small bow.
 mn|Zolgokh||At the new year, the younger person supports the elder's arms.
-bo|||A white scarf, or khata, is offered with both hands.
+bo|||A white scarf, or khata (a white silk scarf given as a blessing), is offered with both hands.
 cn|Gongshou||Fist in palm is used at New Year and by martial artists.
 us|||A firm handshake, eye contact and "How are you?"
 =dap|C|hand|A nod says "I see you"|No words needed, even between strangers.
@@ -446,7 +446,7 @@ ba|||Elders are Miss Brenda or Mr. James, not just their first name. Close famil
 in|||Aunty, uncle, bhaiya, didi, and special words for each side.
 pk,bd|||Apa, bhai, khala and chacha are used for strangers too.
 np|||Dai, didi, bhai and bahini are used with everyone.
-lk|||Akka, aiya, nangi and malli.
+lk|||Akka, aiya, nangi and malli (older sister, older brother, younger sister, younger brother) are used for friends too.
 ph|Kuya, ate||Also tito, tita, lolo and lola, for anyone.
 vn|||You pick your own word for "I" by age and relation.
 cn,tw|||Each aunt and uncle has an exact title.
@@ -455,7 +455,7 @@ kr|||Hyung, oppa, noona and unni depend on who's talking.
 jp|||Older siblings are called by title, not name.
 th|Phi, nong||Older and younger, for coworkers too.
 la,kh,mm|||Family words are used with shopkeepers and strangers.
-id|||Bapak, ibu, mas, mbak, kak.
+id|||Bapak, ibu, mas, mbak and kak (sir, ma’am, brother, sister) are used for strangers too.
 ir,af,tj,uz|||Uncle and auntie are polite for strangers.
 tr|Abi, abla||Big brother and big sister, for nearly anyone.
 hm|||Clan ties decide what you call each other.

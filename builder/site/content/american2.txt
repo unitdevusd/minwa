@@ -38,7 +38,7 @@ bn|twonames|||People often have to explain where Brunei is.
 bn|iftar||Ramadan|Shared with Malaysian and Indonesian friends.
 bn|organizations|||Southeast Asian student clubs are the usual meeting place.
 bt|saturday|Nepali class|Weekends|Elders teach reading and songs at community centers.
-bt|fusion|||Momo and chili cheese from home kitchens and small groceries.
+bt|fusion|||Momo (Himalayan dumplings) and chili cheese from home kitchens and small groceries.
 bt|churchlife|||Hindu, Buddhist, Kirat and Christian families all have groups.
 bt|translate|||Children help grandparents with mail and doctors.
 bt|lights|Tihar|October or November|Groups sing house to house for days.
@@ -50,7 +50,7 @@ ye|translate|||Kids help run the register and read the mail.
 ye|nationaldress|||Curved daggers and sashes for weddings in banquet halls.
 bo|altar|||A shelf in a small apartment, with bowls of water each morning.
 bo|circledance|Gorshey||Open dance nights in parks and community halls.
-bo|fusion|||Momo trucks and beef noodle shops in Queens.
+bo|fusion|||Momo (Himalayan dumplings) trucks and beef noodle shops in Queens.
 bo|buddha|Saga Dawa|May or June|People give up meat and give to others.
 il|dayofremembrance|||Community centers light candles on Holocaust Remembrance Day and Israel's memorial day.
 il|cookout|Mangal|Spring|Independence Day picnics in the park.
@@ -99,13 +99,13 @@ lb|churchlife|||Maronite, Melkite and Orthodox parishes are over a century old.
 lb|organizations|||Village clubs still hold reunions.
 jo|churchlife|||Christian and Muslim families often share the same hometown clubs.
 jo|fusion|||Shawarma shops, and mansaf made with imported dried yogurt.
-jo|freedom|Independence Day|May 25|Dabke and flags at the park.
+jo|freedom|Independence Day|May 25|Dabke (a stomping line dance) and flags at the park.
 jo|iftar||Ramadan|Sweet pancakes called qatayef after the meal.
 az|saturday|||Language, dance and carpet classes.
 az|dayofremembrance|Khojaly|February 26|Community groups hold memorials.
 az|towns|||Houston, New York and the Washington area.
 az|fusion|||Plov and kebab at backyard parties.
-az|organizations|||Cultural centers in several states host Novruz.
+az|organizations|||Cultural centers in several states host Novruz (the New Year on the first day of spring).
 sy|eidfitr|||Bakeries sell trays of maamoul.
 sy|organizations|||Families help new arrivals find homes and furniture.
 sy|weeklymeal|||A long Friday or Sunday lunch.

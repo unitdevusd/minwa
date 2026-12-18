@@ -1,4 +1,4 @@
-const BACKEND=new Promise((ok,no)=>{window.__minwaReady=ok,window.__minwaFailed=no});BACKEND.catch(()=>{});{const HOLE=/\{\{\s*([\w.]+)\s*\}\}/g,ONE=/^\{\{\s*([\w.]+)\s*\}\}$/,look=(p,sc)=>p.split(".").reduce((o,k)=>o?.[k],sc),fill=(t,sc)=>{const m=t.match(ONE);return m?look(m[1],sc):t.replace(HOLE,(_,p)=>{const v=look(p,sc);return v??""})},plan=(n,sc,out)=>{if(n.nodeType===3){const v2=fill(n.data,sc);return v2!=null&&v2!==""&&out.push({n,t:String(v2)}),out}if(n.nodeType!==1)return out;if(n.localName==="sc-if")return fill(n.getAttribute("value"),sc)&&n.childNodes.forEach(c=>plan(c,sc,out)),out;if(n.localName==="sc-for")return(fill(n.getAttribute("list"),sc)||[]).forEach(x=>{const s2=Object.create(sc);s2[n.getAttribute("as")]=x,n.childNodes.forEach(c=>plan(c,s2,out))}),out;const v={n,a:{},h:{},c:[]};for(const{name,value}of n.attributes){const x=fill(value,sc);/^ev-/.test(name)?v.h[name.slice(3)]=x:name==="ref"?v.ref=x:x!=null&&(v.a[name]=String(x))}return n.childNodes.forEach(c=>plan(c,sc,v.c)),out.push(v),out},make=v=>{const d=v.n.cloneNode(!1);if(d.__n=v.n,v.t==null)for(const{name,value}of[...d.attributes])(/^ev-|^ref$|^value$/.test(name)||value.includes("{{"))&&d.removeAttribute(name);return d},patch=(host,list)=>{let old=host.firstChild;for(const v of list){let d=old;for(;d&&d.__n!==v.n;)d=d.nextSibling;if(d)for(;old!==d;){const x=old;old=old.nextSibling,x.remove()}else host.insertBefore(d=make(v),old);if(d===old&&(old=old.nextSibling),v.t!=null){d.data!==v.t&&(d.data=v.t);continue}d.__h=v.h,v.ref&&v.ref(d);const field=d.localName==="input"||d.localName==="textarea";for(const k in v.a)field&&k==="value"?d.value!==v.a[k]&&(d.value=v.a[k]):d.getAttribute(k)!==v.a[k]&&d.setAttribute(k,v.a[k]);for(const{name}of v.n.attributes)!/^ev-|^ref$|^value$/.test(name)&&!(name in v.a)&&d.removeAttribute(name);patch(d,v.c)}for(;old;){const x=old;old=old.nextSibling,x.remove()}},DRAWN=["candle","bowl","shoe","eye","tree","moon","fire","env","tooth","chop","bath","hello"],str=(x,n)=>typeof x=="string"?x.slice(0,n):"",clean1=(id,g)=>({id,kind:g.kind==="Belief"?"Belief":"Custom",pic:DRAWN.includes(g.pic)?g.pic:"candle",name:str(g.name,80)||"Untitled",how:str(g.how,400),who:str(g.who,40)||"Unknown",scope:g.scope==="part"?"part":"all",part:str(g.part,60),src:str(g.src,200),at:+g.at||0}),HASH={explore:"explore",compare:"compare",add:"add",mine:"my-suggestions",review:"review",rules:"house-rules"},tidy=h=>{if(h=h.replace(/^#/,""),h.startsWith("culture-"))try{return{route:"culture",cul:decodeURIComponent(h.slice(8))}}catch{return{route:"explore"}}return h.startsWith("page-")?{route:"page",id:h.slice(5)}:{route:Object.keys(HASH).find(k=>HASH[k]===h)||"explore"}},newId=()=>Array.from(crypto.getRandomValues(new Uint8Array(8)),b=>b.toString(16).padStart(2,"0")).join(""),NOTE="We can’t reach saved suggestions right now. Try again in a minute.";class Base{constructor(start){this.state={route:"explore",id:"dead",cul:"",ctp:"",tp:"",n:40,q:"",f:"All",tags:[],open:"",off:{},a:"",b:"",done:!1,msg:"",kind:"Custom",pic:"candle",name:"",how:"",who:"",cq:"",scope:"",part:"",src:"",err:"",tab:"Waiting",ask:0,find:{},link:{},busy:!1,last:null,redo:"",note:"",wipe:!1,rep:"",repOpen:!1,repFor:"",repErr:"",...start,...tidy(location.hash)},this.trail=[],this.docs={},this.ok=[],this.me=null,this.admin=!1,this.db=null,this.ready=!1}setState(o){Object.assign(this.state,o),this.draw()}draw(){this.q||(this.q=!0,queueMicrotask(()=>{this.q=!1;const wide=innerWidth>=820;if(patch(document.getElementById("app"),plan2(wide,this.renderVals())),this.state.route==="explore"&&this.saw(),this.land){this.land=!1;const h=document.querySelector("#app h1");h&&(h.tabIndex=-1,h.focus({preventScroll:!0}))}}))}go(route,more){const was=this.state,m=more||{};!this.hop&&(route!==was.route||route==="page"&&m.id!==was.id||route==="culture"&&m.cul!==was.cul)&&this.mark(),route==="explore"&&!this.hop&&this.shown&&(this.deal().set(this.shown,this.last++),this.shown=""),this.hop=!1,this.land=!0,this.setState({route,msg:"",err:"",note:"",wipe:!1,repOpen:!1,fixOpen:!1,pair:null,...more||{}});const h=route==="page"?"page-"+this.state.id:route==="culture"?"culture-"+encodeURIComponent(this.state.cul):HASH[route];h&&location.hash!=="#"+h&&(location.hash=h),this.box&&(this.box.scrollTop=0),scrollTo(0,0)}deal(){if(!this.turns){const ids=base.filter(c=>c.intro&&ownN(c).length>7).map(c=>c.id),old=recent();for(let i=ids.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[ids[i],ids[j]]=[ids[j],ids[i]]}ids.sort((x,y)=>old.indexOf(x)-old.indexOf(y)),this.turns=new Map(ids.map((x,i)=>[x,i])),this.last=ids.length}return this.turns}saw(){if(this.shown)try{localStorage.setItem(RECENT,JSON.stringify([...recent().filter(x=>x!==this.shown),this.shown].slice(-60)))}catch{}}mark(){const s=this.state,e={};for(const k of["route","id","pair","cul","ctp","tags","off","open","q","tp","f","n","a","b","done","tab"])e[k]=s[k];e.y=innerWidth>=820?scrollY:this.box?this.box.scrollTop:0,this.trail.push(e),this.trail.length>60&&this.trail.shift()}visit(route,more){this.go(route,{...route==="culture"?{ctp:""}:{},...more})}put(e){const{y,route,...rest}=e;this.hop=!0,this.go(route,rest),setTimeout(()=>{this.box&&(this.box.scrollTop=y),scrollTo(0,y)})}back(){const e=this.trail.pop();e?this.put(e):this.go("explore",{tags:[],q:""}),e||(this.trail=[])}hash(){const t=tidy(location.hash);if(!(this.state.route===t.route&&(!t.id||t.id===this.state.id)&&(!t.cul||t.cul===this.state.cul))){for(let i=this.trail.length-1;i>=0;i--){const e=this.trail[i];if(e.route===t.route&&(!t.id||t.id===e.id)&&(!t.cul||t.cul===e.cul))return this.trail.length=i,this.put(e)}this.state.route==="sent"&&t.route==="add"||(this.land=!0,this.setState({...t,err:"",msg:"",note:"",repOpen:!1}),this.box&&(this.box.scrollTop=0),scrollTo(0,0))}}sug(){const ok=new Map(this.ok.map(g=>[g.id,g])),out=[];for(const uid in this.docs)for(const[id,g]of Object.entries(this.docs[uid].items||{})){if(!g||typeof g!="object")continue;const y=ok.get(id);ok.delete(id),out.push({...clean1(id,g),uid,mine:uid===this.me,...y?{...y,st:"Approved"}:{st:g.st==="Declined"?"Declined":"Waiting",why:str(g.why,80)}})}return ok.forEach(y=>out.push({...y,st:"Approved",mine:!1})),out.sort((x,y)=>y.at-x.at)}hasMine(){const d=this.docs[this.me];return!!d&&Object.keys(d.items||{}).length+Object.keys(d.reports||{}).length>0}myReports(){const d=this.docs[this.me];return Object.entries(d&&d.reports||{}).filter(([,x])=>x&&typeof x=="object").map(([id,x])=>({id,name:str(x.name,80),note:str(x.note,400),at:+x.at||0,done:!!x.done})).sort((x,y)=>y.at-x.at)}reports(){const out=[];for(const uid in this.docs)for(const[id,x]of Object.entries(this.docs[uid].reports||{}))x&&!x.done&&out.push({id,uid,page:str(x.page,60),name:str(x.name,80),note:str(x.note,400),at:+x.at||0});return out.sort((x,y)=>y.at-x.at)}mineRef(){return this.db&&this.me?this.db.doc("sug/"+this.me):null}why(e){return!this.db||!this.me?"You need to sign in to send this.":"It didn’t send. Check your connection and try again."}async putMine(o){const ref=this.mineRef();if(!ref)throw{};return(await ref.get()).exists?ref.update(o):ref.set(o)}async submit(g){if(!this.me)return this.later({t:"sug",g,redo:this.state.redo||""});const s=this.state;if(this.sug().filter(x=>x.mine&&x.st==="Waiting").length>=10)return this.setState({err:"You have 10 suggestions waiting. Give the admin time to catch up."});const id=s.redo&&this.sug().some(x=>x.mine&&x.id===s.redo&&x.st!=="Approved")?s.redo:newId();this.setState({busy:!0,err:""});try{await this.putMine({items:{[id]:{...g,st:"Waiting",why:"",at:Date.now()}}}),this.setState({busy:!1,last:g,redo:"",name:"",how:"",who:"",cq:"",scope:"",part:"",src:"",kind:"Custom",pic:"candle"}),this.go("sent")}catch(e){this.setState({busy:!1,err:this.why(e)})}}async report(page){const note=this.state.rep.trim();if(!note)return this.setState({repErr:"Say what’s wrong first."});if(!this.state.busy){if(!this.me)return this.later({t:"rep",page:{id:page.id,name:page.name},note});this.setState({busy:!0});try{await this.putMine({reports:{[newId()]:{page:page.id,name:page.name,note,at:Date.now(),done:!1}}}),this.setState({busy:!1,repOpen:!1,fixOpen:!1,repFor:page.id,rep:""}),this.go("got",{gotNote:note})}catch(e){this.setState({busy:!1,repErr:this.why(e)})}}}async act(f){if(!this.state.busy){this.setState({busy:!0,note:""});try{await f(),this.setState({busy:!1,ask:0})}catch{this.setState({busy:!1,note:"That didn’t save. Try again."})}}}approve(g,link){const{kind,pic,name,how,who,scope,part,src,at}=g;return this.act(()=>this.db.doc("approved/"+g.id).set({kind,pic,name,how,who,scope,part,src,at,link,okAt:Date.now()}))}decline(g,why){return this.act(()=>this.db.doc("sug/"+g.uid).update({items:{[g.id]:{st:"Declined",why}}}))}undo(g){return this.act(async()=>{if(g.st==="Approved"){const own=this.docs[g.uid];if(!g.uid||!own){const{kind,pic,name,how,who,scope,part,src,at}=g;await this.putMine({items:{[g.id]:{kind,pic,name,how,who,scope,part,src,at,st:"Waiting",why:""}}})}await this.db.doc("approved/"+g.id).delete()}else await this.db.doc("sug/"+g.uid).update({items:{[g.id]:{st:"Waiting",why:""}}})})}reportDone(x){return this.act(()=>this.db.doc("sug/"+x.uid).update({reports:{[x.id]:{done:!0}}}))}dropItem(id){return this.act(async()=>{const ref=this.mineRef(),d=JSON.parse(JSON.stringify((await ref.get()).data()||{}));d.items&&delete d.items[id],await ref.set(d)})}wipe(){return this.act(async()=>{await this.mineRef().delete(),this.setState({wipe:!1}),await(await BACKEND).forget()})}later(p){try{localStorage.setItem("minwa-pending",JSON.stringify({...p,at:Date.now()}))}catch{}this.setState({busy:!0,err:"",repErr:"",note:""}),addEventListener("pageshow",e=>{e.persisted&&(this.setState({busy:!1}),this.restore())},{once:!0}),this.signIn().then(()=>this.setState({busy:!1}))}restore(){let p=null;try{p=JSON.parse(localStorage.getItem("minwa-pending")),localStorage.removeItem("minwa-pending")}catch{}if(!p||!(Date.now()-p.at<36e5))return;const m="You didn’t finish signing in, so this hasn’t been sent yet. Your words are still here.";if(p.t==="sug"&&p.g){const g=p.g;this.go("add",{kind:g.kind==="Belief"?"Belief":"Custom",pic:str(g.pic,20)||"candle",name:str(g.name,80),how:str(g.how,400),who:str(g.who,40),scope:g.scope==="part"?"part":"all",part:str(g.part,60),src:str(g.src,200),redo:str(p.redo,40)}),this.setState({err:m})}else if(p.t==="rep"&&p.page){const id=str(p.page.id,60);id==="add"?(this.go("add"),this.setState({fixOpen:!0,rep:str(p.note,400),repErr:m})):(this.go("page",{id}),this.setState({repOpen:!0,rep:str(p.note,400),repErr:m}))}}resume(){history.replaceState&&/[?&]in=1/.test(location.search)&&history.replaceState(null,"",location.pathname+location.hash);let p=null;try{p=JSON.parse(localStorage.getItem("minwa-pending")),localStorage.removeItem("minwa-pending")}catch{}!p||!(Date.now()-p.at<36e5)||(p.t==="sug"&&p.g?(this.setState({redo:str(p.redo,40)}),this.submit(p.g)):p.t==="rep"&&p.page&&(this.setState({rep:str(p.note,400)}),this.report(p.page)))}async signIn(){this.setState({note:"",err:"",repErr:""});try{return await(await BACKEND).signIn(),!0}catch(e){const c=e&&e.code||"",m=/popup-closed|cancelled-popup/.test(c)?"You closed the sign-in window. Try again when you’re ready.":/popup-blocked/.test(c)?"Your browser blocked the sign-in window. Allow pop-ups for this site, then try again.":"Sign-in didn’t work. Check your connection and try again.";return this.setState({note:m,err:m,repErr:m}),!1}}async signOut(){try{await(await BACKEND).signOut(),this.go("explore")}catch{this.setState({note:"That didn’t work. Try again."})}}async connect(){let api;try{api=await BACKEND}catch{return this.setState({note:NOTE})}const db=this.db=api.db;let stop=[];const bad=()=>this.setState({note:NOTE});db.collection("approved").onSnapshot(sn=>{this.ok=sn.docs.map(d=>{const g=d.data();return{...clean1(d.id,g),link:str(g.link,60)||"new",okAt:+g.okAt||0}}),this.draw()},bad),api.onUser(u=>{stop.forEach(f=>f()),stop=[],this.docs={},this.me=u?u.uid:null,this.email=u?u.email:"",this.admin=!!(u&&u.admin),this.admin?stop.push(db.collection("sug").onSnapshot(sn=>{this.docs={},sn.docs.forEach(d=>{this.docs[d.id]=d.data()}),this.draw()},bad)):u&&stop.push(db.doc("sug/"+u.uid).onSnapshot(d=>{this.docs=d.exists?{[u.uid]:d.data()}:{},this.draw()},bad)),this.draw(),setTimeout(()=>u?this.resume():this.restore(),0)})}}const plan2=(wide,vals)=>{const out=[];return document.getElementById(wide?"t1":"t0").content.childNodes.forEach(n=>plan(n,vals,out)),out},C0=[{a:"Japanese",p:"Japan",k:["japan"]},{a:"Mexican",p:"Mexico",k:["mexico"]},{a:"Indian",p:"India",k:["india"]},{a:"Chinese",p:"China",k:["china"]},{a:"Turkish",p:"Turkey",k:["turkey","türkiye"]},{a:"Finnish",p:"Finland",k:["finland"]},{a:"Korean",p:"Korea",k:["korea","south korea"]},{a:"Asian American",p:"Asian American",k:[]}],G={"Asian cultures":["Chinese","Taiwanese","Japanese","Korean","Mongolian","Tibetan","Hmong","Vietnamese","Thai","Lao","Cambodian","Burmese","Malaysian","Singaporean","Indonesian","Filipino","Bruneian","Timorese","Indian","Pakistani","Bangladeshi","Nepali","Sri Lankan","Bhutanese","Maldivian","Afghan","Kazakh","Uzbek","Turkmen","Kyrgyz","Tajik","Iranian","Iraqi","Syrian","Lebanese","Jordanian","Palestinian","Israeli","Saudi","Yemeni","Omani","Emirati","Qatari","Bahraini","Kuwaiti","Turkish","Georgian","Armenian","Azerbaijani","Cypriot","Asian American"],"East Asian cultures":["Chinese","Taiwanese","Japanese","Korean","Mongolian","Tibetan","Hmong"],"Southeast Asian cultures":["Vietnamese","Thai","Lao","Cambodian","Burmese","Malaysian","Singaporean","Indonesian","Filipino","Bruneian","Timorese","Hmong"],"South Asian cultures":["Indian","Pakistani","Bangladeshi","Nepali","Sri Lankan","Bhutanese","Maldivian","Afghan"],"Central Asian cultures":["Kazakh","Uzbek","Turkmen","Kyrgyz","Tajik","Afghan","Mongolian"],"West Asian and Middle Eastern cultures":["Iranian","Iraqi","Syrian","Lebanese","Jordanian","Palestinian","Israeli","Saudi","Yemeni","Omani","Emirati","Qatari","Bahraini","Kuwaiti","Turkish","Georgian","Armenian","Azerbaijani","Cypriot"],"Asian American cultures":["Asian American","Chinese American","Taiwanese American","Japanese American","Korean American","Mongolian American","Tibetan American","Hmong American","Vietnamese American","Thai American","Lao American","Cambodian American","Burmese American","Malaysian American","Singaporean American","Indonesian American","Filipino American","Bruneian American","Timorese American","Indian American","Pakistani American","Bangladeshi American","Nepali American","Sri Lankan American","Bhutanese American","Maldivian American","Afghan American","Kazakh American","Uzbek American","Turkmen American","Kyrgyz American","Tajik American","Iranian American","Iraqi American","Syrian American","Lebanese American","Jordanian American","Palestinian American","Israeli American","Saudi American","Yemeni American","Omani American","Emirati American","Qatari American","Bahraini American","Kuwaiti American","Turkish American","Georgian American","Armenian American","Azerbaijani American","Cypriot American"],"American cultures":["American","African American","Asian American","Chinese American","Taiwanese American","Japanese American","Korean American","Mongolian American","Tibetan American","Hmong American","Vietnamese American","Thai American","Lao American","Cambodian American","Burmese American","Malaysian American","Singaporean American","Indonesian American","Filipino American","Bruneian American","Timorese American","Indian American","Pakistani American","Bangladeshi American","Nepali American","Sri Lankan American","Bhutanese American","Maldivian American","Afghan American","Kazakh American","Uzbek American","Turkmen American","Kyrgyz American","Tajik American","Iranian American","Iraqi American","Syrian American","Lebanese American","Jordanian American","Palestinian American","Israeli American","Saudi American","Yemeni American","Omani American","Emirati American","Qatari American","Bahraini American","Kuwaiti American","Turkish American","Georgian American","Armenian American","Azerbaijani American","Cypriot American"],"Black American ancestors":["Yoruba","Igbo","Hausa","Efik and Ibibio","Akan","Ewe","Ga","Fon","Mandinka","Wolof","Serer","Fulani","Bambara","Mende","Temne","Kru","Balanta","Kongo","Mbundu","Bamileke","Tikar","Makua","Malagasy"],"African cultures":["Yoruba","Igbo","Hausa","Efik and Ibibio","Akan","Ewe","Ga","Fon","Mandinka","Wolof","Serer","Fulani","Bambara","Mende","Temne","Kru","Balanta","Kongo","Mbundu","Bamileke","Tikar","Makua","Malagasy","Kenyan","Ugandan","Rwandan","Burundian","Tanzanian","Malawian","Zambian","Zimbabwean","Botswanan","Namibian","South African","Basotho","Swazi","South Sudanese","Comorian","Mauritian","Seychellois","Cape Verdean","São Toméan","Gabonese","Congolese (Brazzaville)","Central African","Chadian","Nigerien","Burkinabe","Ivorian","Equatorial Guinean","Ethiopian","Eritrean","Somali","Djiboutian","Egyptian","Libyan","Tunisian","Algerian","Moroccan","Mauritanian","Sahrawi","Sudanese"],"Caribbean cultures":["Jamaican","Trinidadian and Tobagonian","Barbadian","Bahamian","Guyanese","Grenadian","Saint Lucian","Vincentian","Antiguan and Barbudan","Kittitian and Nevisian","Dominican (Dominica)","Belizean","Virgin Islander","Cuban","Dominican","Puerto Rican","Haitian","Surinamese","Martinican","Guadeloupean","Curaçaoan","Aruban","Garifuna"],"African diaspora cultures":["African American","Jamaican","Trinidadian and Tobagonian","Barbadian","Bahamian","Guyanese","Grenadian","Saint Lucian","Vincentian","Antiguan and Barbudan","Kittitian and Nevisian","Dominican (Dominica)","Belizean","Virgin Islander","Cuban","Dominican","Puerto Rican","Haitian","Surinamese","Martinican","Guadeloupean","Curaçaoan","Aruban","Garifuna"],"Spanish-speaking cultures":["Spanish","Mexican","Guatemalan","Honduran","Salvadoran","Nicaraguan","Costa Rican","Panamanian","Colombian","Venezuelan","Ecuadorian","Peruvian","Bolivian","Paraguayan","Chilean","Argentine","Uruguayan","Cuban","Dominican","Puerto Rican","Equatorial Guinean"],"European cultures":["Finnish","Spanish","Turkish","Greek","Georgian","Armenian","Cypriot"],"Latin American cultures":["Mexican","Guatemalan","Honduran","Salvadoran","Nicaraguan","Costa Rican","Panamanian","Colombian","Venezuelan","Ecuadorian","Peruvian","Bolivian","Paraguayan","Chilean","Argentine","Uruguayan","Cuban","Dominican","Puerto Rican"],"Chinese cultures":["Chinese","Taiwanese","Cantonese","Taishanese","Hong Kong","Macanese","Hokkien","Fuzhounese","Teochew","Hakka","Shanghainese","Sichuanese","Hunanese","Northeastern Chinese","Beijing","Hainanese"]},FA={"Muslim traditions":["iftar Saudi","iftar Emirati","iftar Qatari","iftar Kuwaiti","iftar Bahraini","iftar Omani","iftar Yemeni","iftar Iraqi","iftar Syrian","iftar Lebanese","iftar Jordanian","iftar Palestinian","iftar Turkish","iftar Iranian","iftar Afghan","iftar Tajik","iftar Uzbek","iftar Turkmen","iftar Kazakh","iftar Kyrgyz","iftar Azerbaijani","iftar Pakistani","iftar Indian","iftar Bangladeshi","iftar Indonesian","iftar Malaysian","iftar Singaporean","iftar Bruneian","iftar Maldivian","iftar Filipino","iftar Thai","iftar Cambodian","iftar Burmese","iftar Sri Lankan","iftar African American","iftar Asian American","iftar Mandinka","iftar Wolof","iftar Fulani","iftar Bambara","iftar Hausa","iftar Temne","iftar Mende","iftar Yoruba","iftar Somali","iftar Djiboutian","iftar Comorian","iftar Chadian","iftar Nigerien","iftar Egyptian","iftar Libyan","iftar Tunisian","iftar Algerian","iftar Moroccan","iftar Mauritanian","iftar Sahrawi","iftar Sudanese","eidfitr Saudi","eidfitr Emirati","eidfitr Qatari","eidfitr Kuwaiti","eidfitr Bahraini","eidfitr Omani","eidfitr Yemeni","eidfitr Iraqi","eidfitr Syrian","eidfitr Lebanese","eidfitr Jordanian","eidfitr Palestinian","eidfitr Turkish","eidfitr Iranian","eidfitr Azerbaijani","eidfitr Afghan","eidfitr Uzbek","eidfitr Tajik","eidfitr Turkmen","eidfitr Kazakh","eidfitr Kyrgyz","eidfitr Pakistani","eidfitr Indian","eidfitr Bangladeshi","eidfitr Sri Lankan","eidfitr Nepali","eidfitr Filipino","eidfitr Thai","eidfitr Cambodian","eidfitr Burmese","eidfitr Indonesian","eidfitr Malaysian","eidfitr Singaporean","eidfitr Bruneian","eidfitr Maldivian","eidfitr Chinese","eidfitr African American","eidfitr Asian American","eidfitr Mandinka","eidfitr Wolof","eidfitr Fulani","eidfitr Bambara","eidfitr Temne","eidfitr Mende","eidfitr Yoruba","eidfitr Serer","eidfitr Hausa","eidfitr Guyanese","eidfitr Trinidadian and Tobagonian","eidfitr Surinamese","eidfitr Somali","eidfitr Djiboutian","eidfitr Tanzanian","eidfitr Comorian","eidfitr Mauritian","eidfitr Chadian","eidfitr Nigerien","eidfitr Burkinabe","eidfitr Egyptian","eidfitr Libyan","eidfitr Tunisian","eidfitr Algerian","eidfitr Moroccan","eidfitr Mauritanian","eidfitr Sahrawi","eidfitr Sudanese","eidadha Saudi","eidadha Emirati","eidadha Qatari","eidadha Kuwaiti","eidadha Bahraini","eidadha Omani","eidadha Yemeni","eidadha Iraqi","eidadha Syrian","eidadha Lebanese","eidadha Jordanian","eidadha Palestinian","eidadha Turkish","eidadha Iranian","eidadha Azerbaijani","eidadha Afghan","eidadha Uzbek","eidadha Tajik","eidadha Turkmen","eidadha Kazakh","eidadha Kyrgyz","eidadha Pakistani","eidadha Indian","eidadha Bangladeshi","eidadha Indonesian","eidadha Malaysian","eidadha Bruneian","eidadha Singaporean","eidadha Maldivian","eidadha Filipino","eidadha African American","eidadha Asian American","eidadha Mandinka","eidadha Wolof","eidadha Bambara","eidadha Fulani","eidadha Hausa","eidadha Yoruba","eidadha Temne","eidadha Mende","eidadha Serer","eidadha Somali","eidadha Djiboutian","eidadha Comorian","eidadha Chadian","eidadha Nigerien","eidadha Burkinabe","eidadha Egyptian","eidadha Libyan","eidadha Tunisian","eidadha Algerian","eidadha Moroccan","eidadha Mauritanian","eidadha Sahrawi","eidadha Sudanese","ramdrum Turkish","ramdrum Syrian","ramdrum Lebanese","ramdrum Jordanian","ramdrum Palestinian","ramdrum Iraqi","ramdrum Saudi","ramdrum Yemeni","ramdrum Emirati","ramdrum Kuwaiti","ramdrum Bahraini","ramdrum Bangladeshi","ramdrum Indian","ramdrum Pakistani","ramdrum Indonesian","ramdrum Egyptian","ashura Iranian","ashura Iraqi","ashura Lebanese","ashura Bahraini","ashura Kuwaiti","ashura Pakistani","ashura Indian","ashura Azerbaijani","ashura Afghan","ashura Bangladeshi","ashura Turkish","jinn Saudi","jinn Emirati","jinn Qatari","jinn Kuwaiti","jinn Bahraini","jinn Omani","jinn Yemeni","jinn Iraqi","jinn Syrian","jinn Lebanese","jinn Jordanian","jinn Palestinian","jinn Iranian","jinn Afghan","jinn Pakistani","jinn Bangladeshi","jinn Turkish","jinn Azerbaijani","jinn Indonesian","jinn Malaysian","jinn Bruneian","jinn Maldivian","jinn Uzbek","jinn Tajik","jinn Kazakh","jinn Kyrgyz","jinn Turkmen","jinn Somali","jinn Djiboutian","jinn Egyptian","jinn Libyan","jinn Tunisian","jinn Algerian","jinn Moroccan","jinn Mauritanian","jinn Sahrawi","jinn Sudanese","cupping Saudi","cupping Emirati","cupping Yemeni","cupping Iraqi","cupping Malaysian","cupping Pakistani","cupping Iranian","books Saudi","books Iranian","books Afghan","books Indonesian","books Malaysian","books Turkish","books Bruneian","haircut Pakistani","haircut Bangladeshi","haircut Indonesian","haircut Malaysian","haircut Bruneian","haircut Maldivian","haircut Saudi","haircut Emirati","haircut Qatari","haircut Kuwaiti","haircut Bahraini","haircut Omani","haircut Yemeni","haircut Jordanian","haircut Iraqi","pilgrimage Saudi","pilgrimage Iraqi","pilgrimage Iranian","merit Pakistani","merit Bangladeshi","merit Saudi","merit Emirati","merit Qatari","merit Kuwaiti","merit Iranian","merit Turkish","merit Indonesian","merit Malaysian","fasting Saudi","fasting Emirati","fasting Qatari","fasting Kuwaiti","fasting Bahraini","fasting Omani","fasting Yemeni","fasting Iraqi","fasting Syrian","fasting Lebanese","fasting Jordanian","fasting Palestinian","fasting Turkish","fasting Iranian","fasting Afghan","fasting Pakistani","fasting Bangladeshi","fasting Azerbaijani","fasting Uzbek","fasting Tajik","fasting Turkmen","fasting Kazakh","fasting Kyrgyz","fasting Indonesian","fasting Malaysian","fasting Bruneian","fasting Maldivian","fasting Singaporean"],"Buddhist traditions":["dead Japanese","dead Chinese","dead Thai","dead Lao","dead Cambodian","dead Vietnamese","buddha Korean","buddha Japanese","buddha Chinese","buddha Taiwanese","buddha Vietnamese","buddha Sri Lankan","buddha Thai","buddha Lao","buddha Cambodian","buddha Burmese","buddha Nepali","buddha Indian","buddha Singaporean","buddha Malaysian","buddha Indonesian","buddha Bhutanese","buddha Tibetan","buddha Bangladeshi","buddha Mongolian","days Japanese","days Korean","days Chinese","days Taiwanese","days Vietnamese","days Tibetan","days Bhutanese","days Thai","days Cambodian","days Burmese","days Sri Lankan","merit Thai","merit Lao","merit Burmese","merit Cambodian","merit Sri Lankan","merit Nepali","merit Bhutanese","merit Tibetan","prayerflags Tibetan","prayerflags Bhutanese","prayerflags Nepali","altar Japanese","comingofage Burmese","comingofage Thai","comingofage Lao","comingofage Cambodian","lights Lao","lights Burmese","lights Sri Lankan","lights Korean","lights Japanese"],"Hindu traditions":["dead Indian","dead Nepali","tree Indian","tree Nepali","bowl Indian","sacredfire Indian","sacredfire Nepali","sacredfire Bangladeshi","holi Indian","holi Nepali","holi Bangladeshi","holi Pakistani","holi Sri Lankan","holi Singaporean","holi Malaysian","holi Asian American","holi Guyanese","holi Trinidadian and Tobagonian","holi Surinamese","raksha Indian","raksha Nepali","raksha Bangladeshi","raksha Asian American","dashain Indian","dashain Nepali","dashain Bangladeshi","dashain Indonesian","dashain Sri Lankan","lights Indian","lights Nepali","lights Bangladeshi","lights Pakistani","lights Singaporean","lights Malaysian","lights Sri Lankan","haircut Indian","haircut Nepali","firstrice Indian","firstrice Nepali","firstrice Bangladeshi","rangoli Indian","rangoli Nepali","rangoli Sri Lankan","rangoli Bangladeshi","rangoli Singaporean","rangoli Malaysian","days Indian","days Nepali"],"Christian traditions":["dead Filipino","grave Armenian","grave Georgian","grave Filipino","grave Cypriot","christmas Filipino","christmas American","christmas African American","christmas Asian American","christmas Korean","christmas Japanese","christmas Indian","christmas Sri Lankan","christmas Pakistani","christmas Bangladeshi","christmas Lebanese","christmas Syrian","christmas Jordanian","christmas Palestinian","christmas Iraqi","christmas Armenian","christmas Georgian","christmas Cypriot","christmas Indonesian","christmas Timorese","christmas Singaporean","christmas Vietnamese","christmas Chinese","christmas Igbo","christmas Ewe","christmas Efik and Ibibio","christmas Kongo","christmas Mbundu","christmas Kru","christmas Malagasy","christmas Yoruba","christmas Akan","christmas Ga","christmas Egyptian","christmas Ethiopian","christmas Eritrean","christmas Spanish","christmas Argentine","christmas Macanese","christmas Jamaican","christmas Trinidadian and Tobagonian","christmas Barbadian","christmas Bahamian","christmas Guyanese","christmas Grenadian","christmas Saint Lucian","christmas Vincentian","christmas Antiguan and Barbudan","christmas Kittitian and Nevisian","christmas Dominican (Dominica)","christmas Belizean","christmas Virgin Islander","christmas Cuban","christmas Dominican","christmas Puerto Rican","christmas Haitian","christmas Surinamese","christmas Martinican","christmas Guadeloupean","christmas Curaçaoan","christmas Aruban","christmas Garifuna","christmas Kenyan","christmas Ugandan","christmas Rwandan","christmas Burundian","christmas Tanzanian","christmas Malawian","christmas Zambian","christmas Zimbabwean","christmas Botswanan","christmas Namibian","christmas South African","christmas Basotho","christmas Swazi","christmas South Sudanese","christmas Comorian","christmas Mauritian","christmas Seychellois","christmas Cape Verdean","christmas São Toméan","christmas Gabonese","christmas Congolese (Brazzaville)","christmas Central African","christmas Chadian","christmas Nigerien","christmas Burkinabe","christmas Ivorian","christmas Equatorial Guinean","christmas Mexican","christmas Guatemalan","christmas Honduran","christmas Salvadoran","christmas Nicaraguan","christmas Costa Rican","christmas Panamanian","christmas Colombian","christmas Venezuelan","christmas Ecuadorian","christmas Peruvian","christmas Bolivian","christmas Paraguayan","christmas Chilean","christmas Uruguayan","easter American","easter African American","easter Armenian","easter Georgian","easter Cypriot","easter Lebanese","easter Syrian","easter Jordanian","easter Palestinian","easter Iraqi","easter Filipino","easter Indian","watchnight African American","watchnight American","churchlife African American","churchlife Korean","churchlife Asian American","churchlife Filipino","churchlife Armenian","churchlife Georgian","churchlife American","churchlife Timorese","churchlife Lebanese","churchlife Igbo","churchlife Yoruba","churchlife Akan","churchlife Ga","churchlife Ewe","churchlife Efik and Ibibio","churchlife Kongo","churchlife Mbundu","churchlife Kru","churchlife Bamileke","churchlife Spanish","churchlife Venezuelan","churchlife Jamaican","churchlife Trinidadian and Tobagonian","churchlife Barbadian","churchlife Bahamian","churchlife Guyanese","churchlife Grenadian","churchlife Saint Lucian","churchlife Vincentian","churchlife Antiguan and Barbudan","churchlife Kittitian and Nevisian","churchlife Dominican (Dominica)","churchlife Belizean","churchlife Virgin Islander","churchlife Cuban","churchlife Dominican","churchlife Puerto Rican","churchlife Haitian","churchlife Surinamese","churchlife Martinican","churchlife Guadeloupean","churchlife Curaçaoan","churchlife Aruban","churchlife Garifuna","churchlife Kenyan","churchlife Ugandan","churchlife Rwandan","churchlife Burundian","churchlife Tanzanian","churchlife Malawian","churchlife Zambian","churchlife Zimbabwean","churchlife Botswanan","churchlife Namibian","churchlife South African","churchlife Basotho","churchlife Swazi","churchlife South Sudanese","churchlife Comorian","churchlife Mauritian","churchlife Seychellois","churchlife Cape Verdean","churchlife São Toméan","churchlife Gabonese","churchlife Congolese (Brazzaville)","churchlife Central African","churchlife Chadian","churchlife Nigerien","churchlife Burkinabe","churchlife Ivorian","churchlife Equatorial Guinean","churchlife Mexican","churchlife Guatemalan","churchlife Honduran","churchlife Salvadoran","churchlife Nicaraguan","churchlife Costa Rican","churchlife Panamanian","churchlife Colombian","churchlife Ecuadorian","churchlife Peruvian","churchlife Bolivian","churchlife Paraguayan","churchlife Chilean","churchlife Argentine","churchlife Uruguayan","fasting Armenian","fasting Georgian","fasting Cypriot","fasting Filipino","fasting African American","fasting American","homegoing African American","days Filipino","days Armenian","days Georgian","days Cypriot"],"Jewish traditions":["eye Israeli","clean Israeli","luckyfood Israeli","newclothes Israeli","debts Israeli","watchnight Israeli","henna Israeli","strings Israeli","glass Israeli","ululate Israeli","sacredfire Israeli","sharedcup Israeli","bouquet Israeli","haircut Israeli","nopraise Israeli","babyshower Israeli","babyname Israeli","comingofage Israeli","days Israeli","repast Israeli","gravevisit Israeli","leaveit Israeli","mirrors Israeli","opening Israeli","refuse Israeli","bread Israeli","coffee Israeli","cupreading Israeli","fasting Israeli","weeklymeal Israeli","onedish Israeli","takeplate Israeli","soup Israeli","sweetnews Israeli","cookout Israeli","holidaytable Israeli","handkiss Israeli","kinterms Israeli","books Israeli","cheekkiss Israeli","elders Israeli","gifts Israeli","luckynumbers Israeli","thirteen Israeli","woodknock Israeli","luckydate Israeli","wish Israeli","amulet Israeli","doorguard Israeli","newhome Israeli","reuse Israeli","harvest Israeli","lights Israeli","dayofremembrance Israeli","love Israeli","merit Israeli","pilgrimage Israeli","circledance Israeli","drum Israeli","nationaldress Israeli","headwrap Israeli","calligraphy Israeli","wethair Israeli","cureall Israeli","stones Israeli","playcards Israeli","tiles Israeli","backgammon Israeli","chess Israeli","oralhistory Israeli","bigmama Israeli"],"Sikh traditions":["merit Indian","headwrap Indian","sacredfire Indian","april Indian"],"Shinto traditions":["tree Japanese","month Japanese","watchnight Japanese","amulet Japanese","wish Japanese"],"Gullah Geechee traditions":["geechee African American","doorguard African American","bottletree African American","ghostlady African American","circledance African American","water African American"]},base=[["dead","Belief","candle","The dead come back to visit","Once a year, families get ready for relatives who have died. The belief and the welcome look alike in places an ocean apart.",{Mexican:["Día de Muertos","November 1 and 2","Families build an ofrenda with photos, marigolds, bread and the person’s favorite food."],Japanese:["Obon","Mid-August in most regions, July in some","Small fires or lanterns welcome ancestors home. Towns gather for bon odori dances."],Chinese:["Ghost Festival","15th day of the seventh lunar month","People set out food and burn paper offerings. Some places float lanterns on water."],Indian:["Pitru Paksha","A lunar fortnight, usually in September","Many Hindu families offer rice balls and water to past generations."],Korean:["Chuseok","Full moon of the eighth lunar month","Families set a table of food for their ancestors and tidy the graves."]}],["shoe","Custom","shoe","Shoes come off at the door","The street stays outside. In many homes, taking off your shoes is the first polite thing a guest does.",{Japanese:["","","You step up from the genkan in socks or slippers."],Chinese:["","","Many homes keep slippers by the door for guests."],Korean:["","","Shoes stay in the entryway, below the level of the floor."],Indian:["","","Off at many homes, and at temples too."],Turkish:["","","Hosts often keep spare slippers for visitors."],Finnish:["","","Guests leave shoes in the hallway without being asked."],"Asian American":["","","Common, but not in every home."]}],["eye","Belief","eye","A jealous look can harm you","Envy is thought to travel through a look, even one meant kindly. People use small charms to turn it away.",{Turkish:["Nazar","","A blue glass bead hangs by the door or on clothes."],Mexican:["Mal de ojo","","Babies may wear a red bracelet for protection."],Indian:["Nazar","","A dot of kajal on a child’s face spoils the perfection."]}],["tree","Belief","tree","Nature has a spirit","Forests, rivers and mountains are treated as someone, not something.",{Japanese:["Kami","","In Shinto, kami can dwell in trees, rocks and waterfalls."],Finnish:["Tapio","","In old folklore, Tapio rules the forest and hunters ask his favor."],Indian:["Ganga","","Many Hindus honor the Ganges as a goddess."],Korean:["Sanshin","","The mountain spirit has shrines at many temples."]}],["bowl","Custom","bowl","A guest never leaves hungry","Feeding a visitor is how many hosts say they’re welcome.",{Chinese:["","","Hosts keep adding food to your bowl."],Indian:["","","An old Sanskrit teaching asks hosts to treat a guest as a god."],Turkish:["","","Tea is poured almost as soon as you sit down."],Mexican:["","","Refusing a plate can take more than one try."]}],["chop","Custom","chop","Never stand chopsticks up in rice","At the table it looks like something done for the dead, so people lay their chopsticks down instead.",{Japanese:["","","It looks like the bowl of rice offered at a funeral."],Chinese:["","","It looks like incense burning for the dead."],Korean:["","","It recalls the rice set out in rites (ceremonies) for the dead."]}],["env","Custom","env","Children get new year money","Elders start the year by giving children money and good wishes.",{Japanese:["Otoshidama","January 1","It comes in small decorated envelopes."],Chinese:["Hongbao","Lunar New Year","The envelopes are red, for luck."],Korean:["Sebaetdon","Lunar New Year","Children bow deeply to elders, then receive it."],"Asian American":["","Lunar New Year","Common in Chinese, Vietnamese and Korean American families."]}],["four","Belief","four","Four is an unlucky number","In several languages, the word for four sounds like the word for death. Some buildings skip the fourth floor.",{Japanese:["","","One way to say it, shi, also means death."],Chinese:["","","Sì sounds close to sǐ, the word for death."],Korean:["","","Sa sounds like the word for death."]}],["moon","Custom","moon","The autumn moon is celebrated","The brightest full moon of the year brings families together with food made for the night.",{Japanese:["Tsukimi","","People view the moon with rice dumplings."],Chinese:["Mid-Autumn Festival","","Families share mooncakes."],Korean:["Chuseok","","Families make rice cakes called songpyeon."]}],["bath","Custom","bath","Bathing is a social event","Getting clean is only part of it. The bath is a place to rest and talk.",{Japanese:["Onsen","","You wash first, then soak in a shared hot spring."],Korean:["Jjimjilbang","","Families spend hours at a heated bathhouse."],Turkish:["Hammam","","It has long been a place to meet and talk."],Finnish:["Sauna","","Friends and family sit together in the heat."]}],["grave","Custom","fire","Candles are lit on graves","A small light on a dark night shows that someone is remembered.",{Mexican:["Día de Muertos","November 1 and 2","Families light them through the night."],Finnish:["","Christmas Eve","Cemeteries glow with candles in the snow."]}]].map(r=>({id:r[0],kind:r[1],pic:r[2],name:r[3],intro:r[4],e:{...r[5]}})),DATA={SUBCN:["Cantonese","Taishanese","Hong Kong","Macanese","Hokkien","Fuzhounese","Teochew","Hakka","Shanghainese","Sichuanese","Hunanese","Northeastern Chinese","Beijing","Hainanese"],AMER:["midnight","babyshower","bouquet","losttooth","comingofage","homecoming","harvest","halloween","freedom","love","cookout","potluck","takeplate","superbowl","fridaynight","prom","graduation","tipping","streetlights","kabaddi","doubledutch","handgames","playcards","lineup","wish","woodknock","anthem","reunion","groundhog","coffee","weeklymeal","soup","birthdaysoup","cashgift","dap","opening","thirteen","repast"],KEEP:["april","billfight","birthdaysoup","bowl","buddha","calligraphy","cashgift","choose","christmas","circledance","coffee","dashain","dead","doorgames","doublefold","drum","easter","eidadha","eidfitr","env","fasting","firstrice","glass","gravevisit","guesttea","henna","holi","holidaytable","hundred","iftar","kimchi","kinterms","lights","liondance","lny","longnoodles","luckyfood","moneydance","moon","nationaldress","newhome","nowruz","onedish","procession","raksha","rangoli","reddress","sacredfire","savings","shoe","sixty","solstice","soup","strings","teaceremony","yut","zodiac"],U:["cn","tw","jp","kr","mn","bo","hm","vn","th","la","kh","mm","my","sg","id","ph","bn","tl","in","pk","bd","np","lk","bt","mv","af","kz","uz","tm","kg","tj","ir","iq","sy","lb","jo","ps","il","sa","ye","om","ae","qa","bh","kw","tr","ge","am","az","cy"],N:{jp:["Japanese","Japan"],cn:["Chinese","China"],kr:["Korean","Korea"],tw:["Taiwanese","Taiwan"],mn:["Mongolian","Mongolia"],bo:["Tibetan","Tibet"],vn:["Vietnamese","Vietnam"],th:["Thai","Thailand"],la:["Lao","Laos"],kh:["Cambodian","Cambodia","khmer"],mm:["Burmese","Myanmar","burma"],my:["Malaysian","Malaysia","malay"],sg:["Singaporean","Singapore"],id:["Indonesian","Indonesia","bali,java,javanese,balinese"],ph:["Filipino","Philippines","filipina,pinoy"],bn:["Bruneian","Brunei"],tl:["Timorese","Timor-Leste","east timor"],hm:["Hmong","Hmong","miao"],in:["Indian","India","punjabi,tamil,bengali,gujarati,sikh"],pk:["Pakistani","Pakistan"],bd:["Bangladeshi","Bangladesh","bengali"],np:["Nepali","Nepal","nepalese"],lk:["Sri Lankan","Sri Lanka","sinhalese"],bt:["Bhutanese","Bhutan"],mv:["Maldivian","Maldives"],af:["Afghan","Afghanistan"],kz:["Kazakh","Kazakhstan"],uz:["Uzbek","Uzbekistan"],tm:["Turkmen","Turkmenistan"],kg:["Kyrgyz","Kyrgyzstan"],tj:["Tajik","Tajikistan"],ir:["Iranian","Iran","persian,persia"],iq:["Iraqi","Iraq"],sy:["Syrian","Syria"],lb:["Lebanese","Lebanon"],jo:["Jordanian","Jordan"],ps:["Palestinian","Palestine"],il:["Israeli","Israel","jewish"],sa:["Saudi","Saudi Arabia"],ye:["Yemeni","Yemen"],om:["Omani","Oman"],ae:["Emirati","United Arab Emirates","uae,dubai"],qa:["Qatari","Qatar"],bh:["Bahraini","Bahrain"],kw:["Kuwaiti","Kuwait"],tr:["Turkish","Turkey","türkiye"],ge:["Georgian","Georgia (country)"],am:["Armenian","Armenia"],az:["Azerbaijani","Azerbaijan","azeri"],cy:["Cypriot","Cyprus"],us:["American","United States","usa,america"],aa:["Asian American","Asian America","aapi"],ba:["African American","African America","black american,black,gullah,geechee"],mx:["Mexican","Mexico"],fi:["Finnish","Finland"],yor:["Yoruba","Yoruba","nigeria,nigerian"],ibo:["Igbo","Igbo","ibo,nigeria,nigerian"],hau:["Hausa","Hausa","nigeria,nigerian,niger"],efi:["Efik and Ibibio","Efik and Ibibio","ibibio,calabar,nigeria,nigerian"],aka:["Akan","Akan","ashanti,asante,fante,ghana,ghanaian,ivory coast"],ewe:["Ewe","Ewe","togo,togolese,ghana,ghanaian"],gaa:["Ga","Ga","ghana,ghanaian,accra"],fon:["Fon","Fon","benin,beninese,dahomey"],mdk:["Mandinka","Mandinka","mandingo,malinke,gambia,gambian,senegal,guinea"],wol:["Wolof","Wolof","senegal,senegalese,gambia"],ser:["Serer","Serer","senegal,senegalese"],ful:["Fulani","Fulani","fula,fulbe,guinea,guinean,senegal,nigeria"],bam:["Bambara","Bambara","bamana,mali,malian"],men:["Mende","Mende","sierra leone,sierra leonean"],tem:["Temne","Temne","sierra leone,sierra leonean"],kro:["Kru","Kru","liberia,liberian"],bal:["Balanta","Balanta","guinea-bissau,guinea bissau"],kon:["Kongo","Kongo","bakongo,congo,congolese,angola"],mbu:["Mbundu","Mbundu","angola,angolan"],til:["Bamileke","Bamileke","cameroon,cameroonian"],tik:["Tikar","Tikar","cameroon,cameroonian"],mak:["Makua","Makua","mozambique,mozambican"],mlg:["Malagasy","Madagascar"],jm:["Jamaican","Jamaica"],ht:["Haitian","Haiti"],tt:["Trinidadian and Tobagonian","Trinidad and Tobago","trini,tobago"],bb:["Barbadian","Barbados","bajan"],bs:["Bahamian","Bahamas"],cu:["Cuban","Cuba"],dr:["Dominican","Dominican Republic"],pr:["Puerto Rican","Puerto Rico","boricua"],gy:["Guyanese","Guyana"],sr:["Surinamese","Suriname"],gd:["Grenadian","Grenada","carriacou"],lc:["Saint Lucian","Saint Lucia","st lucia,st. lucia,st lucian"],vc:["Vincentian","Saint Vincent","st vincent,st. vincent,grenadines"],ag:["Antiguan and Barbudan","Antigua and Barbuda","barbuda"],kn:["Kittitian and Nevisian","Saint Kitts and Nevis","st kitts,st. kitts,nevis"],dm:["Dominican (Dominica)","Dominica"],bz:["Belizean","Belize"],mq:["Martinican","Martinique"],gp:["Guadeloupean","Guadeloupe"],cw:["Curaçaoan","Curaçao","curacao"],vi:["Virgin Islander","U.S. Virgin Islands","virgin islands,st thomas,st croix"],aw:["Aruban","Aruba"],gar:["Garifuna","Garifuna","garinagu"],eg:["Egyptian","Egypt","coptic,nubian"],ly:["Libyan","Libya"],tn:["Tunisian","Tunisia"],dz:["Algerian","Algeria","kabyle,amazigh,berber"],ma:["Moroccan","Morocco","amazigh,berber"],mr:["Mauritanian","Mauritania","moor"],eh:["Sahrawi","Western Sahara"],sd:["Sudanese","Sudan","nubian"],et:["Ethiopian","Ethiopia","amhara,oromo,tigray,habesha"],er:["Eritrean","Eritrea","tigrinya,habesha"],so:["Somali","Somalia"],dj:["Djiboutian","Djibouti","afar"],ke:["Kenyan","Kenya","kikuyu,luo,maasai,masai,swahili,samburu,kalenjin"],ug:["Ugandan","Uganda","baganda,buganda,acholi,ankole"],rw:["Rwandan","Rwanda"],bi:["Burundian","Burundi"],tz:["Tanzanian","Tanzania","maasai,masai,swahili,zanzibar,sukuma,chagga"],mw:["Malawian","Malawi","chewa"],zm:["Zambian","Zambia","bemba,lozi,tonga"],zw:["Zimbabwean","Zimbabwe","shona,ndebele"],bw:["Botswanan","Botswana","tswana,batswana,san"],na:["Namibian","Namibia","himba,herero,ovambo,san"],za:["South African","South Africa","zulu,xhosa,sotho,ndebele,venda,tsonga,afrikaner"],ls:["Basotho","Lesotho","sotho"],sz:["Swazi","Eswatini","swaziland"],ss:["South Sudanese","South Sudan","dinka,nuer"],km:["Comorian","Comoros"],mu:["Mauritian","Mauritius"],sc:["Seychellois","Seychelles"],cv:["Cape Verdean","Cape Verde","cabo verde"],st:["São Toméan","São Tomé and Príncipe","sao tome"],ga:["Gabonese","Gabon","fang"],cg:["Congolese (Brazzaville)","Republic of the Congo","congo,teke"],cf:["Central African","Central African Republic","aka,sango"],td:["Chadian","Chad"],ne:["Nigerien","Niger","tuareg"],bf:["Burkinabe","Burkina Faso","mossi"],ci:["Ivorian","Ivory Coast","côte,baoulé,cote d’ivoire"],gq:["Equatorial Guinean","Equatorial Guinea","bubi,fang"],es:["Spanish","Spain","catalan,basque,galician,andalusian,españa"],gt:["Guatemalan","Guatemala","maya,mayan"],hn:["Honduran","Honduras","lenca"],sv:["Salvadoran","El Salvador","salvadorian"],ni:["Nicaraguan","Nicaragua"],cr:["Costa Rican","Costa Rica","tico"],pa:["Panamanian","Panama","guna"],co:["Colombian","Colombia","wayuu"],ve:["Venezuelan","Venezuela"],ec:["Ecuadorian","Ecuador","quechua,kichwa"],pe:["Peruvian","Peru","quechua,inca,andean"],bol:["Bolivian","Bolivia","quechua,aymara,andean"],py:["Paraguayan","Paraguay","guarani"],cl:["Chilean","Chile","mapuche"],ar:["Argentine","Argentina","argentinian"],uy:["Uruguayan","Uruguay"],yue:["Cantonese","Guangdong","canton,guangzhou,guangdong"],tsn:["Taishanese","Taishan","toisan,toishan,hoisan"],hk:["Hong Kong","Hong Kong","hongkong,hong kong"],mo:["Macanese","Macau","macao,macau"],hok:["Hokkien","Fujian","minnan,fujianese,hokkien"],fzh:["Fuzhounese","Fuzhou","foochow,fuzhou"],teo:["Teochew","Chaozhou","chaozhou,chaoshan,teochiu"],hak:["Hakka","Hakka","hakka"],sha:["Shanghainese","Shanghai","shanghai"],sch:["Sichuanese","Sichuan","sichuan,szechuan"],xia:["Hunanese","Hunan","hunan"],dbe:["Northeastern Chinese","Northeast China","dongbei,manchuria"],bjg:["Beijing","Beijing","beijing,peking"],hai:["Hainanese","Hainan","hainan"],cnu:["Chinese American","Chinese America"],twu:["Taiwanese American","Taiwanese America"],jpu:["Japanese American","Japanese America"],kru:["Korean American","Korean America"],mnu:["Mongolian American","Mongolian America"],bou:["Tibetan American","Tibetan America"],hmu:["Hmong American","Hmong America","miao american"],vnu:["Vietnamese American","Vietnamese America"],thu:["Thai American","Thai America"],lau:["Lao American","Lao America"],khu:["Cambodian American","Cambodian America","khmer american"],mmu:["Burmese American","Burmese America","burma american"],myu:["Malaysian American","Malaysian America","malay american"],sgu:["Singaporean American","Singaporean America"],idu:["Indonesian American","Indonesian America","bali american,java american,javanese american,balinese american"],phu:["Filipino American","Filipino America","filipina american,pinoy american"],bnu:["Bruneian American","Bruneian America"],tlu:["Timorese American","Timorese America","east timor american"],inu:["Indian American","Indian America","punjabi american,tamil american,bengali american,gujarati american,sikh american"],pku:["Pakistani American","Pakistani America"],bdu:["Bangladeshi American","Bangladeshi America","bengali american"],npu:["Nepali American","Nepali America","nepalese american"],lku:["Sri Lankan American","Sri Lankan America","sinhalese american"],btu:["Bhutanese American","Bhutanese America"],mvu:["Maldivian American","Maldivian America"],afu:["Afghan American","Afghan America"],kzu:["Kazakh American","Kazakh America"],uzu:["Uzbek American","Uzbek America"],tmu:["Turkmen American","Turkmen America"],kgu:["Kyrgyz American","Kyrgyz America"],tju:["Tajik American","Tajik America"],iru:["Iranian American","Iranian America","persian american,persia american"],iqu:["Iraqi American","Iraqi America"],syu:["Syrian American","Syrian America"],lbu:["Lebanese American","Lebanese America"],jou:["Jordanian American","Jordanian America"],psu:["Palestinian American","Palestinian America"],ilu:["Israeli American","Israeli America","jewish american"],sau:["Saudi American","Saudi America"],yeu:["Yemeni American","Yemeni America"],omu:["Omani American","Omani America"],aeu:["Emirati American","Emirati America","uae american,dubai american"],qau:["Qatari American","Qatari America"],bhu:["Bahraini American","Bahraini America"],kwu:["Kuwaiti American","Kuwaiti America"],tru:["Turkish American","Turkish America","türkiye american"],geu:["Georgian American","Georgian America"],amu:["Armenian American","Armenian America"],azu:["Azerbaijani American","Azerbaijani America","azeri american"],cyu:["Cypriot American","Cypriot America"]},T:["New year","Weddings","Babies and birthdays","Farewells and ancestors","Business and community","Food and table","Manners and respect","Luck and signs","Home and spirits","Festivals","Faith and gathering","Music, dress and craft","Health and healing","Games and play","American life","Black American traditions","Asian American life","African and Caribbean roots","Latin American and Spanish traditions"],X:{dead:`ph|Undas|November 1 and 2|Families clean graves, light candles and share a meal at the cemetery.
+const BACKEND=new Promise((ok,no)=>{window.__minwaReady=ok,window.__minwaFailed=no});BACKEND.catch(()=>{});{const HOLE=/\{\{\s*([\w.]+)\s*\}\}/g,ONE=/^\{\{\s*([\w.]+)\s*\}\}$/,look=(p,sc)=>p.split(".").reduce((o,k)=>o?.[k],sc),fill=(t,sc)=>{const m=t.match(ONE);return m?look(m[1],sc):t.replace(HOLE,(_,p)=>{const v=look(p,sc);return v??""})},plan=(n,sc,out)=>{if(n.nodeType===3){const v2=fill(n.data,sc);return v2!=null&&v2!==""&&out.push({n,t:String(v2)}),out}if(n.nodeType!==1)return out;if(n.localName==="sc-if")return fill(n.getAttribute("value"),sc)&&n.childNodes.forEach(c=>plan(c,sc,out)),out;if(n.localName==="sc-for")return(fill(n.getAttribute("list"),sc)||[]).forEach(x=>{const s2=Object.create(sc);s2[n.getAttribute("as")]=x,n.childNodes.forEach(c=>plan(c,s2,out))}),out;const v={n,a:{},h:{},c:[]};for(const{name,value}of n.attributes){const x=fill(value,sc);/^ev-/.test(name)?v.h[name.slice(3)]=x:name==="ref"?v.ref=x:x!=null&&(v.a[name]=String(x))}return n.childNodes.forEach(c=>plan(c,sc,v.c)),out.push(v),out},make=v=>{const d=v.n.cloneNode(!1);if(d.__n=v.n,v.t==null)for(const{name,value}of[...d.attributes])(/^ev-|^ref$|^value$/.test(name)||value.includes("{{"))&&d.removeAttribute(name);return d},patch=(host,list)=>{let old=host.firstChild;for(const v of list){let d=old;for(;d&&d.__n!==v.n;)d=d.nextSibling;if(d)for(;old!==d;){const x=old;old=old.nextSibling,x.remove()}else host.insertBefore(d=make(v),old);if(d===old&&(old=old.nextSibling),v.t!=null){d.data!==v.t&&(d.data=v.t);continue}d.__h=v.h,v.ref&&v.ref(d);const field=d.localName==="input"||d.localName==="textarea";for(const k in v.a)field&&k==="value"?d.value!==v.a[k]&&(d.value=v.a[k]):d.getAttribute(k)!==v.a[k]&&d.setAttribute(k,v.a[k]);for(const{name}of v.n.attributes)!/^ev-|^ref$|^value$/.test(name)&&!(name in v.a)&&d.removeAttribute(name);patch(d,v.c)}for(;old;){const x=old;old=old.nextSibling,x.remove()}},DRAWN=["candle","bowl","shoe","eye","tree","moon","fire","env","tooth","chop","bath","hello"],str=(x,n)=>typeof x=="string"?x.slice(0,n):"",clean1=(id,g)=>({id,kind:g.kind==="Belief"?"Belief":"Custom",pic:DRAWN.includes(g.pic)?g.pic:"candle",name:str(g.name,80)||"Untitled",how:str(g.how,400),who:str(g.who,40)||"Unknown",scope:g.scope==="part"?"part":"all",part:str(g.part,60),src:str(g.src,200),at:+g.at||0}),HASH={explore:"explore",compare:"compare",add:"add",mine:"my-suggestions",review:"review",rules:"house-rules"},tidy=h=>{if(h=h.replace(/^#/,""),h.startsWith("culture-"))try{return{route:"culture",cul:decodeURIComponent(h.slice(8))}}catch{return{route:"explore"}}return h.startsWith("page-")?{route:"page",id:h.slice(5)}:{route:Object.keys(HASH).find(k=>HASH[k]===h)||"explore"}},newId=()=>Array.from(crypto.getRandomValues(new Uint8Array(8)),b=>b.toString(16).padStart(2,"0")).join(""),NOTE="We can’t reach saved suggestions right now. Try again in a minute.";class Base{constructor(start){this.state={route:"explore",id:"dead",cul:"",ctp:"",tp:"",n:40,q:"",f:"All",tags:[],open:"",off:{},a:"",b:"",done:!1,msg:"",kind:"Custom",pic:"candle",name:"",how:"",who:"",cq:"",scope:"",part:"",src:"",err:"",tab:"Waiting",ask:0,find:{},link:{},busy:!1,last:null,redo:"",note:"",wipe:!1,rep:"",repOpen:!1,repFor:"",repErr:"",...start,...tidy(location.hash)},this.trail=[],this.docs={},this.ok=[],this.me=null,this.admin=!1,this.db=null,this.ready=!1}setState(o){Object.assign(this.state,o),this.draw()}draw(){this.q||(this.q=!0,queueMicrotask(()=>{this.q=!1;const wide=innerWidth>=820;if(patch(document.getElementById("app"),plan2(wide,this.renderVals())),this.state.route==="explore"&&this.saw(),this.land){this.land=!1;const h=document.querySelector("#app h1");h&&(h.tabIndex=-1,h.focus({preventScroll:!0}))}}))}go(route,more){const was=this.state,m=more||{};!this.hop&&(route!==was.route||route==="page"&&m.id!==was.id||route==="culture"&&m.cul!==was.cul)&&this.mark(),route==="explore"&&!this.hop&&this.shown&&(this.deal().set(this.shown,this.last++),this.shown=""),this.hop=!1,this.land=!0,this.setState({route,msg:"",err:"",note:"",wipe:!1,repOpen:!1,fixOpen:!1,pair:null,...more||{}});const h=route==="page"?"page-"+this.state.id:route==="culture"?"culture-"+encodeURIComponent(this.state.cul):HASH[route];h&&location.hash!=="#"+h&&(location.hash=h),this.box&&(this.box.scrollTop=0),scrollTo(0,0)}deal(){if(!this.turns){const ids=base.filter(c=>c.intro&&ownN(c).length>7).map(c=>c.id),old=recent();for(let i=ids.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[ids[i],ids[j]]=[ids[j],ids[i]]}ids.sort((x,y)=>old.indexOf(x)-old.indexOf(y)),this.turns=new Map(ids.map((x,i)=>[x,i])),this.last=ids.length}return this.turns}saw(){if(this.shown)try{localStorage.setItem(RECENT,JSON.stringify([...recent().filter(x=>x!==this.shown),this.shown].slice(-60)))}catch{}}mark(){const s=this.state,e={};for(const k of["route","id","pair","cul","ctp","tags","off","open","q","tp","f","n","a","b","done","tab"])e[k]=s[k];e.y=innerWidth>=820?scrollY:this.box?this.box.scrollTop:0,this.trail.push(e),this.trail.length>60&&this.trail.shift()}visit(route,more){this.go(route,{...route==="culture"?{ctp:""}:{},...more})}put(e){const{y,route,...rest}=e;this.hop=!0,this.go(route,rest),setTimeout(()=>{this.box&&(this.box.scrollTop=y),scrollTo(0,y)})}back(){const e=this.trail.pop();e?this.put(e):this.go("explore",{tags:[],q:""}),e||(this.trail=[])}hash(){const t=tidy(location.hash);if(!(this.state.route===t.route&&(!t.id||t.id===this.state.id)&&(!t.cul||t.cul===this.state.cul))){for(let i=this.trail.length-1;i>=0;i--){const e=this.trail[i];if(e.route===t.route&&(!t.id||t.id===e.id)&&(!t.cul||t.cul===e.cul))return this.trail.length=i,this.put(e)}this.state.route==="sent"&&t.route==="add"||(this.land=!0,this.setState({...t,err:"",msg:"",note:"",repOpen:!1}),this.box&&(this.box.scrollTop=0),scrollTo(0,0))}}sug(){const ok=new Map(this.ok.map(g=>[g.id,g])),out=[];for(const uid in this.docs)for(const[id,g]of Object.entries(this.docs[uid].items||{})){if(!g||typeof g!="object")continue;const y=ok.get(id);ok.delete(id),out.push({...clean1(id,g),uid,mine:uid===this.me,...y?{...y,st:"Approved"}:{st:g.st==="Declined"?"Declined":"Waiting",why:str(g.why,80)}})}return ok.forEach(y=>out.push({...y,st:"Approved",mine:!1})),out.sort((x,y)=>y.at-x.at)}hasMine(){const d=this.docs[this.me];return!!d&&Object.keys(d.items||{}).length+Object.keys(d.reports||{}).length>0}linkParts(page,who,how){const L=((DATA.LK||{})[page]||{})[who]||[],out=[];let rest=String(how||"");for(const[t,id]of L){const i=rest.toLowerCase().indexOf(String(t).toLowerCase());if(i<0)continue;i&&out.push({t:rest.slice(0,i),plain:!0,lk:!1});const pg=DATA.P.find(p=>p[0]===id);out.push({t:rest.slice(i,i+t.length),plain:!1,lk:!0,tip:pg?"See: "+pg[3]:"",go:()=>this.go("page",{id})}),rest=rest.slice(i+t.length)}return rest&&out.push({t:rest,plain:!0,lk:!1}),out}myReports(){const d=this.docs[this.me];return Object.entries(d&&d.reports||{}).filter(([,x])=>x&&typeof x=="object").map(([id,x])=>({id,name:str(x.name,80),note:str(x.note,400),at:+x.at||0,done:!!x.done})).sort((x,y)=>y.at-x.at)}reports(){const out=[];for(const uid in this.docs)for(const[id,x]of Object.entries(this.docs[uid].reports||{}))x&&!x.done&&out.push({id,uid,page:str(x.page,60),name:str(x.name,80),note:str(x.note,400),at:+x.at||0});return out.sort((x,y)=>y.at-x.at)}mineRef(){return this.db&&this.me?this.db.doc("sug/"+this.me):null}why(e){return!this.db||!this.me?"You need to sign in to send this.":"It didn’t send. Check your connection and try again."}async putMine(o){const ref=this.mineRef();if(!ref)throw{};return(await ref.get()).exists?ref.update(o):ref.set(o)}async submit(g){if(!this.me)return this.later({t:"sug",g,redo:this.state.redo||""});const s=this.state;if(this.sug().filter(x=>x.mine&&x.st==="Waiting").length>=10)return this.setState({err:"You have 10 suggestions waiting. Give the admin time to catch up."});const id=s.redo&&this.sug().some(x=>x.mine&&x.id===s.redo&&x.st!=="Approved")?s.redo:newId();this.setState({busy:!0,err:""});try{await this.putMine({items:{[id]:{...g,st:"Waiting",why:"",at:Date.now()}}}),this.setState({busy:!1,last:g,redo:"",name:"",how:"",who:"",cq:"",scope:"",part:"",src:"",kind:"Custom",pic:"candle"}),this.go("sent")}catch(e){this.setState({busy:!1,err:this.why(e)})}}async report(page){const note=this.state.rep.trim();if(!note)return this.setState({repErr:"Say what’s wrong first."});if(!this.state.busy){if(!this.me)return this.later({t:"rep",page:{id:page.id,name:page.name},note});this.setState({busy:!0});try{await this.putMine({reports:{[newId()]:{page:page.id,name:page.name,note,at:Date.now(),done:!1}}}),this.setState({busy:!1,repOpen:!1,fixOpen:!1,repFor:page.id,rep:""}),this.go("got",{gotNote:note})}catch(e){this.setState({busy:!1,repErr:this.why(e)})}}}async act(f){if(!this.state.busy){this.setState({busy:!0,note:""});try{await f(),this.setState({busy:!1,ask:0})}catch{this.setState({busy:!1,note:"That didn’t save. Try again."})}}}approve(g,link){const{kind,pic,name,how,who,scope,part,src,at}=g;return this.act(()=>this.db.doc("approved/"+g.id).set({kind,pic,name,how,who,scope,part,src,at,link,okAt:Date.now()}))}decline(g,why){return this.act(()=>this.db.doc("sug/"+g.uid).update({items:{[g.id]:{st:"Declined",why}}}))}undo(g){return this.act(async()=>{if(g.st==="Approved"){const own=this.docs[g.uid];if(!g.uid||!own){const{kind,pic,name,how,who,scope,part,src,at}=g;await this.putMine({items:{[g.id]:{kind,pic,name,how,who,scope,part,src,at,st:"Waiting",why:""}}})}await this.db.doc("approved/"+g.id).delete()}else await this.db.doc("sug/"+g.uid).update({items:{[g.id]:{st:"Waiting",why:""}}})})}reportDone(x){return this.act(()=>this.db.doc("sug/"+x.uid).update({reports:{[x.id]:{done:!0}}}))}dropItem(id){return this.act(async()=>{const ref=this.mineRef(),d=JSON.parse(JSON.stringify((await ref.get()).data()||{}));d.items&&delete d.items[id],await ref.set(d)})}wipe(){return this.act(async()=>{await this.mineRef().delete(),this.setState({wipe:!1}),await(await BACKEND).forget()})}later(p){try{localStorage.setItem("minwa-pending",JSON.stringify({...p,at:Date.now()}))}catch{}this.setState({busy:!0,err:"",repErr:"",note:""}),addEventListener("pageshow",e=>{e.persisted&&(this.setState({busy:!1}),this.restore())},{once:!0}),this.signIn().then(()=>this.setState({busy:!1}))}restore(){let p=null;try{p=JSON.parse(localStorage.getItem("minwa-pending")),localStorage.removeItem("minwa-pending")}catch{}if(!p||!(Date.now()-p.at<36e5))return;const m="You didn’t finish signing in, so this hasn’t been sent yet. Your words are still here.";if(p.t==="sug"&&p.g){const g=p.g;this.go("add",{kind:g.kind==="Belief"?"Belief":"Custom",pic:str(g.pic,20)||"candle",name:str(g.name,80),how:str(g.how,400),who:str(g.who,40),scope:g.scope==="part"?"part":"all",part:str(g.part,60),src:str(g.src,200),redo:str(p.redo,40)}),this.setState({err:m})}else if(p.t==="rep"&&p.page){const id=str(p.page.id,60);id==="add"?(this.go("add"),this.setState({fixOpen:!0,rep:str(p.note,400),repErr:m})):(this.go("page",{id}),this.setState({repOpen:!0,rep:str(p.note,400),repErr:m}))}}resume(){history.replaceState&&/[?&]in=1/.test(location.search)&&history.replaceState(null,"",location.pathname+location.hash);let p=null;try{p=JSON.parse(localStorage.getItem("minwa-pending")),localStorage.removeItem("minwa-pending")}catch{}!p||!(Date.now()-p.at<36e5)||(p.t==="sug"&&p.g?(this.setState({redo:str(p.redo,40)}),this.submit(p.g)):p.t==="rep"&&p.page&&(this.setState({rep:str(p.note,400)}),this.report(p.page)))}async signIn(){this.setState({note:"",err:"",repErr:""});try{return await(await BACKEND).signIn(),!0}catch(e){const c=e&&e.code||"",m=/popup-closed|cancelled-popup/.test(c)?"You closed the sign-in window. Try again when you’re ready.":/popup-blocked/.test(c)?"Your browser blocked the sign-in window. Allow pop-ups for this site, then try again.":"Sign-in didn’t work. Check your connection and try again.";return this.setState({note:m,err:m,repErr:m}),!1}}async signOut(){try{await(await BACKEND).signOut(),this.go("explore")}catch{this.setState({note:"That didn’t work. Try again."})}}async connect(){let api;try{api=await BACKEND}catch{return this.setState({note:NOTE})}const db=this.db=api.db;let stop=[];const bad=()=>this.setState({note:NOTE});db.collection("approved").onSnapshot(sn=>{this.ok=sn.docs.map(d=>{const g=d.data();return{...clean1(d.id,g),link:str(g.link,60)||"new",okAt:+g.okAt||0}}),this.draw()},bad),api.onUser(u=>{stop.forEach(f=>f()),stop=[],this.docs={},this.me=u?u.uid:null,this.email=u?u.email:"",this.admin=!!(u&&u.admin),this.admin?stop.push(db.collection("sug").onSnapshot(sn=>{this.docs={},sn.docs.forEach(d=>{this.docs[d.id]=d.data()}),this.draw()},bad)):u&&stop.push(db.doc("sug/"+u.uid).onSnapshot(d=>{this.docs=d.exists?{[u.uid]:d.data()}:{},this.draw()},bad)),this.draw(),setTimeout(()=>u?this.resume():this.restore(),0)})}}const plan2=(wide,vals)=>{const out=[];return document.getElementById(wide?"t1":"t0").content.childNodes.forEach(n=>plan(n,vals,out)),out},C0=[{a:"Japanese",p:"Japan",k:["japan"]},{a:"Mexican",p:"Mexico",k:["mexico"]},{a:"Indian",p:"India",k:["india"]},{a:"Chinese",p:"China",k:["china"]},{a:"Turkish",p:"Turkey",k:["turkey","türkiye"]},{a:"Finnish",p:"Finland",k:["finland"]},{a:"Korean",p:"Korea",k:["korea","south korea"]},{a:"Asian American",p:"Asian American",k:[]}],G={"Asian cultures":["Chinese","Taiwanese","Japanese","Korean","Mongolian","Tibetan","Hmong","Vietnamese","Thai","Lao","Cambodian","Burmese","Malaysian","Singaporean","Indonesian","Filipino","Bruneian","Timorese","Indian","Pakistani","Bangladeshi","Nepali","Sri Lankan","Bhutanese","Maldivian","Afghan","Kazakh","Uzbek","Turkmen","Kyrgyz","Tajik","Iranian","Iraqi","Syrian","Lebanese","Jordanian","Palestinian","Israeli","Saudi","Yemeni","Omani","Emirati","Qatari","Bahraini","Kuwaiti","Turkish","Georgian","Armenian","Azerbaijani","Cypriot","Asian American"],"East Asian cultures":["Chinese","Taiwanese","Japanese","Korean","Mongolian","Tibetan","Hmong"],"Southeast Asian cultures":["Vietnamese","Thai","Lao","Cambodian","Burmese","Malaysian","Singaporean","Indonesian","Filipino","Bruneian","Timorese","Hmong"],"South Asian cultures":["Indian","Pakistani","Bangladeshi","Nepali","Sri Lankan","Bhutanese","Maldivian","Afghan"],"Central Asian cultures":["Kazakh","Uzbek","Turkmen","Kyrgyz","Tajik","Afghan","Mongolian"],"West Asian and Middle Eastern cultures":["Iranian","Iraqi","Syrian","Lebanese","Jordanian","Palestinian","Israeli","Saudi","Yemeni","Omani","Emirati","Qatari","Bahraini","Kuwaiti","Turkish","Georgian","Armenian","Azerbaijani","Cypriot"],"Asian American cultures":["Asian American","Chinese American","Taiwanese American","Japanese American","Korean American","Mongolian American","Tibetan American","Hmong American","Vietnamese American","Thai American","Lao American","Cambodian American","Burmese American","Malaysian American","Singaporean American","Indonesian American","Filipino American","Bruneian American","Timorese American","Indian American","Pakistani American","Bangladeshi American","Nepali American","Sri Lankan American","Bhutanese American","Maldivian American","Afghan American","Kazakh American","Uzbek American","Turkmen American","Kyrgyz American","Tajik American","Iranian American","Iraqi American","Syrian American","Lebanese American","Jordanian American","Palestinian American","Israeli American","Saudi American","Yemeni American","Omani American","Emirati American","Qatari American","Bahraini American","Kuwaiti American","Turkish American","Georgian American","Armenian American","Azerbaijani American","Cypriot American"],"American cultures":["American","African American","Asian American","Chinese American","Taiwanese American","Japanese American","Korean American","Mongolian American","Tibetan American","Hmong American","Vietnamese American","Thai American","Lao American","Cambodian American","Burmese American","Malaysian American","Singaporean American","Indonesian American","Filipino American","Bruneian American","Timorese American","Indian American","Pakistani American","Bangladeshi American","Nepali American","Sri Lankan American","Bhutanese American","Maldivian American","Afghan American","Kazakh American","Uzbek American","Turkmen American","Kyrgyz American","Tajik American","Iranian American","Iraqi American","Syrian American","Lebanese American","Jordanian American","Palestinian American","Israeli American","Saudi American","Yemeni American","Omani American","Emirati American","Qatari American","Bahraini American","Kuwaiti American","Turkish American","Georgian American","Armenian American","Azerbaijani American","Cypriot American"],"Black American ancestors":["Yoruba","Igbo","Hausa","Efik and Ibibio","Akan","Ewe","Ga","Fon","Mandinka","Wolof","Serer","Fulani","Bambara","Mende","Temne","Kru","Balanta","Kongo","Mbundu","Bamileke","Tikar","Makua","Malagasy"],"African cultures":["Yoruba","Igbo","Hausa","Efik and Ibibio","Akan","Ewe","Ga","Fon","Mandinka","Wolof","Serer","Fulani","Bambara","Mende","Temne","Kru","Balanta","Kongo","Mbundu","Bamileke","Tikar","Makua","Malagasy","Kenyan","Ugandan","Rwandan","Burundian","Tanzanian","Malawian","Zambian","Zimbabwean","Botswanan","Namibian","South African","Basotho","Swazi","South Sudanese","Comorian","Mauritian","Seychellois","Cape Verdean","São Toméan","Gabonese","Congolese (Brazzaville)","Central African","Chadian","Nigerien","Burkinabe","Ivorian","Equatorial Guinean","Ethiopian","Eritrean","Somali","Djiboutian","Egyptian","Libyan","Tunisian","Algerian","Moroccan","Mauritanian","Sahrawi","Sudanese"],"Caribbean cultures":["Jamaican","Trinidadian and Tobagonian","Barbadian","Bahamian","Guyanese","Grenadian","Saint Lucian","Vincentian","Antiguan and Barbudan","Kittitian and Nevisian","Dominican (Dominica)","Belizean","Virgin Islander","Cuban","Dominican","Puerto Rican","Haitian","Surinamese","Martinican","Guadeloupean","Curaçaoan","Aruban","Garifuna"],"African diaspora cultures":["African American","Jamaican","Trinidadian and Tobagonian","Barbadian","Bahamian","Guyanese","Grenadian","Saint Lucian","Vincentian","Antiguan and Barbudan","Kittitian and Nevisian","Dominican (Dominica)","Belizean","Virgin Islander","Cuban","Dominican","Puerto Rican","Haitian","Surinamese","Martinican","Guadeloupean","Curaçaoan","Aruban","Garifuna"],"Spanish-speaking cultures":["Spanish","Mexican","Guatemalan","Honduran","Salvadoran","Nicaraguan","Costa Rican","Panamanian","Colombian","Venezuelan","Ecuadorian","Peruvian","Bolivian","Paraguayan","Chilean","Argentine","Uruguayan","Cuban","Dominican","Puerto Rican","Equatorial Guinean"],"European cultures":["Finnish","Spanish","Turkish","Greek","Georgian","Armenian","Cypriot"],"Latin American cultures":["Mexican","Guatemalan","Honduran","Salvadoran","Nicaraguan","Costa Rican","Panamanian","Colombian","Venezuelan","Ecuadorian","Peruvian","Bolivian","Paraguayan","Chilean","Argentine","Uruguayan","Cuban","Dominican","Puerto Rican"],"Chinese cultures":["Chinese","Taiwanese","Cantonese","Taishanese","Hong Kong","Macanese","Hokkien","Fuzhounese","Teochew","Hakka","Shanghainese","Sichuanese","Hunanese","Northeastern Chinese","Beijing","Hainanese"]},FA={"Muslim traditions":["iftar Saudi","iftar Emirati","iftar Qatari","iftar Kuwaiti","iftar Bahraini","iftar Omani","iftar Yemeni","iftar Iraqi","iftar Syrian","iftar Lebanese","iftar Jordanian","iftar Palestinian","iftar Turkish","iftar Iranian","iftar Afghan","iftar Tajik","iftar Uzbek","iftar Turkmen","iftar Kazakh","iftar Kyrgyz","iftar Azerbaijani","iftar Pakistani","iftar Indian","iftar Bangladeshi","iftar Indonesian","iftar Malaysian","iftar Singaporean","iftar Bruneian","iftar Maldivian","iftar Filipino","iftar Thai","iftar Cambodian","iftar Burmese","iftar Sri Lankan","iftar African American","iftar Asian American","iftar Mandinka","iftar Wolof","iftar Fulani","iftar Bambara","iftar Hausa","iftar Temne","iftar Mende","iftar Yoruba","iftar Somali","iftar Djiboutian","iftar Comorian","iftar Chadian","iftar Nigerien","iftar Egyptian","iftar Libyan","iftar Tunisian","iftar Algerian","iftar Moroccan","iftar Mauritanian","iftar Sahrawi","iftar Sudanese","eidfitr Saudi","eidfitr Emirati","eidfitr Qatari","eidfitr Kuwaiti","eidfitr Bahraini","eidfitr Omani","eidfitr Yemeni","eidfitr Iraqi","eidfitr Syrian","eidfitr Lebanese","eidfitr Jordanian","eidfitr Palestinian","eidfitr Turkish","eidfitr Iranian","eidfitr Azerbaijani","eidfitr Afghan","eidfitr Uzbek","eidfitr Tajik","eidfitr Turkmen","eidfitr Kazakh","eidfitr Kyrgyz","eidfitr Pakistani","eidfitr Indian","eidfitr Bangladeshi","eidfitr Sri Lankan","eidfitr Nepali","eidfitr Filipino","eidfitr Thai","eidfitr Cambodian","eidfitr Burmese","eidfitr Indonesian","eidfitr Malaysian","eidfitr Singaporean","eidfitr Bruneian","eidfitr Maldivian","eidfitr Chinese","eidfitr African American","eidfitr Asian American","eidfitr Mandinka","eidfitr Wolof","eidfitr Fulani","eidfitr Bambara","eidfitr Temne","eidfitr Mende","eidfitr Yoruba","eidfitr Serer","eidfitr Hausa","eidfitr Guyanese","eidfitr Trinidadian and Tobagonian","eidfitr Surinamese","eidfitr Somali","eidfitr Djiboutian","eidfitr Tanzanian","eidfitr Comorian","eidfitr Mauritian","eidfitr Chadian","eidfitr Nigerien","eidfitr Burkinabe","eidfitr Egyptian","eidfitr Libyan","eidfitr Tunisian","eidfitr Algerian","eidfitr Moroccan","eidfitr Mauritanian","eidfitr Sahrawi","eidfitr Sudanese","eidadha Saudi","eidadha Emirati","eidadha Qatari","eidadha Kuwaiti","eidadha Bahraini","eidadha Omani","eidadha Yemeni","eidadha Iraqi","eidadha Syrian","eidadha Lebanese","eidadha Jordanian","eidadha Palestinian","eidadha Turkish","eidadha Iranian","eidadha Azerbaijani","eidadha Afghan","eidadha Uzbek","eidadha Tajik","eidadha Turkmen","eidadha Kazakh","eidadha Kyrgyz","eidadha Pakistani","eidadha Indian","eidadha Bangladeshi","eidadha Indonesian","eidadha Malaysian","eidadha Bruneian","eidadha Singaporean","eidadha Maldivian","eidadha Filipino","eidadha African American","eidadha Asian American","eidadha Mandinka","eidadha Wolof","eidadha Bambara","eidadha Fulani","eidadha Hausa","eidadha Yoruba","eidadha Temne","eidadha Mende","eidadha Serer","eidadha Somali","eidadha Djiboutian","eidadha Comorian","eidadha Chadian","eidadha Nigerien","eidadha Burkinabe","eidadha Egyptian","eidadha Libyan","eidadha Tunisian","eidadha Algerian","eidadha Moroccan","eidadha Mauritanian","eidadha Sahrawi","eidadha Sudanese","ramdrum Turkish","ramdrum Syrian","ramdrum Lebanese","ramdrum Jordanian","ramdrum Palestinian","ramdrum Iraqi","ramdrum Saudi","ramdrum Yemeni","ramdrum Emirati","ramdrum Kuwaiti","ramdrum Bahraini","ramdrum Bangladeshi","ramdrum Indian","ramdrum Pakistani","ramdrum Indonesian","ramdrum Egyptian","ashura Iranian","ashura Iraqi","ashura Lebanese","ashura Bahraini","ashura Kuwaiti","ashura Pakistani","ashura Indian","ashura Azerbaijani","ashura Afghan","ashura Bangladeshi","ashura Turkish","jinn Saudi","jinn Emirati","jinn Qatari","jinn Kuwaiti","jinn Bahraini","jinn Omani","jinn Yemeni","jinn Iraqi","jinn Syrian","jinn Lebanese","jinn Jordanian","jinn Palestinian","jinn Iranian","jinn Afghan","jinn Pakistani","jinn Bangladeshi","jinn Turkish","jinn Azerbaijani","jinn Indonesian","jinn Malaysian","jinn Bruneian","jinn Maldivian","jinn Uzbek","jinn Tajik","jinn Kazakh","jinn Kyrgyz","jinn Turkmen","jinn Somali","jinn Djiboutian","jinn Egyptian","jinn Libyan","jinn Tunisian","jinn Algerian","jinn Moroccan","jinn Mauritanian","jinn Sahrawi","jinn Sudanese","cupping Saudi","cupping Emirati","cupping Yemeni","cupping Iraqi","cupping Malaysian","cupping Pakistani","cupping Iranian","books Saudi","books Iranian","books Afghan","books Indonesian","books Malaysian","books Turkish","books Bruneian","haircut Pakistani","haircut Bangladeshi","haircut Indonesian","haircut Malaysian","haircut Bruneian","haircut Maldivian","haircut Saudi","haircut Emirati","haircut Qatari","haircut Kuwaiti","haircut Bahraini","haircut Omani","haircut Yemeni","haircut Jordanian","haircut Iraqi","pilgrimage Saudi","pilgrimage Iraqi","pilgrimage Iranian","merit Pakistani","merit Bangladeshi","merit Saudi","merit Emirati","merit Qatari","merit Kuwaiti","merit Iranian","merit Turkish","merit Indonesian","merit Malaysian","fasting Saudi","fasting Emirati","fasting Qatari","fasting Kuwaiti","fasting Bahraini","fasting Omani","fasting Yemeni","fasting Iraqi","fasting Syrian","fasting Lebanese","fasting Jordanian","fasting Palestinian","fasting Turkish","fasting Iranian","fasting Afghan","fasting Pakistani","fasting Bangladeshi","fasting Azerbaijani","fasting Uzbek","fasting Tajik","fasting Turkmen","fasting Kazakh","fasting Kyrgyz","fasting Indonesian","fasting Malaysian","fasting Bruneian","fasting Maldivian","fasting Singaporean"],"Buddhist traditions":["dead Japanese","dead Chinese","dead Thai","dead Lao","dead Cambodian","dead Vietnamese","buddha Korean","buddha Japanese","buddha Chinese","buddha Taiwanese","buddha Vietnamese","buddha Sri Lankan","buddha Thai","buddha Lao","buddha Cambodian","buddha Burmese","buddha Nepali","buddha Indian","buddha Singaporean","buddha Malaysian","buddha Indonesian","buddha Bhutanese","buddha Tibetan","buddha Bangladeshi","buddha Mongolian","days Japanese","days Korean","days Chinese","days Taiwanese","days Vietnamese","days Tibetan","days Bhutanese","days Thai","days Cambodian","days Burmese","days Sri Lankan","merit Thai","merit Lao","merit Burmese","merit Cambodian","merit Sri Lankan","merit Nepali","merit Bhutanese","merit Tibetan","prayerflags Tibetan","prayerflags Bhutanese","prayerflags Nepali","altar Japanese","comingofage Burmese","comingofage Thai","comingofage Lao","comingofage Cambodian","lights Lao","lights Burmese","lights Sri Lankan","lights Korean","lights Japanese"],"Hindu traditions":["dead Indian","dead Nepali","tree Indian","tree Nepali","bowl Indian","sacredfire Indian","sacredfire Nepali","sacredfire Bangladeshi","holi Indian","holi Nepali","holi Bangladeshi","holi Pakistani","holi Sri Lankan","holi Singaporean","holi Malaysian","holi Asian American","holi Guyanese","holi Trinidadian and Tobagonian","holi Surinamese","raksha Indian","raksha Nepali","raksha Bangladeshi","raksha Asian American","dashain Indian","dashain Nepali","dashain Bangladeshi","dashain Indonesian","dashain Sri Lankan","lights Indian","lights Nepali","lights Bangladeshi","lights Pakistani","lights Singaporean","lights Malaysian","lights Sri Lankan","haircut Indian","haircut Nepali","firstrice Indian","firstrice Nepali","firstrice Bangladeshi","rangoli Indian","rangoli Nepali","rangoli Sri Lankan","rangoli Bangladeshi","rangoli Singaporean","rangoli Malaysian","days Indian","days Nepali"],"Christian traditions":["dead Filipino","grave Armenian","grave Georgian","grave Filipino","grave Cypriot","christmas Filipino","christmas American","christmas African American","christmas Asian American","christmas Korean","christmas Japanese","christmas Indian","christmas Sri Lankan","christmas Pakistani","christmas Bangladeshi","christmas Lebanese","christmas Syrian","christmas Jordanian","christmas Palestinian","christmas Iraqi","christmas Armenian","christmas Georgian","christmas Cypriot","christmas Indonesian","christmas Timorese","christmas Singaporean","christmas Vietnamese","christmas Chinese","christmas Igbo","christmas Ewe","christmas Efik and Ibibio","christmas Kongo","christmas Mbundu","christmas Kru","christmas Malagasy","christmas Yoruba","christmas Akan","christmas Ga","christmas Egyptian","christmas Ethiopian","christmas Eritrean","christmas Spanish","christmas Argentine","christmas Macanese","christmas Jamaican","christmas Trinidadian and Tobagonian","christmas Barbadian","christmas Bahamian","christmas Guyanese","christmas Grenadian","christmas Saint Lucian","christmas Vincentian","christmas Antiguan and Barbudan","christmas Kittitian and Nevisian","christmas Dominican (Dominica)","christmas Belizean","christmas Virgin Islander","christmas Cuban","christmas Dominican","christmas Puerto Rican","christmas Haitian","christmas Surinamese","christmas Martinican","christmas Guadeloupean","christmas Curaçaoan","christmas Aruban","christmas Garifuna","christmas Kenyan","christmas Ugandan","christmas Rwandan","christmas Burundian","christmas Tanzanian","christmas Malawian","christmas Zambian","christmas Zimbabwean","christmas Botswanan","christmas Namibian","christmas South African","christmas Basotho","christmas Swazi","christmas South Sudanese","christmas Comorian","christmas Mauritian","christmas Seychellois","christmas Cape Verdean","christmas São Toméan","christmas Gabonese","christmas Congolese (Brazzaville)","christmas Central African","christmas Chadian","christmas Nigerien","christmas Burkinabe","christmas Ivorian","christmas Equatorial Guinean","christmas Mexican","christmas Guatemalan","christmas Honduran","christmas Salvadoran","christmas Nicaraguan","christmas Costa Rican","christmas Panamanian","christmas Colombian","christmas Venezuelan","christmas Ecuadorian","christmas Peruvian","christmas Bolivian","christmas Paraguayan","christmas Chilean","christmas Uruguayan","easter American","easter African American","easter Armenian","easter Georgian","easter Cypriot","easter Lebanese","easter Syrian","easter Jordanian","easter Palestinian","easter Iraqi","easter Filipino","easter Indian","watchnight African American","watchnight American","churchlife African American","churchlife Korean","churchlife Asian American","churchlife Filipino","churchlife Armenian","churchlife Georgian","churchlife American","churchlife Timorese","churchlife Lebanese","churchlife Igbo","churchlife Yoruba","churchlife Akan","churchlife Ga","churchlife Ewe","churchlife Efik and Ibibio","churchlife Kongo","churchlife Mbundu","churchlife Kru","churchlife Bamileke","churchlife Spanish","churchlife Venezuelan","churchlife Jamaican","churchlife Trinidadian and Tobagonian","churchlife Barbadian","churchlife Bahamian","churchlife Guyanese","churchlife Grenadian","churchlife Saint Lucian","churchlife Vincentian","churchlife Antiguan and Barbudan","churchlife Kittitian and Nevisian","churchlife Dominican (Dominica)","churchlife Belizean","churchlife Virgin Islander","churchlife Cuban","churchlife Dominican","churchlife Puerto Rican","churchlife Haitian","churchlife Surinamese","churchlife Martinican","churchlife Guadeloupean","churchlife Curaçaoan","churchlife Aruban","churchlife Garifuna","churchlife Kenyan","churchlife Ugandan","churchlife Rwandan","churchlife Burundian","churchlife Tanzanian","churchlife Malawian","churchlife Zambian","churchlife Zimbabwean","churchlife Botswanan","churchlife Namibian","churchlife South African","churchlife Basotho","churchlife Swazi","churchlife South Sudanese","churchlife Comorian","churchlife Mauritian","churchlife Seychellois","churchlife Cape Verdean","churchlife São Toméan","churchlife Gabonese","churchlife Congolese (Brazzaville)","churchlife Central African","churchlife Chadian","churchlife Nigerien","churchlife Burkinabe","churchlife Ivorian","churchlife Equatorial Guinean","churchlife Mexican","churchlife Guatemalan","churchlife Honduran","churchlife Salvadoran","churchlife Nicaraguan","churchlife Costa Rican","churchlife Panamanian","churchlife Colombian","churchlife Ecuadorian","churchlife Peruvian","churchlife Bolivian","churchlife Paraguayan","churchlife Chilean","churchlife Argentine","churchlife Uruguayan","fasting Armenian","fasting Georgian","fasting Cypriot","fasting Filipino","fasting African American","fasting American","homegoing African American","days Filipino","days Armenian","days Georgian","days Cypriot"],"Jewish traditions":["eye Israeli","clean Israeli","luckyfood Israeli","newclothes Israeli","debts Israeli","watchnight Israeli","henna Israeli","strings Israeli","glass Israeli","ululate Israeli","sacredfire Israeli","sharedcup Israeli","haircut Israeli","nopraise Israeli","babyshower Israeli","babyname Israeli","comingofage Israeli","days Israeli","repast Israeli","gravevisit Israeli","leaveit Israeli","mirrors Israeli","opening Israeli","refuse Israeli","bread Israeli","coffee Israeli","cupreading Israeli","fasting Israeli","weeklymeal Israeli","onedish Israeli","takeplate Israeli","soup Israeli","sweetnews Israeli","cookout Israeli","holidaytable Israeli","handkiss Israeli","kinterms Israeli","books Israeli","cheekkiss Israeli","elders Israeli","gifts Israeli","luckynumbers Israeli","thirteen Israeli","woodknock Israeli","luckydate Israeli","wish Israeli","amulet Israeli","doorguard Israeli","newhome Israeli","reuse Israeli","harvest Israeli","lights Israeli","dayofremembrance Israeli","love Israeli","merit Israeli","pilgrimage Israeli","circledance Israeli","drum Israeli","nationaldress Israeli","headwrap Israeli","calligraphy Israeli","wethair Israeli","cureall Israeli","stones Israeli","playcards Israeli","tiles Israeli","backgammon Israeli","chess Israeli","oralhistory Israeli","bigmama Israeli"],"Sikh traditions":["merit Indian","headwrap Indian","sacredfire Indian","april Indian"],"Shinto traditions":["tree Japanese","month Japanese","watchnight Japanese","amulet Japanese","wish Japanese"],"Gullah Geechee traditions":["geechee African American","doorguard African American","bottletree African American","ghostlady African American","circledance African American","water African American"]},base=[["dead","Belief","candle","The dead come back to visit","Once a year, families get ready for relatives who have died. The belief and the welcome look alike in places an ocean apart.",{Mexican:["Día de Muertos","November 1 and 2","Families build an ofrenda with photos, marigolds, bread and the person’s favorite food."],Japanese:["Obon","Mid-August in most regions, July in some","Small fires or lanterns welcome ancestors home. Towns gather for bon odori dances."],Chinese:["Ghost Festival","15th day of the seventh lunar month","People set out food and burn paper offerings. Some places float lanterns on water."],Indian:["Pitru Paksha","A lunar fortnight, usually in September","Many Hindu families offer rice balls and water to past generations."],Korean:["Chuseok","Full moon of the eighth lunar month","Families set a table of food for their ancestors and tidy the graves."]}],["shoe","Custom","shoe","Shoes come off at the door","The street stays outside. In many homes, taking off your shoes is the first polite thing a guest does.",{Japanese:["","","You step up from the genkan in socks or slippers."],Chinese:["","","Many homes keep slippers by the door for guests."],Korean:["","","Shoes stay in the entryway, below the level of the floor."],Indian:["","","Off at many homes, and at temples too."],Turkish:["","","Hosts often keep spare slippers for visitors."],Finnish:["","","Guests leave shoes in the hallway without being asked."],"Asian American":["","","Common, but not in every home."]}],["eye","Belief","eye","A jealous look can harm you","Envy is thought to travel through a look, even one meant kindly. People use small charms to turn it away.",{Turkish:["Nazar","","A blue glass bead hangs by the door or on clothes."],Mexican:["Mal de ojo","","Babies may wear a red bracelet for protection."],Indian:["Nazar","","A dot of kajal on a child’s face spoils the perfection."]}],["tree","Belief","tree","Nature has a spirit","Forests, rivers and mountains are treated as someone, not something.",{Japanese:["Kami","","In Shinto, kami can dwell in trees, rocks and waterfalls."],Finnish:["Tapio","","In old folklore, Tapio rules the forest and hunters ask his favor."],Indian:["Ganga","","Many Hindus honor the Ganges as a goddess."],Korean:["Sanshin","","The mountain spirit has shrines at many temples."]}],["bowl","Custom","bowl","A guest never leaves hungry","Feeding a visitor is how many hosts say they’re welcome.",{Chinese:["","","Hosts keep adding food to your bowl."],Indian:["","","An old Sanskrit teaching asks hosts to treat a guest as a god."],Turkish:["","","Tea is poured almost as soon as you sit down."],Mexican:["","","Refusing a plate can take more than one try."]}],["chop","Custom","chop","Never stand chopsticks up in rice","At the table it looks like something done for the dead, so people lay their chopsticks down instead.",{Japanese:["","","It looks like the bowl of rice offered at a funeral."],Chinese:["","","It looks like incense burning for the dead."],Korean:["","","It recalls the rice set out in rites (ceremonies) for the dead."]}],["env","Custom","env","Children get new year money","Elders start the year by giving children money and good wishes.",{Japanese:["Otoshidama","January 1","It comes in small decorated envelopes."],Chinese:["Hongbao","Lunar New Year","The envelopes are red, for luck."],Korean:["Sebaetdon","Lunar New Year","Children bow deeply to elders, then receive it."],"Asian American":["","Lunar New Year","Common in Chinese, Vietnamese and Korean American families."]}],["four","Belief","four","Four is an unlucky number","In several languages, the word for four sounds like the word for death. Some buildings skip the fourth floor.",{Japanese:["","","One way to say it, shi, also means death."],Chinese:["","","Sì sounds close to sǐ, the word for death."],Korean:["","","Sa sounds like the word for death."]}],["moon","Custom","moon","The autumn moon is celebrated","The brightest full moon of the year brings families together with food made for the night.",{Japanese:["Tsukimi","","People view the moon with rice dumplings."],Chinese:["Mid-Autumn Festival","","Families share mooncakes."],Korean:["Chuseok","","Families make rice cakes called songpyeon."]}],["bath","Custom","bath","Bathing is a social event","Getting clean is only part of it. The bath is a place to rest and talk.",{Japanese:["Onsen","","You wash first, then soak in a shared hot spring."],Korean:["Jjimjilbang","","Families spend hours at a heated bathhouse."],Turkish:["Hammam","","It has long been a place to meet and talk."],Finnish:["Sauna","","Friends and family sit together in the heat."]}],["grave","Custom","fire","Candles are lit on graves","A small light on a dark night shows that someone is remembered.",{Mexican:["Día de Muertos","November 1 and 2","Families light them through the night."],Finnish:["","Christmas Eve","Cemeteries glow with candles in the snow."]}]].map(r=>({id:r[0],kind:r[1],pic:r[2],name:r[3],intro:r[4],e:{...r[5]}})),DATA={SUBCN:["Cantonese","Taishanese","Hong Kong","Macanese","Hokkien","Fuzhounese","Teochew","Hakka","Shanghainese","Sichuanese","Hunanese","Northeastern Chinese","Beijing","Hainanese"],AMER:["midnight","babyshower","bouquet","losttooth","comingofage","homecoming","harvest","halloween","freedom","love","cookout","potluck","takeplate","superbowl","fridaynight","prom","graduation","tipping","streetlights","kabaddi","doubledutch","handgames","playcards","lineup","wish","woodknock","anthem","reunion","groundhog","coffee","weeklymeal","soup","birthdaysoup","cashgift","dap","opening","thirteen","repast"],KEEP:["april","billfight","birthdaysoup","bowl","buddha","calligraphy","cashgift","choose","christmas","circledance","coffee","dashain","dead","doorgames","doublefold","drum","easter","eidadha","eidfitr","env","fasting","firstrice","glass","gravevisit","guesttea","henna","holi","holidaytable","hundred","iftar","kimchi","kinterms","lights","liondance","lny","longnoodles","luckyfood","moneydance","moon","nationaldress","newhome","nowruz","onedish","procession","raksha","rangoli","reddress","sacredfire","savings","shoe","sixty","solstice","soup","strings","teaceremony","yut","zodiac"],U:["cn","tw","jp","kr","mn","bo","hm","vn","th","la","kh","mm","my","sg","id","ph","bn","tl","in","pk","bd","np","lk","bt","mv","af","kz","uz","tm","kg","tj","ir","iq","sy","lb","jo","ps","il","sa","ye","om","ae","qa","bh","kw","tr","ge","am","az","cy"],N:{jp:["Japanese","Japan"],cn:["Chinese","China"],kr:["Korean","Korea"],tw:["Taiwanese","Taiwan"],mn:["Mongolian","Mongolia"],bo:["Tibetan","Tibet"],vn:["Vietnamese","Vietnam"],th:["Thai","Thailand"],la:["Lao","Laos"],kh:["Cambodian","Cambodia","khmer"],mm:["Burmese","Myanmar","burma"],my:["Malaysian","Malaysia","malay"],sg:["Singaporean","Singapore"],id:["Indonesian","Indonesia","bali,java,javanese,balinese"],ph:["Filipino","Philippines","filipina,pinoy"],bn:["Bruneian","Brunei"],tl:["Timorese","Timor-Leste","east timor"],hm:["Hmong","Hmong","miao"],in:["Indian","India","punjabi,tamil,bengali,gujarati,sikh"],pk:["Pakistani","Pakistan"],bd:["Bangladeshi","Bangladesh","bengali"],np:["Nepali","Nepal","nepalese"],lk:["Sri Lankan","Sri Lanka","sinhalese"],bt:["Bhutanese","Bhutan"],mv:["Maldivian","Maldives"],af:["Afghan","Afghanistan"],kz:["Kazakh","Kazakhstan"],uz:["Uzbek","Uzbekistan"],tm:["Turkmen","Turkmenistan"],kg:["Kyrgyz","Kyrgyzstan"],tj:["Tajik","Tajikistan"],ir:["Iranian","Iran","persian,persia"],iq:["Iraqi","Iraq"],sy:["Syrian","Syria"],lb:["Lebanese","Lebanon"],jo:["Jordanian","Jordan"],ps:["Palestinian","Palestine"],il:["Israeli","Israel","jewish"],sa:["Saudi","Saudi Arabia"],ye:["Yemeni","Yemen"],om:["Omani","Oman"],ae:["Emirati","United Arab Emirates","uae,dubai"],qa:["Qatari","Qatar"],bh:["Bahraini","Bahrain"],kw:["Kuwaiti","Kuwait"],tr:["Turkish","Turkey","türkiye"],ge:["Georgian","Georgia (country)"],am:["Armenian","Armenia"],az:["Azerbaijani","Azerbaijan","azeri"],cy:["Cypriot","Cyprus"],us:["American","United States","usa,america"],aa:["Asian American","Asian America","aapi"],ba:["African American","African America","black american,black,gullah,geechee"],mx:["Mexican","Mexico"],fi:["Finnish","Finland"],yor:["Yoruba","Yoruba","nigeria,nigerian"],ibo:["Igbo","Igbo","ibo,nigeria,nigerian"],hau:["Hausa","Hausa","nigeria,nigerian,niger"],efi:["Efik and Ibibio","Efik and Ibibio","ibibio,calabar,nigeria,nigerian"],aka:["Akan","Akan","ashanti,asante,fante,ghana,ghanaian,ivory coast"],ewe:["Ewe","Ewe","togo,togolese,ghana,ghanaian"],gaa:["Ga","Ga","ghana,ghanaian,accra"],fon:["Fon","Fon","benin,beninese,dahomey"],mdk:["Mandinka","Mandinka","mandingo,malinke,gambia,gambian,senegal,guinea"],wol:["Wolof","Wolof","senegal,senegalese,gambia"],ser:["Serer","Serer","senegal,senegalese"],ful:["Fulani","Fulani","fula,fulbe,guinea,guinean,senegal,nigeria"],bam:["Bambara","Bambara","bamana,mali,malian"],men:["Mende","Mende","sierra leone,sierra leonean"],tem:["Temne","Temne","sierra leone,sierra leonean"],kro:["Kru","Kru","liberia,liberian"],bal:["Balanta","Balanta","guinea-bissau,guinea bissau"],kon:["Kongo","Kongo","bakongo,congo,congolese,angola"],mbu:["Mbundu","Mbundu","angola,angolan"],til:["Bamileke","Bamileke","cameroon,cameroonian"],tik:["Tikar","Tikar","cameroon,cameroonian"],mak:["Makua","Makua","mozambique,mozambican"],mlg:["Malagasy","Madagascar"],jm:["Jamaican","Jamaica"],ht:["Haitian","Haiti"],tt:["Trinidadian and Tobagonian","Trinidad and Tobago","trini,tobago"],bb:["Barbadian","Barbados","bajan"],bs:["Bahamian","Bahamas"],cu:["Cuban","Cuba"],dr:["Dominican","Dominican Republic"],pr:["Puerto Rican","Puerto Rico","boricua"],gy:["Guyanese","Guyana"],sr:["Surinamese","Suriname"],gd:["Grenadian","Grenada","carriacou"],lc:["Saint Lucian","Saint Lucia","st lucia,st. lucia,st lucian"],vc:["Vincentian","Saint Vincent","st vincent,st. vincent,grenadines"],ag:["Antiguan and Barbudan","Antigua and Barbuda","barbuda"],kn:["Kittitian and Nevisian","Saint Kitts and Nevis","st kitts,st. kitts,nevis"],dm:["Dominican (Dominica)","Dominica"],bz:["Belizean","Belize"],mq:["Martinican","Martinique"],gp:["Guadeloupean","Guadeloupe"],cw:["Curaçaoan","Curaçao","curacao"],vi:["Virgin Islander","U.S. Virgin Islands","virgin islands,st thomas,st croix"],aw:["Aruban","Aruba"],gar:["Garifuna","Garifuna","garinagu"],eg:["Egyptian","Egypt","coptic,nubian"],ly:["Libyan","Libya"],tn:["Tunisian","Tunisia"],dz:["Algerian","Algeria","kabyle,amazigh,berber"],ma:["Moroccan","Morocco","amazigh,berber"],mr:["Mauritanian","Mauritania","moor"],eh:["Sahrawi","Western Sahara"],sd:["Sudanese","Sudan","nubian"],et:["Ethiopian","Ethiopia","amhara,oromo,tigray,habesha"],er:["Eritrean","Eritrea","tigrinya,habesha"],so:["Somali","Somalia"],dj:["Djiboutian","Djibouti","afar"],ke:["Kenyan","Kenya","kikuyu,luo,maasai,masai,swahili,samburu,kalenjin"],ug:["Ugandan","Uganda","baganda,buganda,acholi,ankole"],rw:["Rwandan","Rwanda"],bi:["Burundian","Burundi"],tz:["Tanzanian","Tanzania","maasai,masai,swahili,zanzibar,sukuma,chagga"],mw:["Malawian","Malawi","chewa"],zm:["Zambian","Zambia","bemba,lozi,tonga"],zw:["Zimbabwean","Zimbabwe","shona,ndebele"],bw:["Botswanan","Botswana","tswana,batswana,san"],na:["Namibian","Namibia","himba,herero,ovambo,san"],za:["South African","South Africa","zulu,xhosa,sotho,ndebele,venda,tsonga,afrikaner"],ls:["Basotho","Lesotho","sotho"],sz:["Swazi","Eswatini","swaziland"],ss:["South Sudanese","South Sudan","dinka,nuer"],km:["Comorian","Comoros"],mu:["Mauritian","Mauritius"],sc:["Seychellois","Seychelles"],cv:["Cape Verdean","Cape Verde","cabo verde"],st:["São Toméan","São Tomé and Príncipe","sao tome"],ga:["Gabonese","Gabon","fang"],cg:["Congolese (Brazzaville)","Republic of the Congo","congo,teke"],cf:["Central African","Central African Republic","aka,sango"],td:["Chadian","Chad"],ne:["Nigerien","Niger","tuareg"],bf:["Burkinabe","Burkina Faso","mossi"],ci:["Ivorian","Ivory Coast","côte,baoulé,cote d’ivoire"],gq:["Equatorial Guinean","Equatorial Guinea","bubi,fang"],es:["Spanish","Spain","catalan,basque,galician,andalusian,españa"],gt:["Guatemalan","Guatemala","maya,mayan"],hn:["Honduran","Honduras","lenca"],sv:["Salvadoran","El Salvador","salvadorian"],ni:["Nicaraguan","Nicaragua"],cr:["Costa Rican","Costa Rica","tico"],pa:["Panamanian","Panama","guna"],co:["Colombian","Colombia","wayuu"],ve:["Venezuelan","Venezuela"],ec:["Ecuadorian","Ecuador","quechua,kichwa"],pe:["Peruvian","Peru","quechua,inca,andean"],bol:["Bolivian","Bolivia","quechua,aymara,andean"],py:["Paraguayan","Paraguay","guarani"],cl:["Chilean","Chile","mapuche"],ar:["Argentine","Argentina","argentinian"],uy:["Uruguayan","Uruguay"],yue:["Cantonese","Guangdong","canton,guangzhou,guangdong"],tsn:["Taishanese","Taishan","toisan,toishan,hoisan"],hk:["Hong Kong","Hong Kong","hongkong,hong kong"],mo:["Macanese","Macau","macao,macau"],hok:["Hokkien","Fujian","minnan,fujianese,hokkien"],fzh:["Fuzhounese","Fuzhou","foochow,fuzhou"],teo:["Teochew","Chaozhou","chaozhou,chaoshan,teochiu"],hak:["Hakka","Hakka","hakka"],sha:["Shanghainese","Shanghai","shanghai"],sch:["Sichuanese","Sichuan","sichuan,szechuan"],xia:["Hunanese","Hunan","hunan"],dbe:["Northeastern Chinese","Northeast China","dongbei,manchuria"],bjg:["Beijing","Beijing","beijing,peking"],hai:["Hainanese","Hainan","hainan"],cnu:["Chinese American","Chinese America"],twu:["Taiwanese American","Taiwanese America"],jpu:["Japanese American","Japanese America"],kru:["Korean American","Korean America"],mnu:["Mongolian American","Mongolian America"],bou:["Tibetan American","Tibetan America"],hmu:["Hmong American","Hmong America","miao american"],vnu:["Vietnamese American","Vietnamese America"],thu:["Thai American","Thai America"],lau:["Lao American","Lao America"],khu:["Cambodian American","Cambodian America","khmer american"],mmu:["Burmese American","Burmese America","burma american"],myu:["Malaysian American","Malaysian America","malay american"],sgu:["Singaporean American","Singaporean America"],idu:["Indonesian American","Indonesian America","bali american,java american,javanese american,balinese american"],phu:["Filipino American","Filipino America","filipina american,pinoy american"],bnu:["Bruneian American","Bruneian America"],tlu:["Timorese American","Timorese America","east timor american"],inu:["Indian American","Indian America","punjabi american,tamil american,bengali american,gujarati american,sikh american"],pku:["Pakistani American","Pakistani America"],bdu:["Bangladeshi American","Bangladeshi America","bengali american"],npu:["Nepali American","Nepali America","nepalese american"],lku:["Sri Lankan American","Sri Lankan America","sinhalese american"],btu:["Bhutanese American","Bhutanese America"],mvu:["Maldivian American","Maldivian America"],afu:["Afghan American","Afghan America"],kzu:["Kazakh American","Kazakh America"],uzu:["Uzbek American","Uzbek America"],tmu:["Turkmen American","Turkmen America"],kgu:["Kyrgyz American","Kyrgyz America"],tju:["Tajik American","Tajik America"],iru:["Iranian American","Iranian America","persian american,persia american"],iqu:["Iraqi American","Iraqi America"],syu:["Syrian American","Syrian America"],lbu:["Lebanese American","Lebanese America"],jou:["Jordanian American","Jordanian America"],psu:["Palestinian American","Palestinian America"],ilu:["Israeli American","Israeli America","jewish american"],sau:["Saudi American","Saudi America"],yeu:["Yemeni American","Yemeni America"],omu:["Omani American","Omani America"],aeu:["Emirati American","Emirati America","uae american,dubai american"],qau:["Qatari American","Qatari America"],bhu:["Bahraini American","Bahraini America"],kwu:["Kuwaiti American","Kuwaiti America"],tru:["Turkish American","Turkish America","türkiye american"],geu:["Georgian American","Georgian America"],amu:["Armenian American","Armenian America"],azu:["Azerbaijani American","Azerbaijani America","azeri american"],cyu:["Cypriot American","Cypriot America"]},T:["New year","Weddings","Babies and birthdays","Farewells and ancestors","Business and community","Food and table","Manners and respect","Luck and signs","Home and spirits","Festivals","Faith and gathering","Music, dress and craft","Health and healing","Games and play","American life","Black American traditions","Asian American life","African and Caribbean roots","Latin American and Spanish traditions"],X:{dead:`ph|Undas|November 1 and 2|Families clean graves, light candles and share a meal at the cemetery.
 kh|Pchum Ben|15 days, around September or October|Families bring food to pagodas for up to seven generations of ancestors.
 la|Boun Khao Padap Din|Around August or September|Small parcels of food are left out for the dead before dawn.
 vn|Vu Lan|15th day of the seventh lunar month|A day to honor parents and make offerings to wandering souls.
@@ -24,8 +24,7 @@ pe|Día de los Muertos|November 1|Bread babies and lunch at the grave.
 bol|Todos Santos, Ñatitas|November 1, 2 and 8|Tables for souls, and flowers for decorated skulls.
 py|||Crosses get a white cloth on the Day of the Cross.
 teo|Hungry Ghost Festival|Seventh lunar month|Offerings are laid out for wandering spirits.
-mx,gt,hn,sv,ni,cr,pa,co,ve,cl,ar,uy|Día de los Difuntos|November 1 and 2|Families bring flowers, food and talk to the cemetery.
-jpu|Obon|July and August|Buddhist temples hold Obon festivals with bon odori, taiko and food booths, and everyone is welcome to join the dancing.`,shoe:`tw,vn,la,kh,mn|||Shoes come off before you step inside.
+mx,gt,hn,sv,ni,cr,pa,co,ve,cl,ar,uy|Día de los Difuntos|November 1 and 2|Families bring flowers, food and talk to the cemetery.`,shoe:`tw,vn,la,kh,mn|||Shoes come off before you step inside.
 th|||Off at homes, at temples and in some small shops.
 mm|||At pagodas, socks come off too.
 my,id,sg,bn|||Shoes wait outside the door of most homes.
@@ -67,9 +66,7 @@ es|Mal de ojo||Red thread or a small jet hand for babies.
 cu,dr,pr|Mal de ojo||Babies wear a jet or red bead against a strong look.
 eg,ly,tn,dz,ma,mr,eh,sd|||A hand, an eye or a blue bead keeps envy away.
 et,er,so,dj|||A jealous eye can make a child sick.
-mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|Mal de ojo||A strong look can make a baby cry all night. An egg or a red thread helps.
-tru|Nazar||Some people keep a blue bead in the car or by the crib.
-cyu|Mati||A blue eye pin for a new baby.`,tree:`ph|Balete||Old balete trees are said to house spirits, so people ask leave to pass.
+mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|Mal de ojo||A strong look can make a baby cry all night. An egg or a red thread helps.`,tree:`ph|Balete||Old balete trees are said to house spirits, so people ask leave to pass.
 th|Nang Ta-khian||A female spirit is said to live in the takhian tree. People leave dresses for her.
 kh|Neak ta||Guardian spirits live in old trees, rocks and hills.
 la|Phi||Certain forests are kept untouched because spirits live there.
@@ -132,10 +129,7 @@ id|Angpao|Lunar New Year|Chinese Indonesian families give red packets to the unm
 th|Ang pao|Lunar New Year|Thai Chinese families hand them out on the visiting day.
 mn||Tsagaan Sar|Hosts give every visitor a small gift, and children do well.
 hm||Hmong New Year|Elders give money with words of blessing.
-bn|Duit raya|Hari Raya|Children get money in small envelopes, often green.
-cnu|Red envelopes|Lunar New Year|Often given to kids at Lunar New Year.
-kru|Sebaetdon|Seollal|Kids bow to their elders and get money in return.
-vnu|Lì xì|Tết|Kids often give a wish before they get the envelope.`,four:`tw|||Hospitals often skip the fourth floor.
+bn|Duit raya|Hari Raya|Children get money in small envelopes, often green.`,four:`tw|||Hospitals often skip the fourth floor.
 sg,my|||Some buildings label the fourth floor “3A”.
 vn|||Some people avoid it because of the Chinese word for death.
 hk|||Many buildings skip floors with a four in them.`,moon:`tw|Moon Festival||Families barbecue outside and eat mooncakes and pomelo.
@@ -149,16 +143,13 @@ aa|||Chinatowns hold street fairs, and some families trade boxes of mooncakes.
 hk|Tai Hang fire dragon|Mid-Autumn|A dragon stuck with burning incense winds through the streets.
 hok|Bo bing|Mid-Autumn|Families roll dice in a bowl to win mooncakes.
 bjg|Tu’er ye|Mid-Autumn|Clay rabbit figures are a gift for children.
-cnu|Mid-Autumn Festival|September or October|Chinatowns hold street fairs, and mooncake tins get passed between families.
-kru|Chuseok|September or October|Some churches and cities hold Chuseok festivals.
-vnu|Tết Trung Thu|September or October|Children parade with lanterns in the shopping center.`,bath:`tw|||Beitou and other towns grew up around public hot springs.
+cnu|Mid-Autumn Festival|September or October|Chinatowns hold street fairs, and mooncake tins get passed between families.`,bath:`tw|||Beitou and other towns grew up around public hot springs.
 ge|||Tbilisi is known for its domed sulfur baths.
 sy,iq,ps|Hammam||The bathhouse was a place to prepare brides and share news.
 ir|Hammam||Bathhouses hosted celebrations, including the groom’s bath.
 uz|Hammom||Old domed bathhouses served as neighborhood meeting places.
 ma|Hammam||Black soap, a rough glove and an hour of talk.
-tn|Hammam||The bride goes with her friends before the wedding.
-kru|Jjimjilbang||Korean spas stay open late, and all kinds of neighbors come.`,grave:`am|Merelots|The day after major church feasts|Families burn incense and bring flowers to graves.
+tn|Hammam||The bride goes with her friends before the wedding.`,grave:`am|Merelots|The day after major church feasts|Families burn incense and bring flowers to graves.
 ge||Easter|Families roll red eggs on graves and share food and wine there.
 ph|Undas|November 1 and 2|Cemeteries glow all night while families keep company with their dead.
 cy|||An oil lamp is kept burning at many graves.
@@ -180,18 +171,13 @@ mlg|||The royal bath festival, Fandroana, once opened the year.
 ma,dz|Yennayer|January 12 or 13|The Amazigh new year, with couscous and wishes for rain.
 et|Enkutatash|September 11|Girls sing and hand out yellow daisies.
 tz|Mwaka Kogwa|July|In Makunduchi, men fight with banana stems and end the year’s quarrels.
-mu|||Firecrackers, red and wax cakes.
+mu|||Firecrackers, red decorations and wax cake (a sticky sweet).
 yue|Flower markets||Streets fill with flower stalls on the nights before New Year.
 hok|Jade Emperor’s birthday|Ninth day of New Year|Families pray to the Jade Emperor, often with sugarcane on the altar.
 bjg|Temple fairs||Parks hold fairs with snacks, crafts and shows.
 cnu|Chinese New Year parade|January or February|San Francisco’s parade goes back to the 1800s. Its golden dragon needs a huge crew.
-twu||January or February|Some families make hot pot at home, and community groups hold banquets.
-kru|Seollal|January or February|Some families bow to elders and eat rice cake soup.
 vnu|Tết|January or February|Tết comes from Vietnam. The Vietnamese American part is Little Saigon’s street fairs and parades, with flower markets and áo dài.
-hmu|Hmong New Year|November and December|Fresno and St. Paul host some of the largest, with ball tossing and dress shows.
-sgu|Lohei|Lunar New Year|The salad is tossed as high as it can go.
-mnu|Tsagaan Sar|January or February|Some community groups hold Tsagaan Sar gatherings.
-bou|Losar|February or March|Families dress up, visit the temple and share fried khapse.`],["nowruz","Custom","flower","The new year starts on the first day of spring","Nowruz, or “new day”, arrives at the spring equinox. It has been kept for more than 3,000 years.",0,`ir|Nowruz|Around March 20|Families set a haft-sin table with seven items that start with S.
+hmu|Hmong New Year|November and December|Fresno and St. Paul host some of the largest, with ball tossing and dress shows.`],["nowruz","Custom","flower","The new year starts on the first day of spring","Nowruz, or “new day”, arrives at the spring equinox. It has been kept for more than 3,000 years.",0,`ir|Nowruz|Around March 20|Families set a haft-sin table with seven items that start with S.
 af|Nawroz|Around March 20|Families make haft mewa, a drink of seven dried fruits and nuts.
 az|Novruz|Around March 20|Trays hold sprouted wheat, painted eggs and diamond-shaped pakhlava.
 tj|Navruz|Around March 20|Neighbors stir sumanak, a sweet wheat pudding, all night.
@@ -204,14 +190,7 @@ iq|Newroz|March 21|Kurds carry torches up the mountain in Akre and wear bright d
 sy|Newroz|March 21|Kurdish families picnic and dance around fires.
 in|Navroz|March, and August for many Parsis|Parsi families visit the fire temple and share sweet dishes.
 pk|Nowruz|March 21|Communities in Gilgit-Baltistan paint and tap eggs.
-aa|Nowruz|Around March 20|Iranian and Afghan American communities hold picnics and parades.
-afu|Nowruz|Around March 20|Haft mewa, a bowl of seven dried fruits and nuts, and picnics.
-iru|Nowruz|Around March 20|A haft-sin table at home, at school and in the office.
-azu|Novruz|Around March 20|Dancers, sprouted wheat and shekerbura pastries.
-kzu|Nauryz|March 21 to 23|Some community groups celebrate Nauryz.
-uzu,tju|Navruz|Around March 21|Some community groups celebrate Navruz.
-kgu|Nooruz|March 21|Some community groups celebrate Nooruz.
-iqu|Newroz|March 21|Kurdish families in Nashville dance around the fire.`],["april","Custom","water","The new year arrives in April","The sun enters a new sign, the old year is washed away, and a new one starts in the hottest season.",0,`th|Songkran|April 13 to 15|Scented water is poured on elders’ hands, then the streets turn into a water fight.
+aa|Nowruz|Around March 20|Iranian and Afghan American communities hold picnics and parades.`],["april","Custom","water","The new year arrives in April","The sun enters a new sign, the old year is washed away, and a new one starts in the hottest season.",0,`th|Songkran|April 13 to 15|Scented water is poured on elders’ hands, then the streets turn into a water fight.
 la|Pi Mai|Mid-April|Buddha images are bathed, and people throw water and flour.
 kh|Choul Chnam Thmey|Mid-April|Families bring food to pagodas, play games and wash their elders.
 mm|Thingyan|Mid-April|Days of water throwing end with prayer and good deeds.
@@ -222,31 +201,24 @@ np|Naya Barsha|Mid-April|Bhaktapur pulls giant chariots through the streets.
 cn|Water-Splashing Festival|Mid-April|Dai people in Yunnan splash water as a blessing.
 my,sg|||Tamil, Malayali, Sikh and Thai communities mark their new year in temples.
 aa||April|Thai, Lao, Cambodian and Sikh American communities hold water festivals, food fairs and parades.
-eg|Sham el-Nessim|Monday after Coptic Easter|Families picnic by the Nile with salted fish and colored eggs.
-bdu|Pohela Boishakh|April 14|Red and white saris, street fairs and hilsa fish in New York.
-lku|Aluth Avurudu and Puthandu|April 13 or 14|Cricket, tug of war and oil cakes in a city park.
-lau|Pi Mai Lao|April|Water, sand stupas and parades at temples.
-khu|Choul Chnam Thmey|April|Long Beach has hosted a parade, and temples celebrate for days.
-thu|Songkran|April|Hollywood’s Thai Town closes a boulevard.
-mmu|Thingyan|April|Some communities hold water festivals at monasteries.
-npu|Nepali New Year|April|Picnics and dance shows in the park.`],["clean","Custom","broom","The house is cleaned before the new year","Dust from the old year goes out so luck can come in. Once the year starts, the broom rests.",0,`cn|||Sweeping on New Year’s Day could sweep away luck.
+eg|Sham el-Nessim|Monday after Coptic Easter|Families picnic by the Nile with salted fish and colored eggs.`],["clean","Custom","broom","The house is cleaned before the new year","Dust from the old year goes out so luck can come in. Once the year starts, the broom rests.",0,`cn|||Sweeping on New Year’s Day could sweep away luck.
 tw|||Families clean, then put brooms away for the first days.
 jp|Osoji|December|The year ends with a deep clean of homes, schools and offices.
-kr|||Homes are cleaned before Seollal so the year starts fresh.
+kr|||Homes are cleaned before Seollal (the Korean Lunar New Year) so the year starts fresh.
 vn|||Nobody sweeps in the first days of Tết.
 sg,my|||Spring cleaning stops before New Year’s Eve dinner.
 bo|||The kitchen is scrubbed on the 29th day of the last month.
 mn|Bituun||Homes and debts are cleaned up before the old year ends.
 ir|Khaneh tekani|March|“Shaking the house” means washing every rug and curtain.
 af,tj,uz,az|||Homes are washed from top to bottom before spring.
-kz,kg|||People say a clean home at Nauryz brings a healthy year.
-th|||Houses and temples are cleaned on the eve of Songkran.
+kz,kg|||People say a clean home at Nauryz (the New Year on the first day of spring) brings a healthy year.
+th|||Houses and temples are cleaned on the eve of Songkran (the Thai New Year water festival).
 in||Before Diwali|Homes are cleaned and often repainted to welcome Lakshmi.
 np||Before Tihar|Homes are cleaned and lit so Laxmi will enter.
 il||Before Passover|Every crumb of leavened bread is hunted down.
 ba||New Year’s Eve|The house must be clean and the trash out before midnight.
 us||Spring|“Spring cleaning” is a yearly ritual in many homes.
-tm|||Homes are scrubbed before Nowruz.
+tm|||Homes are scrubbed before Nowruz (the New Year on the first day of spring).
 bt|Losar||Houses are swept before the new year.
 jm,tt,bb,bs,gy,gd,lc,vc,ag,kn,dm,bz,vi,cu,dr,pr,ht,sr,mq,gp,cw,aw,gar|||Everything is scrubbed and new curtains go up before the year ends.
 mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|||Sweep the house before midnight and throw the old year out.`],["luckyfood","Custom","bowl","Lucky foods for the new year","What you eat as the year turns stands for what you hope to get.",0,`cn|||Dumplings look like old gold ingots, and fish sounds like “plenty”.
@@ -298,17 +270,16 @@ ge|Mekvle|January 1|The first-footer brings sweets and a wish for a sweet year.
 ba||January 1|Many elders want a man to be the first through the door.
 ir||Nowruz|A person with a “light foot” is asked to enter first.
 cn|||Cheerful, lucky visitors are welcomed early in the day.
-az||Novruz|The first guest of the year is thought to shape what comes.
-vnu|Xông đất|Tết morning|Some families ask someone with good luck to walk in first.`],["newclothes","Custom","dress","You start the year in new clothes","Fresh clothes mean a fresh start.",0,`cn,tw|||Red is the favorite, and black is avoided.
+az||Novruz|The first guest of the year is thought to shape what comes.`],["newclothes","Custom","dress","You start the year in new clothes","Fresh clothes mean a fresh start.",0,`cn,tw|||Red is the favorite, and black is avoided.
 sg,my|||New clothes are bought weeks ahead, in bright colors.
 vn|||Families dress in áo dài for the first visits.
-kr|Seolbim||Children wear a new hanbok or outfit.
+kr|Seolbim||Children wear a new hanbok (traditional Korean dress) or outfit.
 ph|||Polka dots are worn at midnight because circles look like coins.
-ir,af,tj,uz|||Children get new outfits for Nowruz.
-th|||Flowered shirts are the look of Songkran.
+ir,af,tj,uz|||Children get new outfits for Nowruz (the New Year on the first day of spring).
+th|||Flowered shirts are the look of Songkran (the Thai New Year water festival).
 in||Diwali|New clothes are worn for prayers and visits.
-bd|||Red and white saris fill the streets on Pohela Boishakh.
-mn|Deel||A new or best deel is worn for Tsagaan Sar.
+bd|||Red and white saris fill the streets on Pohela Boishakh (the Bengali New Year).
+mn|Deel||A new or best deel is worn for Tsagaan Sar (the Mongolian Lunar New Year).
 ba||New Year’s Eve and Easter|Church calls for a new outfit, shoes included.
 bo|Losar||The new dress or robe waits for the first morning.
 il|Rosh Hashanah||Many people put on something new, often white.
@@ -316,8 +287,8 @@ es|||Red underwear, ideally a gift.
 mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|||Yellow underwear for money, red for love.`],["debts","Custom","coin","Pay what you owe before the year ends","Nobody wants to carry debt or anger into a new year.",0,`cn,tw|||Accounts are settled before New Year’s Eve.
 vn|||Borrowing in the first days of Tết is avoided.
 kr|||Debts were traditionally cleared by the last day of the year.
-mn|||Quarrels and loans are settled before Tsagaan Sar.
-ir|||Nowruz visits are a time to end grudges.
+mn|||Quarrels and loans are settled before Tsagaan Sar (the Mongolian Lunar New Year).
+ir|||Nowruz (the New Year on the first day of spring) visits are a time to end grudges.
 il||Before Yom Kippur|People ask forgiveness from those they’ve hurt.
 bd,in|Haal khata||Shopkeepers close old account books and open new ones with sweets.
 ba|||Bills get paid and money stays in your pocket at midnight.
@@ -349,13 +320,12 @@ iru|Chaharshanbe Suri|Tuesday night before Nowruz|Jumping over fire comes from I
 af|Sizdah Bedar|13th day of Nawroz|People spend the day in gardens and fields.
 jp|Hanami|March to May|Friends and coworkers eat under cherry blossoms.
 kr|Beotkkot|March and April|Towns hold cherry blossom festivals.
-cn|||Families fly kites and walk outdoors around Qingming.
+cn|||Families fly kites and walk outdoors around Qingming (the Chinese grave-sweeping festival).
 tw|||Flower season fills Yangmingshan with visitors.
-az|||Spring outings follow Novruz.
+az|||Spring outings follow Novruz (the New Year on the first day of spring).
 us||Spring|Washington, DC, celebrates cherry trees given by Japan in 1912.
 iq,sy||Newroz|Kurdish families head for the hills with food and music.
-es|Romería||A pilgrimage with a saint, carts and lunch.
-iru|Sizdah Bedar|13th day of the new year|Families take over whole parks.`],["henna","Custom","hand","Hands are painted with henna before a wedding","Family and friends gather to sing, eat and stain the bride’s hands. A dark stain is a good sign.",1,`in|Mehndi||The groom’s name may be hidden in the design.
+es|Romería||A pilgrimage with a saint, carts and lunch.`],["henna","Custom","hand","Hands are painted with henna before a wedding","Family and friends gather to sing, eat and stain the bride’s hands. A dark stain is a good sign.",1,`in|Mehndi||The groom’s name may be hidden in the design.
 pk|Mehndi||Families dress in yellow and green and compete in dance.
 bd|Gaye holud||Henna goes along with a turmeric ceremony.
 np|||Mehndi is popular in the Terai, and women also wear it in the month of Shrawan.
@@ -365,17 +335,15 @@ ir|Hana-bandan||The couple’s families share a henna night.
 tr|Kına gecesi||Sad songs are sung until the bride cries, then everyone dances.
 az|Xına gecəsi||Women of both families meet the night before.
 iq,sy,jo,ps,lb|Laylat al-henna||Women sing while henna is passed around.
-sa,ae,qa,kw,bh,om,ye|Laylat al-henna||The bride is honored with a night of henna, song and gifts.
 il|Hina||Moroccan, Yemenite and other Mizrahi Jewish families hold a henna night.
+sa,ae,qa,kw,bh,om,ye|Laylat al-henna||The bride is honored with a night of henna, song and gifts.
 my,bn|Berinai||The couple’s fingertips are stained before the big day.
 id|Malam bainai||Minangkabau brides in West Sumatra have their nails reddened.
 sg|||Malay and Indian brides each have a henna night.
 aa|||Common at South Asian and Muslim American weddings.
 ma|||Two nights of patterns, with songs and milk and dates.
 eg,ly,tn,dz,mr,eh,sd|||The bride’s hands are painted the night before.
-et,er,so,dj|||Hands and feet are painted for weddings.
-inu|Mehndi||The night before, with snacks and cousins’ dances.
-pku|Mehndi||Cousins practice dances for weeks.`],["teaceremony","Custom","tea","The couple serve tea to their elders","Kneeling or bowing with a cup of tea, the couple thank their parents and join each other’s family.",1,`cn|Jing cha||Elders drink, then give red envelopes or gold.
+et,er,so,dj|||Hands and feet are painted for weddings.`],["teaceremony","Custom","tea","The couple serve tea to their elders","Kneeling or bowing with a cup of tea, the couple thank their parents and join each other’s family.",1,`cn|Jing cha||Elders drink, then give red envelopes or gold.
 tw|Feng cha||Sweet tea is served, and guests tuck envelopes in the empty cups.
 vn|||The couple offer tea to both families before the altar.
 sg,my|||Each relative is served in order of age.
@@ -384,15 +352,14 @@ th|Yok nam cha||Thai Chinese couples serve tea to elders.
 id|Teapai||Chinese Indonesian couples serve tea before the reception.
 aa|||Some Chinese and Vietnamese American couples add one to a white-dress wedding.
 yue|||The couple serve tea to their elders and get red envelopes back.
-cnu||Wedding day|The tea ceremony comes from China. The Chinese American part is fitting it in before or after a white-dress wedding.
-vnu|Đám hỏi||Some families still hold an engagement ceremony with trays of gifts.`],["reddress","Custom","dress","The bride wears red","Red means joy, luck and new life, so white waits its turn.",1,`cn|Qipao, qun kwa||Gold dragons and phoenixes are stitched on the cloth.
+cnu||Wedding day|The tea ceremony comes from China. The Chinese American part is fitting it in before or after a white-dress wedding.`],["reddress","Custom","dress","The bride wears red","Red means joy, luck and new life, so white waits its turn.",1,`cn|Qipao, qun kwa||Gold dragons and phoenixes are stitched on the cloth.
 tw,sg|||Many brides change into red for the tea ceremony.
 vn|Áo dài||A red áo dài is often worn with a round headpiece.
 in|Lehenga, sari||Red is the classic choice, especially in the north.
 pk|||Deep red is traditional for the main day.
 bd|Benarasi||A red silk sari is the classic bridal look.
 np|||Red saris, red beads and red sindoor mark a bride.
-tr|Bindallı||Red or purple velvet is worn on henna night, and a red sash goes on the white dress.
+tr|Bindallı||Red or purple velvet is worn on henna (a plant dye that stains the skin) night, and a red sash goes on the white dress.
 am|||Traditional Armenian brides wore red.
 aa|||Some Chinese and Vietnamese American brides change into a red dress for the reception.`],["doorgames","Custom","door","The groom must pay or play games to reach the bride","Her friends block the way. He needs cash, courage and a sense of humor.",1,`cn|Chuangmen||Bridesmaids set silly tests until enough red envelopes appear.
 sg,my|Gatecrash||Tasks often include sour, sweet, bitter and spicy foods.
@@ -409,8 +376,7 @@ iq,az,tj,uz|||Someone stands at the door or holds a rope until a gift is given.
 us|||Friends decorate, or play tricks with, the couple’s car.
 aa|||Some Chinese and Vietnamese American wedding parties do it for fun.
 yor|Alága||Two hired women tease, sing and charge the groom’s side.
-hau,ibo,efi|||Friends of the bride ask for money before he may see her.
-pku|Joota chupai||Some wedding parties still hide the groom’s shoes for a fee.`],["strings","Custom","knot","Blessing strings are tied on the wrist","White or colored threads hold good wishes, or the soul itself, in place.",1,`th|Sai sin||Elders tie white thread on the couple and wish them well.
+hau,ibo,efi|||Friends of the bride ask for money before he may see her.`],["strings","Custom","knot","Blessing strings are tied on the wrist","White or colored threads hold good wishes, or the soul itself, in place.",1,`th|Sai sin||Elders tie white thread on the couple and wish them well.
 la|Baci||Guests tie strings for weddings, births, trips and farewells.
 kh|Chang dai||Guests tie red or white threads on the couple.
 hm|Khi tes||White strings protect babies, newlyweds and the sick.
@@ -421,10 +387,7 @@ bo,bt|Sungdü||A blessed cord from a lama is worn until it falls off.
 mm|||Blessed threads are tied on at pagodas.
 il|||A red string is worn on the left wrist by some.
 mx|||Red thread on a baby’s forehead stops hiccups.
-gt|||Red bracelets guard babies.
-hmu|Khi tes||Relatives tie white strings and a wish on your wrist.
-lau|Baci||Strings for a baby, a wedding, a new job or a trip.
-khu|||Some people wear a red string from a monk until it falls off.`],["glass","Custom","bowl","A glass or plate is broken at the wedding","A crack and a cheer mark the end of one life and the start of another.",1,`il|||The groom steps on a glass, and guests shout “Mazel tov!”
+gt|||Red bracelets guard babies.`],["glass","Custom","bowl","A glass or plate is broken at the wedding","A crack and a cheer mark the end of one life and the start of another.",1,`il|||The groom steps on a glass, and guests shout “Mazel tov!”
 am|||The couple break plates at the doorway.
 id|Wiji dadi||A Javanese groom steps on an egg, and the bride washes his foot.
 in|||Some Bengali and Punjabi customs include breaking or kicking over a pot.
@@ -437,7 +400,7 @@ us|Dollar dance||Common in Polish American and some Midwestern weddings.
 ba|||Nigerian American and other families “spray” the couple with bills. Elsewhere, guests fill a money tree.
 in|||Garlands may be made of crisp banknotes.
 pk|||Notes are strung into a garland for the groom.
-lb|||Guests toss bills during the zaffe.
+lb|||Guests toss bills during the zaffe (the wedding procession with drums and dancers).
 af|||Guests place money on the dancers.
 yor|Spraying||Guests press bills on the couple’s foreheads.
 ibo,efi|Spraying||Crisp notes fall while the couple dances.
@@ -445,9 +408,7 @@ aka,gaa,ewe|||Notes are pinned or waved while the band plays.
 wol,mdk|||Guests press money on griots who sing their praises.
 ke|||Guests line up with gifts, dancing all the way.
 mw|Perekani-perekani||Guests throw cash to music at weddings.
-mx|Baile del billete||Guests pin bills on the couple.
-vnu|||Couples go table to table to thank guests and collect envelopes.
-phu|||Guests pin bills on the couple during a slow song.`],["procession","Custom","drum","The groom arrives with a band","The whole neighborhood should know there’s a wedding.",1,`in|Baraat||He may come on a horse, or in a car, with dancers ahead.
+mx|Baile del billete||Guests pin bills on the couple.`],["procession","Custom","drum","The groom arrives with a band","The whole neighborhood should know there’s a wedding.",1,`in|Baraat||He may come on a horse, or in a car, with dancers ahead.
 pk|Barat||Drummers and dancing relatives lead the way.
 np|Janti||A traditional band walks with the groom’s party.
 bd|Borjatri||The groom’s party arrives together and is welcomed with sweets.
@@ -462,10 +423,10 @@ ba|Second line||In New Orleans, a brass band leads guests with umbrellas and han
 aa|||Common at Indian American weddings, often outside a hotel.
 eg|Zaffa||Drums, horns and a belly dancer lead the couple in.
 ly|||Cars, drums and singing follow the bride.
-inu|Baraat||The baraat comes from India. The Indian American part is the horse and dhol arriving in a hotel driveway.`],["ululate","Custom","hello","Women make a high, trilling call to celebrate","It’s called ululating. You’ll hear it at weddings and when there’s good news.",1,`lb,sy,jo,ps|Zaghareet||Older women often sing a rhyme before the call.
+inu|Baraat||The baraat comes from India. The Indian American part is the horse and dhol (a big two-sided drum) arriving in a hotel driveway.`],["ululate","Custom","hello","Women make a high, trilling call to celebrate","It’s called ululating. You’ll hear it at weddings and when there’s good news.",1,`lb,sy,jo,ps|Zaghareet||Older women often sing a rhyme before the call.
+il|Kululu||Mizrahi families call out at weddings and bar mitzvahs.
 iq|Halahil||The call starts as soon as the bride appears.
 ye,om,ae,sa,kw,qa,bh|||It is heard at weddings and births.
-il|Kululu||Mizrahi families call out at weddings and bar mitzvahs.
 in|Ululudhvani||Bengali, Assamese, Odia and some southern families do it at weddings and prayers.
 bd|Uludhoni||Hindu families call out at key moments of a wedding.
 lk|||Some Tamil ceremonies include the call.
@@ -506,11 +467,10 @@ zw|Roora||A go-between carries the messages and takes the blame.
 bw|Bogadi||Cattle, paid in even numbers.
 za|Lobola||Families bargain in cattle or cash, through uncles.
 ls|Bohali||Paid in cattle, over years.
-sz|Lobola||Cattle, smeared with blessings and songs.
+sz|Lobola||Cattle are given to the bride’s family, with songs and blessings.
 ss|||Long talks settle the number of cattle.
 km|Grand mariage||A huge wedding that makes a man an elder.
-ke,tz,mw,zm,na,mu,sc,cv,st,ga,cg,cf,td,ne,bf,ci,gq|||Families negotiate gifts, money or livestock, with jokes and patience.
-jou|Jaha||Some families still send elders to ask formally for the bride.`],["sacredfire","Custom","fire","The couple circle a fire or an altar","Circles and steps make the promise real.",1,`in|Saptapadi||Hindu couples take seven steps by the fire. Sikh couples circle the holy book four times.
+ke,tz,mw,zm,na,mu,sc,cv,st,ga,cg,cf,td,ne,bf,ci,gq|||Families negotiate gifts, money or livestock, with jokes and patience.`],["sacredfire","Custom","fire","The couple circle a fire or an altar","Circles and steps make the promise real.",1,`in|Saptapadi||Hindu couples take seven steps by the fire. Sikh couples circle the holy book four times.
 np|||The couple circle the fire as priests chant.
 bd|Saat paak||A Hindu bride is carried around the groom seven times.
 lk|Poruwa||Buddhist couples stand on a decorated platform and have their fingers tied.
@@ -518,8 +478,7 @@ il|||The bride may circle the groom three or seven times under the chuppah.
 am,ge,cy|||The priest leads the crowned couple around the altar table.
 ba|Jumping the broom||Couples leap over a decorated broom together.
 sd|Jirtig||Red silk, beads and milk bless the couple.
-mx|El lazo||A rope or rosary loops the couple together.
-inu|Saat pheras||Many weddings still have the couple walk around a small fire.`],["broom","Custom","broom","Newlyweds jump over a broom","The sweep clears the past, and the jump lands both in a new life.",1,`ba|||Enslaved couples were denied legal marriage and used the broom to make vows public. Many couples bring it back with pride.
+mx|El lazo||A rope or rosary loops the couple together.`],["broom","Custom","broom","Newlyweds jump over a broom","The sweep clears the past, and the jump lands both in a new life.",1,`ba|||Enslaved couples were denied legal marriage and used the broom to make vows public. Many couples bring it back with pride.
 us|||Some families in Appalachia and the South kept the custom, also known among Welsh and Romani people.`],["mirror","Custom","moon","The couple first see each other in a mirror","The first look as husband and wife comes by reflection.",1,`ir|Ayeneh va shamdan||A mirror and two candlesticks sit at the head of the wedding spread.
 af|Ayina mosaf||The couple look in a mirror under a shawl and read a verse.
 pk,in|Arsi mushaf||In Muslim weddings, a mirror is set between the couple.
@@ -558,7 +517,6 @@ eg,ly,tn,dz,ma,mr,eh,sd|||Money in an envelope helps the couple start out.`],["b
 ba|||Family heirlooms and a seat of honor for those who have passed.
 ph|||Bouquet and garter games are common, along with dove releases.
 kr|||A chosen friend catches the bouquet and is expected to marry soon.
-il|||Guests lift the couple on chairs.
 tr|||Names of single friends are written under the bride’s shoe.
 cy|||Single friends write their names on the bride’s shoe.
 jpu|Senbazuru|Weddings|A thousand folded paper cranes wish the couple a long life together. In Hawaii, brides fold one more for luck.`],["dough","Custom","bread","Something sticky goes on the newlyweds’ door","If it sticks, so will the marriage.",1,`ps,lb,sy,jo|||The bride presses dough with leaves or flowers above the door.
@@ -579,15 +537,13 @@ jp|Omiyamairi|About 30 days|Grandparents and parents bring the baby to a shrine.
 aa|Red egg and ginger party|About one month|Some Chinese American families hold a banquet.
 tl|Fase matan||Soon after birth, relatives gather to wash the baby’s eyes and welcome it.
 eg|Sebou|7th day|The baby is placed in a sieve, and loud noises teach it to be brave.
-cv|Sete|7th night|Family stays up to guard the new baby.
-cnu|Red egg and ginger party|About one month|Some families hold a banquet with dyed red eggs.`],["hundred","Custom","cake","A party when the baby is 100 days old","A hundred stands for fullness and long life.",2,`kr|Baegil|100 days|White rice cakes are shared with a hundred people.
+cv|Sete|7th night|Family stays up to guard the new baby.`],["hundred","Custom","cake","A party when the baby is 100 days old","A hundred stands for fullness and long life.",2,`kr|Baegil|100 days|White rice cakes are shared with a hundred people.
 cn|Bairi|100 days|Babies get silver locks to keep them safe.
 jp|Okuizome|About 100 days|A pretend first meal includes a stone for strong teeth.
 tw|Shou xian|Four months|A string of cookies is hung on the baby to stop drooling.
 vn|||Some families mark a hundred days with a small meal.
 bo|||Purification comes a few days after birth, with scarves and barley.
-aa|||Some Korean American families throw a small party.
-kru|Baek-il|100 days|Some families set up rice cakes and a photo at home.`],["choose","Custom","game","A baby picks an object that shows its future","Objects are laid out, and whatever the baby grabs hints at a career.",2,`kr|Doljabi|First birthday|Thread, money, a brush, and now microphones and gavels.
+aa|||Some Korean American families throw a small party.`],["choose","Custom","game","A baby picks an object that shows its future","Objects are laid out, and whatever the baby grabs hints at a career.",2,`kr|Doljabi|First birthday|Thread, money, a brush, and now microphones and gavels.
 cn|Zhuazhou|First birthday|Books, coins, an abacus and food are set out.
 vn|Thôi nôi|First birthday|A tray holds a mirror, scissors, pen and clay.
 tw|Zhuazhou|First birthday|Parents add modern tools and laugh at the choice.
@@ -595,8 +551,7 @@ jp|Erabitori|First birthday|Babies also carry a large mochi on their back.
 am|Agra hadig|First tooth|A cloth covers the child’s head, grain is poured, then the child chooses.
 in,bd|||At the first rice ceremony, Bengali babies pick from a pen, soil, a book and gold.
 np|Pasni||Books, clay and jewelry are offered after the first rice.
-aa|||Often the highlight of a Korean American first birthday.
-kru|Doljabi|First birthday|Doctor’s stethoscope, pencil, thread, money, and sometimes a golf ball.`],["firstrice","Custom","bowl","A ceremony for the baby’s first food","Rice or something sweet is fed by elders, one by one.",2,`in|Annaprashan|About six months|Relatives each feed a spoon of sweet rice.
+aa|||Often the highlight of a Korean American first birthday.`],["firstrice","Custom","bowl","A ceremony for the baby’s first food","Rice or something sweet is fed by elders, one by one.",2,`in|Annaprashan|About six months|Relatives each feed a spoon of sweet rice.
 bd|Mukhe bhaat|Six or seven months|An uncle or grandfather often gives the first bite.
 np|Pasni|Five or six months|Family members feed the baby with a gold coin or leaf.
 lk|||Milk rice is fed at a lucky time.
@@ -654,7 +609,7 @@ hm||30 days|Boiled chicken with herbs is the main meal.
 th,la|Yu fai|Up to a month|Mothers rest near a fire and drink herbal teas.
 kh|Ang pleung|Several days|The bed is set above warm coals.
 my,bn,sg|Pantang|About 44 days|A masseuse, hot stones and belly wraps help recovery.
-id||40 days|Jamu drinks and massage are part of the routine.
+id||40 days|Jamu (Indonesian herbal tonics) drinks and massage are part of the routine.
 ph|||Guarding against “binat”, or relapse, means no baths or chores too soon.
 mm|||Turmeric and warmth are used in the first weeks.
 in||40 days|Sweets with ghee, nuts and ginger build strength.
@@ -691,10 +646,10 @@ pk,af,tj|||“Mashallah” must follow any compliment.
 id,my,bn|||Saying “masya Allah” keeps praise safe.
 tr|Maşallah||A pin with the word goes on the baby’s clothes.
 ir,iq,sy,lb,jo,ps|||Say “mashallah”, or the parents will worry.
+il|||“Pu, pu, pu” follows a compliment.
 sa,ae,qa,kw,bh,om,ye|||Praise without “mashallah” makes people uneasy.
 mn|||Some children are named “Nobody” or “Not This One” to confuse spirits.
 kz,kg|||Elders say “tfu, tfu” to push back bad luck.
-il|||“Pu, pu, pu” follows a compliment.
 hm|||Praise may make a spirit want to keep the child.
 la|||A baby may be called unattractive to keep spirits away.
 mv|||Elders add “mashallah” so a compliment does no harm.
@@ -730,12 +685,12 @@ hm|Npe laus||A married man receives an added elder name from his in-laws.
 pk,bd,id,my,bn,mv,af|Adhan||The call to prayer is spoken in the newborn’s ear.
 tr,az,iq,sy,jo,sa,ae,om|Adhan||The call to prayer is said softly in the ear before the name.
 il|Brit milah, simchat bat|Eighth day for boys|Many are named after a relative who has died.
+ps,qa,bh,kw,ye,lb|Kunya||When the first child, usually a son, is born, people start calling the parents by his name. Ahmad’s dad becomes Abu Ahmad, “father of Ahmad,” and his mom becomes Umm Ahmad.
 lk|||An astrologer gives the lucky letters.
 ph|||Nicknames such as Bong, Baby or Jun-Jun last a lifetime.
 ba|||Names honor elders, Africa, faith or pure creativity.
 us|||Juniors and IIIs carry a family name on.
 aa|||Often an English first name, sometimes with a family-language middle name.
-qa,bh,kw,ye,ps,lb|Kunya||When the first child, usually a son, is born, people start calling the parents by his name. Ahmad’s dad becomes Abu Ahmad, “father of Ahmad,” and his mom becomes Umm Ahmad.
 tl|||Baptism gives a saint’s or Portuguese name, kept beside a family name.
 cy|||A first child is often named after a grandparent.
 tm|||Names often carry a wish, such as long life.
@@ -776,17 +731,14 @@ ph|Pancit|Birthdays|No party is complete without it.
 jp|Toshikoshi soba|December 31|Easy-to-cut soba also means letting go of the old year.
 kr|Janchi guksu|Weddings|“When will you feed us noodles?” means “When will you marry?”
 sg,my|||Served at birthdays and Lunar New Year.
-fzh|Taiping noodles||Noodles with duck eggs are served at birthdays and weddings.
-jpu|Toshikoshi soba|New Year’s Eve|Buckwheat noodles for a long life, eaten before midnight.
-phu|Pancit||A favorite at birthday parties.`],["birthdaysoup","Custom","bowl","A special food for birthdays","The food says happy birthday before anyone sings.",2,`kr|Miyeokguk||Seaweed soup honors the mother, who ate it after birth.
+fzh|Taiping noodles||Noodles with duck eggs are served at birthdays and weddings.`],["birthdaysoup","Custom","bowl","A special food for birthdays","The food says happy birthday before anyone sings.",2,`kr|Miyeokguk||Seaweed soup honors the mother, who ate it after birth.
 us|||Cake, candles, a secret wish and a song.
 ba|||Stevie Wonder’s “Happy Birthday” follows, or replaces, the old song.
 in|||Sweets go to the temple, school or office, and cake is fed by hand.
 cn,tw|||Peach-shaped buns are served to older people.
 vn|||Many families care more about the death day than the birthday.
-ph|||Pancit, spaghetti and lechon if there’s money.
-aa|||Cake and candles. Some families add noodles or seaweed soup.
-kru|Miyeok-guk||Some moms still make it, or call to ask if you had any.`],["sixty","Custom","cake","A big celebration at age 60","In the Asian zodiac, the cycle starts over at sixty, so it’s like being born again.",2,`kr|Hwangap||A grand table and deep bows, though seventy is now more common.
+ph|||Pancit (Filipino noodles), spaghetti and lechon if there’s money.
+aa|||Cake and candles. Some families add noodles or seaweed soup.`],["sixty","Custom","cake","A big celebration at age 60","In the Asian zodiac, the cycle starts over at sixty, so it’s like being born again.",2,`kr|Hwangap||A grand table and deep bows, though seventy is now more common.
 jp|Kanreki||Red hats and vests recall baby clothes.
 cn|Da shou||Big birthdays begin at sixty.
 vn|Mừng thọ||Families honor elders at 60, 70, 80 and beyond.
@@ -815,9 +767,7 @@ sz|Umhlanga|August or September|Thousands of young women bring reeds to the quee
 cf|||Dances mark the end of forest camps.
 jm,tt,bb,bs,gy,gd,lc,vc,ag,kn,dm,bz,vi|||Twenty-one means a key and a party.
 cu,dr,pr|Quinceañera|15th birthday|A dress, a waltz and a whole year of planning.
-gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|Quinceañera|15th birthday|A Mass, a waltz with Dad and a court of friends.
-phu|Debut|18th birthday|Eighteen roses, eighteen candles and a practiced waltz.
-inu|Arangetram||A dancer’s first full solo show, often the summer before college.`],["white","Belief","flower","White is the color of mourning","The dead are sent off in white, so white flowers and cards need care.",3,`cn,tw|||Avoid white envelopes and white flowers as gifts.
+gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|Quinceañera|15th birthday|A Mass, a waltz with Dad and a court of friends.`],["white","Belief","flower","White is the color of mourning","The dead are sent off in white, so white flowers and cards need care.",3,`cn,tw|||Avoid white envelopes and white flowers as gifts.
 kr|||Mourners once wore undyed hemp, and now many wear black.
 vn|Khăn tang||Family members tie a white band around the head.
 in|||Guests usually wear white to Hindu funerals.
@@ -852,22 +802,21 @@ ge|Ormotsi|40th day|A feast with toasts sends the soul on.
 cy|Mnemosyno|40 days|Sweetened wheat is blessed and shared.
 kz,kg|||Meals are held on the 7th and 40th days, and a large ash at one year.
 il|Shiva, shloshim|7 and 30 days|Family sit at home on low seats while others bring food.
+ps|Arbaeen||Family and neighbors gather for three days of mourning, and again on the fortieth day.
 tl|Kore metan|One year|Black clothes come off in a ceremony.
 hm|||A funeral may last several days and nights, with the qeej pipes guiding the soul.
 mv|||Prayers are held on set days after a death.
 tm|||Meals are given on the third, seventh and fortieth days.
-ps|Arbaeen||Family and neighbors gather for three days of mourning, and again on the fortieth day.
 jm|Nine-night||On the last night a table is set for the spirit, and nobody eats before midnight.
 tt,gd,dm,gy,ag,bz,lc,vc|Nine-night||Prayers, coffee, rum and singing until morning.
 ht|Dènye priyè||Nine nights of prayer end with the last prayer.
-gar|Beluria||A wake with punta and stories on the ninth night.
+gar|Beluria||A wake with punta (a fast Garifuna dance) and stories on the ninth night.
 yor,hau,ful,mdk,wol,bam,tem|||Prayers are held on the third, seventh or eighth, and fortieth days.
 aka,ewe,gaa|One-week||Family gathers a week later to plan the funeral.
 cu,dr,pr|Novena||Nine nights of prayer after a death, with coffee.
 eg,ly,tn,dz,ma,mr,eh,sd|||Prayers mark the third and fortieth days.
 et,er,so,dj|||The fortieth day brings prayers and a meal.
-mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|Novena||Nine nights of rosary, coffee and bread after a burial.
-jpu|Memorial services||Buddhist families hold services on the 49th day, then at one year, three years, seven years and beyond.`],["homegoing","Custom","note","A funeral can be a celebration","Tears and joy share the room. A life is praised, sung and danced home.",3,`ba|Homegoing||Choirs, testimonies, printed programs and fine clothes honor someone going home to God.
+mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|Novena||Nine nights of rosary, coffee and bread after a burial.`],["homegoing","Custom","note","A funeral can be a celebration","Tears and joy share the room. A life is praised, sung and danced home.",3,`ba|Homegoing||Choirs, testimonies, printed programs and fine clothes honor someone going home to God.
 ph|Lamay||A wake lasts days, with food, cards and stories through the night.
 id|Ngaben||Balinese cremations have tall towers, music and crowds.
 tw|||Some families hire marching bands or performers.
@@ -885,19 +834,18 @@ til,tik|Cry-die||A celebration held months or years later.
 mlg|Famadihana||Families rewrap their ancestors in new cloth and dance with them.
 jm|||A glass hearse, a sound system and a program with color photos.
 tt,gy,bb,bs|||A brass band, church hats and a full choir.
-gar|||Punta is danced at the ninth-night wake.
+gar|||Punta (a fast Garifuna dance) is danced at the ninth-night wake.
 ht|||Brass bands play as the coffin dances down the road.
 sr|Dede oso||Bearers dance with the coffin so the spirit won’t find its way back.
 ke,ug,tz,za,zw,bw,mw,zm,gq,cg,ga,ci,cf|||Funerals draw hundreds, with choirs, speeches and shared meals.
 co|Lumbalú||Palenque sings its dead home for nine nights.
-cnu|Funeral band||In San Francisco’s Chinatown, a brass band may lead the funeral car past the places the person loved.
-hmu|||Funerals can last several days, with the qeej played day and night.`],["repast","Custom","pot","Neighbors feed the grieving","Nobody in mourning should have to cook.",3,`ba|Repast||After burial, the church serves fried chicken, greens and cake.
+cnu|Funeral band||In San Francisco’s Chinatown, a brass band may lead the funeral car past the places the person loved.`],["repast","Custom","pot","Neighbors feed the grieving","Nobody in mourning should have to cook.",3,`ba|Repast||After burial, the church serves fried chicken, greens and cake.
 us|||Casseroles arrive with names taped to the dish.
 il|Se’udat havra’ah||The first meal is brought by friends, often eggs and lentils.
+ps,iq,sy,lb,jo|||Bitter coffee is served, with food from relatives.
 kr|Yukgaejang||Funeral guests are served spicy beef soup.
 tr|||Neighbors cook for days, and helva is made for the dead.
 ir,af|Halva||Sweet halva and dates are passed around.
-iq,sy,lb,jo,ps|||Bitter coffee is served, with food from relatives.
 sa,ae,qa,kw,bh,om,ye|Azza||Guests visit for three days with condolences.
 pk,bd,in|||The family’s stove stays cold, so others bring food.
 am|Hokejash||A meal is shared in the name of the soul.
@@ -921,9 +869,7 @@ eg,ly,tn,dz,ma,mr,eh,sd|||Neighbors cook for the grieving family for three days.
 et,er,so,dj|||A tent goes up, and neighbors feed everyone.
 ke,ug,rw,bi,tz,mw,zm,zw,bw,na,za,ls,sz,ss,km,mu,sc,cv,st,ga,cg,cf,td,ne,bf,ci,gq|||Neighbors sleep at the house until the burial is done.
 yor,ibo,hau,efi,aka,ewe,gaa,fon,mdk,wol,ser,ful,bam,men,tem,kro,bal,kon,mbu,til,tik,mak,mlg|||Neighbors cook, sit and sleep over until the burial is done.
-mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|||Neighbors arrive with coffee, bread and chairs.
-jpu|Koden|Funerals|Mourners bring money in a white envelope to help the family. A small thank-you gift is sent back.
-phu|Pasiyam|Nine nights|Some families hold nine days of prayers after a death.`],["paper","Custom","fire","Paper gifts are burned for the dead","What turns to smoke here arrives there.",3,`cn|||Money, clothes, houses and even phones are made of paper.
+mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|||Neighbors arrive with coffee, bread and chairs.`],["paper","Custom","fire","Paper gifts are burned for the dead","What turns to smoke here arrives there.",3,`cn|||Money, clothes, houses and even phones are made of paper.
 tw|||Each kind of paper money is for a certain god, ghost or ancestor.
 vn|Vàng mã||Paper goods are burned on death days and at Tết.
 sg,my|||Metal bins are set out in the seventh month.
@@ -937,9 +883,10 @@ sg,my|Cheng Beng|Early April|Colored paper is laid on the tombs.
 id|Nyekar, ziarah|Before Ramadan|Families scatter petals and pray.
 ph|Undas|Late October|Graves are scrubbed and repainted.
 ir||Last Friday of the year|Graves are washed with rosewater.
-af,tj,uz,az|||Families visit before Nowruz or on Eid.
+af,tj,uz,az|||Families visit before Nowruz (the New Year on the first day of spring) or on Eid.
 tr|Arife|The day before Eid|Families water the graves and pray.
 iq,sy,lb,jo,ps||Eid morning|Many visit after the Eid prayer.
+il|||Visitors leave a small stone, not flowers.
 am|Merelots||Incense is burned at the stone.
 ge||Easter|Red eggs and wine are shared at the grave.
 tl||November 2|Villages empty out to tend family graves.
@@ -950,14 +897,11 @@ mv|||Families visit to pray, often on Eid.
 cy|||Families tend graves and light the oil lamp.
 tm|||Families also visit the shrines of holy people.
 kz,kg|||Families pray at graves before big holidays.
-bn|||Families clean graves around Ramadan and Hari Raya.
-il|||Visitors leave a small stone, not flowers.
+bn|||Families clean graves around Ramadan and Hari Raya (the feast after Ramadan).
 mlg|||Tombs may be finer than the houses.
 es|Todos los Santos|November 1|Families clean and flower the graves.
 eg,ly,tn,dz,ma,mr,eh,sd|||Families visit graves at the holidays.
-mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|All Souls’ Day|November 2|Graves are washed, painted and covered in flowers.
-cnu|Ching Ming|Early April|Some families bring food and incense to the cemetery in spring.
-jpu||Memorial Day and Obon|Families clean the headstones and leave flowers.`],["altar","Custom","candle","A place at home to honor ancestors","A shelf, a photo and a cup of tea keep them in the family.",3,`vn|Bàn thờ||The altar sits in the best spot in the house.
+mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|All Souls’ Day|November 2|Graves are washed, painted and covered in flowers.`],["altar","Custom","candle","A place at home to honor ancestors","A shelf, a photo and a cup of tea keep them in the family.",3,`vn|Bàn thờ||The altar sits in the best spot in the house.
 cn|||Tablets or photos are given incense and fruit.
 tw|||Many homes light incense morning and night.
 jp|Butsudan||The first rice of the day is placed at the family altar.
@@ -980,9 +924,7 @@ mm|||A Buddha shelf with fresh flowers sits higher than people’s heads.
 yor,fon,aka,ewe,ibo,kon,til|||A family shrine holds the names of those who came before.
 ht,cu,pr,dr|||Candles, flowers, water and a saint.
 na|Okuruwo||A holy fire links Himba families to their ancestors.
-ar|Gauchito Gil, Difunta Correa||Red flags and water bottles line the highways.
-vnu|Bàn thờ||Some homes keep a shelf with photos, fruit and incense.
-bou|||Some homes keep a small altar with water bowls.`],["firstsip","Custom","water","Pouring out a drink for the ancestors","Some is poured out or set aside before anyone eats or drinks.",3,`ba|Libation||Water or drink is poured while names are called, at Kwanzaa, weddings and gatherings.
+ar|Gauchito Gil, Difunta Correa||Red flags and water bottles line the highways.`],["firstsip","Custom","water","Pouring out a drink for the ancestors","Some is poured out or set aside before anyone eats or drinks.",3,`ba|Libation||Water or drink is poured while names are called, at Kwanzaa, weddings and gatherings.
 mn|||Drops of milk or vodka are flicked to the sky, earth and ancestors.
 ph|Atang, alay||Ilocano families set aside a plate for spirits.
 hm|Laig dab||Ancestors are called to eat before the family does.
@@ -995,8 +937,7 @@ jp|||Fresh rice and tea go to the family altar first.
 bo|||A drop of drink is flicked into the air as an offering.
 kz,kg|||Bread is fried so the smell reaches the ancestors.
 yor,ibo,aka,gaa,ewe,fon,efi,kon,mbu,kro,men,tem,til,tik,bal,ser|Libation||A little drink is poured for the ancestors before anyone else.
-za,zw,sz,ls,bw,na,zm,mw,ke,ug|||A little beer or water is poured out for the ancestors.
-geu|Supra||A toastmaster leads, even in a rented hall.`],["leaveit","Custom","water","Cleanse yourself after a funeral","You wash, change or take the long way so sorrow doesn’t follow.",3,`ph|Pagpag||Stop somewhere else before going home, so the spirit won’t follow.
+za,zw,sz,ls,bw,na,zm,mw,ke,ug|||A little beer or water is poured out for the ancestors.`],["leaveit","Custom","water","Cleanse yourself after a funeral","You wash, change or take the long way so sorrow doesn’t follow.",3,`ph|Pagpag||Stop somewhere else before going home, so the spirit won’t follow.
 jp|Kiyome no shio||A pinch of salt is sprinkled before you enter.
 kr|||Some families scatter salt at the door.
 il|||Hands are washed when leaving the cemetery.
@@ -1048,7 +989,7 @@ fon,bam|Tontine||It pays for cloth, weddings and stock.
 kro|Susu||Found in every market.
 jm|Pardna||The banker holds the hand until your draw.
 ht|Sòl, min||It can have over a hundred members.|Stabroek News
-tt,gd,lc,vc,dm,ag,kn|Sou-sou||Everyone throws a hand.
+tt,gd,lc,vc,dm,ag,kn|Sou-sou||Everyone “throws a hand” (pays in) each week, and each takes a turn getting the pot.
 bb|Meeting turn||Usually led by an older woman everyone trusts.|Ethnology journal
 bs|Asue||It has put many children through school.
 gy|Box hand||Mothers pay school fees with it.|Stabroek News
@@ -1080,10 +1021,7 @@ mx|Tanda||Friends and coworkers take turns at the pot.
 co|Natillera||Friends save all year for December.
 ve|Susu, bolso||Coworkers take turns.
 pe,bol,ec,pa|Junta, pasanaku, susú||Friends draw numbers for the month’s pot.
-eg,ly,tn,dz,ma,mr,eh,sd|||Friends and neighbors pay into a pot and take turns.
-jpu|Tanomoshi||Pooled money helped start farms and shops when banks wouldn’t lend.
-kru|Gye||Many first shops were opened with gye money.
-idu|Arisan||A lunch group with a draw.`],["opening","Custom","lantern","A new business gets a blessing","The first day needs noise, flowers, food or prayer.",4,`cn,tw|||Lion dancers grab lettuce at the door to bring wealth.
+eg,ly,tn,dz,ma,mr,eh,sd|||Friends and neighbors pay into a pot and take turns.`],["opening","Custom","lantern","A new business gets a blessing","The first day needs noise, flowers, food or prayer.",4,`cn,tw|||Lion dancers grab lettuce at the door to bring wealth.
 sg,my|||Pineapples are rolled through the door for luck.
 kr|Gosa||Owners bow to a pig’s head, or a cake or photo of one now.
 jp|||Flower stands line the front, and a lucky cat waves inside.
@@ -1091,7 +1029,7 @@ vn|||An altar to the god of wealth sits on the floor facing the door.
 th|||Monks bless the shop, and Nang Kwak beckons customers.
 kh,la,mm|||Monks are invited to chant and are offered food.
 in|Puja||Coconuts are broken and account books are blessed.
-np|||Tools, machines and books are blessed at Dashain and Tihar.
+np|||Tools, machines and books are blessed at Dashain (Nepal’s biggest Hindu festival) and Tihar.
 pk,bd|Milad, Quran khwani||Verses are read and sweets are given out.
 ph|||A priest sprinkles holy water, and coins may be scattered.
 id|Tumpeng||A cone of yellow rice is cut for the first guest of honor.
@@ -1104,11 +1042,8 @@ mv|||A prayer and snacks mark a new boat or shop.
 tl|||A blessing and shared food start a new work.
 cy|||A priest blesses a new shop.
 bo|||Incense, scarves and a blessing.
-il|||A mezuzah goes up on the doorpost of a new shop.
-ge|||A priest may bless a new business.
-cnu|||A lion dance, a ribbon and rows of flower stands with good wishes.
-kru|||Some owners hand out rice cakes to neighbors.
-inu|Car puja||Some families bless a new car with a coconut, and limes under the tires.`],["firstcustomer","Belief","coin","The first customer brings the day’s luck","Make the first customer happy, even at a discount, and money follows.",4,`ph|Buena mano||The first bills may be tapped on the goods.
+il|||A mezuzah (a small scroll case on the doorframe) goes up on the doorpost of a new shop.
+ge|||A priest may bless a new business.`],["firstcustomer","Belief","coin","The first customer brings the day’s luck","Make the first customer happy, even at a discount, and money follows.",4,`ph|Buena mano||The first bills may be tapped on the goods.
 vn|Mở hàng||Sellers want a cheerful first buyer who doesn’t haggle.
 in|Bohni||The first money may be touched to the forehead.
 pk|Bohni||Shopkeepers avoid giving credit on the first sale.
@@ -1154,8 +1089,6 @@ yor,ibo,hau,efi,aka,ewe,gaa,fon,mdk,wol,ser,ful,bam,men,tem,kro,bal,kon,mbu,til,
 et,er,so,dj|||Neighbors harvest together for food and songs.
 ke,ug,rw,bi,tz,mw,zm,zw,bw,na,za,ls,sz,ss,km,mu,sc,cv,st,ga,cg,cf,td,ne,bf,ci,gq|||Fields and houses are done as a group, then everyone eats.
 mx,gt,hn,sv,ni,cr,pa,co,ve,py,ar,uy|||Neighbors raise roofs, clear roads and cook for the crew.
-jpu|Mochitsuki|Late December|Temple members and families gather to steam and pound rice into mochi for the new year.
-phu|Bayanihan||Community centers take the word as their name.
 btu|||Community gardens grow mustard greens and chilies.
 hmu|||Farmers’ markets in Minnesota and California rely on Hmong growers.`],["billfight","Custom","coin","Everyone fights to pay the bill","Grabbing the check shows love. Letting go too soon looks bad.",4,`cn|||People slip the waiter a card early.
 tw,sg,my|||Expect tugging, shouting and secret payments.
@@ -1171,8 +1104,7 @@ am,ge|||The host wouldn’t hear of it.
 ba|||“Put your money away” settles it.
 cy|||Letting a guest pay would be an embarrassment.
 az|||The host pays, and the argument is loud.
-es|||“I’ll get this one, you get the next.”
-cnu|||Relatives may argue over the check.`],["refuse","Custom","tea","Say no before you say yes","A polite person refuses once or twice. A polite host keeps offering.",4,`ir|Ta’arof||Shopkeepers may say “It’s nothing”. You still pay.
+es|||“I’ll get this one, you get the next.”`],["refuse","Custom","tea","Say no before you say yes","A polite person refuses once or twice. A polite host keeps offering.",4,`ir|Ta’arof||Shopkeepers may say “It’s nothing”. You still pay.
 cn|||Gifts and food are refused a few times first.
 tw,jp,kr,vn|||A first “no, thank you” may not be final.
 in,pk,bd|||The host will serve you again anyway.
@@ -1180,6 +1112,7 @@ af,tj|||Guests hold back, and hosts insist.
 ph|Hiya||People may hold back until asked again.
 am|||A host asks until you give in.
 iq,jo,sy,lb,ps|||Hosts swear that you must eat.
+il|||Grandmothers don’t accept the first no.
 qa,bh,kw,om,ae,sa,ye|||Hosts press food on you, and a first no is rarely believed.
 cy|||Say no, then eat anyway.
 tm|||A guest should at least taste the bread.
@@ -1187,7 +1120,6 @@ kz,kg|||Even if you can’t stay, taste the bread.
 bn|||Touch the dish with your right hand if you can’t eat.
 bt|Meshu meshu||Cover your mouth, say no, then accept on the second or third offer.
 bo|||Polite guests say no a few times before tea is poured.
-il|||Grandmothers don’t accept the first no.
 ge|||Leaving the table early takes real skill.
 az,eg,ly,tn,dz,ma,mr,eh,sd|||Say no once, then accept the tea.
 mn|||Take at least a sip of what you’re handed.
@@ -1195,8 +1127,7 @@ mm|Ah-nar-de||Not wanting to trouble anyone makes people say no.
 ibo|Oji||Kola comes first. “He who brings kola brings life.”
 yor,aka,wol,mdk|||Refusing food hurts the host, so taste a little.
 jm,tt,ht,gy,bb|||“You too proud to eat my food?”
-mx|||Say no, and you’ll get a bigger plate.
-iru|Taarof||Some older relatives still do it, which can confuse guests.`],["bargain","Custom","coin","People bargain at the market","At markets, the first number is where the talk begins.",4,`in,pk,bd,np,lk|||Walk away slowly and the price may drop.
+mx|||Say no, and you’ll get a bigger plate.`],["bargain","Custom","coin","People bargain at the market","At markets, the first number is where the talk begins.",4,`in,pk,bd,np,lk|||Walk away slowly and the price may drop.
 th,la,kh,vn,mm|||Smiles work better than arguing.
 id,my,ph|||Buying several things earns a discount.
 tr|||Tea is served while you talk about carpets.
@@ -1226,10 +1157,8 @@ am,lb|||Diaspora churches and clubs keep language alive.
 tsn|District associations||Many of the first Chinese American community groups were started by Taishanese families.
 cnu|Family and district associations||Groups shared by last name or home county found people rooms, jobs and loans.
 twu|||Hometown, alumni and church groups kept newcomers connected.
-jpu|Kenjinkai||Clubs for people from the same prefecture held picnics and helped in hard times.
 kru|||Grocers, dry cleaners and beauty supply owners formed their own associations.
 vnu|Nail salons||The trade grew from a small class of refugee women in the 1970s. Friends trained friends.
-phu|||Hometown clubs raise money for schools and storms back home.
 inu|||Motel owners, doctors and state language groups built their own associations.
 bdu|||District clubs, and taxi and vendor groups.
 hmu|Clans||Eighteen clans still help settle problems and plan weddings.
@@ -1239,8 +1168,7 @@ yeu|Corner stores||Yemeni families run many of New York’s bodegas.
 cyu|||Village clubs raised money for schools and refugees back home.
 kgu|||Truckers and new arrivals share jobs and loads.
 psu|||Village societies hold yearly conventions.
-lbu|||Village clubs still hold reunions.
-azu|||Cultural centers in several states host Novruz.
+azu|||Cultural centers in several states host Novruz (the New Year on the first day of spring).
 lku|||School alumni clubs play cricket and raise money.
 myu|||Student clubs host Malaysia Night.
 sgu|||Alumni and overseas groups help newcomers.
@@ -1315,15 +1243,14 @@ et,er,so,dj|||Elders sit, eat and bless first.
 ke,ug,rw,bi,tz,mw,zm,zw,bw,na,za,ls,sz,ss,km,mu,sc,cv,st,ga,cg,cf,td,ne,bf,ci,gq|||Elders are greeted and served first.`],["pour","Custom","tea","Pour for others, not for yourself","Watch your neighbor’s cup, and they’ll watch yours.",5,`jp|||Keep others’ glasses full.
 kr|||Turn your head away when drinking with elders.
 cn|||Tap two fingers on the table to thank whoever pours tea.
-tw,sg,my|||The finger tap works here too.
+tw,sg,my|||Tap two fingers on the table to say thanks when someone pours.
 vn|||Younger people fill elders’ glasses.
 la,kh|||One glass may go around the circle.
 bt,bo|||Hosts refill after every sip.
 ge|Tamada||A toastmaster leads toasts to peace, family and the dead.
 am|Tamada||Nobody drinks without a toast.
 az|||Tea is kept coming until you lay the spoon across the glass.
-mn|||The same bowl is refilled and passed back.
-kru|||Some people still pour with two hands for older relatives.`],["guesttea","Custom","tea","Tea is the first thing offered","Saying yes to a cup is saying yes to the visit.",5,`cn,tw|||Tea is brewed in small pots and poured many times.
+mn|||The same bowl is refilled and passed back.`],["guesttea","Custom","tea","Tea is the first thing offered","Saying yes to a cup is saying yes to the visit.",5,`cn,tw|||Tea is brewed in small pots and poured many times.
 jp|||Green tea and a small sweet are set in front of you.
 kr|||Barley tea, ginseng or coffee, with fruit.
 vn|||A tiny cup of green tea starts every talk.
@@ -1373,21 +1300,16 @@ hok|Gongfu tea||Small cups of oolong are poured again and again.
 teo|Gongfu tea||The host fills three small cups in turn and keeps pouring.
 hak|Lei cha||Tea is pounded with herbs, nuts and seeds.
 sch|Teahouses||Chengdu teahouses fill with people playing cards over long afternoons.
-hai|Laoba tea||Old-style teahouses serve cheap tea and snacks all day.
-inu|Chai||Often offered to guests, with a snack.
-pku|Chai||Often offered to guests.
-iqu|Chai||Tea in small glasses is offered to guests.
-tru|Çay||Two-part teapots come over in the suitcase.
-azu|||Tea in pear-shaped glasses, with jam.`],["coffee","Custom","tea","Coffee has its own ceremony","How it’s poured, held and refused all mean something.",5,`sa,ae,qa,om|Gahwa||Light, cardamom-scented coffee is poured with the left hand and served with the right.
+hai|Laoba tea||Old-style teahouses serve cheap tea and snacks all day.`],["coffee","Custom","tea","Coffee has its own ceremony","How it’s poured, held and refused all mean something.",5,`sa,ae,qa,om|Gahwa||Light, cardamom-scented coffee is poured with the left hand and served with the right.
 kw,bh,jo|Gahwa||Shake the small cup side to side when you’ve had enough.
 ye|||Coffee trade grew from the port of Mocha. Many also drink qishr, made from the husks.
 tr|||Foam on top is a must. A bride-to-be may serve the groom a salty one.
 sy,lb,ps,iq|||Cardamom coffee welcomes guests and marks grief.
+il|||Strong black coffee for soldiers, farmers and hikers.
 am,cy|||Brewed in a small long-handled pot.
 vn|||Dripped slowly over condensed milk.
 id,tl|||Grown in the hills and served strong and sweet.
 us|||Free refills and “let’s get coffee” mean let’s talk.
-il|||Strong black coffee for soldiers, farmers and hikers.
 eg|Ahwa||Backgammon, tea with mint and a water pipe.
 sd|Jabana||Ginger coffee from a clay pot, sold by women under trees.
 et|Buna||Three rounds: abol, tona and baraka, the blessing.
@@ -1396,16 +1318,13 @@ hk|Milk tea||Strong, silky milk tea is the drink of the local diner, the cha cha
 cu,dr,pr|||Small, sweet and offered at any hour.
 ly,tn,dz,ma,mr,eh|||Coffeehouses are for news, chess and football.
 so,dj|||Beans are roasted in front of guests, and the smoke is fanned toward you.
-vnu|Cà phê sữa đá||Slow drip, sweet milk, ice and a long talk.
 yeu|Yemeni coffeehouses||Open late, with adeni chai and honeycomb bread.`],["cupreading","Belief","tea","Fortunes are read in a coffee or tea cup","Turn it over, let it cool, and someone will read the shapes.",5,`tr|||“Don’t believe in fortunes, but don’t go without one.”
 sy,lb,jo,ps,iq|||Neighbors read cups over morning coffee.
+il|||Many families have an aunt who reads coffee.
 am,cy,az|||A road means travel, and a bird means news.
 ir|||Coffee and tea leaves are both read.
-il|||Many families have an aunt who reads coffee.
 in,cn|||Some people read tea leaves.
-ge|||Turkish-style coffee is read by a friend.
-tru|||Some friends still turn the cup over after coffee.
-amu|||Some grandmothers read the grounds.`],["iftar","Custom","moon","Breaking the Ramadan fast together at sunset","During Ramadan, the day’s first bite is shared, often with strangers.",5,`sa,ae,qa,kw,bh,om,ye|||Dates and water come first, and mosques set out meals for all.
+ge|||Turkish-style coffee is read by a friend.`],["iftar","Custom","moon","Breaking the Ramadan fast together at sunset","During Ramadan, the day’s first bite is shared, often with strangers.",5,`sa,ae,qa,kw,bh,om,ye|||Dates and water come first, and mosques set out meals for all.
 iq,sy,lb,jo,ps|||Lentil soup, salads and stuffed sweets fill the table.
 tr|||Lines form for warm Ramadan pide bread.
 ir|||Zoolbia and bamieh sweets go with tea.
@@ -1427,15 +1346,12 @@ km|||Soup, banana and fish.
 td|||Millet porridge and dates.
 ne|||Millet, milk and dates.
 eg,ly,tn,dz,ma,mr,eh,sd|||Dates, milk and soup, then the long meal.
-pku||Ramadan|Mosques and colleges host iftars.
 yeu||Ramadan|Dearborn’s night markets stay open until early morning.
-jou||Ramadan|Sweet pancakes called qatayef after the meal.
-tru||Ramadan|Community centers invite the neighbors.
-bdu||Ramadan|Piaju, chickpeas and puffed rice from the sidewalk.`],["fasting","Custom","moon","People fast as a form of prayer","Skipping food for a day, or some foods for weeks, clears the mind.",5,`sa,ae,qa,kw,bh,om,ye,iq,sy,lb,jo,ps,tr,ir,af,pk,bd,az,uz,tj,tm,kz,kg|Ramadan||Adults fast from dawn to sunset for a month.
+tru||Ramadan|Community centers invite the neighbors.`],["fasting","Custom","moon","People fast as a form of prayer","Skipping food for a day, or some foods for weeks, clears the mind.",5,`sa,ae,qa,kw,bh,om,ye,iq,sy,lb,jo,ps,tr,ir,af,pk,bd,az,uz,tj,tm,kz,kg|Ramadan||Adults fast from dawn to sunset for a month.
+il|Yom Kippur||No food or drink for about 25 hours.
 id,my,bn,mv,sg|Ramadan||Many children try a half-day fast first.
 in|||Navratri, Ekadashi, Karva Chauth, Ramadan, and Jain fasts all have their own rules.
 np|Teej||Women fast for their husbands and families, and dance in red.
-il|Yom Kippur||No food or drink for about 25 hours.
 am,ge,cy|Lent||Church tradition gives up meat and dairy before Easter.
 mm,th,la,kh|||Some people keep extra rules on holy days, such as no food after noon.
 ph|||Meat is off the table on Fridays in Lent.
@@ -1455,9 +1371,9 @@ bf|||Muslims and Catholics often respect each other’s fasts.
 eg,ly,tn,dz,ma,mr,eh,sd|Ramadan||Streets are quiet by day and full by night.`],["weeklymeal","Custom","pot","A big family meal every week","Same table, same people, plenty of leftovers.",5,`ba|Sunday dinner||After church, the family meets at Big Mama’s for chicken, greens and mac and cheese.
 us|||Sunday roast, pizza night or pancakes on Saturday.
 il|Shabbat dinner||Candles are lit before sunset on Friday.
+ps,lb,sy,jo,iq|||Friday or Sunday lunch lasts all afternoon.
 aa|||Dinner at the parents’ house, takeout or weekend dim sum.
 sg|||Sunday lunch with the grandparents.
-lb,sy,jo,ps,iq|||Friday or Sunday lunch lasts all afternoon.
 sa,ae,qa,kw,bh,om|||Friday lunch is at the family elder’s home.
 ph|||Sunday lunch after Mass.
 cy,ge,am|||Sunday lunch stretches into the evening.
@@ -1472,13 +1388,11 @@ dz|Couscous|Friday|Every region swears by its own sauce.
 tn|Couscous|Sunday|With fish on the coast.
 yue|Yum cha|Weekend mornings|Families meet over dim sum and tea.
 hk|Yum cha||Weekend dim sum with the whole family.
-eg,ly,mr,eh,sd|Friday lunch||After prayers, everyone eats at the grandparents’ house.
-cnu|Dim sum||Some families meet for dim sum on weekends.
-ilu|Shabbat dinner|Friday night|Friends become the family for people far from home.`],["doublefold","Custom","bowl","The family makes dumplings together","Folding is the real party. Lumpy ones belong to whoever made them.",5,`cn|Jiaozi||Families in the north fold on New Year’s Eve.
+eg,ly,mr,eh,sd|Friday lunch||After prayers, everyone eats at the grandparents’ house.`],["doublefold","Custom","bowl","The family makes dumplings together","Folding is the real party. Lumpy ones belong to whoever made them.",5,`cn|Jiaozi||Families in the north fold on New Year’s Eve.
 tw|||Dumplings, zongzi and rice cakes are made in batches.
 kr|Mandu, songpyeon||Pretty songpyeon means a pretty daughter, or so they say.
 jp|Gyoza||A favorite family cooking night.
-mn|Buuz||Everyone folds for days before Tsagaan Sar.
+mn|Buuz||Everyone folds for days before Tsagaan Sar (the Mongolian Lunar New Year).
 np,bo,bt|Momo||Friends fold and steam by the hundred.
 uz,kz,kg,tj|Manti||Steamed and eaten by hand.
 af|Mantu, ashak||Women fold together before a feast.
@@ -1490,13 +1404,10 @@ vn|||Families wrap spring rolls for every big day.
 aa|||Some families fold dumplings together on holidays.
 tm|||Dumplings are folded together for guests.
 az|Dushbara||Tiny dumplings, with as many as ten on one spoon.
-dbe|Jiaozi|New Year’s Eve|Families fold dumplings together, sometimes with a coin hidden in one.
-phu|Lumpia||Lumpia is a party staple, often rolled together by relatives.
-npu|Momo||Weekend folding, and momo festivals in New York.
-bou|Momo||Families often make momo together for celebrations.
-amu|Manti||Tiny dumplings, folded by many hands.`],["onedish","Custom","pot","Everyone eats from the same dish","Sharing a plate means trusting each other.",5,`sa,ae,qa,kw,bh,om,ye|||A tray of rice and lamb sits in the middle of the floor.
+dbe|Jiaozi|New Year’s Eve|Families fold dumplings together, sometimes with a coin hidden in one.`],["onedish","Custom","pot","Everyone eats from the same dish","Sharing a plate means trusting each other.",5,`sa,ae,qa,kw,bh,om,ye|||A tray of rice and lamb sits in the middle of the floor.
 jo|Mansaf||Lamb in dried yogurt sauce is eaten standing around a tray.
 iq,sy,lb,ps|||Small plates cover the table, and nobody orders alone.
+il|||Salads fill the table and bread does the work.
 af,tj,uz|Palaw, osh||A mountain of rice is shared by hand.
 kz,kg|Beshbarmak||The name means “five fingers”.
 kr|||Stews bubble in the center of the table.
@@ -1511,7 +1422,6 @@ tl|||Community feasts serve everyone from big pots.
 aa|||Common at home and at family-style restaurants.
 bn|Ambuyat||Sago starch is twirled on bamboo forks from one shared bowl.
 bt|||Red rice and chili cheese are shared from common pots.
-il|||Salads fill the table and bread does the work.
 ly|Bazin||Barley dough in a ring of stew, eaten by hand.
 cv|Cachupa||Slow corn and bean stew, fried the next day.
 es|Paella|Sunday|Purists eat from the pan with a spoon.
@@ -1519,14 +1429,10 @@ sch|Hot pot||Everyone cooks in one bubbling, spicy pot.
 yor,ibo,hau,efi,aka,ewe,gaa,fon,mdk,wol,ser,ful,bam,men,tem,kro,bal,kon,mbu,til,tik,mak,mlg|||A shared bowl, and you eat from the part in front of you.
 eg,tn,dz,ma,mr,eh,sd|||One big plate in the middle, and you eat from your side.
 et,er,so,dj|||Everyone tears from one round of flat bread.
-ke,ug,rw,bi,tz,mw,zm,zw,bw,na,za,ls,sz,ss,km,mu,sc,st,ga,cg,cf,td,ne,bf,ci,gq|||Hands are washed together, then everyone shares.
-phu|Kamayan||Food down the middle of the table on banana leaves, no plates.
-lau|Khao niao||Everyone reaches into one basket of sticky rice.
-jou|Mansaf||Served at weddings, graduations and reconciliations.
-yeu|Mandi||Rice and lamb on one big tray.
-uzu|Plov||Plov is the dish for weddings and big gatherings.`],["takeplate","Custom","pot","Guests take food home","Foil and old tubs are love in container form.",5,`ba|||Wrap a plate in foil, and one for whoever’s at home.
+ke,ug,rw,bi,tz,mw,zm,zw,bw,na,za,ls,sz,ss,km,mu,sc,st,ga,cg,cf,td,ne,bf,ci,gq|||Hands are washed together, then everyone shares.`],["takeplate","Custom","pot","Guests take food home","Foil and old tubs are love in container form.",5,`ba|||Wrap a plate in foil, and one for whoever’s at home.
 ph|Balot, pabaon||The host packs food before you can say no.
 lb,sy,ps,jo|||Refusing leftovers will not work.
+il|||Boxes of Shabbat food go home with soldiers and students.
 in,pk,bd|||Steel tiffins go home full, and come back with something in them.
 kr|||Moms send kimchi and side dishes by the box.
 vn|||Parents pack fruit, rice and dried fish for the trip back.
@@ -1536,7 +1442,6 @@ qa,bh,kw,om,ae,sa,ye|||Covered dishes travel between neighbors, above all before
 mv|||Dishes go over the wall to neighbors in Ramadan.
 cy|||Leftovers go home with whoever is leaving.
 bn|Tapau||Hosts pack food for guests.
-il|||Boxes of Shabbat food go home with soldiers and students.
 ge|||Cheese bread is wrapped for the road.
 mm|||Packets of tea leaf salad go home with you.
 es|||Tapas are for sharing, never for one.
@@ -1555,6 +1460,7 @@ ph|Arroz caldo||Ginger rice porridge with chicken.
 th|Khao tom||Rice soup with garlic.
 hm|||Boiled chicken with fresh herbs.
 il|||Chicken soup with matzo balls.
+ps,lb,jo,sy|||Lentil soup with lemon.
 in|Khichdi, rasam||Rice and lentils, or a peppery broth.
 pk,bd|Yakhni, khichuri||Broth or soft rice and lentils.
 ir|||Barley or noodle soup.
@@ -1565,19 +1471,18 @@ tl|Batar da’an||Corn, beans and pumpkin in one pot.
 cy|Trahanas||Dried wheat and yogurt soup warms the winter.
 bt|||Hot rice porridge with ginger and chili.
 bo|Thukpa||Noodles with ginger and beef, or barley porridge.
-ps,lb,jo,sy|||Lentil soup with lemon.
 mn|Bantan||A creamy meat and flour soup for tired people.
 mm|Mohinga||Fish noodle soup from morning to night.
 es|Caldo, sopa de ajo||Garlic soup for cold mornings.
 yue|Lou fo tong||A slow-boiled soup starts many family dinners.
 jm,tt,bb,bs,gy,gd,lc,vc,ag,kn,dm,bz,vi|||Saturday is soup day.
-mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|||Caldo for colds, heartbreak and hangovers.
-vnu|Phở and cháo||Phở on weekends, cháo when you’re sick.`],["sweetnews","Custom","cake","Good news comes with sweets","A new job, a baby or an exam? Someone will hand you dessert.",5,`in|Muh meetha karo||“Make your mouth sweet”, people say.
+mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|||Caldo for colds, heartbreak and hangovers.`],["sweetnews","Custom","cake","Good news comes with sweets","A new job, a baby or an exam? Someone will hand you dessert.",5,`in|Muh meetha karo||“Make your mouth sweet”, people say.
 pk,bd|Mithai, mishti||Boxes go to every neighbor.
 np,lk|||Sweets are fed by hand.
-tr|||Ashura pudding, lokma and baklava are given out.
+tr|||Ashura (a Shia day of mourning) pudding, lokma and baklava are given out.
 ir,af|||Buying the sweets is called giving “shirini”.
 sy,lb,jo,ps,iq|||Trays of baklava, or rice pudding for a birth.
+il|||Candy is thrown at a bar mitzvah or before a wedding.
 sa,ae,kw,qa,om|||Halwa, dates and chocolates are sent around.
 uz,tj,az|||Halva and candies fill the table.
 kr|||Sticky rice cake or taffy helps students “stick” to a pass.
@@ -1590,7 +1495,6 @@ cy|||Sweets are passed round on a name day.
 tm|||Whoever brings good news gets a small gift.
 kz,kg|Suyunchu||Whoever brings good news first may ask for a gift.
 bn|||Cakes go round to neighbors.
-il|||Candy is thrown at a bar mitzvah or before a wedding.
 mn|||Milk sweets and candy for every guest.
 et,er,so,dj|||Popcorn or candy is tossed and shared.
 eg,ly,tn,dz,ma,mr,eh,sd|||Sweets for a birth, an exam or a new job.`],["soulfood","Custom","pot","Great dishes that came from hard times","Cooks turned scraps and memory into food people now cross town for.",5,`ba|Soul food||Greens, cornbread, catfish, okra and sweet potato pie carry West African and Southern history.
@@ -1603,9 +1507,9 @@ jp|Okonomiyaki||Grew popular when rice was scarce after the war.
 in|Vada pav||A cheap snack for Mumbai’s mill workers.
 jm|||Run-down, mackerel and green banana. Salt fish became the national dish.
 ht,bb,tt,gy,ag,bs,cu,dr,pr|||Salt cod, pig feet and provisions became favorites.
-sr|Heri heri||Root vegetables and salt fish, eaten on Keti Koti.
+sr|Heri heri||Root vegetables and salt fish, eaten on Keti Koti (Suriname’s emancipation day).
 gar|||Cassava bread, coconut and fish.
-hak|Mei cai kou rou||Pork with preserved mustard greens comes from a people who moved often and kept food that lasts.`],["cookout","Custom","fire","Grilling outdoors with family and friends","Smoke, music and folding chairs mean the day is going well.",5,`ba|The cookout||Ribs, potato salad from someone trusted, spades and line dances.
+hak|Mei cai kou rou||Pork with preserved mustard greens comes from a people who moved often and kept food that lasts.`],["cookout","Custom","fire","Grilling outdoors with family and friends","Smoke, music and folding chairs mean the day is going well.",5,`ba|The cookout||Ribs, potato salad from someone trusted, spades (a card game) and line dances.
 us|||Burgers on July 4 and tailgates before the game.
 kr|||Pork belly is grilled at the table and wrapped in lettuce.
 mn|Khorkhog||Mutton is cooked with hot stones, which are then held for health.
@@ -1621,7 +1525,7 @@ aa|||Burgers and hot dogs, sometimes with Korean short ribs.
 cy|Souvla||Large cuts of meat turn slowly over charcoal on Sundays.
 tm|||Lamb on skewers, or meat baked in hot sand.
 il|Mangal|Independence Day|Smoke rises from every park.
-jm|Jerk||Pimento wood, scotch bonnet and a drum pan. Maroons cooked it first.
+jm|Jerk||Pimento wood, scotch bonnet and a drum pan. Maroons (people who escaped slavery and built their own towns) cooked it first.
 wol,mdk,hau|Dibi, suya||Grilled meat, onions and pepper on paper.
 aka,yor,ibo|||Suya, kebabs and a speaker.
 ke|Nyama choma||Grilled goat, kachumbari and a long Sunday.
@@ -1633,9 +1537,7 @@ cl|Curanto||Shellfish and meat steam in a hole in Chiloé.
 ar|Asado|Sunday|The asador gets applause.
 uy|Asado||Wood, never gas.
 tt,bb,bs,gy,gd,lc,vc,ag,kn,dm,bz,vi,cu,dr,pr,ht,sr,mq,gp,cw,aw,gar|||Beach, river or yard, with one person guarding the pot.
-kru|LA galbi||Thin-cut short ribs on a park grill, with rice from the cooker.
-cyu|Souvla||The long skewers barely fit in an American yard.
-ilu|Mangal|Spring|Independence Day picnics in the park.`],["cutfruit","Custom","bowl","A plate of cut fruit means “I love you”","Some parents don’t say it. They peel oranges.",5,`cn,tw,sg|||Every meal ends with fruit.
+kru|LA galbi||Thin-cut short ribs on a park grill, with rice from the cooker.`],["cutfruit","Custom","bowl","A plate of cut fruit means “I love you”","Some parents don’t say it. They peel oranges.",5,`cn,tw,sg|||Every meal ends with fruit.
 kr|||Guests are served apple and pear, peeled in one ribbon.
 vn|||A bowl of peeled pomelo says more than words.
 jp|||Melon is cut for guests.
@@ -1653,13 +1555,12 @@ ba|||Grandmothers put up peaches, okra and chow-chow.
 cy|||Halloumi, olives and pickles are made for the year.
 bt|||Red chilies dry on every roof in autumn.
 tn|Oula|Summer|Families dry peppers, harissa and couscous for the year.
-dbe|Suancai|Late autumn|Cabbage is pickled in big jars to last the winter.
-kru|Kimjang|Late fall|Some families keep a second fridge for it. Most people buy it.`],["holidaytable","Custom","bread","The dish every holiday needs","Ask who made it before you take any.",5,`us||Thanksgiving|Turkey, stuffing, cranberry sauce and pumpkin pie.
+dbe|Suancai|Late autumn|Cabbage is pickled in big jars to last the winter.`],["holidaytable","Custom","bread","The dish every holiday needs","Ask who made it before you take any.",5,`us||Thanksgiving|Turkey, stuffing, cranberry sauce and pumpkin pie.
 ba||Thanksgiving, Christmas|Dressing, candied yams, mac and cheese, and sweet potato pie, not pumpkin.
 aa||Thanksgiving|Turkey on Thanksgiving. Some tables add egg rolls, rice or kimchi.
 ph||Christmas|Ham, queso de bola, bibingka and puto bumbong.
 cn,tw,sg||Dragon Boat Festival|Sticky rice wrapped in leaves.
-kr||Chuseok|Songpyeon steamed on pine needles.
+kr||Chuseok|Songpyeon (half-moon rice cakes) steamed on pine needles.
 in||Diwali|Laddoo, barfi, chakli and more.
 pk,bd||Eid|Sweet vermicelli starts the morning.
 id,my,bn||Eid|Ketupat rice cakes and beef rendang.
@@ -1678,7 +1579,7 @@ bb|Great cake, jug-jug|Christmas|Fruit soaked in rum for months.
 cw,aw|Ayaka||Cornmeal and meat, wrapped in banana leaf.
 gd,lc,vc,ag,kn,dm,bz,vi,bs|Black cake|Christmas|Ham, black cake and ginger beer.
 mq,gp|Matoutou|Easter|Crab on the beach.
-sr|Pom||No birthday without pom.
+sr|Pom||Pom (a baked dish of chicken and grated root) is a must at every birthday.
 ht|Griot||Fried pork, pikliz and plantains.
 gt|Fiambre|November 1|A cold salad with dozens of ingredients.
 sv|Panes con pavo|December|Turkey sandwiches dripping with sauce.
@@ -1686,9 +1587,7 @@ ni|Nacatamal, gallina rellena|December 24|Steamed overnight.
 ve|Hallacas|December|The whole family wraps them, with one job each.
 ec|Fanesca|Holy Week|A soup with twelve grains and salt cod.
 py|Chipa|Holy Week|Families bake it in the clay oven.
-cnu|||Turkey on Thanksgiving, sometimes with sticky rice stuffing.
-iqu|Kleicha||Date cookies at Christmas and at Eid.
-psu|Maqluba||Everyone watches the pot get flipped.`],["bow","Custom","hello","Greetings without a handshake","A bow, pressed palms or a hand on the heart says it all.",6,`jp|Ojigi||A deeper, longer bow shows more respect.
+cnu|||Turkey on Thanksgiving, sometimes with sticky rice stuffing.`],["bow","Custom","hello","Greetings without a handshake","A bow, pressed palms or a hand on the heart says it all.",6,`jp|Ojigi||A deeper, longer bow shows more respect.
 kr|Insa||Bow to elders first, then shake with two hands.
 th|Wai||The higher the hands, the greater the respect.
 la|Nop||Palms meet at the chest with a small bow.
@@ -1703,7 +1602,7 @@ my,bn|Salam||A light touch of hands, then the hand goes to the heart.
 af,pk,tj,uz|||The right hand rests on the heart.
 ir|||A hand on the heart and a small bow.
 mn|Zolgokh||At the new year, the younger person supports the elder’s arms.
-bo|||A white scarf, or khata, is offered with both hands.
+bo|||A white scarf, or khata (a white silk scarf given as a blessing), is offered with both hands.
 cn|Gongshou||Fist in palm is used at New Year and by martial artists.
 us|||A firm handshake, eye contact and “How are you?”`],["dap","Custom","hand","Greeting each other with a nod","No words needed, even between strangers.",6,`ba|The nod, the dap||Down for respect, up for friends. The dap grew among Black soldiers in Vietnam.
 us|||Fist bumps, high fives and the two-finger wave from a truck.
@@ -1725,10 +1624,10 @@ th,la,kh,mm|||Children bow to the floor before parents on special days.
 az|||Elders are kissed on the hand or cheek.
 sa,ae,kw,qa,om,bh,ye|||Kiss the forehead, nose or shoulder of an elder.
 jo,iq,sy,lb,ps|||Kiss a grandparent’s hand and then your own forehead.
+il|||Many touch the mezuzah (a small scroll case on the doorframe) and kiss their fingers.
 ba|||Speak to every elder when you walk in, or hear about it.
 tl|||Children kiss or press the hand of elders and priests.
 cy|||Many Orthodox people kiss the priest’s hand.
-il|||Many touch the mezuzah and kiss their fingers.
 mn|Zolgokh||The younger person supports the elder’s arms from below.
 yor|Ìdọ̀bálẹ̀||Boys lie flat and girls kneel to greet elders.
 hau,ibo,ful|||Lower yourself a little when you greet an older person.
@@ -1739,14 +1638,12 @@ zw|||Clap softly with cupped hands when greeting or receiving.
 jm,tt,bb,bs,gy,gd,lc,vc,ag,kn,dm,bz,vi,cu,dr,pr,ht,sr,mq,gp,cw,aw,gar|||Walk in without greeting and you’ll hear about it.
 et,er,so,dj|||Bow a little, or kiss the hand or knee of an elder.
 ke,rw,bi,tz,mw,zm,bw,na,za,ls,sz,ss,km,mu,sc,cv,st,ga,cg,cf,td,ne,bf,ci,gq|||Greet first, and take your time about it.
-mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|||Greet everyone in the room, one by one.
-phu|Mano po||Some kids still greet their grandparents this way.
-lbu|Sitto and jiddo||Some families still say Sitto and Jiddo for Grandma and Grandpa.`],["kinterms","Custom","hello","Elders are called auntie, uncle, Miss or Mister","Calling an elder by first name sounds wrong, related or not.",6,`aa|||Some families call their parents’ friends auntie and uncle.
+mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|||Greet everyone in the room, one by one.`],["kinterms","Custom","hello","Elders are called auntie, uncle, Miss or Mister","Calling an elder by first name sounds wrong, related or not.",6,`aa|||Some families call their parents’ friends auntie and uncle.
 ba|||Elders are Miss Brenda or Mr. James, not just their first name. Close family friends become aunties, uncles and “play cousins”.
 in|||Aunty, uncle, bhaiya, didi, and special words for each side.
 pk,bd|||Apa, bhai, khala and chacha are used for strangers too.
 np|||Dai, didi, bhai and bahini are used with everyone.
-lk|||Akka, aiya, nangi and malli.
+lk|||Akka, aiya, nangi and malli (older sister, older brother, younger sister, younger brother) are used for friends too.
 ph|Kuya, ate||Also tito, tita, lolo and lola, for anyone.
 vn|||You pick your own word for “I” by age and relation.
 cn,tw|||Each aunt and uncle has an exact title.
@@ -1755,12 +1652,13 @@ kr|||Hyung, oppa, noona and unni depend on who’s talking.
 jp|||Older siblings are called by title, not name.
 th|Phi, nong||Older and younger, for coworkers too.
 la,kh,mm|||Family words are used with shopkeepers and strangers.
-id|||Bapak, ibu, mas, mbak, kak.
+id|||Bapak, ibu, mas, mbak and kak (sir, ma’am, brother, sister) are used for strangers too.
 ir,af,tj,uz|||Uncle and auntie are polite for strangers.
 tr|Abi, abla||Big brother and big sister, for nearly anyone.
 hm|||Clan ties decide what you call each other.
 us|||“Sir” and “ma’am” are taught young in the South.
 qa,bh,kw,om,ae,sa,ye,jo,ps,lb,sy|||Older people are called by words for aunt and uncle, related or not.
+il|||Small children call parents’ friends aunt and uncle.
 mv|Beybe and dhaththa||Words for older brother and older sister are used for neighbors too.
 tl|Tiu and tia||Used for any older man or woman.
 cy|Thia and thios||Used for parents’ friends too.
@@ -1768,7 +1666,6 @@ tm|||Words for older brother and sister are used for strangers too.
 kz,kg,mn,bt|||Older people are called big brother or big sister.
 bn|||Older people are called by words for aunt and uncle.
 bo|Acha and chola||Big sister and big brother, for anyone a bit older.
-il|||Small children call parents’ friends aunt and uncle.
 az|||Older people are called aunt and uncle.
 zw|Mutupo||People greet each other by clan animal.
 es|Tío, tía||Also what friends call each other.
@@ -1777,9 +1674,7 @@ jm,tt,bb,bs,gy,gd,lc,vc,ag,kn,dm,bz,vi,cu,dr,pr,ht,sr,mq,gp,cw,aw,gar|||Auntie, 
 eg,ly,tn,dz,ma,mr,eh,sd|||Khalti, amm and lalla: older people get a family title.
 et,er,so,dj|||Older people are called mother, father, aunt or uncle.
 ke,ug,rw,bi,tz,mw,zm,bw,na,za,ls,sz,ss,km,mu,sc,cv,st,ga,cg,cf,td,ne,bf,ci,gq|||Every elder is a mother, father, aunt or uncle.
-mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|Tío, tía||Mom’s friends count, too.
-phu|Tito and tita||Used for relatives and close family friends.
-inu|||Family friends are often called auntie or uncle.`],["feet","Belief","shoe","Don’t touch heads or point your feet at people","The head is seen as the highest part of a person, and the feet as the lowest.",6,`th|||Never point feet at people or Buddha images.
+mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|Tío, tía||Mom’s friends count, too.`],["feet","Belief","shoe","Don’t touch heads or point your feet at people","The head is seen as the highest part of a person, and the feet as the lowest.",6,`th|||Never point feet at people or Buddha images.
 la|||Don’t touch anyone’s head or step over them.
 kh|||Duck a little when passing elders who are seated.
 mm|||Sit with your feet tucked back at pagodas.
@@ -1807,11 +1702,11 @@ th|||Teachers are honored with flowers once a year.
 mm|||Books are stored high, above the head.
 sa,ir,af,id,my,tr,bn|||The Quran is wrapped, shelved high and kissed.
 il|||A dropped prayer book is picked up and kissed.
+ps|||Bread and holy books are picked up, kissed and placed high.
 ba|||Nothing goes on top of the Bible.
 bo,bt|||Scriptures are wrapped in cloth and carried over the head.
 bh,qa,kw,om,ae,ye|||The Quran sits on a high shelf and never on the floor.
-mv|||The Quran is kept high and handled with clean hands.
-ps|||Bread and holy books are picked up, kissed and placed high.`],["pointing","Custom","hand","Don’t point with one finger","Use an open hand, a thumb or even your lips.",6,`my,id,bn|||The right thumb points, with fingers folded.
+mv|||The Quran is kept high and handled with clean hands.`],["pointing","Custom","hand","Don’t point with one finger","Use an open hand, a thumb or even your lips.",6,`my,id,bn|||The right thumb points, with fingers folded.
 ph|||Lips point the way.
 hm,la|||Lips or chin will do.
 jp,kr,cn,tw|||An open hand is kinder.
@@ -1819,18 +1714,17 @@ th,kh,mm,vn|||Pointing is for things, never people.
 in,np,lk,bd|||Use the whole hand or the chin.
 mn|||An open right hand is polite.`],["cheekkiss","Custom","heart","People greet with a kiss on the cheek","The count and who goes first depend on where you are.",6,`lb|||Three kisses.
 sy,jo,ps,iq|||Two or more, between people of the same sex.
+il,cy|||Common among friends.
 tr|||One on each side, for friends and family.
 am,ge|||One is enough.
 az,ir,af,tj|||Two or three among relatives and close friends.
-il,cy|||Common among friends.
 sa,ye|||Several, starting on one side.
 ph|Beso||A quick cheek touch among friends and titas.
 qa,bh,kw,om,ae|||Friends of the same sex greet with cheek kisses, and some families touch noses.
 es|Dos besos||Two kisses, right cheek first.
 cu,dr,pr|||One kiss for everyone in the room.
 mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|||A kiss on the cheek for hello and again for goodbye.`],["nose","Custom","hello","People greet by touching noses","Two people, one breath. It says we’re equals.",6,`ae,qa,bh,kw|||Men may tap noses once or more.
-om,sa,ye|||Bedouin and Gulf men greet this way.
-cu,dr,pr|||Lips point faster than fingers.`],["threshold","Belief","door","Don’t step on the doorsill","Step over it. Spirits, owners or luck live there.",6,`mn|||Stepping on it is like stepping on the owner’s neck.
+om,sa,ye|||Bedouin and Gulf men greet this way.`],["threshold","Belief","door","Don’t step on the doorsill","Step over it. Spirits, owners or luck live there.",6,`mn|||Stepping on it is like stepping on the owner’s neck.
 th|||A household spirit is said to live there.
 la,kh|||Doorways are respected because spirits guard them.
 cn|||Temple thresholds are high, so step over.
@@ -1900,7 +1794,6 @@ bn|||Guests bring cakes or fruit, and avoid pork and alcohol.
 bt|||A basket should not go back empty.
 bo|Khata||A white scarf is given at hello, goodbye and everything between.
 il|||Books are a common gift, and wine for Shabbat.
-mn|Khadag||A blue silk scarf shows respect.
 jm,tt,ht,gy,bb,gd|The barrel||Relatives abroad ship food, shoes and school supplies.
 phu|Balikbayan box||Some families fill a big box for months, then ship it to relatives.`],["wrapgift","Custom","env","Don’t open a gift in front of the giver","Ripping it open in front of the giver can look greedy.",6,`cn,tw,vn,th|||Set it aside with thanks.
 jp|||The wrapping matters as much as what’s inside.
@@ -1944,7 +1837,7 @@ ph|||Whistling may wake bad spirits.
 mn|||Whistling indoors brings wind and misfortune.
 kz,uz|||Whistling indoors empties the house of money.
 id,my|||Night whistling may call something unseen.
-sa,ye,om,qa,bh,kw|||Some elders say it calls the jinn.
+sa,ye,om,qa,bh,kw|||Some elders say it calls the jinn (unseen spirits in Islamic belief).
 bn|||Not after dark, the old people say.
 yor,ibo,aka,ewe,fon,hau|||Whistling at night calls snakes or spirits.
 jm,tt,gy,bb|||Night whistling calls a duppy or jumbie.
@@ -2047,7 +1940,7 @@ ge,am,az|||Knock, and pretend to spit three times.
 il|||“Bli ayin hara”, without the evil eye.
 es|Tocar madera||Said and done at once.
 cu,dr,pr|Toca madera||Say it, then find a table.
-mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|Tocar madera||Knock on wood without legs.`],["zodiac","Belief","star","The year you were born has an animal","It says something about you, your year and who you should marry.",7,`cn|Shengxiao||Your own animal year calls for red underwear.
+mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|Tocar madera||Knock on wood that has no legs, so not a chair or table.`],["zodiac","Belief","star","The year you were born has an animal","It says something about you, your year and who you should marry.",7,`cn|Shengxiao||Your own animal year calls for red underwear.
 tw|||Dragon years bring more babies.
 kr|Tti||People ask your animal to guess your age.
 jp|Eto||The last animal is a wild boar.
@@ -2068,7 +1961,7 @@ jp|||Blood type is said to show your character.
 vn|||Zodiac signs that clash worry parents.
 th|||The day of the week you were born says a lot.
 mm|Mahabote||Your weekday has an animal and a direction.
-us|||“What’s your sign?”
+us|||“What’s your sign?” is a classic dating question.
 id|Weton||Javanese families add up birth days from two calendars.
 bt|||An astrologer reads a baby’s birth chart.
 bo|||An astrologer is asked about marriages and funerals.`],["luckydate","Belief","star","Choosing a lucky date for big events","Weddings, moves and openings wait for the right day, or even minute.",7,`cn,tw|||An almanac lists what each day is good for.
@@ -2123,14 +2016,13 @@ tr,az|||Cloth strips are tied to a wishing tree.
 am,ge|||A piece of cloth is tied near a chapel or spring.
 kz,kg,uz,tm|||Rags flutter on trees near holy places.
 mn|||Blue silk scarves are tied to trees and stone piles.
-ir|||Green grass is knotted on the 13th day of Nowruz.
+ir|||Green grass is knotted on the 13th day of Nowruz (the New Year on the first day of spring).
 in|||Threads are tied at shrines and untied when wishes come true.
 pk,bd|||Threads and locks hang at Sufi shrines.
 il|||Notes are tucked into the Western Wall.
 cy|||Ribbons hang on trees near old chapels.
 th|||Promise an offering, then come back and pay it.
-es|||Wishes float on a paper lantern or a dandelion.
-iru|||Goldfish, sprouts and a wish knotted in the grass.`],["amulet","Belief","knot","Charms that protect you","A small thing, close to the skin, keeps trouble away.",7,`th|Phra khrueang||Tiny Buddha images are worn and collected.
+es|||Wishes float on a paper lantern or a dandelion.`],["amulet","Belief","knot","Charms that protect you","A small thing, close to the skin, keeps trouble away.",7,`th|Phra khrueang||Tiny Buddha images are worn and collected.
 jp|Omamori||Shrine charms for exams, safe driving and love.
 kr|Bujeok||Yellow paper with red writing.
 cn|||Jade is said to guard the wearer.
@@ -2146,6 +2038,7 @@ uz,tj,tm|Tumar||Triangular pendants sewn to clothes.
 hm|||Silver locks and necklaces keep the soul in place.
 bo,bt,np,mn|||Amulet boxes and blessed cords.
 il|Hamsa||A charm shaped like an open hand, often with an eye in the palm. It’s hung at home or worn as a necklace to keep bad luck away.
+ps|Khamsa||A charm shaped like an open hand, often blue. It’s worn as a necklace or hung at home to keep bad luck away.
 kh,la|||Blessed strings, tiger teeth and sacred tattoos.
 ge,am|||A cross, worn from baptism.
 lk|Yantra, suraya||Metal cases with blessed writing.
@@ -2153,7 +2046,6 @@ us|||A rabbit’s foot, horseshoe or lucky socks.
 ba|||A mojo hand, dime anklet or a piece of red flannel in older Southern tradition.
 mv|Fanditha||Written charms are asked for health, love and safe fishing.
 cy|||Crosses and blue beads are pinned on babies.
-ps|Khamsa||A charm shaped like an open hand, often blue. It’s worn as a necklace or hung at home to keep bad luck away.
 lb,jo|||A blue bead is pinned near the baby’s heart.
 az|||Blue beads and wild rue.
 mm|||Tattoos and small charms guard the wearer.
@@ -2233,7 +2125,7 @@ jp|Yurei||Long black hair and a white robe.
 kr|Cheonyeo gwisin||A maiden who died before marriage.
 cn,tw|||Wronged women return in white or red.
 in|Churel||Look at her feet. They point backward.
-pk|Pichal peri||Backward feet, again.
+pk|Pichal peri||A spirit woman whose feet point backward.
 bd|Petni, shakchunni||She waits in trees.
 kh|Ap||A floating head glows at night.
 la|Phi Kasu||A floating head hunts after dark.
@@ -2256,7 +2148,7 @@ cr|La Segua, La Llorona||Told to anyone riding home late.
 pa|La Tulivieja||She searches the riverbanks for her child.
 co|La Patasola||One leg, and no mercy for men in the forest.
 ve|La Sayona||She visits unfaithful husbands.`],["sleepparalysis","Belief","eye","A spirit sits on your chest while you sleep","You wake up and can’t move. Many cultures have a name for who’s there.",7,`jp|Kanashibari||Bound by metal.
-kr|Gawi nullim||Pressed by scissors.
+kr|Gawi nullim||Literally “pressed by scissors”: being pinned down in your sleep.
 cn,tw|Gui ya shen||“Ghost pressing on the body.”
 vn|Bóng đè||Pressed by a shadow.
 th|Phi am||A widow ghost.
@@ -2287,8 +2179,9 @@ tt,gy,bb,gd,ag,ht|||Babies and dogs see spirits.`],["doorguard","Custom","door",
 tw|||Door gods are painted on temple doors.
 jp|||Lion dogs, rope and, in Okinawa, shisa on the roof.
 kr|||Poems for spring are pasted on gates, and salted fish with thread hangs inside.
-vn|||A small mirror hangs above the door.
 il|Mezuzah||A scroll in a case is touched on the way in.
+ps,ir,iq,sy,lb,jo,ye|||Verses, hands or beads sit over the entrance.
+vn|||A small mirror hangs above the door.
 in|Toran||Mango leaves, or a lemon with seven green chilies.
 np|||Pictures of snake gods are pasted up at Nag Panchami.
 lk|||Demon masks face the street.
@@ -2298,7 +2191,6 @@ th,la,kh|||Cloths with sacred drawings hang over the entrance.
 mm|||Branches of thabyay leaves bring victory and safety.
 ph|||Palms blessed on Palm Sunday stay on the door all year.
 tr,az|||A horseshoe or blue bead hangs outside.
-ir,iq,sy,lb,jo,ps,ye|||Verses, hands or beads sit over the entrance.
 kz,kg,uz,tm|||Wild rue, chili peppers or horns hang at the door.
 us|||A horseshoe, points up, so luck won’t run out.
 ba|Haint blue||In the Lowcountry, many Gullah Geechee families painted porch ceilings blue to keep spirits out.|Historic New England
@@ -2308,7 +2200,7 @@ mn|||Blue scarves and horseshoes hang inside the door.
 mlg|||Northeast is the ancestors’ corner.
 jm,gy,tt|||A horseshoe, or salt by the door, stops the old higue.
 kon,fon,ewe|||A figure or buried bundle protects the gate.
-cu,pr|||Eleguá, a saint or a bundle of herbs.
+cu,pr|||Eleguá (the spirit of the crossroads), a saint or a bundle of herbs.
 ma|Khamsa||A hand on the door turns back envy.
 tn|||Fish and hands are painted on blue doors.`],["bottletree","Custom","tree","Bottles hung in a tree catch bad spirits","Light draws them in, and morning sun finishes them off.",8,`ba|||Blue glass bottles on branches trap wandering spirits. It’s a Gullah tradition with African roots.|Beaufort.com
 us|||Southern gardens picked up the look.
@@ -2318,8 +2210,9 @@ kon|||Shining objects on graves and trees hold spirits, a likely root of the cus
 lk|||Milk is boiled until it spills in a new clay pot.
 np|||Priests, fire and a feast open the house.
 us|||Bread, salt and a casserole from the neighbors.
+il|Hanukkat habayit||Bread, salt and a mezuzah (a small scroll case on the doorframe).
+ps,qa,bh,kw,om,ye,lb|||Verses are recited and a meal is served to neighbors.
 ba|||Pray over each room, and leave the old broom behind.
-il|Hanukkat habayit||Bread, salt and a mezuzah.
 cn,tw|||A full rice bin and lights in every room.
 sg,my|||Roll a pineapple and turn on the taps.
 kr|Jipdeuri||Guests bring tissue and detergent so luck unrolls and bubbles.
@@ -2336,7 +2229,6 @@ kz,kg,uz|||The eldest steps in first, and a feast follows.
 sa,ae,iq,jo,sy|||An animal may be slaughtered and the meat shared.
 mn|||A new ger is blessed with milk, poems and scarves.
 aa|||A housewarming party, sometimes with a blessing first.
-qa,bh,kw,om,ye,ps,lb|||Verses are recited and a meal is served to neighbors.
 mv|||A prayer is read before the first night.
 tl|||A priest blesses the house and relatives share a meal.
 cy|||A priest blesses the rooms with holy water.
@@ -2345,10 +2237,7 @@ bn|Doa selamat||Neighbors pray and eat together.
 bt|||Monks bless a house, and families repeat a blessing each year.
 bo|||Monks bless the rooms, and flags go up.
 yor,ibo,hau,efi,aka,ewe,gaa,fon,mdk,wol,ser,ful,bam,men,tem,kro,bal,kon,mbu,til,tik,mak,mlg|||Prayers and shared food come before moving in.
-eg,ly,tn,dz,ma,mr,eh,sd|||Salt, milk or a sacrifice before moving in, then a meal.
-inu|Griha pravesh||Some families boil milk over on the stove for luck.
-lku|||Some families boil milk over on a new stove.
-thu|||Some families invite monks to bless a new home.`],["kitchengod","Belief","pot","A god lives in the kitchen","He sees everything, so he gets something sweet before he reports.",8,`cn|Zao Jun||Honey on his lips keeps the report sweet.
+eg,ly,tn,dz,ma,mr,eh,sd|||Salt, milk or a sacrifice before moving in, then a meal.`],["kitchengod","Belief","pot","A god lives in the kitchen","He sees everything, so he gets something sweet before he reports.",8,`cn|Zao Jun||Honey on his lips keeps the report sweet.
 tw|Zao Jun||He goes up a week before the new year and returns on the fourth day.
 vn|Ông Táo||Carp are set free so he can ride to heaven.
 kr|Jowangsin||A bowl of fresh water was set by the stove.
@@ -2374,7 +2263,7 @@ tw|||Knock on the hotel room door before going in.
 sg|||Knock first, and leave a light on.
 mm,kh|||Hunters and farmers ask the local spirit.
 jp|||Bow at the gate before you walk into a shrine.
-ye,om,iq,sa|||Say God’s name before pouring hot water outside, so you won’t hurt a jinn.
+ye,om,iq,sa|||Say God’s name before pouring hot water outside, so you won’t hurt a jinn (unseen spirits in Islamic belief).
 hm|||Call the children by name when leaving the woods, so no soul stays behind.
 mv|||People are careful at old trees and empty beaches at dusk.
 tl|||People ask leave before entering a sacred place.
@@ -2439,7 +2328,7 @@ vn|||People are said to descend from a dragon and a fairy.
 kr|||A carp that climbs the falls becomes one.
 jp|||Sea gods and shrine guardians.
 bt|Druk||“Thunder Dragon” is the country’s own name, and it’s on the flag.
-bo|||A thunder voice in the clouds.
+bo|||Thunder is said to be a dragon’s voice in the clouds.
 hm|||Stitched and cast in silver for protection.
 id|||Carved on kris blades and temple steps.
 sg,my|||Dragon year babies are thought lucky.
@@ -2456,8 +2345,7 @@ mn|||A lama or shaman calls the soul by name.
 kr|||A shaman calls back a soul lost at sea.
 kg,kz|Kut||A healer returns the life force to a frightened child.
 bt|||A rite (a small ceremony) calls the life force back after illness.
-bo|||A ceremony calls back a lost life force.
-hmu|Hu plig||A soul-calling is held for babies, after illness or after an accident.`],["shaman","Belief","drum","Healers who talk to the spirits","Many say they were chosen, often after an illness.",8,`kr|Mudang||She dances in bright robes at a gut ritual.
+bo|||A ceremony calls back a lost life force.`],["shaman","Belief","drum","Healers who talk to the spirits","Many say they were chosen, often after an illness.",8,`kr|Mudang||She dances in bright robes at a gut ritual.
 mn|Böö, udgan||The drum is the horse that carries the spirit.
 hm|Txiv neeb||A bench becomes a horse to the spirit world.
 jp|Itako, yuta||Blind mediums in the north and priestesses in Okinawa.
@@ -2515,7 +2403,7 @@ ps|||Old dresses give their embroidery to new ones.
 lb|||Yogurt tubs hold everything but yogurt.
 ge|||Every balcony has jars and grapevines.
 ke,ug,rw,bi,tz,mw,zm,zw,bw,na,za,ls,sz,ss,km,mu,sc,cv,st,ga,cg,cf,td,ne,bf,ci,gq|||Tins, tires and wire become lamps, sandals and toys.
-yor,ibo,hau,efi,aka,ewe,gaa,fon,mdk,wol,ser,ful,bam,men,tem,kro,bal,kon,mbu,til,tik,mak,mlg|||Tins, cloth and rubber get a second life.`],["harvest","Custom","flower","A harvest feast to give thanks","The work is done, the pantry is full, and everybody eats.",9,`kr|Chuseok|September or October|Songpyeon, bows to ancestors and traffic jams to hometowns.
+yor,ibo,hau,efi,aka,ewe,gaa,fon,mdk,wol,ser,ful,bam,men,tem,kro,bal,kon,mbu,til,tik,mak,mlg|||Tins, cloth and rubber get a second life.`],["harvest","Custom","flower","A harvest feast to give thanks","The work is done, the pantry is full, and everybody eats.",9,`kr|Chuseok|September or October|Songpyeon (half-moon rice cakes), bows to ancestors and traffic jams to hometowns.
 in|Pongal, Onam, Makar Sankranti|January, and August or September|Rice boils over in new pots, and cows are dressed up.
 lk|Thai Pongal|January|Tamil families cook sweet rice at sunrise.
 us|Thanksgiving|Fourth Thursday of November|Turkey, football, travel and saying what you’re thankful for.
@@ -2526,9 +2414,10 @@ my|Gawai, Kaamatan|May and June|Dayak and Kadazan-Dusun people give thanks for r
 id|||Many islands hold rice feasts, such as Bali’s and Sunda’s Seren Taun.
 tw|||Amis, Bunun and other Indigenous peoples hold harvest festivals in summer.
 bd|Nabanna|November|New rice becomes cakes and pudding.
-np|||New rice is tasted before Dashain and at Yomari Punhi.
+np|||New rice is tasted before Dashain (Nepal’s biggest Hindu festival) and at Yomari Punhi.
 hm|Noj peb caug|November or December|The new year comes after the rice is in.
 il|Sukkot|September or October|Families eat in huts with leafy roofs.
+ps|Olive harvest|October|Whole families go out to pick olives together, then share the first fresh oil.
 tl|Sau batar||The first corn is blessed and eaten together.
 ir|Mehregan|October|A festival of friendship and autumn.
 tj,uz,tm|||Melon, cotton and wheat days fill the fall.
@@ -2537,7 +2426,6 @@ am||August|Grapes are blessed in church before anyone eats them.
 pk|Baisakhi|April|Wheat harvest fairs fill Punjab.
 bt|Thrue Bab|September|A blessed rainy day marks the end of the monsoon.
 aa|||Turkey, football and family. Some tables add rice or egg rolls.
-ps|Olive harvest|October|Whole families go out to pick olives together, then share the first fresh oil.
 ibo|Iri ji|August|No one eats new yam before the elder offers it.
 aka|Odwira||New yams, cleansing and a royal parade.
 gaa|Homowo|August|“Hooting at hunger”, with kpokpoi sprinkled for the ancestors.
@@ -2554,8 +2442,7 @@ gt|||Maya communities bless seeds before planting.
 ec|Inti Raymi|June|Dancers circle the square for the sun and the corn.
 pe|Inti Raymi|June 24|Cusco welcomes the sun in Quechua.
 bol|Willkakuti|June 21|Hands rise to the first sun of the Aymara new year.
-cl|We Tripantu|June 24|The Mapuche new year begins at the river.
-amu|Blessing of grapes|August|Churches bless the grapes, then hold a picnic.`],["lights","Custom","lantern","Festivals of light","Lamps, candles and lanterns fill the longest or most hopeful nights.",9,`in|Diwali|October or November|Rows of clay lamps, sweets and fireworks.
+cl|We Tripantu|June 24|The Mapuche new year begins at the river.`],["lights","Custom","lantern","Festivals of light","Lamps, candles and lanterns fill the longest or most hopeful nights.",9,`in|Diwali|October or November|Rows of clay lamps, sweets and fireworks.
 np|Tihar|October or November|Crows, dogs, cows and brothers each get their day.
 lk|Deepavali, Vesak|October, and May|Oil lamps for one, giant lanterns for the other.
 sg,my|Deepavali|October or November|Little India streets glow for weeks.
@@ -2585,24 +2472,16 @@ mu|Divali|October or November|Clay lamps in every window, and sweets for neighbo
 es|||Towns compete for the brightest Christmas streets.
 sv|Día de los Farolitos|September 7|Towns glow with paper lanterns.
 co|Día de las Velitas|December 7|Candles line every sidewalk.
-jpu|Toro nagashi|Summer, and Memorial Day in Honolulu|Lantern floating comes from Japan. The Japanese American part is holding it on Memorial Day, and Honolulu’s draws tens of thousands.
-phu|Parol|December|Star lanterns hang in windows, and some towns hold lantern parades.
-inu|Diwali|October or November|Temples, schools and city squares hold celebrations, and many homes light up for days.
-npu|Tihar|October or November|Groups go house to house singing deusi bhailo.
-thu|Loy Krathong|November|Some temples and cities hold Loy Krathong events.
-ilu|Hanukkah|December|Public menorahs, and sufganiyot from Israeli bakeries.
-btu|Tihar|October or November|Groups sing house to house for days.`],["holi","Custom","flower","A festival of throwing colors","Rank, age and clean shirts don’t matter for a day.",9,`in|Holi|March|Powder, water, songs and a bonfire the night before.
+jpu|Toro nagashi|Summer, and Memorial Day in Honolulu|Lantern floating comes from Japan. The Japanese American part is holding it on Memorial Day, and Honolulu’s draws tens of thousands.`],["holi","Custom","flower","A festival of throwing colors","Rank, age and clean shirts don’t matter for a day.",9,`in|Holi|March|Powder, water, songs and a bonfire the night before.
 np|Fagu Purnima|March|Hills celebrate one day, plains the next.
 bd|Dol Jatra|March|Students smear colors and sing.
 pk|Holi|March|Hindu families and friends celebrate in Sindh.
 lk,sg,my|||Indian communities host color parties.
 aa|||Holi parties are common on college campuses.
-gy,tt,sr|Phagwah|March|Powder, water and chowtal singing.
-inu|Holi|March|Campuses and parks hold big color parties.`],["raksha","Custom","knot","A day for brothers and sisters","She ties a thread, and he promises to look out for her.",9,`in|Raksha Bandhan, Bhai Dooj|August, and October or November|Rakhis are mailed around the world.
+gy,tt,sr|Phagwah|March|Powder, water and chowtal singing.`],["raksha","Custom","knot","A day for brothers and sisters","She ties a thread, and he promises to look out for her.",9,`in|Raksha Bandhan, Bhai Dooj|August, and October or November|Rakhis are mailed around the world.
 np|Bhai Tika|Last day of Tihar|A seven-color mark is placed on the forehead.
 bd|Bhai Phonta||Sisters dot their brothers’ foreheads for long life.
-aa|||Kept by some South Asian American families.
-inu|||Rakhis are mailed across states.`],["buddha","Custom","flower","The Buddha’s birthday is celebrated","Flowers, water and kindness for all living things.",9,`kr|Seokga Tansinil|April or May|Temples serve free bibimbap.
+aa|||Kept by some South Asian American families.`],["buddha","Custom","flower","The Buddha’s birthday is celebrated","Flowers, water and kindness for all living things.",9,`kr|Seokga Tansinil|April or May|Temples serve free bibimbap.
 jp|Hana Matsuri|April 8|Sweet tea is poured over a baby Buddha.
 cn,tw||Eighth day of the fourth month|Bathe the baby Buddha three times.
 vn|Phật Đản|May|Flower floats and lanterns.
@@ -2615,14 +2494,12 @@ in|Buddha Purnima|May|Prayers at Bodh Gaya.
 sg,my,id|Vesak|May|Parades, donations and lanterns at Borobudur.
 bt,bo|||Good deeds in the holy month count many times over.
 bd|||Buddhist families visit monasteries.
-mn|||Temples hold dances and prayers in early summer.
-vnu|Phật Đản|May|Temples hold celebrations with flowers and vegetarian food.
-lku|Vesak|May|Temples light lanterns and give away food.`],["eidfitr","Custom","moon","Eid al-Fitr, the feast after Ramadan","A month of fasting ends, and the visits begin.",9,`sa,ae,qa,kw,bh,om,ye|Eid al-Fitr||Children collect eidiya, and majlis doors stay open.
+mn|||Temples hold dances and prayers in early summer.`],["eidfitr","Custom","moon","Eid al-Fitr, the feast after Ramadan","A month of fasting ends, and the visits begin.",9,`sa,ae,qa,kw,bh,om,ye|Eid al-Fitr||Children collect eidiya, and majlis (a sitting room for guests) doors stay open.
 iq,sy,lb,jo,ps|Eid al-Fitr||Kleicha or ma’amoul cookies, swings and street rides.
 tr|Ramazan Bayramı||Kids go door to door for candy.
 ir,az|||Prayers, charity and family lunch.
 af,uz,tj,tm,kz,kg|||Tables of dried fruit and sweets wait for guests.
-pk|Meethi Eid||Moon night means bangles, henna and last-minute shopping.
+pk|Meethi Eid||Moon night means bangles, henna (a plant dye that stains the skin) and last-minute shopping.
 in|Eid||Sheer khurma and hugs, three times.
 bd|Eid||Shemai, new clothes and crowded ferries home.
 lk,np,ph,th,kh,mm|||Muslim communities pray, visit and share food.
@@ -2640,15 +2517,10 @@ dj|||New clothes and visits.
 tz|||Zanzibar’s parks fill for four nights.
 km|Ide||Whole villages pray together.
 mu|||Biryani is shared with the street.
-td|||Riders and robes.
+td|||Horse riders in fine robes parade in some towns.
 ne|||Visits and new robes.
 bf|||Neighbors of every faith visit.
-eg,ly,tn,dz,ma,mr,eh,sd|||Cookies, new clothes and coins for children.
-pku|Chaand raat|Night before Eid|Banquet halls and malls fill with bangles, henna and last-minute clothes.
-afu|||Families visit each other with trays of cookies and dried fruit.
-idu|Lebaran||Ketupat and a line of people asking each other’s forgiveness.
-syu|||Bakeries sell trays of maamoul.
-myu|Hari Raya||Some families host an open house with rendang and ketupat.`],["eidadha","Custom","bowl","Eid al-Adha, when meat is shared","One part for family, one for friends, one for those in need.",9,`sa|Eid al-Adha||It comes at the end of the Hajj in Mecca.
+eg,ly,tn,dz,ma,mr,eh,sd|||Cookies, new clothes and coins for children.`],["eidadha","Custom","bowl","Eid al-Adha, when meat is shared","One part for family, one for friends, one for those in need.",9,`sa|Eid al-Adha||It comes at the end of the Hajj (the pilgrimage to Mecca) in Mecca.
 ae,qa,kw,bh,om,ye,iq,sy,lb,jo,ps|||Prayers, lamb and visits.
 tr|Kurban Bayramı||Families often share in one cow.
 ir,az,af,uz,tj,tm,kz,kg|||Neighbors knock with fresh meat.
@@ -2696,7 +2568,7 @@ sg|||Orchard Road lights up for weeks.
 vn|||Crowds fill the streets around churches.
 cn|||Some give apples on Christmas Eve, because “apple” sounds like “peace”.
 ibo,ewe,efi,kon,mbu,kro,mlg|||City families travel home to the village.
-yor|||Jollof, rams or turkey, and carols at church.
+yor|||Jollof (rice cooked in spiced tomato sauce), rams or turkey, and carols at church.
 aka,gaa|Bronya||Children greet neighbors with “Afehyia pa”.
 eg||January 7|Copts break a long fast after midnight church.
 et|Genna|January 7|White robes, candles and a hockey-like game.
@@ -2706,16 +2578,14 @@ ar|Nochebuena|December 24|Vitel toné, fireworks and summer heat.
 mo|||Catholic families mix Portuguese and Chinese food and customs.
 jm,tt,bb,bs,gy,gd,lc,vc,ag,kn,dm,bz,vi,cu,dr,pr,ht,sr,mq,gp,cw,aw,gar|||Houses are painted, curtains changed, and cooking takes days.
 ke,ug,rw,bi,tz,mw,zm,zw,bw,na,za,ls,sz,ss,km,mu,sc,cv,st,ga,cg,cf,td,ne,bf,ci,gq|||Everyone travels home to the village.
-mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,uy|Nochebuena|December 24|The big dinner starts late, and gifts open at midnight.
-phu|Simbang Gabi|December 16 to 24|Parishes take turns hosting the nine Masses, often in the evening here.
-geu||January 7|Orthodox Christmas, with walnut and pomegranate dishes.`],["easter","Custom","egg","Easter eggs and traditions","Dyed, cracked, hunted or rolled.",9,`us|||Baskets, egg hunts and a bunny.
+mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,uy|Nochebuena|December 24|The big dinner starts late, and gifts open at midnight.`],["easter","Custom","egg","Easter eggs and traditions","Dyed, cracked, hunted or rolled.",9,`us|||Baskets, egg hunts and a bunny.
 ba|||New suits, hats, shiny shoes and Easter speeches.
 am|Zatik||Tap eggs, and the uncracked one wins.
 ge|||Eggs are dyed red with madder root.
 cy|||Red eggs, bonfires and egg cracking after midnight.
 lb,sy,jo,ps,iq|||Egg battles and stuffed cookies.
 ph|Salubong||At dawn, statues of Mary and Jesus meet, and an angel lifts the veil.
-ir,az,af,tj,kg|||Painted eggs sit on the Nowruz table.
+ir,az,af,tj,kg|||Painted eggs sit on the Nowruz (the New Year on the first day of spring) table.
 in|||Marzipan eggs in Kerala and Goa.
 tl|||Holy Week processions fill the roads with candles.
 gy,tt|||Kites fill the sky on Easter Monday in Guyana. In Tobago, goats race.
@@ -2724,8 +2594,7 @@ jm,bb,bs,bz|||An egg white in a glass of water on Good Friday shows your future.
 et|Fasika||Fifty-five days of fasting end with doro wat.
 er|Fasika||The long fast ends after midnight.
 es|Semana Santa||Hooded brotherhoods carry heavy floats to slow drums.
-mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|Semana Santa||Processions, carpets of flowers, fish and the beach.
-cyu|Flaounes|Orthodox Easter|Families bake the cheese breads by the dozen.`],["solstice","Custom","moon","Celebrating the longest night of the year","Stay up, eat red or round things, and wait for the light.",9,`ir|Yalda|December 20 or 21|Pomegranates, watermelon and Hafez poems until late.
+mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|Semana Santa||Processions, carpets of flowers, fish and the beach.`],["solstice","Custom","moon","Celebrating the longest night of the year","Stay up, eat red or round things, and wait for the light.",9,`ir|Yalda|December 20 or 21|Pomegranates, watermelon and Hafez poems until late.
 af,tj|Yalda|December|Stories, fruit and family.
 az|Çillə gecəsi|December|Watermelon is saved for this night.
 cn|Dongzhi|December 21 or 22|Dumplings in the north, rice balls in the south.
@@ -2733,9 +2602,8 @@ tw|Dongzhi|December|Eat tangyuan and turn a year older.
 kr|Dongji|December|Red bean porridge keeps ghosts out.
 jp|Toji|December|Pumpkin, and a hot bath with yuzu.
 sg,my,vn|||Chinese families roll sweet rice balls.
-yue|Dung zi|Around December 21|Families gather for a dinner some say matters as much as New Year.
-iru|Yalda|December 20 or 21|Pomegranates, Hafez and staying up late.`],["dragonboat","Custom","water","Dragon boat races","Paddles, rain prayers and sticky rice.",9,`cn|Duanwu|May or June|It honors the poet Qu Yuan.
-tw|Duanwu|May or June|Stand an egg upright at noon.
+yue|Dung zi|Around December 21|Families gather for a dinner some say matters as much as New Year.`],["dragonboat","Custom","water","Dragon boat races","Paddles, rain prayers and sticky rice.",9,`cn|Duanwu|May or June|It honors the poet Qu Yuan.
+tw|Duanwu|May or June|People try to stand an egg upright at noon for luck.
 sg,my|||Teams from around the world race.
 kr|Dano|May or June|Wash hair in iris water, ride swings and wrestle.
 jp|Peiron, hari||Nagasaki and Okinawa hold boat races.
@@ -2748,13 +2616,11 @@ id,ph|||River towns race painted boats.
 aa|||City leagues draw people of every background.
 hk|Tuen Ng||Crews race at beaches and harbors across the city.
 xia|||Races honor the poet Qu Yuan, who drowned in Hunan’s Miluo River.
-cnu|||Teams race on city rivers and lakes from Boston to Portland.
 khu|Water festival|August|Lowell races boats on the Merrimack River.`],["starlovers","Custom","star","A festival for two stars in love","Parted lovers cross the Milky Way on a bridge of birds.",9,`cn|Qixi|Seventh day of the seventh month|Now a day for roses and dinner.
 tw|Qixi||Parents thank the goddess who guards children.
 jp|Tanabata|July or August|Wishes hang on bamboo.
 kr|Chilseok||If it rains, the lovers are crying.
-vn|Thất Tịch||Young people eat red beans for luck in love.
-jpu|Tanabata|August|Little Tokyo hangs giant paper streamers during Nisei Week.`],["rain","Custom","water","Water and rain festivals","Throw it, pour it or dance for it.",9,`th,la|Bun Bang Fai|May|Homemade rockets are fired to ask the sky for rain.
+vn|Thất Tịch||Young people eat red beans for luck in love.`],["rain","Custom","water","Water and rain festivals","Throw it, pour it or dance for it.",9,`th,la|Bun Bang Fai|May|Homemade rockets are fired to ask the sky for rain.
 kh,mm|||April’s water is for elders first, then everyone.
 am|Vardavar|July|Buckets from balconies. Nobody stays dry.
 cn|||Dai, De’ang and other peoples splash for luck.
@@ -2780,23 +2646,19 @@ kh|Khleng ek||A bow on the kite plays notes.
 gy,tt,jm,bb,ag|||Children build them from paper and bamboo.
 gt|Barriletes gigantes|November 1|Giant kites in Sumpango and Santiago carry messages to the dead.
 cl|Volantines|September|The sky fills in the national week.
-bjg|Swallow kites||Kite makers still paint them by hand.
-afu|Gudiparan bazi||Some communities hold kite days.`],["childday","Custom","kite","A holiday for children","Kids run the show, for a day.",9,`jp|Hinamatsuri, Kodomo no Hi|March 3 and May 5|Dolls for girls, carp streamers for all.
+bjg|Swallow kites||Kite makers still paint them by hand.`],["childday","Custom","kite","A holiday for children","Kids run the show, for a day.",9,`jp|Hinamatsuri, Kodomo no Hi|March 3 and May 5|Dolls for girls, carp streamers for all.
 kr|Eorini Nal|May 5|Zoo, gifts and no homework.
 tr|April 23|April 23|Children sit in parliament’s seats.
 in||November 14|Schools put on shows and teachers perform.
 th||Second Saturday of January|Kids climb on tanks and planes.
 cn,vn,kh,la,mn|||June 1 comes with shows and treats.
-tw|||April 4 comes with a day off.
-jpu|Girls’ Day and Boys’ Day|March 3 and May 5|In Hawaii, families still set out dolls for girls and fly carp streamers for boys.
-tru|Children’s Day|April 23|Schools and clubs put children on stage.`],["dashain","Custom","star","A festival of good beating evil","Statues burn, drums roll and families gather.",9,`in|Dussehra, Durga Puja|September or October|Giant demon statues burn, while Kolkata builds art for the goddess.
-np|Dashain|September or October|Elders place red tika and barley sprouts on the family.
+tw|||April 4 comes with a day off.`],["dashain","Custom","star","A festival of good beating evil","Statues burn, drums roll and families gather.",9,`in|Dussehra, Durga Puja|September or October|Giant demon statues burn, while Kolkata builds art for the goddess.
+np|Dashain|September or October|Elders place red tika (a blessing mark on the forehead) and barley sprouts on the family.
 bd|Durga Puja|September or October|Clay goddesses are danced to the river.
 bt|Tshechu||Masked dances teach how good wins.
 id|Galungan|Every 210 days|Penjor poles bend over every road in Bali.
 kh|||The dry season brings stories of the Reamker.
 lk|||Navaratri honors three goddesses.
-npu|Dashain|September or October|Elders press tika on foreheads in living rooms and rented halls.
 btu||September or October|Many Bhutanese American families are Nepali-speaking and came as refugees from 2008.`],["freedom","Custom","fire","Independence and freedom days","Flags, food and speeches for a day people waited for.",9,`ba|Juneteenth|June 19|In 1865, news of freedom reached Galveston, Texas. Red drinks, barbecue and parades.
 us|Independence Day|July 4|Fireworks, parades and hot dogs.
 in|||Flags rise on August 15, and kites fly in Delhi.
@@ -2839,13 +2701,11 @@ ec|First Cry of Independence|August 10|The first call came in 1809.
 pe|Fiestas Patrias|July 28|Every house must fly the flag.
 bol|Independence Day|August 6|Marches and salteñas.
 py|Independence Day|May 14 and 15|Mother’s Day falls on the same day.
-cl|Fiestas Patrias|September 18|Empanadas, cueca and kites, for at least two days.
-ar|Independence Day|July 9|Locro and hot chocolate.
+cl|Fiestas Patrias|September 18|Empanadas, cueca (Chile’s handkerchief dance) and kites, for at least two days.
+ar|Independence Day|July 9|Locro (a thick corn stew) and hot chocolate.
 uy|Independence Day|August 25|Nostalgia Night parties come the night before.
 inu|India Day Parade|August|New York’s fills Madison Avenue each year.
 pku|Independence Day parades|August|Green and white fill the street in New York, Chicago and Houston.
-sgu|National Day|August 9|Clubs meet for chicken rice, songs and red shirts.
-idu|Independence Day|August 17|Sack races and cracker-eating contests in the park.
 iru|Persian Parade|April|Floats go down Madison Avenue in New York.
 ilu|Israel parade|Spring|Schools and synagogues march up Fifth Avenue.
 sau|National Day|September 23|Student clubs at many universities mark National Day.
@@ -2854,29 +2714,21 @@ aa|Day of Remembrance|February 19|Marks the 1942 order that sent Japanese Americ
 us|Memorial Day|Last Monday of May|A moment of silence at 3 p.m.
 am||April 24|Families lay flowers for victims of the genocide.
 il|Yom HaShoah|Spring|Sirens sound and the whole country stops.
+ps|Nakba Day|May 15|Families remember the villages they left in 1948, often holding up old house keys.
 kr|||A siren marks one minute of silence on June 6.
 tw|||February 28 honors those killed in 1947.
 kh||May 20|Victims of the Khmer Rouge are remembered.
 bd||February 21|Barefoot crowds bring flowers for the language martyrs.
 jp||August|Bells ring in Hiroshima and Nagasaki.
-ps|Nakba Day|May 15|Families remember the villages they left in 1948, often holding up old house keys.
 rw|Kwibuka|April 7|One hundred days honor those killed in the 1994 genocide.
 cnu|Exclusion Act anniversary|May 6|Some groups mark the 1882 law that barred most Chinese workers for decades.
 jpu|Day of Remembrance|February 19|It marks the 1942 order that sent about 120,000 people of Japanese descent to camps.
 kru|Sa-i-gu|April 29|It marks the 1992 Los Angeles unrest, when many Korean-owned shops burned.
 vnu|Black April|April 30|Many families mark the fall of Saigon in 1975 and those lost leaving by sea.
 phu|Delano grape strike|September|Filipino farmworkers led by Larry Itliong walked out in 1965, and Mexican workers joined.
-bdu|Language Day|February 21|Flowers are laid at temporary monuments, sometimes at midnight.
 hmu|Veterans remembrance day|May 14|Families honor those who served in the Secret War in Laos.
-khu|Day of remembrance|April 17|Families mourn those lost under the Khmer Rouge.
 bou|March 10||Marches remember the 1959 uprising.
-psu|Nakba Day|May 15|Families tell where they came from.
-yeu|Bodega strike|February 2|In 2017, store owners in New York closed for a day to protest a travel ban.
-amu|Genocide remembrance|April 24|Marches and church services are held across the country.
-cyu||July 20|Groups mark the 1974 invasion and those still missing.
-ilu|||Community centers light candles on Holocaust Remembrance Day and Israel’s memorial day.
-mmu|8888|August 8|Groups remember the 1988 uprising.
-azu|Khojaly|February 26|Community groups hold memorials.`],["heritage","Custom","drum","Months and weeks that celebrate a culture","Food booths, dancers and elders on folding chairs.",9,`aa|AAPI Heritage Month|May|It marks the first known Japanese immigrants in 1843 and Chinese workers on the railroad, finished in May 1869.
+yeu|Bodega strike|February 2|In 2017, store owners in New York closed for a day to protest a travel ban.`],["heritage","Custom","drum","Months and weeks that celebrate a culture","Food booths, dancers and elders on folding chairs.",9,`aa|AAPI Heritage Month|May|It marks the first known Japanese immigrants in 1843 and Chinese workers on the railroad, finished in May 1869.
 ba|Black History Month|February|It grew from a week started by Carter G. Woodson in 1926.
 us|||Towns hold St. Patrick’s, Oktoberfest, powwows and county fairs.
 ph|||October is Filipino American History Month.
@@ -2886,9 +2738,7 @@ jpu|Nisei Week, Cherry Blossom Festival|August, April|Nisei Week in Los Angeles 
 kru|Korean American Day|January 13|It marks the arrival of the first large group in Hawaii in 1903.
 phu|Filipino American History Month|October|It recalls Filipino sailors who landed at Morro Bay, California, in 1587.
 inu|Nagar Kirtan|November|Yuba City, California, hosts one of the largest Sikh parades outside India.
-hmu|Hmong festival|Around July 4|Families travel to St. Paul for soccer, food and cousins.
-mmu|Ethnic new years||Karen, Chin, Kachin and Rohingya communities also hold their own days.
-bou|Lhakar|Wednesdays|Some speak, dress and eat Tibetan every Wednesday.`],["halloween","Custom","mask","Costumes and masks to scare off spirits","Scary faces keep the scary things away.",9,`us|Halloween|October 31|Costumes, candy and carved pumpkins.
+hmu|Hmong festival|Around July 4|Families travel to St. Paul for soccer, food and cousins.`],["halloween","Custom","mask","Costumes and masks to scare off spirits","Scary faces keep the scary things away.",9,`us|Halloween|October 31|Costumes, candy and carved pumpkins.
 ba|||Trunk-or-treat at church and the best homemade costumes.
 jp|Namahage|December 31|Men dressed as ogres ask if there are any lazy children.
 tr|||In the northeast, costumed players visit houses in winter.
@@ -2903,12 +2753,12 @@ ph|||Mass weddings and traffic jams.
 il|Tu B’Av|Summer|An old holiday of love in white clothes.`],["reunion","Custom","house","The whole family comes home","Planes, matching shirts and too many people in one kitchen.",9,`ba|Family reunion|Summer|Matching T-shirts, a banquet, a church service and the family tree.
 us|||Potato salad, name tags and cousins once removed.
 cn|Chunyun|Lunar New Year|The biggest yearly trip on earth.
-kr|||Seollal and Chuseok empty out Seoul.
+kr|||Seollal (the Korean Lunar New Year) and Chuseok empty out Seoul.
 id|Mudik|Eid|Whole families on one motorbike.
 bd|||Boats and trains overflow before Eid.
 vn|||Everyone heads to the home village for Tết.
 ph|||Balikbayan boxes arrive before the cousins do.
-np|||Dashain buses are packed to the roof.
+np|||Dashain (Nepal’s biggest Hindu festival) buses are packed to the roof.
 in|||Weddings count as reunions.
 kh|||Phnom Penh goes quiet for Khmer New Year.
 jm,bb,bs,ag,gy,vc|||Cousins fly in at Christmas with barrels and stories.
@@ -2920,7 +2770,7 @@ aa|||Football and a dance. Some campuses also hold a culture night.`],["horses",
 kz,kg|Kokpar, kok-boru||Two teams fight over a goat carcass on horseback.
 af,tj|Buzkashi||Riders chase the same prize in a wild field.
 tm|||Akhal-Teke horses have their own holiday.
-uz|Kopkari||Played at weddings and Navruz.
+uz|Kopkari||Played at weddings and Navruz (the New Year on the first day of spring).
 bo||Summer|Riders lean down to grab scarves at full speed.
 in,pk|||Polo at high altitude, and tent pegging.
 jp|Yabusame||Archers shoot from galloping horses.
@@ -2934,7 +2784,7 @@ td|||Races fill N’Djamena’s track.
 es|||Riders jump the fire on St. Anthony’s night.
 cr|Tope|December 26|Riders parade through San José.
 ar|Doma||Riders test wild horses at festivals.
-uy|Semana Criolla|Holy Week|Gaucho riding fills the capital.`],["churchlife","Custom","note","The church is the center of everything","Worship, school, politics, food and family under one roof.",10,`ba|||Ushers in white, mothers of the church, choir stands and a long goodbye in the parking lot.
+uy|Semana Criolla|Holy Week|Gaucho (an Argentine cowboy) riding fills the capital.`],["churchlife","Custom","note","The church is the center of everything","Worship, school, politics, food and family under one roof.",10,`ba|||Ushers in white, mothers of the church, choir stands and a long goodbye in the parking lot.
 kr|||Dawn prayer and lunch after the service.
 aa|||Korean, Filipino, Chinese and Vietnamese American churches often serve lunch after the service.
 ph|||Mass, then the mall.
@@ -2949,18 +2799,11 @@ ke,ug,rw,bi,tz,mw,zm,zw,bw,na,za,ls,sz,ss,km,mu,sc,cv,st,ga,cg,cf,td,ne,bf,ci,gq
 mx,gt,hn,sv,ni,cr,pa,co,ec,pe,bol,py,cl,ar,uy|||Baptisms, first communions and the feast after.
 jpu|Buddhist churches||Temples took the name “church” during World War II. They still host Obon, mochitsuki and youth basketball teams.
 kru|Korean church||A Sunday service, a full lunch and the news from everyone.
-phu|||Choir, prayer groups and a lot of food after.
-idu|||Many Indonesian churches share a meal after the service.
-iqu|Chaldean churches||Mass in Aramaic keeps the language alive.
 syu|||Early families founded Orthodox, Melkite and Maronite churches.
-amu|||The church hall is where weddings, dance and bingo happen.
-cyu|||Greek Orthodox parishes are the meeting place.
-btu|||Hindu, Buddhist, Kirat and Christian families all have groups.
-geu|||Georgian Orthodox parishes meet in New York, New Jersey and beyond.
-lbu|||Maronite, Melkite and Orthodox parishes are over a century old.`],["call","Custom","note","Call and response","One person calls out, and everyone answers.",10,`ba|Call and response||“Can I get an amen?” It runs through church, blues, jazz and hip-hop.
+btu|||Hindu, Buddhist, Kirat and Christian families all have groups.`],["call","Custom","note","Call and response","One person calls out, and everyone answers.",10,`ba|Call and response||“Can I get an amen?” It runs through church, blues, jazz and hip-hop.
 in,pk|Qawwali, kirtan||The group repeats each line until it lifts.
 sa,ae,bh,kw|Fijiri||Pearl divers sang to keep time.
-kr|Chuimsae||The audience shouts “Eolssigu!” at pansori.
+kr|Chuimsae||The audience shouts “Eolssigu!” at pansori (Korean sung storytelling).
 id|Kecak||A hundred voices chant “cak” around a fire.
 th,la|Mor lam||Singers trade jokes and flirt in verse.
 ph|Balagtasan||Poets debate, and the crowd takes sides.
@@ -2983,7 +2826,7 @@ ke,ug,rw,bi,tz,mw,zm,zw,bw,na,za,ls,sz,ss,km,mu,sc,cv,st,ga,cg,td,ne,bf,ci,gq,ib
 us|||Hand on heart before the ball game.
 th|||The anthem plays at 8 a.m. and 6 p.m. in public places.
 ph|||Sing with your hand on your chest at the movies.
-kr|Arirang||Every region has its own version.
+kr|Arirang||Arirang (Korea’s best-known folk song) is sung like an anthem at games and rallies. Every region has its own version.
 za|Nkosi Sikelel’ iAfrika||One anthem in five languages.
 cv|Morna||Songs of sodade, the ache of missing home.
 mx|El Grito|September 15|The president rings the bell and shouts “¡Viva México!”
@@ -3002,9 +2845,6 @@ us|||Food drives, bell ringers and online fundraisers.
 aa|||Some temples and gurdwaras serve free meals to anyone.
 bn|||Giving rises in the last ten days of Ramadan.
 mn|||Families give to the monastery at new year.
-twu|||Buddhist volunteer groups show up after fires and floods.
-inu|Langar||Gurdwaras serve free meals to anyone who walks in.
-lau|||Temple festivals raise money with food stalls.
 thu|Wat food fair|Weekends|Wat Thai of Los Angeles is known for its food stalls.
 mmu|||Some monasteries are in ordinary houses.`],["pilgrimage","Custom","shoe","Walking or traveling to a holy place","The trip is the prayer.",10,`sa|Hajj, umrah||Muslims who are able go to Mecca at least once.
 in|Kumbh Mela||Tens of millions bathe in holy rivers.
@@ -3049,16 +2889,13 @@ st|||Each town has its saint and parade.
 gq|||Spanish-era saints and African drums.
 es|Fiestas patronales||Every village has its week. Some run with bulls, some throw tomatoes.
 py|Kambá la Mercé|September|Afro-Paraguayan drums honor Our Lady of Mercy.
-ar|Friends’ Day|July 20|Restaurants fill with old friends.
-mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,cl,uy|Fiestas patronales||The town’s saint gets music, rides, food and fireworks.
-phu|Santo Niño|January|Parishes hold a procession and Sinulog dancing.
-lbu|Mahrajan|Summer|Church festivals with grape leaves, music and dabke.`],["prayerflags","Custom","kite","Prayer flags in the wind","Every flap is said to send a blessing.",10,`bo|Lungta||Five colors for five elements.
+mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,cl,ar,uy|Fiestas patronales||The town’s saint gets music, rides, food and fireworks.
+lbu|Mahrajan|Summer|Church festivals with grape leaves, music and dabke (a stomping line dance).`],["prayerflags","Custom","kite","Prayer flags in the wind","Every flap is said to send a blessing.",10,`bo|Lungta||Five colors for five elements.
 bt|||Tall white flags stand for the dead.
 np|||Strings cross passes and stupas.
 mn|||Blue scarves flutter on stone piles.
 in|||Ladakh and Sikkim hang flags on roofs and bridges.
-us|||Trail camps and backyards borrowed the look.
-bou|||Some homes hang them on porches and in yards.`],["liondance","Custom","mask","The lion dances for luck","Two people, one lion, plenty of drumming.",11,`cn|||Northern lions do acrobatics, and southern lions eat greens.
+us|||Trail camps and backyards borrowed the look.`],["liondance","Custom","mask","The lion dances for luck","Two people, one lion, plenty of drumming.",11,`cn|||Northern lions do acrobatics, and southern lions eat greens.
 tw,sg,my|||Lions leap across tall poles.
 vn|Múa lân||A round-faced man teases the lion.
 jp|Shishimai||A bite on the head brings health.
@@ -3067,12 +2904,11 @@ id|Barong, barongsai||Bali’s barong fights the witch Rangda.
 ph,th|||Chinese communities dance at every opening.
 bo|Seng ge||The snow lion dances in white fur.
 aa|||Local troupes perform at Lunar New Year and store openings.
-yue|Southern lion||The lion with big eyes and a mirror on its forehead comes from Guangdong.
-cnu||New Year and openings|Local kung fu schools bring the lion to shops, schools and weddings.`],["maskdance","Custom","mask","Masked dances","Gods, demons, nobles and fools take the stage.",11,`kr|Talchum||Common people made fun of nobles.
+yue|Southern lion||The lion with big eyes and a mirror on its forehead comes from Guangdong.`],["maskdance","Custom","mask","Masked dances","Gods, demons, nobles and fools take the stage.",11,`kr|Talchum||Common people made fun of nobles.
 jp|Noh, kagura||The mask seems to change as it tilts.
 bt,bo,mn|Cham, tsam||Monks dance as fierce protectors.
 th|Khon||Masked dancers act out the Ramakien.
-kh,la|||Monkeys, giants and princes tell the Ramayana story.
+kh,la|||Monkeys, giants and princes tell the Ramayana (an ancient Hindu epic) story.
 id|Topeng||Clowns carry the jokes.
 lk|Kolam, tovil||Eighteen masks for eighteen sicknesses.
 in|Chhau, Theyyam||Leaps, headdresses and hours of makeup.
@@ -3113,15 +2949,15 @@ bol|Diablada||Horned masks that took months to make.
 cl|La Tirana|July|Devils dance for the Virgin in the desert.
 teo|Yingge dance||Dancers paint their faces and strike short sticks together.
 sch|Bian lian||Opera performers change masks in the blink of an eye.`],["circledance","Custom","shoe","Dancing in a circle","Hold hands, or follow the person in front.",11,`lb,sy,jo,ps|Dabke||Stomp the ground in one line.
+il|Hora||At Jewish weddings, guests lift the bride and groom up on chairs and dance in a circle around them.
 iq|Chobi||Shoulders touch, and the leader spins beads.
 tr|Halay, horon||Pinkies linked, handkerchief in front.
 am|Kochari||Locked arms and a steady bounce.
 az|Yallı||One of the oldest dances in the region.
 ge|Perkhuli||Some circles stack a second row on their shoulders.
-il|Hora||At Jewish weddings, guests lift the bride and groom up on chairs and dance in a circle around them.
 cy|||Circles at weddings and village squares.
 kr|Ganggangsullae||Women hold hands under the full moon.
-jp|Bon odori||Circle the drum tower in yukata.
+jp|Bon odori||Circle the drum tower in yukata (a light cotton kimono).
 th|Ramwong||Hands curl as you step around.
 la|Lamvong||Partners circle, slowly and politely.
 kh|Romvong||Every wedding ends with it.
@@ -3167,15 +3003,7 @@ ni|Palo de Mayo|May|Bluefields dances around the maypole.
 co|Cumbia||Women carry candles and the circle turns.
 cl|Cueca||A couple circles, handkerchiefs in the air.
 ar|Chacarera, tango||One in a ring, the other in an embrace.
-ke,ug,bi,tz,mw,zm,zw,ls,sz,ss,km,st,ga,cg,cf,td,ne,bf,ci,gq|||A ring, a drum and one dancer at a time.
-jpu|Bon odori|Summer|Temples hold practice nights so newcomers can learn the steps.
-inu|Garba|Navratri, in the fall|Thousands dance in expo halls in New Jersey, Texas and Georgia.
-npu|Teej|August or September|Women in red rent a hall and dance.
-lau|Lam vong||At every wedding and party, in a slow circle.
-lbu|Dabke||The line starts as soon as the drum does.
-jou|Dabke||Banquet halls need the floor space.
-psu|Dabke||Youth troupes perform at weddings and festivals.
-bou|Gorshey||Open dance nights in parks and community halls.`],["lineup","Custom","note","The dance everyone knows","Nobody taught you. You just know.",11,`ba|||Electric Slide, Cupid Shuffle, Wobble, and whatever came out this summer.
+ke,ug,bi,tz,mw,zm,zw,ls,sz,ss,km,st,ga,cg,cf,td,ne,bf,ci,gq|||A ring, a drum and one dancer at a time.`],["lineup","Custom","note","The dance everyone knows","Nobody taught you. You just know.",11,`ba|||Electric Slide, Cupid Shuffle, Wobble, and whatever came out this summer.
 us|||Cotton-Eyed Joe and Cha Cha Slide.
 ph|||Budots, Otso-Otso and line dancing in the gym.
 kr|||K-pop point moves that the whole room knows.
@@ -3231,7 +3059,7 @@ sd|||Sufi drummers circle at sunset on Fridays in Omdurman.
 tz|Ngoma||The word means drum, dance and party.
 ug|||Royal Buganda drums announced the king.
 bi|Ingoma||Royal drummers leap and carry drums on their heads.
-ss|||Dancers leap straight up.
+ss|||Drums drive dances where young men leap straight up.
 bf|Balafon, djembe||Music families pass it down.
 es|||Towns in Aragon drum all night in Holy Week.
 pa|||Congo drummers tell the story of escaped Africans.
@@ -3240,8 +3068,7 @@ pe|Cajón||A wooden box became an instrument in Afro-Peruvian hands.
 uy|Candombe||Three drums and an African heart.
 ke,rw,mw,zm,zw,bw,na,za,ls,sz,km,mu,sc,cv,st,ga,cg,cf,td,ne,ci,gq|||Drums open every celebration.
 eg,ly,tn,dz,ma,mr,eh|||Hand drums and clapping carry every wedding.
-kro,bal,mak,mlg|||Nothing begins until the drum does.
-jpu|Taiko||Groups formed here from the late 1960s, and many began at Buddhist temples.`],["epic","Custom","book","Long stories that are sung from memory","Some take days, and a few singers know them all.",11,`kg|Manas||Longer than most books ever written.
+kro,bal,mak,mlg|||Nothing begins until the drum does.`],["epic","Custom","book","Long stories that are sung from memory","Some take days, and a few singers know them all.",11,`kg|Manas||Longer than most books ever written.
 mn|||Sung with a horse-head fiddle, and throat singing for two notes at once.
 kz|Aitys||Poets duel with a dombra.
 tj,uz,tm|Gorogly||Heroes ride through the night.
@@ -3277,7 +3104,7 @@ ec|||Marimba and verses keep Afro-Ecuadorian history in Esmeraldas.
 uy|Payada||Two guitar poets duel in verse.
 yue|Cantonese opera||Troupes sing old stories in painted faces and silk robes.`],["trickster","Custom","hat","Stories where a small, clever animal wins","Wit beats muscle.",11,`ba|Br’er Rabbit, Anansi||Enslaved people told these stories to teach survival.
 tr,az,ir,af,uz,tj,tm,kz,kg|Nasreddin Hodja||The wise fool on a backward donkey.
-iq,sy,lb,jo,ps,sa|Juha||The same jokes, a different name.
+iq,sy,lb,jo,ps,sa|Juha||A foolish but wise joker, the same one Turkey calls Nasreddin.
 id,my|Sang Kancil||A tiny mouse deer counts crocodiles.
 kh|Judge Rabbit||He argues his way out.
 la,th|Xieng Mieng||He tricks the king every time.
@@ -3364,7 +3191,7 @@ th|Chut Thai||Silk for weddings and temple days.
 la|Sinh||A woven skirt with a patterned hem.
 kh|Sampot||A color for each day of the week.
 mm|Longyi||Worn every day, tied in front.
-id,my,bn,sg|Kebaya, baju||Lace, songket and batik.
+id,my,bn,sg|Kebaya, baju||Lace, songket (silk woven with gold thread) and batik.
 ph|Barong, terno||Pineapple cloth and butterfly sleeves.
 in|Sari, kurta||More than a hundred ways to drape.
 pk|Shalwar kameez||Everyday comfort with grand versions.
@@ -3375,23 +3202,23 @@ bt|Gho, kira||Worn to school and offices.
 bo|Chuba||One sleeve off when it’s warm.
 mn|Deel||The sash holds everything.
 af|||Mirrors and beads flash as you spin.
-uz,tj,tm|||Ikat silk and embroidered robes.
+uz,tj,tm|||Ikat (cloth dyed in patterns before weaving) silk and embroidered robes.
 kz,kg|||Velvet, silver and tall white headdresses.
 ir,az|||Many peoples, many skirts.
 ge|Chokha||With cartridge holders on the chest.
 am|Taraz||Red wool, silver belts.
 tr|||Each village had its own colors.
 ps|Thobe||Stitches once told which town you came from.
+il|||No single outfit, but embroidered Yemenite and Ethiopian clothes shine at henna (a plant dye that stains the skin) nights.
 sa,ae,qa,kw,bh,om|Thobe, dishdasha, abaya||Collars and tassels show the country.
 ye|||A curved dagger in the belt.
 hm|Paj ntaub||Coins sing when you walk.
 tl|Tais||Cloth for birth, marriage and burial.
 mv|Libaas||Gold and silver thread at the neck.
-ba|||Dashikis, kente stoles and African prints.
+ba|||Dashikis, kente (Ghana’s woven strip cloth) stoles and African prints.
 us|||Cowboy boots, and regalia at powwows.
 aa|||Mostly for weddings, holidays and culture shows.
 cy|Vraka||Baggy black trousers for men on festival days.
-il|||No single outfit, but embroidered Yemenite and Ethiopian clothes shine at henna nights.
 jm,tt,ht,cu,pr,dr,bb,gy|||Bandana, karabela, guayabera or madras on heritage days.
 lc,dm,gd,mq,gp,ag|Wob dwiyet, madras||Madras cloth, white lace and gold.
 sr|Koto||A layered dress made wide on purpose.
@@ -3421,18 +3248,14 @@ cl|Huaso||Short poncho, flat hat and spurs.
 ar|Gaucho||Poncho, wide trousers and a silver knife.
 uy|Gaucho||Beret, scarf and boots.
 yor,ibo,hau,efi,aka,ewe,gaa,fon,mdk,wol,ser,ful,bam,men,tem,kro,bal,kon,mbu,til,tik,mak,mlg|||Families order matching cloth for big days.
-et,er,so,dj|||White cotton with bright woven borders.
-kru|Hanbok||Worn at first birthdays, weddings and Seollal.
-vnu|Áo dài||Worn for Tết, weddings and graduation photos.
-yeu|||Curved daggers and sashes are worn at some weddings.
-mnu|Deel||Worn at new year, weddings and graduations.
-thu|||Worn for temple fairs and dance shows.`],["headwrap","Custom","hat","Headwraps and hats with meaning","Faith, pride, status or Sunday.",11,`ba|Church hats, headwraps||Hats are called crowns. Laws once forced Black women to cover their hair, so they made it beautiful.
+et,er,so,dj|||White cotton with bright woven borders.`],["headwrap","Custom","hat","Headwraps and hats with meaning","Faith, pride, status or Sunday.",11,`ba|Church hats, headwraps||Hats are called crowns. Laws once forced Black women to cover their hair, so they made it beautiful.
 in|Turban, dastaar||Sikhs wear it as a promise of service and equality.
 af|Lungee, pakol||Fabric and wrap show your roots.
 sa,ae,qa,kw,bh|Ghutra||Held with a black cord.
 om|Mussar, kuma||Each cap pattern is different.
 ye,iq,sy,jo,ps|Keffiyeh||Checks and weaves carry meaning.
-uz,tj|Doppa||Black and white peppers for luck.
+il|Kippah||The skullcap’s style, knit, velvet or suede, can hint at a person’s community.
+uz,tj|Doppa||The black and white skullcap is stitched with pepper shapes to keep away bad luck.
 kg|Ak-kalpak||Never put it on the ground.
 kz|Saukele||The bride’s tall, jeweled crown.
 tm|Telpek||A shaggy sheepskin hat, even in summer.
@@ -3441,7 +3264,6 @@ vn|Nón lá||Shade, rain cover and fan.
 ph|Salakot||Gourd or woven, for farm and stage.
 id|Udeng, blangkon||Folds show mood and rank.
 ir,pk,bd,my,bn,mv,tr|||Scarves and caps for prayer and pride.
-il|Kippah||Knit, velvet or suede.
 us|||Baseball caps off for the anthem.
 tl|Kaibauk||A crescent crown is worn with feathers for ceremonies.
 ge|Svan hat||A grey felt cap from the mountains.
@@ -3457,7 +3279,7 @@ ht|Mouchwa||Each color may honor a different spirit.
 sr|Angisa||The fold carries a message, such as “let them talk”.
 mq,gp,dm,lc|Tèt anlè||The number of points tells whether the heart is taken.
 tt,gd,bb,ag,bs,vi,kn,vc,bz|||Worn at Spiritual Baptist services, or for heritage days.
-cu|||White headwraps for new Santería initiates.
+cu|||White headwraps for new Santería (an Afro-Cuban religion) initiates.
 ls|Mokorotlo||A cone hat that is also on the flag.
 ne|Tagelmust||Tuareg men veil the face with indigo cloth.`],["textiles","Custom","knot","Handmade cloth with meaning","Read the pattern, and you’ll know the family.",11,`ba|Quilting||Gee’s Bend quilts turned old clothes into modern art.
 us|||Quilts mark births, weddings and moves.
@@ -3493,7 +3315,7 @@ bo|||Rugs, and the striped apron many married women wear.
 ge|Blue tablecloth||Printed blue cloths dress the feast table.
 mn|Felt||Wool is beaten, rolled and pulled behind a horse.
 mm|Acheik||Wavy silk patterns are woven with many shuttles.
-aka|Kente||Each pattern has a name and a message. Adinkra cloth is stamped with symbols.
+aka|Kente||Each pattern has a name and a message. Adinkra (Akan symbols with meanings) cloth is stamped with symbols.
 ewe|Kete||Woven with animals, hands and proverbs.
 yor|Adìrẹ, aṣọ òkè||Indigo resist cloth, and woven strips for weddings.
 bam|Bogolan||Mud-dyed cloth, painted with signs of protection.
@@ -3502,7 +3324,7 @@ til,tik|Ndop||Blue and white royal cloth.
 fon|Appliqué||Cloth pictures tell the story of the kings.
 tem,men|Gara, country cloth||Dyed with indigo and kola, or woven thick for gifts.
 hau|||Kano’s dye pits are more than five hundred years old.
-efi|Ukara||Indigo cloth with nsibidi signs for Ekpe members.
+efi|Ukara||Indigo cloth with nsibidi signs for Ekpe (a society known for its masked dancers) members.
 ibo|Akwete, isiagu||Woven by women, and the lion’s-head top for titled men.
 mlg|Lamba||A cloth for life, marriage and burial.
 wol,mdk,ful,ser|||Indigo, starch and a shine beaten in with wooden clubs.
@@ -3532,10 +3354,7 @@ bol|||Weavers of Jalq’a and Tarabuco tell stories in thread.
 py|Ñandutí||Lace like a spider’s web.
 cl|||Mapuche silver and woven ponchos.
 xia|Xiang embroidery||Known for lifelike tigers and fine silk thread.
-hmu|Story cloth||Refugees stitched the war and the river crossing.
-mmu|Karen weaving||Refugee weavers in Minnesota and New York teach it to girls.
-syu|Peddling||Many first arrivals sold lace and cloth door to door.
-psu|Tatreez||Circles meet to stitch the patterns of each village.`],["hair","Custom","comb","What hair and braids mean","Who touches it, braids it or cuts it matters.",11,`ba|||Cornrows, locs, wash day, hot combs, bonnets and edge control. Never touch without asking.
+syu|Peddling||Many first arrivals sold lace and cloth door to door.`],["hair","Custom","comb","What hair and braids mean","Who touches it, braids it or cuts it matters.",11,`ba|||Cornrows, locs, wash day, hot combs, bonnets and edge control. Never touch without asking.
 in|||Oil it on Sunday, and braid it with jasmine.
 lk,pk,bd,np|||Mothers rub in warm oil.
 bo|||108 braids for special days.
@@ -3547,7 +3366,7 @@ hm|||Turbans and buns shown off at New Year.
 am,ge|||Two long braids mark a traditional dancer.
 kz,kg,uz|||Forty braids for girls, two for wives.
 us|||Homecoming updos and “new hair, new me”.
-sa,ye,om,ae,kw,qa,bh|||Henna, oils and sidr leaves are old ways to care for hair.
+sa,ye,om,ae,kw,qa,bh|||Henna (a plant dye that stains the skin), oils and sidr leaves are old ways to care for hair.
 tm|||Braids once showed whether a woman was married.
 mm|||Some days are said to be wrong for washing it.
 td|Chébé||Powder and oil keep long braids strong.
@@ -3602,7 +3421,7 @@ mx|Calaveras||Sugar-skull faces for Day of the Dead.`],["rangoli","Custom","flow
 np|Mandala||Newar homes draw them for Mha Puja.
 lk|Kolam||Drawn at the door each morning.
 bd|Alpona||White designs cover the street for language day.
-sg,my|||Colored rice fills mall floors at Deepavali.
+sg,my|||Colored rice fills mall floors at Deepavali (the festival of lights, also called Diwali).
 bo,bt|Sand mandala||Weeks of work are swept away in minutes.
 jp|||Raked gravel in temple gardens.
 uz,tj|||Petals and ribbons line the wedding path.
@@ -3613,7 +3432,7 @@ kr|Seoye||Ink is ground slowly to clear the mind.
 vn|Ông đồ|Tết|Scholars sell a word for the year.
 ir|Nastaliq||Poetry on tiles and paper.
 tr|Hat, ebru||Letters and marbled paper.
-iq,sy,sa,ae|||Verses become buildings.
+iq,sy,sa,ae|||Quran verses are written across mosque walls and domes.
 pk,af|||Trucks and mosques both get fine writing.
 mn|||Letters run top to bottom like rain.
 am|||The alphabet has its own monument.
@@ -3621,14 +3440,14 @@ ge|||Three alphabets, still in use.
 th,kh,mm,la|||Palm leaves held the old texts.
 bo|||Chants are carved in stone.
 il|||Torah scrolls are written by hand.
+ps,lb,jo|||Verses and poems hang on the wall.
 qa,bh,kw,om,ye|||Verses hang framed near the door or in the sitting room.
 mv|Thaana||The script runs right to left, and old mosques are carved in coral stone.
 kz,kg|||Ram’s-horn patterns are drawn on felt, wood and silver.
 bn|Jawi||Malay in Arabic letters is used on signs across the country.
 bt|||Sacred texts are still copied and printed by hand.
-ps,lb,jo|||Verses and poems hang on the wall.
 aka|Adinkra||Symbols such as sankofa, “go back and get it”, now seen across the diaspora.
-efi,ibo|Nsibidi||An old system of signs, carried to Cuba by Ekpe members.
+efi,ibo|Nsibidi||An old system of signs, carried to Cuba by Ekpe (a society known for its masked dancers) members.
 kon|||Drawn signs on the ground open a ceremony.
 ht|Vèvè||Cornmeal drawings call each spirit.
 mdk,wol,hau,ful|Ajami||Local languages written in Arabic letters.
@@ -3654,11 +3473,10 @@ qa,bh,kw,om|Hijama||Seen as a healing practice with roots in Islamic tradition.
 bn|Bekam||Offered by traditional clinics.`],["coining","Custom","coin","Scraping the skin with a coin to heal","A coin and some oil leave red lines, and are said to let out the “bad wind” that made you sick.",12,`vn|Cạo gió||The first fix for any cold.
 kh|Kos khyol||The marks fade in days.
 cn,tw|Gua sha||Jade, horn or a spoon.
-id|Kerokan||“Catching wind” explains it all.
+id|Kerokan||It treats “masuk angin” (catching wind), the Indonesian name for a chill or cold.
 la,hm|||Silver and an egg may be used.
 my,sg|||Done by aunties and clinics.
-th|||Ya dom inhalers help as well.
-vnu|Cạo gió||Some families still use green oil and a coin for a cold.`],["wethair","Belief","water","Wet hair will make you sick","Doctors disagree. Grandmothers don’t care.",12,`ph|||Sleeping with wet hair is said to harm your eyes or mind.
+th|||Ya dom inhalers help as well.`],["wethair","Belief","water","Wet hair will make you sick","Doctors disagree. Grandmothers don’t care.",12,`ph|||Sleeping with wet hair is said to harm your eyes or mind.
 kr,cn,tw,vn|||Dry it before you step outside.
 us|||“You’ll catch your death of cold.”
 ba|||Cover your head, and don’t go out after a press.
@@ -3672,7 +3490,7 @@ eg,ly,tn,dz,ma,mr,eh,sd|||Cold air on wet hair will make you ill.
 ke,ug,rw,bi,tz,mw,zm,zw,bw,na,za,ls,sz,ss,km,mu,sc,cv,st,ga,cg,cf,td,ne,bf,ci,gq|||Keep the baby covered, because cold wind brings illness.
 mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|||Don’t go out with wet hair or bare feet.`],["warmwater","Custom","water","Drink warm water, not cold","Ice water shocks the stomach.",12,`cn,tw|||Hot water fixes most problems.
 vn|||Warm water with honey or lemon.
-kr|||Barley tea, warm or cold.
+kr|||Warm barley tea is given to anyone feeling unwell.
 hm|||Warm water only after birth.
 in|||Warm water in the morning, from clay or copper pots.
 ir,uz,tj|||Hot tea cools you down.
@@ -3694,6 +3512,7 @@ ir|Nabat||Rock sugar in hot tea.
 tr|||Lemon cologne and mint tea.
 am,ge|||Thyme tea and strong spirits.
 il|||Chicken soup, and more chicken soup.
+ps,jo,lb,sy|||Sage, thyme or mint tea for any stomach.
 mn,kz,kg|||Fermented mare’s milk.
 lk|Samahan, paspanguwa||Five herbs boiled down.
 bt,bo,np|||Pills blessed by monks.
@@ -3705,10 +3524,9 @@ cy|Zivania||The strong spirit is rubbed on sore backs and chests.
 tm|Chal||Fermented camel’s milk is drunk for strength.
 uz|||Hot broth, herbs and melted sheep’s tail fat.
 bn|||Herbs, oils and roots from the forest.
-ps,jo,lb,sy|||Sage, thyme or mint tea for any stomach.
 az|||Honey, quince seed tea and broth.
 mm|||Ginger, tamarind and balm.
-py|Pohã ro’yrã||Fresh herbs pounded for tereré.
+py|Pohã ro’yrã||Fresh herbs pounded for tereré (iced mate tea).
 yor,ibo,hau,efi,aka,ewe,gaa,fon,mdk,wol,ser,ful,bam,men,tem,kro,bal,kon,mbu,til,tik,mak,mlg|||Leaves, bark and bitter drinks come before the clinic.
 jm,tt,bb,bs,gy,gd,lc,vc,ag,kn,dm,bz,vi,cu,dr,pr,ht,sr,mq,gp,cw,aw,gar|Bush tea||There’s a leaf for everything, boiled first thing in the morning.
 ke,ug,rw,bi,tz,mw,zm,zw,bw,na,za,ls,sz,ss,km,mu,sc,cv,st,ga,cg,cf,td,ne,bf,ci,gq|||Roots, bark and leaves from someone who knows.
@@ -3716,7 +3534,7 @@ eg,ly,tn,dz,ma,mr,eh,sd|||Cumin, sage, black seed, honey and olive oil.
 et,er,so,dj|||Garlic, ginger, black seed and holy water or verses.
 mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,cl,ar,uy|||Chamomile, oregano, lime, honey and vapor rub.`],["massage","Custom","hand","Traditional massage","It hurts, then it helps.",12,`th|Nuad Thai||Like yoga someone else does for you.
 la,kh|||Temple-taught pressure and stretch.
-cn|Tui na||Follow the channels.
+cn|Tui na||Pressing along the body’s energy lines.
 jp|Shiatsu||Fingers instead of needles.
 ph|Hilot||Reads the body for cold spots.
 id,my|Urut||Passed down in families.
@@ -3732,7 +3550,7 @@ kr|||Full hiking gear for a small hill.
 in|Yoga||And laughing clubs.
 sg,my|||Void deck and park groups.
 th|||Aerobics at dusk.
-ir|Zurkhaneh||Clubs, poetry and a drummer.
+ir|Zurkhaneh||Men swing heavy wooden clubs while a drummer recites poetry.
 ph|||Zumba in the plaza.
 us|||Mall walkers.
 ba|||Line dance class and walking groups.
@@ -3756,7 +3574,7 @@ ewe,fon|Adi||Carved boards are passed down.
 hau,ful|Dara||Often scooped out of sand.
 mbu|Kiela||Four rows and long thinking.
 mak|Ntxuva||Played by men in the shade.
-mlg|Katra||Beside fanorona, the island’s own board game.
+mlg|Katra||Beside fanorona (a Malagasy board game), the island’s own board game.
 bb,ag|Warri||It came with the enslaved, and Antigua has produced champions.
 tt,gd,lc,vc,dm,sr,jm|Warri, awari||Once played at wakes.
 tz|Bao||Coffeehouse masters plan many moves ahead.
@@ -3798,9 +3616,9 @@ us|||Patty-cake and Miss Susie.
 jp|Janken||Rock, paper, scissors decides it all.
 kr|||Ssei ssei ssei, and gawi bawi bo.
 cn|||“You clap one, I clap one.”
-ph|||Nanay, Tatay and Bahay Kubo.
+ph|||Kids clap to songs like “Nanay, Tatay” and “Bahay Kubo.”
 id|Hompimpa||Palms up or palms down.
-in|||Aao Milo Shilo Shalo.
+in|||“Aao Milo Shilo Shalo” is a clapping rhyme every schoolgirl knows.
 aka,ewe,yor,ibo,gaa|Ampe||Girls jump, clap and land a foot.
 za|||Girls clap, stamp and sing ibeshu steps.
 mx|||Clapping games like “Chocolate” fill recess.
@@ -3812,18 +3630,18 @@ vn|Tiến lên||Winner goes first.
 ph|Tong-its, pusoy||At parties, and at wakes.
 cn|Doudizhu||Two farmers against a landlord.
 in|Teen patti|Diwali|Luck for the new year.
-np||Tihar and Dashain|Marriage is a card game too.
+np||Tihar and Dashain|“Marriage” is a popular card game.
 pk,bd|||Rung and Twenty-Nine.
 ir|Hokm||Partners read each other’s eyes.
 sa,kw,ae,bh,qa|Baloot||The Gulf’s favorite.
 iq,sy,lb,jo,ps|Tarneeb, trix||Plays until dawn in Ramadan.
+il|Taki||A card game many children know.
 th,la,kh|||Card games pass the night at family gatherings.
 hm|||New Year ball toss is better for flirting.
 aa|||Uno, poker or Big Two.
 mv|Digu and thaasbai||Card games run late on the porch.
 tl|||Cards help pass the long nights of a wake.
 cy|Pilotta||The coffeehouse card game.
-il|Taki||A card game many children know.
 mn|||Cards and ankle-bone games on long winter nights.
 tt|All fours||Signals across the table are an art.
 jm,gy,bb,ht|||Cards go on until somebody quits.
@@ -3831,10 +3649,9 @@ cu,pr,dr|Brisca||Spanish cards and loud partners.
 es|Mus||Partners cheat with their faces, legally.
 ar|Truco||Half the game is lying.
 uy|Truco||Best played with a partner who reads your eyebrows.
-mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl|||Spanish cards and a lot of signals.
-jpu|Hanafuda||A favorite with grandparents, above all in Hawaii.`],["tiles","Custom","game","Dominoes and tile games","Slam them. That’s part of it.",13,`ba|Bones||Dominoes, with talk as sharp as the play.
+mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl|||Spanish cards and a lot of signals.`],["tiles","Custom","game","Dominoes and tile games","Slam them. That’s part of it.",13,`ba|Bones||Dominoes, with talk as sharp as the play.
 cn|Mahjong||Four people and a whole night.
-tw|||Sixteen tiles, not thirteen.
+tw|||Taiwanese mahjong uses sixteen tiles a hand, not thirteen.
 jp|||Mahjong parlors and late nights.
 sg,my|||Animals and flowers add points.
 ph|||Often at wakes, to help the family.
@@ -3848,19 +3665,16 @@ il|Rummikub||The tile game was created by an Israeli family.
 ps|||Friends play dominoes for hours at the café.
 jm,tt,bb,bs,gy,gd,lc,vc,ag,kn,dm,bz,vi,cu,dr,pr,ht,sr,mq,gp,cw,aw,gar|Dominoes||Slammed, never placed.
 eg,ly,tn,dz,ma,mr,eh,sd|||Dominoes clack in the café until late.
-mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|Dominó||Four friends, a small table and big claims.
-cnu|Mahjong||Some families play at holidays and family gatherings.`],["backgammon","Custom","game","Backgammon","A board, tea and two people who won’t stop talking.",13,`tr|Tavla||Numbers are called in Persian.
+mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|Dominó||Four friends, a small table and big claims.`],["backgammon","Custom","game","Backgammon","A board, tea and two people who won’t stop talking.",13,`tr|Tavla||Numbers are called in Persian.
 ir|Takhteh nard||Played for two thousand years or more.
 am,az,ge|Nardi||Every courtyard has a master.
 sy,lb,jo,ps,iq|Tawleh||Cafe tables and sidewalks.
-il|Shesh besh||Beaches and army bases.
-cy|Tavli||Coffee shop business.
-af,uz,tm|||Carved boxes and fast hands.
-tru|Tavla||Cafés keep a board behind the counter.
-cyu|Tavli||Played loudly at the club.`],["chess","Custom","game","Chess and other board games","Quiet games that start loud arguments.",13,`cn|Weiqi, xiangqi||Crowds give free advice in the park.
+il|Shesh besh||Played everywhere, from beach cafés to army bases.
+cy|Tavli||Men play for hours at the village coffee shop.
+af,uz,tm|||Carved boxes and fast hands.`],["chess","Custom","game","Chess and other board games","Quiet games that start loud arguments.",13,`cn|Weiqi, xiangqi||Crowds give free advice in the park.
 kr|Baduk, janggi||Grandfathers own the park benches.
 jp|Go, shogi||Captured pieces switch sides.
-tw|||Temple steps and stone tables.
+tw|||Xiangqi (Chinese chess) is played on temple steps and park tables.
 vn|Cờ tướng||Human chess at festivals.
 in|Chaturanga, carrom||Chess began here.
 ir|Shatranj||“Checkmate” comes from Persian.
@@ -3880,22 +3694,21 @@ kh|Chol chhoung, angkunh||Teams throw scarves and knock seeds.
 lk|Pancha||Shells and dice at April New Year.
 tl|||Cards and dice on holidays.
 la|Petanque||At New Year and any weekend.
-np|Langur burja||Dice with a crown, flag and spades.
-mn|Dembee||Finger games and songs.`],["takraw","Custom","shoe","Kicking games where the ball can’t touch the ground","Feet, knees and heads. No hands.",13,`kr|Jegichagi||Paper and a coin.
+np|Langur burja||Dice with a crown, flag and spades (a card game).
+mn|Dembee||Finger games and songs.`],["takraw","Custom","shoe","Kicking games where the ball can’t touch the ground","Feet, knees and heads. No hands.",13,`kr|Jegichagi||Kick a coin wrapped in paper and keep it in the air.
 cn|Jianzi||Feathers on a weighted disk.
-vn|Đá cầu||Office workers on lunch break.
+vn|Đá cầu||Office workers kick a feathered shuttlecock on lunch break.
 my,th|Sepak takraw||Volleyball played upside down.
 id,sg,bn,la|Sepak takraw||Rattan ball, flying kicks.
 ph|Sipa||The old national sport.
 mm|Chinlone||A team sport with no opponent.
 jp|Kemari||Court nobles in tall hats.
-us|||Hacky sack.
-hmu|Pov pob|Hmong New Year|Ball tossing was a way to meet someone to marry.`],["kabaddi","Custom","shoe","Tag games","Run in, touch someone, and get out.",13,`in,bd|Kabaddi||Say it without stopping.
+us|||Hacky sack.`],["kabaddi","Custom","shoe","Tag games","Run in, touch someone, and get out.",13,`in,bd|Kabaddi||Raiders say “kabaddi” over and over in one breath while tagging players.
 pk,np,lk,ir|Kabaddi||Villages have star players.
 id|Gobak sodor||Cross the lines without being tagged.
-ph|Patintero||Moonlight is best.
+ph|Patintero||Kids guard chalk lines, and it’s best played on moonlit nights.
 my,sg|Galah panjang||Chalk lines on any road.
-th|Ti chap||A hum replaces the word.
+th|Ti chap||Raiders hum in one breath instead of saying a word.
 kr|||Squid game started as a schoolyard drawing.
 us,ba|||Red Rover, freeze tag and hide-and-go-seek until the streetlights come on.`],["wrestle","Custom","rope","Traditional wrestling","Skill, prayer and respect before the push.",13,`jp|Sumo||Salt first, then thunder.
 kr|Ssireum||Hold the sash and lift.
@@ -3919,10 +3732,8 @@ mlg|Moraingy||Bare-fisted fights to music.
 mbu|Engolo||A kicking game some link to capoeira.
 mq|Danmyé||A fight and a dance with drums.
 cu|Maní||A fighting game the enslaved played in a ring.
-dj|||Afar men dance with curved daggers.
 ss|||Matches between villages draw huge crowds.
-ne|Kokowa||The national championship gives a sword to the winner.
-mnu|Naadam|Summer|Denver, the Bay Area, Chicago and Virginia hold wrestling and archery.`],["streetlights","Custom","hello","Be home before dark","Outside until somebody’s mother yells your whole name.",13,`ba|||Be on the porch when the lights come on.
+ne|Kokowa||The national championship gives a sword to the winner.`],["streetlights","Custom","hello","Be home before dark","Outside until somebody’s mother yells your whole name.",13,`ba|||Be on the porch when the lights come on.
 us|||Bikes in the yard show where everyone is.
 ph|||“Uwi na!” echoes down the street.
 in,pk,bd,lk|||Cricket in the lane until the ball is lost.
@@ -3938,15 +3749,15 @@ ph|Ambagan, KKB||Everyone chips in.
 in|||Community picnics with a sign-up sheet.`],["fridaynight","Custom","star","High school football on Friday nights","The whole town watches teenagers play.",14,`us|||High school football, marching bands and chili at the stand.
 ba|||The band battles at halftime matter more than the score.
 jp|Koshien|Summer|The nation stops for high school baseball.
-in|||School cricket and kabaddi finals.
+in|||School cricket and kabaddi (a South Asian tag game) finals.
 ph|||Barangay basketball leagues, in slippers.`],["superbowl","Custom","pot","The big game is like a holiday","Nobody works well the next day.",14,`us|Super Bowl Sunday|February|Wings, dip, ads and a halftime show.
-ba|||Spades in the kitchen, the game in the den.
+ba|||Spades (a card game) in the kitchen, the game in the den.
 pk,in,bd,lk|||Cricket finals empty the streets.
 ph|||Boxing nights stop traffic.`],["prom","Custom","dress","Prom, the last dance of high school","Corsages, photos and a curfew.",14,`us|Prom|Spring|Limos, or a parent’s minivan.
 ba|Prom send-off|Spring|The whole block comes out to see the outfit, the car and the red carpet.
-ph|JS Prom|February|The cotillion needs weeks of practice.`],["graduation","Custom","hat","The whole family celebrates a graduation","One person walks. Everyone did the work.",14,`ba|||Air horns, stoles and yard signs. The whole row stands up and cheers.
+ph|JS Prom|February|The cotillion (a formal debut dance) needs weeks of practice.`],["graduation","Custom","hat","The whole family celebrates a graduation","One person walks. Everyone did the work.",14,`ba|||Air horns, stoles and yard signs. The whole row stands up and cheers.
 us|||Caps in the air and an open house.
-kr|||Flowers, then jjajangmyeon.
+kr|||Flowers, then jjajangmyeon (black bean noodles) with the family.
 ph|||Medals are pinned on by parents.
 jp|||The second button goes to someone you like.
 in|||Garlands, sweets and a photo in the paper.
@@ -3960,7 +3771,7 @@ vn|||Low dragonflies mean rain.
 kr|||Swallows flying low mean rain.
 ph|||Ants marching mean a storm.
 mn,kz,kg|||Elders read the winter in livestock and stars.
-bd|||Frogs call the rain.`],["kwanzaa","Custom","candle","Seven days for seven principles","Unity, self-determination, shared work, cooperative economics, purpose, creativity and faith.",15,"ba|Kwanzaa|December 26 to January 1|Maulana Karenga created it in 1966. Families light the kinara, pour libation and share the karamu feast."],["thetalk","Custom","hello","Parents give “the talk”","Families prepare children for how others may treat them.",15,`ba|||Children learn how to stay calm and safe if police stop them.
+bd|||Frogs call the rain.`],["kwanzaa","Custom","candle","Seven days for seven principles","Unity, self-determination, shared work, cooperative economics, purpose, creativity and faith.",15,"ba|Kwanzaa|December 26 to January 1|Maulana Karenga created it in 1966. Families light the kinara, pour libation (a drink poured out for the ancestors) and share the karamu feast."],["thetalk","Custom","hello","Parents give “the talk”","Families prepare children for how others may treat them.",15,`ba|||Children learn how to stay calm and safe if police stop them.
 aa|||Some families talk about hate crimes and how to stay safe.`],["divinenine","Custom","hand","Fraternities and sororities","Letters, colors, calls and service.",15,`ba|The Divine Nine||Nine historically Black fraternities and sororities, founded from 1906 on.
 us|||Greek life, reunions and secret handshakes.
 aa|||Asian American fraternities and sororities date to the 1910s and 1920s.|Rho Psi Society`],["secondline","Custom","note","Dancing behind a brass band in the street","If you follow the band, you’re the second line.",15,`ba|Second line||New Orleans clubs parade on Sundays. Jazz funerals begin slow and end in dance.
@@ -3991,12 +3802,11 @@ ge|||Toasts retell the stories of those who died.
 yor,ibo,hau,efi,aka,ewe,gaa,fon,mdk,wol,ser,ful,bam,men,tem,kro,bal,kon,mbu,til,tik,mak,mlg|||Family lines are kept by memory and song.
 eg,ly,tn,dz,ma,mr,eh,sd|||Grandmothers hold the old tales, told only after dark.
 et,er,so,dj|||Children learn their fathers’ names for many generations.
-ke,ug,rw,bi,tz,mw,zm,zw,bw,na,za,ls,sz,ss,km,mu,sc,cv,st,ga,cg,cf,td,ne,bf,ci,gq|||Clan names and praise names carry the history.
-psu|||Some keep the key to a house left in 1948.`],["bigmama","Custom","house","Grandmother runs the family","She holds the recipes, the rules and the good candy.",15,`ba|Big Mama, Madea, Nana||She raised the children, and half the neighborhood.
+ke,ug,rw,bi,tz,mw,zm,zw,bw,na,za,ls,sz,ss,km,mu,sc,cv,st,ga,cg,cf,td,ne,bf,ci,gq|||Clan names and praise names carry the history.`],["bigmama","Custom","house","Grandmother runs the family","She holds the recipes, the rules and the good candy.",15,`ba|Big Mama, Madea, Nana||She raised the children, and half the neighborhood.
 ph|Lola||Spoils you, then tells your mom.
-kr|Halmeoni||Her hand taste can’t be copied.
+kr|Halmeoni||Her cooking has “son-mat,” a hand taste nobody else can copy.
 cn|||Four names for grandma, by side and region.
-in|||Dadi and nani have different powers.
+in|||Dad’s mom (dadi) and mom’s mom (nani) each have their own say.
 il|Savta||Eat first, talk later.
 am,ge|Tatik, bebia||She keeps the recipes and the family stories.
 hm|Pog, niam tais||The one who knows the herbs.
@@ -4010,18 +3820,18 @@ jm,tt,bb,bs,gy,gd,lc,vc,ag,kn,dm,bz,vi,cu,dr,pr,ht,sr,mq,gp,cw,aw,gar|||Granny�
 ke,ug,rw,bi,tz,mw,zm,zw,bw,na,za,ls,sz,ss,km,mu,sc,cv,st,ga,cg,cf,td,ne,bf,ci,gq|||Grandmothers raise the children and tell the stories.
 mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|Abuela||Sunday, advice and the recipe nobody wrote down.`],["funeralfan","Custom","flower","Paper fans keep the church cool","A funeral home’s ad on one side, Dr. King on the other.",15,`ba|||Ushers hand them out, and they move with the choir.
 jp|Uchiwa||Summer festivals and pop concerts.
-kr|Buchae||Given at Dano for the hot months.
+kr|Buchae||Given at Dano (a Korean spring festival) for the hot months.
 cn|||Folding fans hold poems.
 vn|||Fan sellers show up with the heat.
 in|||Hand fans of palm leaf and cloth.
-ph|Abaniko||Every lola’s purse.`],["peoplehood","Custom","hello","Asking “Who are your people?”","Two questions in and you’re probably cousins.",15,`ba|||It means which town, church and family.
+ph|Abaniko||A folding fan every lola (grandmother) keeps in her purse.`],["peoplehood","Custom","hello","Asking “Who are your people?”","Two questions in and you’re probably cousins.",15,`ba|||It means which town, church and family.
 ph|||Which province, and do you know my tita?
 kr|||Which hometown, clan and school?
 cn|||A shared hometown makes people feel close right away.
 lb,ps,sy,jo|||Which village, and which family?
 in|||Your last name starts the conversation.
 hm|||Same clan? Then you can’t date.
-am|||-ian, -yan, and which city?
+am|||Last names ending in -ian or -yan start the talk, then which city your family came from.
 yor,ibo,hau,efi,aka,ewe,gaa,fon,mdk,wol,ser,ful,bam,men,tem,kro,bal,kon,mbu,til,tik,mak,mlg|||Your family name tells people your town and your story.
 jm,tt,bb,bs,gy,gd,lc,vc,ag,kn,dm,bz,vi,cu,dr,pr,ht,sr,mq,gp,cw,aw,gar|||“Who you belong to?” places you in seconds.
 ke,ug,rw,bi,tz,mw,zm,zw,bw,na,za,ls,sz,ss,km,mu,sc,cv,st,ga,cg,cf,td,ne,bf,ci,gq|||Your clan name tells people who you may marry.
@@ -4039,7 +3849,6 @@ bdu|||Bangla songs, dance and letters.
 mnu|||Some weekend schools teach language, dance and the horsehead fiddle.
 bou|Sunday school|Weekends|Tibetan letters, songs and dance.
 ilu|Hebrew school|Afternoons and weekends|Hebrew clubs and scouts keep the language going.
-amu|Armenian school|Saturdays|Letters, songs and history.
 cyu|Greek school|Afternoons and Saturdays|Language, dance and poems for national days.
 btu|Nepali class|Weekends|Elders teach reading and songs at community centers.
 mmu|||Monasteries hold Burmese class.
@@ -4057,12 +3866,12 @@ cnu|||Some families carry a “paper name” taken to get past the exclusion law
 jpu|||Some have an American first name and a Japanese middle name.
 vnu|||Last name first at home, last name last at school.`],["removeshoesparty","Custom","house","Everyone’s shoes pile up at the door at parties","Find your pair by feel.",16,`aa|||In many homes, shoes come off at the door.
 ba|||Kids stay out of grown folks’ business.
-in|||Dinner comes at 10 p.m.`],["fusion","Custom","pot","Dishes that mix two cultures","Homesick cooks used what they could find.",16,`aa|||California rolls, Korean tacos and Spam musubi.
+in|||Shoes pile up at the door, and dinner comes late in the night.`],["fusion","Custom","pot","Dishes that mix two cultures","Homesick cooks used what they could find.",16,`aa|||California rolls, Korean tacos and Spam musubi.
 ba|||Yakamein in New Orleans mixes noodles, beef broth and Creole spice.
 us|||Tex-Mex, Cajun and New York pizza.
 ph|||Spaghetti with hot dogs.
 jp|||Curry, tonkatsu and omurice.
-in|||Gobi Manchurian.
+in|||Gobi Manchurian (an Indian-Chinese dish of fried cauliflower in soy-chili sauce).
 kr|||Corn cheese and bulgogi burgers.
 mu|Dholl puri||Indian, Creole, Chinese and French on one plate.
 sc|||Creole curries with breadfruit and grilled fish.
@@ -4074,9 +3883,9 @@ hai|Hainanese chicken rice||Cooks from Hainan made it famous in Singapore and Ma
 cnu|||Chop suey, egg foo young and orange chicken were built for American kitchens.
 twu|Bubble tea||Taiwanese shops in California helped make it an American habit.
 jpu|||Spam musubi, California rolls and teriyaki plates.
-kru|||Korean tacos, kimchi fries and budae jjigae.
+kru|||Korean tacos, kimchi fries and budae jjigae (army base stew).
 vnu|Viet-Cajun crawfish||Gulf Coast families added garlic butter and citrus to the boil.
-phu|||Sisig tacos, ube everything and spaghetti with hot dogs.
+phu|||Sisig (sizzling chopped pork) tacos, ube everything and spaghetti with hot dogs.
 inu|||Masala fries, curry pizza and paneer tacos.
 pku|||Halal smash burgers and tandoori wings.
 lku|||Lamprais and hoppers at weekend pop-ups.
@@ -4087,7 +3896,7 @@ thu|||Pad thai became many Americans’ first Thai dish.
 mmu|||Tea leaf salad found fans in San Francisco.
 lbu|Delta kibbe||Lebanese families in Mississippi made it a local dish.
 yeu|||Saltah and mandi in strip malls, and bodega chopped cheese.
-bou|||Momo trucks and beef noodle shops in Queens.
+bou|||Momo (Himalayan dumplings) trucks and beef noodle shops in Queens.
 mnu|||Buuz sold at festivals and from home kitchens.`],["towns","Custom","lantern","Neighborhoods that feel like home","Signs change, smells change, and grandma can bargain.",16,`aa|||Chinatown, Koreatown, Little Saigon, Little Tokyo, Filipinotown and Little India.
 ba|||Harlem, Bronzeville, Sweet Auburn, Tulsa’s Greenwood and Leimert Park.
 us|||Little Italy, Greektown, Little Havana and Pilsen.
@@ -4127,8 +3936,8 @@ uzu|||Brooklyn, and Rego Park in Queens, home to many Bukharian Jews.
 kgu|||Chicago and New York have Kyrgyz community centers.
 ilu|||Los Angeles, New York, New Jersey and South Florida.`],["newroots","Custom","lantern","Old festivals in a new country","Same songs, new parking lots.",16,`aa|||Obon with chili and bingo, Hmong New Year in Fresno and St. Paul, Songkran in Los Angeles, Vaisakhi in Yuba City.
 hm||November and December|Ball tossing, pageants and papaya salad.
-jp|||Nisei Week has run in Los Angeles since 1934.
-ba|||Juneteenth began in Texas and is now a national holiday.`],["careers","Custom","book","The whole family helps you do well in school","One student sits the exam. Everyone prays, cooks and waits.",16,`in|||Students seek blessings from elders, teachers and Saraswati before exams.
+jp|||Nisei Week (a Japanese American festival in Los Angeles) has run in Los Angeles since 1934.
+ba|||Juneteenth (the day marking the end of slavery in the US) began in Texas and is now a national holiday.`],["careers","Custom","book","The whole family helps you do well in school","One student sits the exam. Everyone prays, cooks and waits.",16,`in|||Students seek blessings from elders, teachers and Saraswati before exams.
 kr|||Planes are held back during the college entrance exam’s listening test.
 cn|Gaokao|June|Roads near schools go quiet, and moms wear qipao for luck.
 ba|||“You have to be twice as good.” HBCUs opened doors others kept shut.
@@ -4140,7 +3949,7 @@ ph|Sampaguita||Jasmine strings for visitors and altars.
 th|Phuang malai||Jasmine and rose for elders and spirits.
 lk,bd|||Garlands at airports and weddings.
 id|||Jasmine ropes for brides.
-mn,bo,bt|||Silk scarves take the place of flowers.`],["carnival","Custom","mask","Carnival","Costumes, steel and sweat before the quiet days, or right after the cane was cut.",17,`tt|Carnival|Monday and Tuesday before Lent|J’ouvert mud before dawn, then costumed bands, calypso and steelpan.
+mn,bo,bt|||Silk scarves take the place of flowers.`],["carnival","Custom","mask","Carnival","Costumes, steel and sweat before the quiet days, or right after the cane was cut.",17,`tt|Carnival|Monday and Tuesday before Lent|J’ouvert mud before dawn, then costumed bands, calypso (Trinidad’s storytelling songs) and steelpan.
 jm|Carnival|After Easter|Soca, feathers and road marches in Kingston.
 ht|Kanaval|Before Lent|Giant papier-mâché masks in Jacmel and bands on trucks in Port-au-Prince.
 bb|Crop Over|June to August|It began as the end of the sugar harvest and closes with Grand Kadooment.
@@ -4149,8 +3958,8 @@ cu|Carnaval de Santiago|July|Conga lines, drums and a Chinese horn.
 dr|Carnaval|February|Horned diablos cojuelos chase the crowd with whips and bladders.
 pr|Carnaval de Ponce|Before Lent|Vejigantes wear horned papier-mâché masks.
 gd|Spicemas|August|Jab Jab players cover themselves in oil and carry chains, turning the devil image back on slaveholders.
-lc|Carnival|July|Calypso, soca and J’ouvert.
-vc|Vincy Mas|June and July|Blocos, calypso tents and Mardi Gras Tuesday.
+lc|Carnival|July|Calypso (Trinidad’s storytelling songs), soca and J’ouvert.
+vc|Vincy Mas|June and July|Blocos, calypso (Trinidad’s storytelling songs) tents and Mardi Gras Tuesday.
 ag|Carnival|Late July to early August|Timed with emancipation.
 kn|Sugar Mas|December and January|Masquerades, clowns and moko jumbies at Christmas.
 dm|Mas Domnik|Before Lent|Sensay costumes of shredded cloth recall West African masks.
@@ -4168,7 +3977,7 @@ ci|Popo Carnaval|April or May|Bonoua celebrates with costumes and bands.
 es|Carnaval|Before Lent|Cádiz sings jokes, and Tenerife crowns a queen in a giant costume.
 hn|La Ceiba|May|A street fair and parade for San Isidro.
 pa|Carnaval|Before Lent|Two streets of Las Tablas compete for four days.
-co|Carnaval de Barranquilla|Before Lent|Cumbia, marimondas and the funeral of Joselito.
+co|Carnaval de Barranquilla|Before Lent|Cumbia (a Colombian dance), marimondas and the funeral of Joselito.
 bol|Carnaval de Oruro|Before Lent|Devils, Morenada and thousands of dancers for the Virgin of the Mine.
 uy|Carnaval, Las Llamadas|January to March|One of the longest carnivals anywhere.`],["jonkonnu","Custom","drum","Jonkonnu, masked dancing at Christmas","Masked dancers, goatskin drums and a holiday the enslaved made their own.",17,`jm|Jonkonnu|Christmas|Cowhead, Horsehead, Pitchy Patchy and the King and Queen dance from yard to yard.
 bs|Junkanoo|Boxing Day and New Year’s Day|Goatskin drums, cowbells and brass.
@@ -4208,7 +4017,7 @@ cu|||Old stories tell of captives who flew away at night.
 gd,tt,gy|||Salt makes you too heavy to fly home.
 gar|||Songs remember exile from St. Vincent and the wish to return.
 ht|Ginen||The soul returns to Ginen, an Africa beneath the water.
-ibo|Igbo Landing||Visitors from Nigeria have held rites (ceremonies) at the Georgia site.`],["maroons","Custom","house","Towns built by people who escaped slavery","People who escaped slavery built their own towns, and some signed treaties with empires.",17,`jm|Maroons|January 6 in Accompong|Descendants celebrate Cudjoe and the 1739 treaty.
+ibo|Igbo Landing||Visitors from Nigeria have held rites (ceremonies) at the Georgia site.`],["maroons","Custom","house","Towns built by people who escaped slavery","People who escaped slavery built their own towns, and some signed treaties with empires.",17,`jm|Maroons|January 6 in Accompong|Descendants celebrate Cudjoe (an Akan day name) and the 1739 treaty.
 sr|Saamaka, Ndyuka and others||Six Maroon peoples still live along the rivers, with their own languages.
 ht|Mawon||The Unknown Maroon statue blows a conch to call for freedom.
 cu|Palenques||Hidden settlements in the mountains.
@@ -4250,13 +4059,13 @@ mbu,kon|Quingombo||The word behind “gumbo”.
 ibo|Okwuru||The word “okra” comes from Igbo.
 yor|Obe ila||Draw soup for swallowing.
 wol,ser,mdk|Soupou kandia||Okra, palm oil and seafood over rice.
-aka,ewe,gaa|Okro soup||With banku or fufu.
+aka,ewe,gaa|Okro soup||With banku (fermented corn and cassava dough) or fufu.
 fon|Fevi||A sticky sauce for corn dough.
 hau|Miyan kubewa||Fresh or dried okra soup.
 efi|Okro soup||With seafood and leafy greens.
 men,tem,kro|||Over rice, with palm oil.
 bam|||Dried okra thickens sauces all year.
-til,tik|||Eaten with fufu.
+til,tik|||Eaten with fufu (pounded dough eaten with soup).
 jm|Pepperpot, steamed fish||Okra goes in both.
 ht|Kalalou||Okra stewed with meat or crab.
 tt,gd,lc,dm,vc|Callaloo||Greens, okra and coconut milk.
@@ -4268,7 +4077,7 @@ gy|||Fried, or in cook-up rice.
 cw,aw|Guiambo||Thick okra soup with fish.
 sr|Okersoep||With peanuts or salt meat.
 st|Calulu||Smoked fish, okra and greens.
-ci|Sauce gombo||Beside rice, foutou or placali.`],["pounding","Custom","pot","Pounded or mashed food, like fufu","A mortar, a pestle and two people who trust each other’s timing.",17,`aka|Fufu||Cassava and plantain, pounded and turned by hand.
+ci|Sauce gombo||Beside rice, foutou (pounded plantain or yam) or placali.`],["pounding","Custom","pot","Pounded or mashed food, like fufu","A mortar, a pestle and two people who trust each other’s timing.",17,`aka|Fufu||Cassava and plantain, pounded and turned by hand.
 yor|Iyán||Pounded yam, with egusi or efo.
 ibo|Ụtara ji||Pounded yam for the new yam feast.
 ewe,gaa|Fufu, banku||Eaten with the right hand and soup.
@@ -4286,7 +4095,7 @@ cu|Fufú de plátano||Plantain with garlic and pork.
 jm|Turned cornmeal, dukunu||Dukunu keeps an Akan name.
 ht|Tonmtonm||Pounded breadfruit with okra sauce.
 ag,vi,bb|Fungi, cou-cou||Cornmeal turned until it stands.
-tt|Pong plantain||Pounded plantain with callaloo.
+tt|Pong plantain||Pounded plantain with callaloo (a stew of greens).
 gy|Foo-foo||Pounded plantain balls in soup.
 sr|Tom tom||Pounded plantain in peanut soup.
 gar|Hudut||Mashed plantain with coconut fish stew.
@@ -4304,7 +4113,7 @@ gq|||Cassava and malanga.`],["twins","Belief","baby","Twins are special","Two at
 fon|Hohovi||Twins are honored with small figures and shared food.
 ewe|Venavi||Figures are cared for if a twin dies.
 aka|Nta||Twins receive eto, mashed yam with eggs, on a special day.
-gaa|||A yearly twins festival is part of Homowo.
+gaa|||A yearly twins festival is part of Homowo (a Ga harvest festival).
 ibo|||Once feared, twins are now welcomed with joy.
 kon|Nsimba and Nzuzi||Set names for the first and second twin.
 til|||Parents of twins earn a title.
@@ -4318,7 +4127,7 @@ gaa|||Names also show which clan and which child you are.
 fon|Kossi, Kofi||Day names and order-of-birth names.
 hau|Danladi, Laraba||Sunday’s son and Wednesday’s daughter.
 jm|Quashie, Cudjoe, Cuffee||Akan day names filled plantation records.
-sr|Kwasi, Yaw, Afi||Still used, above all among Maroons.
+sr|Kwasi, Yaw, Afi||Still used, above all among Maroons (people who escaped slavery and built their own towns).
 gy|Cuffy||The national hero was named for Friday.
 ba|Cudjo, Cuffee, Phoebe||Day names appear in records from the Carolinas to Massachusetts, and as Gullah basket names.`],["basketname","Custom","hello","There’s a name only family uses","The paper says one thing. The yard says another.",17,`ba|Basket name, nickname||Gullah families keep a basket name. Everybody else has a Junebug.
 jm|Yard name, pet name||You may learn someone’s real name at the funeral.
@@ -4326,9 +4135,9 @@ tt,bb,gd,lc,vc,ag,kn,dm,gy,bs,vi,bz|Home name, pet name||Some people only meet t
 ht|Non jwèt||A play name that sticks for life.
 cu,pr,dr|Apodo||Based on looks, habits or one bad day.
 yor|Oríkì||Praise names make a child stand taller.
-aka|||Praise names answer the drummer.
+aka|||Chiefs and elders have praise names that drummers call out at gatherings.
 ibo|||Title names are earned and called out loud.
-mq,gp|Non savann||The name people really use.
+mq,gp|Non savann||A childhood nickname that everyone uses instead of the real name.
 cw,aw|||Nicknames go on the obituary too.
 sr|Bakra nen and oso nen||An official name and a house name.`],["crossroads","Belief","door","Spirits live at the crossroads","Where paths meet, the spirits do business. Ask before you cross.",17,`yor|Èṣù||The messenger who opens the way is greeted first.
 fon|Legba||He stands at gates and junctions.
@@ -4336,8 +4145,8 @@ ewe|Legba||Clay figures guard the village entrance.
 kon|Dikenga||A cross in a circle marks the meeting of the living and the dead.
 ht|Papa Legba||He opens the gate before any ceremony.
 cu|Eleguá||A shell-eyed stone sits behind the door.
-tt|Eshu||Saluted first at an Orisha feast.
-ba|The crossroads||Hoodoo says a skill can be learned there, and blues legend says a guitar can be tuned.
+tt|Eshu||Saluted first at an Orisha (Yoruba spirits) feast.
+ba|The crossroads||Hoodoo (African American folk healing and magic) says a skill can be learned there, and blues legend says a guitar can be tuned.
 jm|||Offerings at a crossroads are left alone.`],["marketwomen","Custom","basket","Women who run the market","They set the prices, carry the news and pay the school fees.",17,`aka|Market queens||Each crop has its own queen.
 yor|Ìyálọ́jà||The “mother of the market” settles disputes.
 ibo|||Market women led the 1929 protest against colonial tax.
@@ -4373,7 +4182,7 @@ ke,ug,rw,bi,tz,mw,zm,zw,bw,na,za,ls,sz,ss,km,mu,sc,cv,st,ga,cg,cf,td,ne,bf,ci,gq
 hau,efi,fon,ful,bal,til,tik,mak,mlg|||Songs keep time for planting, pounding and rowing.`],["headload","Custom","basket","Carrying things on the head","A rolled cloth, a straight neck and both hands free.",17,`aka,ewe,gaa,yor,ibo,fon,efi,til,tik,men,tem,kro,kon,mbu,mak,wol,mdk,ser,bam,hau,ful,bal|||Water, wood, trays and even sewing machines.
 mlg|||Baskets are balanced on the way to market.
 jm|Cotta||The head pad keeps an Akan or Kongo name.
-ht|||Madan Sara carry whole stalls.
+ht|||Madan Sara (Haitian women traders) carry whole stalls.
 tt,bb,gd,lc,vc,ag,kn,dm,gy,bs,bz,vi|||Grandmothers still can, hands-free.
 ba|||Seen in old Gullah and Charleston photographs.
 gar,sr|||Cassava and laundry from the river.
@@ -4498,5 +4307,5 @@ ar,uy,py,cl|Padrinos||In Argentina, the president can be godparent to a seventh 
 es|Padrinos||They bring the cake and the gifts at Easter.
 cu,dr,pr|Compadres||The word is also a way to say “friend”.
 ph|Ninong and ninang||Wedding couples may have a dozen, and they owe Christmas gifts.
-ba|Godmama, godfather||Chosen early and never off duty.`]],CODE:{jp:"JPN",cn:"CHN",kr:"KRN",tw:"TWN",mn:"MNG",bo:"TIB",vn:"VNM",th:"THA",la:"LAO",kh:"KHM",mm:"MMR",my:"MYS",sg:"SGP",id:"IDN",ph:"PHL",bn:"BRN",tl:"TLS",hm:"HMG",in:"IND",pk:"PAK",bd:"BGD",np:"NPL",lk:"LKA",bt:"BTN",mv:"MDV",af:"AFG",kz:"KAZ",uz:"UZB",tm:"TKM",kg:"KGZ",tj:"TJK",ir:"IRN",iq:"IRQ",sy:"SYR",lb:"LBN",jo:"JOR",ps:"PSE",il:"ISR",sa:"SAU",ye:"YEM",om:"OMN",ae:"ARE",qa:"QAT",bh:"BHR",kw:"KWT",tr:"TUR",ge:"GEO",am:"ARM",az:"AZE",cy:"CYP",us:"USA",aa:"AZN-AM",ba:"AFR-AM",mx:"MEX",fi:"FIN",yor:"YOR",ibo:"IGB",hau:"HAU",efi:"EFI",aka:"AKN",ewe:"EWE",gaa:"GAA",fon:"FON",mdk:"MDK",wol:"WOL",ser:"SRR",ful:"FUL",bam:"BAM",men:"MND",tem:"TEM",kro:"KRU",bal:"BAL",kon:"KNG",mbu:"MBU",til:"BML",tik:"TIK",mak:"MAK",mlg:"MDG",jm:"JAM",ht:"HTI",tt:"TTO",bb:"BRB",bs:"BHS",cu:"CUB",dr:"DOM",pr:"PRI",gy:"GUY",sr:"SUR",gd:"GRD",lc:"LCA",vc:"VCT",ag:"ATG",kn:"KNA",dm:"DMA",bz:"BLZ",mq:"MTQ",gp:"GLP",cw:"CUW",vi:"VIR",aw:"ABW",gar:"GRF",eg:"EGY",ly:"LBY",tn:"TUN",dz:"DZA",ma:"MAR",mr:"MRT",eh:"ESH",sd:"SDN",et:"ETH",er:"ERI",so:"SOM",dj:"DJI",ke:"KEN",ug:"UGA",rw:"RWA",bi:"BDI",tz:"TZA",mw:"MWI",zm:"ZMB",zw:"ZWE",bw:"BWA",na:"NAM",za:"ZAF",ls:"LSO",sz:"SWZ",ss:"SSD",km:"COM",mu:"MUS",sc:"SYC",cv:"CPV",st:"STP",ga:"GAB",cg:"COG",cf:"CAF",td:"TCD",ne:"NER",bf:"BFA",ci:"CIV",gq:"GNQ",es:"ESP",gt:"GTM",hn:"HND",sv:"SLV",ni:"NIC",cr:"CRI",pa:"PAN",co:"COL",ve:"VEN",ec:"ECU",pe:"PER",bol:"BOL",py:"PRY",cl:"CHL",ar:"ARG",uy:"URY",yue:"YUE",tsn:"TSN",hk:"HKG",mo:"MAC",hok:"HOK",fzh:"FZH",teo:"TEO",hak:"HAK",sha:"SHA",sch:"SCH",xia:"XNG",dbe:"DBE",bjg:"BJG",hai:"HAI",cnu:"CHN-AM",twu:"TWN-AM",jpu:"JPN-AM",kru:"KRN-AM",mnu:"MNG-AM",bou:"TIB-AM",hmu:"HMG-AM",vnu:"VNM-AM",thu:"THA-AM",lau:"LAO-AM",khu:"KHM-AM",mmu:"MMR-AM",myu:"MYS-AM",sgu:"SGP-AM",idu:"IDN-AM",phu:"PHL-AM",bnu:"BRN-AM",tlu:"TLS-AM",inu:"IND-AM",pku:"PAK-AM",bdu:"BGD-AM",npu:"NPL-AM",lku:"LKA-AM",btu:"BTN-AM",mvu:"MDV-AM",afu:"AFG-AM",kzu:"KAZ-AM",uzu:"UZB-AM",tmu:"TKM-AM",kgu:"KGZ-AM",tju:"TJK-AM",iru:"IRN-AM",iqu:"IRQ-AM",syu:"SYR-AM",lbu:"LBN-AM",jou:"JOR-AM",psu:"PSE-AM",ilu:"ISR-AM",sau:"SAU-AM",yeu:"YEM-AM",omu:"OMN-AM",aeu:"ARE-AM",qau:"QAT-AM",bhu:"BHR-AM",kwu:"KWT-AM",tru:"TUR-AM",geu:"GEO-AM",amu:"ARM-AM",azu:"AZE-AM",cyu:"CYP-AM"}},FN=["Japanese","Mexican","Indian","Chinese","Turkish","Finnish","Korean","Taiwanese","Mongolian","Vietnamese","Thai","Lao","Cambodian","Burmese","Malaysian","Singaporean","Indonesian","Filipino","Bruneian","Timorese","Pakistani","Bangladeshi","Nepali","Sri Lankan","Bhutanese","Maldivian","Afghan","Kazakh","Uzbek","Turkmen","Kyrgyz","Tajik","Iranian","Iraqi","Syrian","Lebanese","Jordanian","Palestinian","Israeli","Saudi","Yemeni","Omani","Emirati","Qatari","Bahraini","Kuwaiti","Georgian","Armenian","Azerbaijani","Cypriot","American","African American","Hmong","Tibetan","Asian American","Yoruba","Igbo","Hausa","Efik and Ibibio","Akan","Ewe","Ga","Fon","Mandinka","Wolof","Serer","Fulani","Bambara","Mende","Temne","Kru","Balanta","Kongo","Mbundu","Bamileke","Tikar","Makua","Malagasy","Jamaican","Haitian","Trinidadian and Tobagonian","Barbadian","Bahamian","Cuban","Dominican","Puerto Rican","Guyanese","Surinamese","Grenadian","Saint Lucian","Vincentian","Antiguan and Barbudan","Kittitian and Nevisian","Dominican (Dominica)","Belizean","Martinican","Guadeloupean","Curaçaoan","Virgin Islander","Aruban","Garifuna","Egyptian","Libyan","Tunisian","Algerian","Moroccan","Mauritanian","Sahrawi","Sudanese","Ethiopian","Eritrean","Somali","Djiboutian","Kenyan","Ugandan","Rwandan","Burundian","Tanzanian","Malawian","Zambian","Zimbabwean","Botswanan","Namibian","South African","Basotho","Swazi","South Sudanese","Comorian","Mauritian","Seychellois","Cape Verdean","São Toméan","Gabonese","Congolese (Brazzaville)","Central African","Chadian","Nigerien","Burkinabe","Ivorian","Equatorial Guinean","Spanish","Guatemalan","Honduran","Salvadoran","Nicaraguan","Costa Rican","Panamanian","Colombian","Venezuelan","Ecuadorian","Peruvian","Bolivian","Paraguayan","Chilean","Argentine","Uruguayan","Cantonese","Taishanese","Hong Kong","Macanese","Hokkien","Fuzhounese","Teochew","Hakka","Shanghainese","Sichuanese","Hunanese","Northeastern Chinese","Beijing","Hainanese"],unacc=t=>t.normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d").toLowerCase(),CODE={};for(const c in DATA.N){const[a,p,k]=DATA.N[c],old=C0.find(x=>x.a===a),cd=CODE[DATA.N[c][0]]=DATA.CODE[c],ks=[cd.toLowerCase(),p.toLowerCase().replace(/ \(.*/,""),...k?k.split(","):[]];old?(old.p=a,old.pl=p,old.k=[...new Set([...old.k,...ks])]):C0.push({a,p:a,pl:p,k:ks})}const unpack=(t,e)=>t.split(`
-`).forEach(l=>{const f=l.split("|"),v=[f[1]||"",f[2]||"",f[3]||"",f[4]||""];f[0].split(",").forEach(c=>{const n=DATA.N[c][0];e[n]||(e[n]=v)})});base.forEach(c=>{c.t=DATA.T[DATA.O[c.id]],DATA.X[c.id]&&unpack(DATA.X[c.id],c.e)}),DATA.P.forEach(([id,kind,pic,name,intro,t,x])=>{const e={};unpack(x,e),base.push({id,kind,pic,name,intro,t:DATA.T[t],e})});const CAR=(c,n)=>!!(c.e[n]&&c.e[n][4]),CNCORE=["lny","env","gravevisit","moon","dragonboat","zodiac","paper","four","chop","luckynumbers"];DATA.SUBCN.filter(m=>m!=="Macanese").forEach(m=>base.forEach(c=>{c.e.Chinese&&!c.e[m]&&CNCORE.includes(c.id)&&(c.e[m]=["","","CHN tradition: "+c.e.Chinese[2],"","Chinese"])}));const ownN=c=>Object.keys(c.e).filter(n=>!CAR(c,n));base.forEach(c=>{c.h=unacc([c.name,c.kind,c.intro,c.t,...new Set(Object.values(c.e).map(v=>v[0]||""))].join(" "))}),base.sort((x,y)=>ownN(y).length-ownN(x).length);const slug=t=>unacc(t).replace(/[^\p{L}\p{N}]+/gu,"-"),LEFT=["American","Spanish","Chilean","Panamanian","Uruguayan","South African","Sudanese","South Sudanese","Sahrawi","Djiboutian","Eritrean","Zimbabwean","Comorian","Equatorial Guinean","São Toméan","Seychellois","Rwandan","Cape Verdean","Central African","Cuban","Puerto Rican","Bahamian","Ewe","Balanta","Kru","Guyanese","Curaçaoan","Aruban","Malagasy","Makua","Fon","Kongo","Martinican","African American","Taiwanese","Malaysian","Chinese","Singaporean","Uzbek","Jordanian","Palestinian","Emirati","Kuwaiti","Bahraini","Qatari","Omani","Timorese","Filipino","Nepali","Turkmen","Asian American","Turkish"],RECENT="minwa-featured",recent=()=>{try{const x=JSON.parse(localStorage.getItem(RECENT));return Array.isArray(x)?x:[]}catch{return[]}};class App extends Base{renderVals(){const s={...this.state,sug:this.sug()},up=o=>this.setState(o),opn=more2=>()=>this.visit("page",more2),go=(route,more2)=>()=>this.go(route,more2),C=[...C0],all=base.map(c=>({...c})),words=t=>t.toLowerCase().split(/[^\p{L}]+/u).filter(w=>w.length>3),guess=g=>{const w=words(g.name+" "+g.how);let best=null,n=1;return all.filter(c=>c.id!=="s"+g.id).forEach(c=>{const k=words(c.name).filter(x=>w.includes(x)).length;k>n&&(n=k,best=c)}),best},linkOf=g=>g.st==="Approved"?g.link:s.link[g.id]||(guess(g)?guess(g).id:"new"),scopeT=g=>g.scope==="part"?g.part:/ American$/.test(g.who)?"whole community":"whole country";s.sug.filter(g=>g.st==="Approved").sort((x,y)=>(x.link!=="new")-(y.link!=="new")||x.okAt-y.okAt).forEach(g=>{const t=g.link==="new"?null:all.find(c=>c.id===g.link),en=[g.scope==="part"?g.part:"","",g.how,g.src];t?t.e[g.who]&&!CAR(t,g.who)?(t.x=t.x||[]).push([g.who,en]):t.e={...t.e,[g.who]:en}:all.push({id:"s"+g.id,kind:g.kind,pic:g.pic,name:g.name,intro:"",e:{[g.who]:en}}),C.some(c=>c.a===g.who)||C.push({a:g.who,p:g.who,k:[]})});const fi=n=>FN.indexOf(n),VB="0 0 60 40",tag=n=>{const c=C.find(x=>x.a===n)||{a:n,p:n},h=n.replace(/ American$/,""),d=h!==n&&n!=="Asian American"&&fi(n)<0&&fi(h)>=0;return{a:c.a,p:c.p,c:CODE[c.a]||c.p,code:CODE[c.a]||"",vb:d?"0 0 88 56":VB,ol:d?"none":"1px solid #C7CBD1",flag:"#mw"+(d?"d"+fi(h):fi(n)<0?"blank":"f"+fi(n)),ini:d||fi(n)>=0?"":n.split(/\s+/).map(w=>w[0]).join("").slice(0,2).toUpperCase(),prof:()=>this.visit("culture",{cul:slug(n)}),profT:c.p+" profile"}},ico=k=>"#mwi"+k,clean=x=>x.trim().toLowerCase().replace(/ (culture|cultures|people)$/,""),find=x=>{const w=clean(x),q2=unacc(w);return C.find(c=>unacc(c.a)===q2||unacc(c.pl||c.p)===q2)||(m=>m.length===1?m[0]:void 0)(C.filter(c=>c.k.includes(w)))},starts=(t,q2)=>unacc(t).split(" ").some((w,i,r2)=>r2.slice(i).join(" ").startsWith(q2)),MAX={name:80,how:400,part:60,src:200,cq:40,rep:400},type=(k,e)=>ev=>up({[k]:ev.target.value.slice(0,MAX[k]||80),[e||"err"]:""}),chip=on=>({on,bg:on?"#1D2024":"#FFFFFF",fg:on?"#FFFFFF":"#1D2024",line:on?"#1D2024":"#858A92"}),raw=(t,c,n)=>G[t]?G[t].includes(n):FA[t]?FA[t].includes(c.id+" "+n):t===n,inTag=(t,c,n)=>raw(t,c,n)&&!(s.off[t]||[]).includes(n),people=t=>[...new Set(all.flatMap(c=>Object.keys(c.e).filter(n=>raw(t,c,n))))],many=t=>!!(G[t]||FA[t])&&people(t).length>1,six=w0=>{const w=s.tags.length||s.q.trim()?w0:w0.filter(n=>!DATA.SUBCN.includes(typeof n=="string"?n:n.a));return{who:w.slice(0,6).map(n=>typeof n=="string"?tag(n):n),moreW:w.length>6?"+"+(w.length-6)+" more":""}},q=unacc(s.q.trim()),opts=[...Object.keys(G),...Object.keys(FA),...C.map(c=>c.a)].filter(t=>!s.tags.includes(t)),usOnly=q.length>1&&["american cultures","usa","united states"].some(w=>w.startsWith(q)),IN_US=G["American cultures"],hits=q.length<2?[]:opts.filter(t=>{if(usOnly&&t==="American cultures")return!0;if(usOnly&&(IN_US.includes(t)||t==="Asian American cultures"))return!1;const c=C.find(x=>x.a===t);return starts(t,q)||c&&c.k.some(k=>k.startsWith(q))}).sort((a2,b2)=>(b2==="American cultures")*usOnly-(a2==="American cultures")*usOnly).slice(0,6),usSort=(t,w)=>t==="American cultures"?[...w].sort((a2,b2)=>IN_US.indexOf(a2)-IN_US.indexOf(b2)):w,mem=t=>usSort(t,[...new Set(all.flatMap(c=>Object.keys(c.e).filter(n=>inTag(t,c,n)).map(n=>tag(n).p)))]),list=all.map(c=>{let who=Object.keys(c.e);!s.tags.length&&!q&&(who=ownN(c)),s.tags.length&&(who=who.filter(n=>s.tags.some(t=>inTag(t,c,n))));const nameHit=!q||(c.h||unacc(c.name+" "+c.kind+" "+c.intro)).includes(q),m=who.filter(n=>starts(n,q)||starts(tag(n).p,q)||hits.some(t=>inTag(t,c,n)));return{...c,ok:(!s.tp||c.t===s.tp)&&(s.f==="All"||s.f===c.kind+"s")&&s.tags.every(t=>Object.keys(c.e).some(n=>inTag(t,c,n)))&&(nameHit||m.length>0),...six(nameHit?who:m),...s.tags.length&&new Set([...ownN(c),...who]).size>who.length?{moreW:"and "+(new Set([...ownN(c),...who]).size-Math.min(6,(nameHit?who:m).length))+" more"}:{},ref:ico(c.pic),open:opn({id:c.id})}}).filter(c=>c.ok),turn=this.deal(),feat=q?null:list.filter(c=>turn.has(c.id)).sort((x,y)=>turn.get(x.id)-turn.get(y.id))[0]||null;this.shown=feat?feat.id:"",feat&&(feat.sub=(feat.intro.match(/^.*?[.!?](?=\s|$)/)||[feat.intro])[0]);const cur=all.find(c=>c.id===s.id)||all[0],mine=ownN(cur),us=n=>n+" American",fav=n=>s.pair?s.pair.includes(n)?0:1:s.tags.length&&s.tags.some(t=>inTag(t,cur,n)||CAR(cur,us(n))&&inTag(t,cur,us(n)))?0:1,page={name:cur.name,intro:cur.intro,hasIntro:!!cur.intro,ref:ico(cur.pic),rows:[...mine.filter(n=>!/ American$/.test(n)||!mine.includes(n.replace(/ American$/,""))).flatMap(n=>mine.includes(us(n))?[n,us(n)]:[n]).map(n=>[n,cur.e[n]]),...(s.pair||[]).filter(n=>cur.e[n]&&!mine.includes(n)).map(n=>[n,cur.e[n]]),...cur.x||[]].sort((x,y)=>fav(x[0])-fav(y[0])).map(([n,v])=>({...tag(n),title:tag(n).p+(v[0]?": "+v[0]:""),when:v[1],hasWhen:!!v[1],how:v[2],src:v[3]||"",hasSrc:!!v[3],kept:(CAR(cur,us(n)),""),hasKept:!1})).map(x=>x.vb===VB?x:{...x,vb:"0 0 88 56",flag:x.flag.replace(/d(\d+)$/,"v$1")})},two=s.pair&&cur.e[s.pair[0]]&&cur.e[s.pair[1]]?s.pair:null,both=two?all.filter(c=>c.id!==cur.id&&c.e[two[0]]&&c.e[two[1]]).sort((x,y)=>(y.t===cur.t)-(x.t===cur.t)||ownN(x).length-ownN(y).length):[],moreT=two?"What else "+tag(two[0]).p+" and "+tag(two[1]).p+" cultures share":"",moreN="See all "+(both.length+1),moreAll=two?go("compare",{a:tag(two[0]).p,b:tag(two[1]).p,done:!0,msg:""}):null,more=both.slice(0,5).map(c=>({name:c.name,ref:ico(c.pic),top:c.t||"",open:opn({id:c.id,pair:two})})),field=k=>{const v=s[k],c=find(v),w=clean(v),h=c||!w?[]:C.filter(x=>starts(x.a,w)||x.k.some(n=>n.startsWith(w))).slice(0,6);return{text:v,known:!!c,filled:!!v,a:c?c.a:"",...c?tag(c.a):{flag:"#mwblank",ini:"",vb:VB,prof:null,profT:"",c:""},line:c?"#1D2024":"#858A92",type:type(k,"msg"),clear:()=>up({[k]:"",msg:""}),open:h.length>0,hits:h.map((x,i)=>({...tag(x.a),rule:i?"1px solid #D8DBE0":"0",pick:()=>up({[k]:x.p,msg:""})}))}},a=field("a"),b=field("b"),done=s.done&&a.known&&b.known,who1=C.find(c=>slug(c.a)===s.cul)||{a:"Not in the app yet",p:"Not in the app yet"},cn=who1.a,hn=cn.replace(/ American$/,""),dbl=hn!==cn&&cn!=="Asian American"&&fi(cn)<0&&fi(hn)>=0,kn=dbl?hn:DATA.SUBCN.includes(cn)?"Chinese":C.some(c=>c.a===cn+" American")?cn+" American":"",FAM="Family and community",home=t=>t==="Latin American and Spanish traditions"&&!G["Spanish-speaking cultures"].includes(cn)||t==="Black American traditions"&&cn!=="African American"||t==="Asian American life"&&(!/ American$/.test(cn)||cn==="African American")||t==="American life"&&!/(^| )American$/.test(cn)?FAM:t,has=s.route==="culture"?all.filter(c=>c.e[cn]||(c.x||[]).some(x=>x[0]===cn)).map(c=>{const v=c.e[cn]||c.x.find(x=>x[0]===cn)[1];return{t:home(c.t)||"Added by people",name:c.name,ref:ico(c.pic),term:[v[0],v[1]].filter(Boolean).join(", "),hasT:!!(v[0]||v[1]),how:v[2],open:opn({id:c.id})}}):[],gs0=[...DATA.T,FAM,"Added by people"].map(t=>({name:t,items:has.filter(x=>x.t===t)})).filter(g=>g.items.length),ctp=gs0.some(g=>g.name===s.ctp)?s.ctp:"",cul={...tag(cn),hasNote:dbl||cn==="Asian American",note:"Daily life is mostly like any other American’s. Some families also keep older customs, mostly for holidays and big events.",home:"#mw"+(dbl?"f"+fi(hn):fi(cn)<0?"blank":"f"+fi(cn)),avb:(fi(dbl?hn:cn)<0||LEFT.includes(dbl?hn:cn)?"0":"10")+" 0 40 40",us2:dbl,usf:"#mwf"+fi("American"),hasC:!!CODE[cn],count:has.length===1?"1 custom or belief":has.length+" customs and beliefs",hasKin:!!kn,kin:tag(kn||cn),none:!has.length,compare:go("compare",{a:who1.p||cn,b:"",done:!1}),hasAnc:cn==="African American"||cn==="American"||cn==="Chinese",ancT:cn==="American"?"See all American cultures":cn==="Chinese"?"See Chinese regions":"See Black American ancestors",anc:go("explore",{tags:[cn==="American"?"American cultures":cn==="Chinese"?"Chinese cultures":"Black American ancestors"],open:"",q:"",f:"All",tp:"",n:40,off:{}}),topics:["All",...gs0.map(g=>g.name)].map((l,i)=>({label:i?l+" "+gs0[i-1].items.length:l,pick:()=>up({ctp:i?l:""}),...chip(i?ctp===l:!ctp)})),groups:ctp?gs0.filter(g=>g.name===ctp):gs0},top=this.trail[this.trail.length-1],backT=top?top.route==="page"?(all.find(c=>c.id===top.id)||{name:"Back"}).name:top.route==="culture"?(C.find(c=>slug(c.a)===top.cul)||{a:"Back"}).a:{compare:"Compare",add:"Add yours",mine:"My suggestions",review:"Review",sent:"Add yours"}[top.route]||"Explore":"Explore",bad=[a,b].find(x=>x.filled&&!x.known),compare=ev=>{ev&&ev.preventDefault&&ev.preventDefault();const msg=!a.filled||!b.filled?"Type a culture in both boxes first.":bad?"We don’t have “"+bad.text.trim()+"” yet. You can suggest it in Add yours.":a.a===b.a?"Pick two different cultures.":"";if(msg)return up({msg,done:!1});s.done||this.mark(),up({done:!0,msg:""}),this.box&&(this.box.scrollTop=0)},duo=(s.route==="page"&&two?two:s.route==="compare"&&done?[a.a,b.a]:[]).map(tag),shared=all.filter(c=>c.e[a.a]&&c.e[b.a]).map(c=>({name:c.name,ref:ico(c.pic),at:c.e[a.a][2],bt:c.e[b.a][2],open:opn({id:c.id,pair:[a.a,b.a]})})),dr=[["candle","Candle"],["bowl","Bowl"],["shoe","Shoe"],["eye","Eye"],["tree","Tree"],["moon","Moon"],["fire","Fire"],["env","Envelope"],["tooth","Tooth"],["chop","Chopsticks"],["bath","Bath"],["hello","Speech bubble"]],cq=s.cq.trim(),cl=cq.toLowerCase(),cap=cq.charAt(0).toUpperCase()+cq.slice(1),ch=cq?C.filter(c=>starts(c.a,cl)||c.k.some(k=>k.startsWith(cl))).slice(0,3).map(c=>({...tag(c.a),label:c.p,add:()=>up({who:c.a,cq:"",err:""})})):[];cq.length>2&&!ch.length&&ch.push({...tag(cap),label:"Suggest “"+cap+"” as a new culture",add:()=>up({who:cap,cq:"",err:""})});const blank={name:"",how:"",who:"",cq:"",scope:"",part:"",src:"",kind:"Custom",pic:"candle",err:""},whoNow=s.who||(find(cq)?find(cq).a:cq.length>2?cap:""),send=()=>{if(s.busy)return;const err=s.name.trim()?s.how.trim()?whoNow?s.scope?s.scope==="part"&&!s.part.trim()?"Say which tribe or region.":"":"Choose the whole country, or a tribe or region.":"Add the culture that does it.":"Add a line on what happens.":"Say what it is first.";if(err)return up({err});this.submit({kind:s.kind,pic:s.pic,name:s.name.trim(),how:s.how.trim(),who:whoNow,scope:s.scope,part:s.scope==="part"?s.part.trim():"",src:s.src.trim()})},prev={name:s.name.trim()||"Don’t whistle at night",how:s.how.trim()||"Whistling after dark is said to call snakes or spirits.",ref:ico(s.pic),...tag(s.who||"Korean"),meta:s.kind+", "+(s.scope==="part"?s.part.trim()||"a tribe or region":scopeT({who:s.who,scope:"all"})),src:s.src.trim(),hasSrc:!!s.src.trim()},queue=s.sug.map(g=>{const l=linkOf(g),gs=guess(g),fq=(s.find[g.id]||"").trim().toLowerCase(),chosen=all.find(c=>c.id===l),cand=[...new Set([gs&&gs.id,chosen&&chosen.id].filter(Boolean))].map(id=>all.find(c=>c.id===id)),dup=chosen&&g.st==="Waiting"&&!!chosen.e[g.who]&&!CAR(chosen,g.who),set=v=>()=>up({link:{...s.link,[g.id]:v},find:{...s.find,[g.id]:""}}),isNew=!C.some(c=>c.a===g.who)||g.st==="Approved"&&!C0.some(c=>c.a===g.who);return{...tag(g.who),st:g.st,isMine:!!g.mine,name:g.name,how:g.how,ref:ico(g.pic),meta:g.kind+", "+scopeT(g),src:g.src||(g.st==="Waiting"?"None given. Check it yourself before you approve.":"None given."),isDup:dup,dupT:dup?chosen.name+" already has "+tag(g.who).p+". Approving adds a second entry.":"",canDrop:g.st!=="Approved",dropIt:()=>this.dropItem(g.id),isNew,newT:g.who+" isn’t in the app yet. Approving adds it.",waiting:g.st==="Waiting",decided:g.st!=="Waiting",ready:s.ask!==g.id,asking:s.ask===g.id,places:[...cand.map(c=>({label:c.name,sub:"Add "+g.who+" to this page",ref:ico(c.pic),pick:set(c.id),...chip(l===c.id)})),{label:"A new page",sub:"Nobody else does it yet",ref:ico("plus"),pick:set("new"),...chip(l==="new")}],fq:s.find[g.id]||"",onFind:ev=>up({find:{...s.find,[g.id]:ev.target.value}}),hits:fq.length<2?[]:all.filter(c=>c.name.toLowerCase().includes(fq)).slice(0,3).map((c,i)=>({name:c.name,rule:i?"1px solid #D8DBE0":"0",pick:set(c.id)})),hasHits:fq.length>1&&all.some(c=>c.name.toLowerCase().includes(fq)),askIt:()=>up({ask:g.id}),cancel:()=>up({ask:0}),approve:()=>this.approve(g,l),undo:()=>this.undo(g),result:g.st==="Approved"?"On “"+(chosen?chosen.name:g.name)+"”":g.why||"",reasons:["We couldn’t confirm it","It’s already in the app","It’s a stereotype or an insult"].map(w=>({label:w,pick:()=>this.decline(g,w)})),status:g.st==="Waiting"?"In review":g.st==="Approved"?"In the app":"Declined",why:g.why||"",declined:g.st==="Declined",live:g.st==="Approved",view:opn({id:chosen?chosen.id:"s"+g.id}),redo:()=>{up({kind:g.kind,pic:g.pic,name:g.name,how:g.how,who:g.who,scope:g.scope,part:g.part,src:g.src,redo:g.id}),go("add")()}}}),shown=queue.filter(g=>g.st===s.tab),r=s.route==="review"&&!this.admin?"explore":s.route,waits=queue.filter(g=>g.waiting).length,reports=this.admin?this.reports():[],nv=r==="page"&&s.pair?1:r==="explore"||r==="page"||r==="culture"?0:r==="compare"?1:r==="review"?3:2,my=queue.filter(g=>g.isMine),pt=s.tags.includes(s.open)&&many(s.open)?s.open:"",po=s.off[pt]||[],setOff=v=>up({off:{...s.off,[pt]:v}}),allOff=s.tags.some(t=>many(t)&&people(t).every(n=>(s.off[t]||[]).includes(n)));return{box:el=>{this.box=el},nav:[["Explore","explore"],["Compare","compare"],["Add yours","add"]].map((n,i)=>({label:n[0],go:go(n[1]),cur:nv===i?"page":void 0,fg:nv===i?"#1D2024":"#5B6068",bar:nv===i?4:0})),isExplore:r==="explore",isPage:r==="page",isCulture:r==="culture",cul,back:()=>this.back(),backT,hasBack:this.trail.length>0||!["explore","compare","add"].includes(r),isCompare:r==="compare",isAdd:r==="add",isSent:r==="sent",isGot:r==="got",gotNote:s.gotNote||"",myReps:this.myReports().map(x=>({note:x.note,when:(x.name==="Quick fix"?"Quick fix":"About “"+x.name+"”")+", "+new Date(x.at).toLocaleDateString(void 0,{month:"short",day:"numeric"}),status:x.done?"Looked at":"In review"})),hasMyReps:this.myReports().length>0,isMine:r==="mine",isReview:r==="review",isRules:r==="rules",toExplore:go("explore"),toCompare:go("compare",{done:!1}),toAdd:go("add"),toMine:go("mine"),toReview:go("review"),toRules:go("rules"),q:s.q,onQ:type("q"),hits:hits.map((t,i)=>({...G[t]||FA[t]?{isC:!1}:{...tag(t),isC:!0},label:G[t]||FA[t]?t:tag(t).p,note:G[t]||FA[t]?mem(t).slice(0,3).join(", ")+(mem(t).length>3?" and more":""):"Culture",rule:i?"1px solid #D8DBE0":"0",add:()=>up({tags:[...s.tags,t],q:"",open:many(t)?t:""})})),hasHits:hits.length>0,tags:s.tags.map(t=>({...tag(t),label:G[t]||FA[t]?t:tag(t).p,multi:many(t),single:!many(t),open:s.open===t,turn:s.open===t?"rotate(180deg)":"none",toggle:()=>up({open:s.open===t?"":t}),aria:"Remove filter: "+(G[t]||FA[t]?t:tag(t).p),drop:()=>up({tags:s.tags.filter(x=>x!==t),open:s.open===t?"":s.open,off:{...s.off,[t]:[]}})})),hasPanel:!!pt,panel:{label:pt,cols:pt&&people(pt).filter(n=>/ American$/.test(n)).length>4?"repeat(auto-fill, minmax(min(100%, 210px), 1fr))":"repeat(2, minmax(0, 1fr))",items:pt?usSort(pt,people(pt)).map(n=>{const on=!po.includes(n);return{...tag(n),on,bg:on?"#1D2024":"#FFFFFF",line:on?"#1D2024":"#858A92",pick:()=>setOff(on?[...po,n]:po.filter(x=>x!==n))}}):[],flipT:po.length?"Check all":"Uncheck all",flip:()=>setOff(po.length?[]:people(pt)),done:()=>up({open:""})},hasTags:s.tags.length>0,filters:["All","Customs","Beliefs"].map(l=>({label:l,pick:()=>up({f:l}),...chip(s.f===l)})),feat:feat||{name:"",sub:"",ref:ico("candle"),who:[]},hasFeat:!!feat,rows:list.filter(c=>c!==feat).slice(0,s.n),always:!0,hasNext:list.length-(feat?1:0)>s.n,nextRows:()=>up({n:s.n+40}),countT:list.length===1?"1 custom or belief":list.length+" customs and beliefs",topics:["All topics",...DATA.T].map((l,i)=>({label:l,pick:()=>up({tp:i?l:"",n:40}),...chip(i?s.tp===l:!s.tp)})),allOff,noneYet:!list.length&&!allOff,page,more,moreT,moreN,moreAll,hasMore:more.length>0,duo,hasDuo:duo.length>0,duoT:"Comparing "+duo.map(x=>x.p).join(" and "),a,b,compare,done,entry:!done,msg:s.msg,hasMsg:!!s.msg,change:()=>up({done:!1}),shared,noShared:!shared.length,pairs:[["African American","Asian American"],["African American","Korean American"],["Chinese American","Vietnamese American"],["African American","Yoruba"],["Jamaican","Akan"],["Filipino American","Mexican"]].map(x=>({fa:tag(x[0]),fb:tag(x[1]),label:tag(x[0]).p+" and "+tag(x[1]).p,pick:()=>{this.mark(),up({a:tag(x[0]).p,b:tag(x[1]).p,msg:"",done:!0}),scrollTo(0,0),this.box&&(this.box.scrollTop=0)}})),kinds:["Custom","Belief"].map(l=>({label:l,pick:()=>up({kind:l}),...chip(s.kind===l)})),name:s.name,onName:type("name"),how:s.how,onHow:type("how"),src:s.src,onSrc:type("src"),draws:dr.map(d=>({label:d[1],ref:ico(d[0]),on:s.pic===d[0],bg:s.pic===d[0]?"#1D2024":"#F1F2F4",fg:s.pic===d[0]?"#FFFFFF":"#1D2024",pick:()=>up({pic:d[0]})})),cq:s.cq,onCq:type("cq"),cHits:ch.map((h,i)=>({...h,rule:i?"1px solid #D8DBE0":"0"})),hasC:ch.length>0,noWho:!s.who,hasWho:!!s.who,who:tag(s.who||"Korean"),dropWho:()=>up({who:""}),scopes:[["all",/ American$/.test(s.who)?"Whole community":"Whole country"],["part","A tribe or region"]].map(o=>({label:o[1],pick:()=>up({scope:o[0],err:""}),...chip(s.scope===o[0])})),isPart:s.scope==="part",part:s.part,onPart:type("part"),err:s.err,hasErr:!!s.err,send,sendT:s.busy?"Sending…":this.me?"Send it for review":"Sign in with Google and send",signedOut:!this.me,signedIn:!!this.me,signedAs:"Signed in as "+(this.email||"you")+".",signIn:()=>this.signIn(),signOut:()=>this.signOut(),prev:s.route==="sent"&&s.last?{...prev,...tag(s.last.who),name:s.last.name,how:s.last.how,ref:ico(s.last.pic),src:s.last.src,hasSrc:!!s.last.src,meta:s.last.kind+", "+scopeT(s.last)}:prev,another:()=>{up(blank),go("add")()},isAdmin:this.admin,reviewT:waits?"Review suggestions ("+waits+")":"Review suggestions",note:s.note,hasNote:!!s.note,hasMyData:this.hasMine(),wipeOff:!s.wipe,wipeOn:s.wipe,wipeAsk:()=>up({wipe:!0}),wipeNo:()=>up({wipe:!1}),wipeYes:()=>this.wipe(),rep:s.rep,onRep:type("rep","repErr"),repOff:!s.repOpen&&s.repFor!==cur.id,repOn:s.repOpen,repDone:!s.repOpen&&s.repFor===cur.id,repAsk:()=>up({repOpen:!0,rep:"",repErr:""}),repNo:()=>up({repOpen:!1}),repErr:s.repErr,hasRepErr:!!s.repErr,repSend:()=>this.report(cur),fixOff:!s.fixOpen&&s.repFor!=="add",fixOn:!!s.fixOpen,fixDone:!s.fixOpen&&s.repFor==="add",fixAsk:()=>up({fixOpen:!0,rep:"",repErr:""}),fixNo:()=>up({fixOpen:!1}),fixSend:()=>this.report({id:"add",name:"Quick fix"}),fixT:s.busy?"Sending…":"Send",reports:reports.map(x=>({name:x.name,note:x.note,open:x.page==="add"?go("explore"):go("page",{id:x.page}),done:()=>this.reportDone(x)})),hasReports:reports.length>0,my,noMy:!my.length,shown,empty:!shown.length,emptyT:s.tab==="Waiting"?"All caught up.":"Nothing "+s.tab.toLowerCase()+" yet.",tabs:["Waiting","Approved","Declined"].map(l=>({label:l+" "+queue.filter(g=>g.st===l).length,on:s.tab===l,pick:()=>up({tab:l,ask:0}),line:s.tab===l?"#1D2024":"transparent",fg:s.tab===l?"#1D2024":"#5B6068"}))}}}(saved=>{const app=window.__app=new App(saved&&typeof saved=="object"?saved:{});for(const k of["click","input","submit"])document.getElementById("app").addEventListener(k,ev=>{for(let n=ev.target;n&&n.id!=="app";n=n.parentNode){const f=n.__h&&n.__h[k==="input"?"change":k];if(typeof f=="function"){k==="submit"&&ev.preventDefault(),f(ev);return}}});addEventListener("hashchange",()=>app.hash());let w=innerWidth>=820;addEventListener("resize",()=>{w!==innerWidth>=820&&(w=!w,app.draw())}),app.draw(),app.connect()})(null)}
+ba|Godmama, godfather||Chosen early and never off duty.`]],LK:{clean:{Korean:[["Seollal","lny"]],Kazakh:[["Nauryz","nowruz"]],Kyrgyz:[["Nauryz","nowruz"]],Thai:[["Songkran","april"]],Turkmen:[["Nowruz","nowruz"]]},newclothes:{Korean:[["hanbok","nationaldress"]],Iranian:[["Nowruz","nowruz"]],Afghan:[["Nowruz","nowruz"]],Tajik:[["Nowruz","nowruz"]],Uzbek:[["Nowruz","nowruz"]],Thai:[["Songkran","april"]],Bangladeshi:[["Pohela Boishakh","april"]],Mongolian:[["Tsagaan Sar","lny"]]},debts:{Mongolian:[["Tsagaan Sar","lny"]],Iranian:[["Nowruz","nowruz"]]},picnic:{Chinese:[["Qingming","gravevisit"]],Azerbaijani:[["Novruz","nowruz"]]},reddress:{Turkish:[["henna","henna"]]},moneydance:{Lebanese:[["zaffe","procession"]]},procession:{"Indian American":[["dhol","drum"]]},rest:{Indonesian:[["Jamu","cureall"]]},birthdaysoup:{Filipino:[["Pancit","longnoodles"],["lechon","cookout"]]},comingofage:{Japanese:[["kimono","nationaldress"]]},days:{Garifuna:[["punta","circledance"]]},homegoing:{Garifuna:[["Punta","circledance"]]},repast:{Jamaican:[["dominoes","tiles"]],"Trinidadian and Tobagonian":[["dominoes","tiles"]],Barbadian:[["dominoes","tiles"]],Bahamian:[["dominoes","tiles"]],Guyanese:[["dominoes","tiles"]],Grenadian:[["dominoes","tiles"]],"Saint Lucian":[["dominoes","tiles"]],Vincentian:[["dominoes","tiles"]],"Antiguan and Barbudan":[["dominoes","tiles"]],"Kittitian and Nevisian":[["dominoes","tiles"]],"Dominican (Dominica)":[["dominoes","tiles"]],Belizean:[["dominoes","tiles"]],"Virgin Islander":[["dominoes","tiles"]]},gravevisit:{Afghan:[["Nowruz","nowruz"]],Tajik:[["Nowruz","nowruz"]],Uzbek:[["Nowruz","nowruz"]],Azerbaijani:[["Nowruz","nowruz"]],Bruneian:[["Hari Raya","eidfitr"]]},opening:{Nepali:[["Dashain","dashain"],["Tihar","lights"]],Israeli:[["mezuzah","doorguard"]]},organizations:{"Azerbaijani American":[["Novruz","nowruz"]]},coffee:{"Yemeni American":[["chai","guesttea"]]},doublefold:{Mongolian:[["Tsagaan Sar","lny"]]},sweetnews:{Turkish:[["Ashura","ashura"]]},soulfood:{American:[["gumbo","okra"]],"Asian American":[["chop suey","fusion"]],Surinamese:[["Keti Koti","freedom"]],Garifuna:[["Cassava bread","harvest"]]},cookout:{"African American":[["spades","playcards"]],Jamaican:[["Maroons","maroons"]]},holidaytable:{Korean:[["Songpyeon","doublefold"]]},bow:{Tibetan:[["khata","gifts"]]},handkiss:{Israeli:[["mezuzah","doorguard"]]},whistle:{Saudi:[["jinn","jinn"]],Yemeni:[["jinn","jinn"]],Omani:[["jinn","jinn"]],Qatari:[["jinn","jinn"]],Bahraini:[["jinn","jinn"]],Kuwaiti:[["jinn","jinn"]]},wish:{Iranian:[["Nowruz","nowruz"]]},doorguard:{Cuban:[["Eleguá","crossroads"]],"Puerto Rican":[["Eleguá","crossroads"]]},newhome:{Israeli:[["mezuzah","doorguard"]]},excuseme:{Yemeni:[["jinn","jinn"]],Omani:[["jinn","jinn"]],Iraqi:[["jinn","jinn"]],Saudi:[["jinn","jinn"]]},water:{Japanese:[["sumo","wrestle"]]},harvest:{Korean:[["Songpyeon","doublefold"]],Nepali:[["Dashain","dashain"]]},eidfitr:{Saudi:[["majlis","floorlife"]],Emirati:[["majlis","floorlife"]],Qatari:[["majlis","floorlife"]],Kuwaiti:[["majlis","floorlife"]],Bahraini:[["majlis","floorlife"]],Omani:[["majlis","floorlife"]],Yemeni:[["majlis","floorlife"]],Pakistani:[["henna","henna"]]},eidadha:{Saudi:[["Hajj","pilgrimage"]]},christmas:{Yoruba:[["Jollof","redrice"]]},easter:{Iranian:[["Nowruz","nowruz"]],Azerbaijani:[["Nowruz","nowruz"]],Afghan:[["Nowruz","nowruz"]],Tajik:[["Nowruz","nowruz"]],Kyrgyz:[["Nowruz","nowruz"]]},dashain:{Nepali:[["tika","facepaint"]]},freedom:{Chilean:[["cueca","circledance"]],Argentine:[["Locro","corn"]]},reunion:{Korean:[["Seollal","lny"],["Chuseok","harvest"]],Nepali:[["Dashain","dashain"]]},horses:{Uzbek:[["Navruz","nowruz"]],Uruguayan:[["Gaucho","nationaldress"]]},call:{Korean:[["pansori","epic"]]},fiesta:{"Lebanese American":[["dabke","circledance"]]},maskdance:{Cambodian:[["Ramayana","epic"]],Lao:[["Ramayana","epic"]]},circledance:{Japanese:[["yukata","nationaldress"]]},epic:{Iranian:[["teahouses","guesttea"]]},nationaldress:{Indonesian:[["songket","textiles"]],Malaysian:[["songket","textiles"]],Bruneian:[["songket","textiles"]],Singaporean:[["songket","textiles"]],Uzbek:[["Ikat","textiles"]],Tajik:[["Ikat","textiles"]],Turkmen:[["Ikat","textiles"]],Israeli:[["henna","henna"]],"African American":[["kente","textiles"]],Jamaican:[["Bandana","headwrap"]],"Trinidadian and Tobagonian":[["Bandana","headwrap"]],Haitian:[["Bandana","headwrap"]],Cuban:[["Bandana","headwrap"]],"Puerto Rican":[["Bandana","headwrap"]],Dominican:[["Bandana","headwrap"]],Barbadian:[["Bandana","headwrap"]],Guyanese:[["Bandana","headwrap"]]},headwrap:{Cuban:[["Santería","rootwork"]]},textiles:{Akan:[["Adinkra","calligraphy"]],"Efik and Ibibio":[["nsibidi","calligraphy"],["Ekpe","maskdance"]]},hair:{Saudi:[["Henna","henna"]],Yemeni:[["Henna","henna"]],Omani:[["Henna","henna"]],Emirati:[["Henna","henna"]],Kuwaiti:[["Henna","henna"]],Qatari:[["Henna","henna"]],Bahraini:[["Henna","henna"]]},rangoli:{Singaporean:[["Deepavali","lights"]],Malaysian:[["Deepavali","lights"]],"Asian American":[["Diwali","lights"]]},calligraphy:{"Efik and Ibibio":[["Ekpe","maskdance"]],Igbo:[["Ekpe","maskdance"]]},cureall:{Paraguayan:[["tereré","mate"]]},mancala:{Malagasy:[["fanorona","chess"]]},yut:{Nepali:[["spades","playcards"]]},fridaynight:{Indian:[["kabaddi","kabaddi"]]},superbowl:{"African American":[["Spades","playcards"]]},prom:{Filipino:[["cotillion","comingofage"]]},kwanzaa:{"African American":[["libation","firstsip"]]},funeralfan:{Korean:[["Dano","dragonboat"]]},fusion:{"Korean American":[["budae jjigae","soulfood"]],"Filipino American":[["Sisig","soulfood"]],"Cambodian American":[["donut shops","organizations"]],"Tibetan American":[["Momo","doublefold"]]},newroots:{"Asian American":[["Hmong New Year","lny"],["Songkran","april"]],Japanese:[["Nisei Week","heritage"]],"African American":[["Juneteenth","freedom"]]},carnival:{"Trinidadian and Tobagonian":[["calypso","epic"]],"Saint Lucian":[["Calypso","epic"]],Vincentian:[["calypso","epic"]],Colombian:[["Cumbia","circledance"]]},maroons:{Jamaican:[["Cudjoe","dayname"]]},okra:{Akan:[["banku","pounding"]],Ewe:[["banku","pounding"]],Ga:[["banku","pounding"]],Bamileke:[["fufu","pounding"]],Tikar:[["fufu","pounding"]],Ivorian:[["foutou","pounding"]]},pounding:{"Trinidadian and Tobagonian":[["callaloo","okra"]]},twins:{Ga:[["Homowo","harvest"]]},dayname:{Surinamese:[["Maroons","maroons"]]},crossroads:{"Trinidadian and Tobagonian":[["Orisha","rootwork"]],"African American":[["Hoodoo","rootwork"]]},marketwomen:{Garifuna:[["cassava bread","harvest"]]},headload:{Haitian:[["Madan Sara","marketwomen"]]},posadas:{Mexican:[["piñata","pinata"]]},sobremesa:{Cuban:[["dominoes","tiles"]],Dominican:[["dominoes","tiles"]],"Puerto Rican":[["dominoes","tiles"]]}},CODE:{jp:"JPN",cn:"CHN",kr:"KRN",tw:"TWN",mn:"MNG",bo:"TIB",vn:"VNM",th:"THA",la:"LAO",kh:"KHM",mm:"MMR",my:"MYS",sg:"SGP",id:"IDN",ph:"PHL",bn:"BRN",tl:"TLS",hm:"HMG",in:"IND",pk:"PAK",bd:"BGD",np:"NPL",lk:"LKA",bt:"BTN",mv:"MDV",af:"AFG",kz:"KAZ",uz:"UZB",tm:"TKM",kg:"KGZ",tj:"TJK",ir:"IRN",iq:"IRQ",sy:"SYR",lb:"LBN",jo:"JOR",ps:"PSE",il:"ISR",sa:"SAU",ye:"YEM",om:"OMN",ae:"ARE",qa:"QAT",bh:"BHR",kw:"KWT",tr:"TUR",ge:"GEO",am:"ARM",az:"AZE",cy:"CYP",us:"USA",aa:"AZN-AM",ba:"AFR-AM",mx:"MEX",fi:"FIN",yor:"YOR",ibo:"IGB",hau:"HAU",efi:"EFI",aka:"AKN",ewe:"EWE",gaa:"GAA",fon:"FON",mdk:"MDK",wol:"WOL",ser:"SRR",ful:"FUL",bam:"BAM",men:"MND",tem:"TEM",kro:"KRU",bal:"BAL",kon:"KNG",mbu:"MBU",til:"BML",tik:"TIK",mak:"MAK",mlg:"MDG",jm:"JAM",ht:"HTI",tt:"TTO",bb:"BRB",bs:"BHS",cu:"CUB",dr:"DOM",pr:"PRI",gy:"GUY",sr:"SUR",gd:"GRD",lc:"LCA",vc:"VCT",ag:"ATG",kn:"KNA",dm:"DMA",bz:"BLZ",mq:"MTQ",gp:"GLP",cw:"CUW",vi:"VIR",aw:"ABW",gar:"GRF",eg:"EGY",ly:"LBY",tn:"TUN",dz:"DZA",ma:"MAR",mr:"MRT",eh:"ESH",sd:"SDN",et:"ETH",er:"ERI",so:"SOM",dj:"DJI",ke:"KEN",ug:"UGA",rw:"RWA",bi:"BDI",tz:"TZA",mw:"MWI",zm:"ZMB",zw:"ZWE",bw:"BWA",na:"NAM",za:"ZAF",ls:"LSO",sz:"SWZ",ss:"SSD",km:"COM",mu:"MUS",sc:"SYC",cv:"CPV",st:"STP",ga:"GAB",cg:"COG",cf:"CAF",td:"TCD",ne:"NER",bf:"BFA",ci:"CIV",gq:"GNQ",es:"ESP",gt:"GTM",hn:"HND",sv:"SLV",ni:"NIC",cr:"CRI",pa:"PAN",co:"COL",ve:"VEN",ec:"ECU",pe:"PER",bol:"BOL",py:"PRY",cl:"CHL",ar:"ARG",uy:"URY",yue:"YUE",tsn:"TSN",hk:"HKG",mo:"MAC",hok:"HOK",fzh:"FZH",teo:"TEO",hak:"HAK",sha:"SHA",sch:"SCH",xia:"XNG",dbe:"DBE",bjg:"BJG",hai:"HAI",cnu:"CHN-AM",twu:"TWN-AM",jpu:"JPN-AM",kru:"KRN-AM",mnu:"MNG-AM",bou:"TIB-AM",hmu:"HMG-AM",vnu:"VNM-AM",thu:"THA-AM",lau:"LAO-AM",khu:"KHM-AM",mmu:"MMR-AM",myu:"MYS-AM",sgu:"SGP-AM",idu:"IDN-AM",phu:"PHL-AM",bnu:"BRN-AM",tlu:"TLS-AM",inu:"IND-AM",pku:"PAK-AM",bdu:"BGD-AM",npu:"NPL-AM",lku:"LKA-AM",btu:"BTN-AM",mvu:"MDV-AM",afu:"AFG-AM",kzu:"KAZ-AM",uzu:"UZB-AM",tmu:"TKM-AM",kgu:"KGZ-AM",tju:"TJK-AM",iru:"IRN-AM",iqu:"IRQ-AM",syu:"SYR-AM",lbu:"LBN-AM",jou:"JOR-AM",psu:"PSE-AM",ilu:"ISR-AM",sau:"SAU-AM",yeu:"YEM-AM",omu:"OMN-AM",aeu:"ARE-AM",qau:"QAT-AM",bhu:"BHR-AM",kwu:"KWT-AM",tru:"TUR-AM",geu:"GEO-AM",amu:"ARM-AM",azu:"AZE-AM",cyu:"CYP-AM"}},FN=["Japanese","Mexican","Indian","Chinese","Turkish","Finnish","Korean","Taiwanese","Mongolian","Vietnamese","Thai","Lao","Cambodian","Burmese","Malaysian","Singaporean","Indonesian","Filipino","Bruneian","Timorese","Pakistani","Bangladeshi","Nepali","Sri Lankan","Bhutanese","Maldivian","Afghan","Kazakh","Uzbek","Turkmen","Kyrgyz","Tajik","Iranian","Iraqi","Syrian","Lebanese","Jordanian","Palestinian","Israeli","Saudi","Yemeni","Omani","Emirati","Qatari","Bahraini","Kuwaiti","Georgian","Armenian","Azerbaijani","Cypriot","American","African American","Hmong","Tibetan","Asian American","Yoruba","Igbo","Hausa","Efik and Ibibio","Akan","Ewe","Ga","Fon","Mandinka","Wolof","Serer","Fulani","Bambara","Mende","Temne","Kru","Balanta","Kongo","Mbundu","Bamileke","Tikar","Makua","Malagasy","Jamaican","Haitian","Trinidadian and Tobagonian","Barbadian","Bahamian","Cuban","Dominican","Puerto Rican","Guyanese","Surinamese","Grenadian","Saint Lucian","Vincentian","Antiguan and Barbudan","Kittitian and Nevisian","Dominican (Dominica)","Belizean","Martinican","Guadeloupean","Curaçaoan","Virgin Islander","Aruban","Garifuna","Egyptian","Libyan","Tunisian","Algerian","Moroccan","Mauritanian","Sahrawi","Sudanese","Ethiopian","Eritrean","Somali","Djiboutian","Kenyan","Ugandan","Rwandan","Burundian","Tanzanian","Malawian","Zambian","Zimbabwean","Botswanan","Namibian","South African","Basotho","Swazi","South Sudanese","Comorian","Mauritian","Seychellois","Cape Verdean","São Toméan","Gabonese","Congolese (Brazzaville)","Central African","Chadian","Nigerien","Burkinabe","Ivorian","Equatorial Guinean","Spanish","Guatemalan","Honduran","Salvadoran","Nicaraguan","Costa Rican","Panamanian","Colombian","Venezuelan","Ecuadorian","Peruvian","Bolivian","Paraguayan","Chilean","Argentine","Uruguayan","Cantonese","Taishanese","Hong Kong","Macanese","Hokkien","Fuzhounese","Teochew","Hakka","Shanghainese","Sichuanese","Hunanese","Northeastern Chinese","Beijing","Hainanese"],unacc=t=>t.normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/đ/g,"d").toLowerCase(),CODE={};for(const c in DATA.N){const[a,p,k]=DATA.N[c],old=C0.find(x=>x.a===a),cd=CODE[DATA.N[c][0]]=DATA.CODE[c],ks=[cd.toLowerCase(),p.toLowerCase().replace(/ \(.*/,""),...k?k.split(","):[]];old?(old.p=a,old.pl=p,old.k=[...new Set([...old.k,...ks])]):C0.push({a,p:a,pl:p,k:ks})}const unpack=(t,e)=>t.split(`
+`).forEach(l=>{const f=l.split("|"),v=[f[1]||"",f[2]||"",f[3]||"",f[4]||""];f[0].split(",").forEach(c=>{const n=DATA.N[c][0];e[n]||(e[n]=v)})});base.forEach(c=>{c.t=DATA.T[DATA.O[c.id]],DATA.X[c.id]&&unpack(DATA.X[c.id],c.e)}),DATA.P.forEach(([id,kind,pic,name,intro,t,x])=>{const e={};unpack(x,e),base.push({id,kind,pic,name,intro,t:DATA.T[t],e})});const CAR=(c,n)=>!!(c.e[n]&&c.e[n][4]),CNCORE=["lny","env","gravevisit","moon","dragonboat","zodiac","paper","four","chop","luckynumbers"];DATA.SUBCN.filter(m=>m!=="Macanese").forEach(m=>base.forEach(c=>{c.e.Chinese&&!c.e[m]&&CNCORE.includes(c.id)&&(c.e[m]=["","","CHN tradition: "+c.e.Chinese[2],"","Chinese"])}));const ownN=c=>Object.keys(c.e).filter(n=>!CAR(c,n));base.forEach(c=>{c.h=unacc([c.name,c.kind,c.intro,c.t,...new Set(Object.values(c.e).map(v=>v[0]||""))].join(" "))}),base.sort((x,y)=>ownN(y).length-ownN(x).length);const slug=t=>unacc(t).replace(/[^\p{L}\p{N}]+/gu,"-"),LEFT=["American","Spanish","Chilean","Panamanian","Uruguayan","South African","Sudanese","South Sudanese","Sahrawi","Djiboutian","Eritrean","Zimbabwean","Comorian","Equatorial Guinean","São Toméan","Seychellois","Rwandan","Cape Verdean","Central African","Cuban","Puerto Rican","Bahamian","Ewe","Balanta","Kru","Guyanese","Curaçaoan","Aruban","Malagasy","Makua","Fon","Kongo","Martinican","African American","Taiwanese","Malaysian","Chinese","Singaporean","Uzbek","Jordanian","Palestinian","Emirati","Kuwaiti","Bahraini","Qatari","Omani","Timorese","Filipino","Nepali","Turkmen","Asian American","Turkish"],RECENT="minwa-featured",recent=()=>{try{const x=JSON.parse(localStorage.getItem(RECENT));return Array.isArray(x)?x:[]}catch{return[]}};class App extends Base{renderVals(){const s={...this.state,sug:this.sug()},up=o=>this.setState(o),opn=more2=>()=>this.visit("page",more2),go=(route,more2)=>()=>this.go(route,more2),C=[...C0],all=base.map(c=>({...c})),words=t=>t.toLowerCase().split(/[^\p{L}]+/u).filter(w=>w.length>3),guess=g=>{const w=words(g.name+" "+g.how);let best=null,n=1;return all.filter(c=>c.id!=="s"+g.id).forEach(c=>{const k=words(c.name).filter(x=>w.includes(x)).length;k>n&&(n=k,best=c)}),best},linkOf=g=>g.st==="Approved"?g.link:s.link[g.id]||(guess(g)?guess(g).id:"new"),scopeT=g=>g.scope==="part"?g.part:/ American$/.test(g.who)?"whole community":"whole country";s.sug.filter(g=>g.st==="Approved").sort((x,y)=>(x.link!=="new")-(y.link!=="new")||x.okAt-y.okAt).forEach(g=>{const t=g.link==="new"?null:all.find(c=>c.id===g.link),en=[g.scope==="part"?g.part:"","",g.how,g.src];t?t.e[g.who]&&!CAR(t,g.who)?(t.x=t.x||[]).push([g.who,en]):t.e={...t.e,[g.who]:en}:all.push({id:"s"+g.id,kind:g.kind,pic:g.pic,name:g.name,intro:"",e:{[g.who]:en}}),C.some(c=>c.a===g.who)||C.push({a:g.who,p:g.who,k:[]})});const fi=n=>FN.indexOf(n),VB="0 0 60 40",tag=n=>{const c=C.find(x=>x.a===n)||{a:n,p:n},h=n.replace(/ American$/,""),d=h!==n&&n!=="Asian American"&&fi(n)<0&&fi(h)>=0;return{a:c.a,p:c.p,c:CODE[c.a]||c.p,code:CODE[c.a]||"",vb:d?"0 0 88 56":VB,ol:d?"none":"1px solid #C7CBD1",flag:"#mw"+(d?"d"+fi(h):fi(n)<0?"blank":"f"+fi(n)),ini:d||fi(n)>=0?"":n.split(/\s+/).map(w=>w[0]).join("").slice(0,2).toUpperCase(),prof:()=>this.visit("culture",{cul:slug(n)}),profT:c.p+" profile"}},ico=k=>"#mwi"+k,clean=x=>x.trim().toLowerCase().replace(/ (culture|cultures|people)$/,""),find=x=>{const w=clean(x),q2=unacc(w);return C.find(c=>unacc(c.a)===q2||unacc(c.pl||c.p)===q2)||(m=>m.length===1?m[0]:void 0)(C.filter(c=>c.k.includes(w)))},starts=(t,q2)=>unacc(t).split(" ").some((w,i,r2)=>r2.slice(i).join(" ").startsWith(q2)),MAX={name:80,how:400,part:60,src:200,cq:40,rep:400},type=(k,e)=>ev=>up({[k]:ev.target.value.slice(0,MAX[k]||80),[e||"err"]:""}),chip=on=>({on,bg:on?"#1D2024":"#FFFFFF",fg:on?"#FFFFFF":"#1D2024",line:on?"#1D2024":"#858A92"}),raw=(t,c,n)=>G[t]?G[t].includes(n):FA[t]?FA[t].includes(c.id+" "+n):t===n,inTag=(t,c,n)=>raw(t,c,n)&&!(s.off[t]||[]).includes(n),people=t=>[...new Set(all.flatMap(c=>Object.keys(c.e).filter(n=>raw(t,c,n))))],many=t=>!!(G[t]||FA[t])&&people(t).length>1,six=w0=>{const w=s.tags.length||s.q.trim()?w0:w0.filter(n=>!DATA.SUBCN.includes(typeof n=="string"?n:n.a));return{who:w.slice(0,6).map(n=>typeof n=="string"?tag(n):n),moreW:w.length>6?"+"+(w.length-6)+" more":""}},q=unacc(s.q.trim()),opts=[...Object.keys(G),...Object.keys(FA),...C.map(c=>c.a)].filter(t=>!s.tags.includes(t)),usOnly=q.length>1&&["american cultures","usa","united states"].some(w=>w.startsWith(q)),IN_US=G["American cultures"],hits=q.length<2?[]:opts.filter(t=>{if(usOnly&&t==="American cultures")return!0;if(usOnly&&(IN_US.includes(t)||t==="Asian American cultures"))return!1;const c=C.find(x=>x.a===t);return starts(t,q)||c&&c.k.some(k=>k.startsWith(q))}).sort((a2,b2)=>(b2==="American cultures")*usOnly-(a2==="American cultures")*usOnly).slice(0,6),usSort=(t,w)=>t==="American cultures"?[...w].sort((a2,b2)=>IN_US.indexOf(a2)-IN_US.indexOf(b2)):w,mem=t=>usSort(t,[...new Set(all.flatMap(c=>Object.keys(c.e).filter(n=>inTag(t,c,n)).map(n=>tag(n).p)))]),list=all.map(c=>{let who=Object.keys(c.e);!s.tags.length&&!q&&(who=ownN(c)),s.tags.length&&(who=who.filter(n=>s.tags.some(t=>inTag(t,c,n))));const nameHit=!q||(c.h||unacc(c.name+" "+c.kind+" "+c.intro)).includes(q),m=who.filter(n=>starts(n,q)||starts(tag(n).p,q)||hits.some(t=>inTag(t,c,n)));return{...c,ok:(!s.tp||c.t===s.tp)&&(s.f==="All"||s.f===c.kind+"s")&&s.tags.every(t=>Object.keys(c.e).some(n=>inTag(t,c,n)))&&(nameHit||m.length>0),...six(nameHit?who:m),...s.tags.length&&new Set([...ownN(c),...who]).size>who.length?{moreW:"and "+(new Set([...ownN(c),...who]).size-Math.min(6,(nameHit?who:m).length))+" more"}:{},ref:ico(c.pic),open:opn({id:c.id})}}).filter(c=>c.ok),turn=this.deal(),feat=q?null:list.filter(c=>turn.has(c.id)).sort((x,y)=>turn.get(x.id)-turn.get(y.id))[0]||null;this.shown=feat?feat.id:"",feat&&(feat.sub=(feat.intro.match(/^.*?[.!?](?=\s|$)/)||[feat.intro])[0]);const cur=all.find(c=>c.id===s.id)||all[0],mine=ownN(cur),us=n=>n+" American",fav=n=>s.pair?s.pair.includes(n)?0:1:s.tags.length&&s.tags.some(t=>inTag(t,cur,n)||CAR(cur,us(n))&&inTag(t,cur,us(n)))?0:1,page={name:cur.name,intro:cur.intro,hasIntro:!!cur.intro,ref:ico(cur.pic),rows:[...mine.filter(n=>!/ American$/.test(n)||!mine.includes(n.replace(/ American$/,""))).flatMap(n=>mine.includes(us(n))?[n,us(n)]:[n]).map(n=>[n,cur.e[n]]),...(s.pair||[]).filter(n=>cur.e[n]&&!mine.includes(n)).map(n=>[n,cur.e[n]]),...cur.x||[]].sort((x,y)=>fav(x[0])-fav(y[0])).map(([n,v])=>({...tag(n),title:tag(n).p+(v[0]?": "+v[0]:""),when:v[1],hasWhen:!!v[1],how:v[2],src:v[3]||"",hasSrc:!!v[3],kept:(CAR(cur,us(n)),""),hasKept:!1})).map(x=>x.vb===VB?x:{...x,vb:"0 0 88 56",flag:x.flag.replace(/d(\d+)$/,"v$1")}).map(x=>({...x,parts:this.linkParts(cur.id,x.a,x.how)}))},two=s.pair&&cur.e[s.pair[0]]&&cur.e[s.pair[1]]?s.pair:null,both=two?all.filter(c=>c.id!==cur.id&&c.e[two[0]]&&c.e[two[1]]).sort((x,y)=>(y.t===cur.t)-(x.t===cur.t)||ownN(x).length-ownN(y).length):[],moreT=two?"What else "+tag(two[0]).p+" and "+tag(two[1]).p+" cultures share":"",moreN="See all "+(both.length+1),moreAll=two?go("compare",{a:tag(two[0]).p,b:tag(two[1]).p,done:!0,msg:""}):null,more=both.slice(0,5).map(c=>({name:c.name,ref:ico(c.pic),top:c.t||"",open:opn({id:c.id,pair:two})})),field=k=>{const v=s[k],c=find(v),w=clean(v),h=c||!w?[]:C.filter(x=>starts(x.a,w)||x.k.some(n=>n.startsWith(w))).slice(0,6);return{text:v,known:!!c,filled:!!v,a:c?c.a:"",...c?tag(c.a):{flag:"#mwblank",ini:"",vb:VB,prof:null,profT:"",c:""},line:c?"#1D2024":"#858A92",type:type(k,"msg"),clear:()=>up({[k]:"",msg:""}),open:h.length>0,hits:h.map((x,i)=>({...tag(x.a),rule:i?"1px solid #D8DBE0":"0",pick:()=>up({[k]:x.p,msg:""})}))}},a=field("a"),b=field("b"),done=s.done&&a.known&&b.known,who1=C.find(c=>slug(c.a)===s.cul)||{a:"Not in the app yet",p:"Not in the app yet"},cn=who1.a,hn=cn.replace(/ American$/,""),dbl=hn!==cn&&cn!=="Asian American"&&fi(cn)<0&&fi(hn)>=0,kn=dbl?hn:DATA.SUBCN.includes(cn)?"Chinese":C.some(c=>c.a===cn+" American")?cn+" American":"",FAM="Family and community",home=t=>t==="Latin American and Spanish traditions"&&!G["Spanish-speaking cultures"].includes(cn)||t==="Black American traditions"&&cn!=="African American"||t==="Asian American life"&&(!/ American$/.test(cn)||cn==="African American")||t==="American life"&&!/(^| )American$/.test(cn)?FAM:t,has=s.route==="culture"?all.filter(c=>c.e[cn]||(c.x||[]).some(x=>x[0]===cn)).map(c=>{const v=c.e[cn]||c.x.find(x=>x[0]===cn)[1];return{t:home(c.t)||"Added by people",name:c.name,ref:ico(c.pic),term:[v[0],v[1]].filter(Boolean).join(", "),hasT:!!(v[0]||v[1]),how:v[2],open:opn({id:c.id})}}):[],gs0=[...DATA.T,FAM,"Added by people"].map(t=>({name:t,items:has.filter(x=>x.t===t)})).filter(g=>g.items.length),ctp=gs0.some(g=>g.name===s.ctp)?s.ctp:"",cul={...tag(cn),hasNote:dbl||cn==="Asian American",note:"Daily life is mostly like any other American’s. Some families also keep older customs, mostly for holidays and big events.",home:"#mw"+(dbl?"f"+fi(hn):fi(cn)<0?"blank":"f"+fi(cn)),avb:(fi(dbl?hn:cn)<0||LEFT.includes(dbl?hn:cn)?"0":"10")+" 0 40 40",us2:dbl,usf:"#mwf"+fi("American"),hasC:!!CODE[cn],count:has.length===1?"1 custom or belief":has.length+" customs and beliefs",hasKin:!!kn,kin:tag(kn||cn),none:!has.length,compare:go("compare",{a:who1.p||cn,b:"",done:!1}),hasAnc:cn==="African American"||cn==="American"||cn==="Chinese",ancT:cn==="American"?"See all American cultures":cn==="Chinese"?"See Chinese regions":"See Black American ancestors",anc:go("explore",{tags:[cn==="American"?"American cultures":cn==="Chinese"?"Chinese cultures":"Black American ancestors"],open:"",q:"",f:"All",tp:"",n:40,off:{}}),topics:["All",...gs0.map(g=>g.name)].map((l,i)=>({label:i?l+" "+gs0[i-1].items.length:l,pick:()=>up({ctp:i?l:""}),...chip(i?ctp===l:!ctp)})),groups:ctp?gs0.filter(g=>g.name===ctp):gs0},top=this.trail[this.trail.length-1],backT=top?top.route==="page"?(all.find(c=>c.id===top.id)||{name:"Back"}).name:top.route==="culture"?(C.find(c=>slug(c.a)===top.cul)||{a:"Back"}).a:{compare:"Compare",add:"Add yours",mine:"My suggestions",review:"Review",sent:"Add yours"}[top.route]||"Explore":"Explore",bad=[a,b].find(x=>x.filled&&!x.known),compare=ev=>{ev&&ev.preventDefault&&ev.preventDefault();const msg=!a.filled||!b.filled?"Type a culture in both boxes first.":bad?"We don’t have “"+bad.text.trim()+"” yet. You can suggest it in Add yours.":a.a===b.a?"Pick two different cultures.":"";if(msg)return up({msg,done:!1});s.done||this.mark(),up({done:!0,msg:""}),this.box&&(this.box.scrollTop=0)},duo=(s.route==="page"&&two?two:s.route==="compare"&&done?[a.a,b.a]:[]).map(tag),shared=all.filter(c=>c.e[a.a]&&c.e[b.a]).map(c=>({name:c.name,ref:ico(c.pic),at:c.e[a.a][2],bt:c.e[b.a][2],open:opn({id:c.id,pair:[a.a,b.a]})})),dr=[["candle","Candle"],["bowl","Bowl"],["shoe","Shoe"],["eye","Eye"],["tree","Tree"],["moon","Moon"],["fire","Fire"],["env","Envelope"],["tooth","Tooth"],["chop","Chopsticks"],["bath","Bath"],["hello","Speech bubble"]],cq=s.cq.trim(),cl=cq.toLowerCase(),cap=cq.charAt(0).toUpperCase()+cq.slice(1),ch=cq?C.filter(c=>starts(c.a,cl)||c.k.some(k=>k.startsWith(cl))).slice(0,3).map(c=>({...tag(c.a),label:c.p,add:()=>up({who:c.a,cq:"",err:""})})):[];cq.length>2&&!ch.length&&ch.push({...tag(cap),label:"Suggest “"+cap+"” as a new culture",add:()=>up({who:cap,cq:"",err:""})});const blank={name:"",how:"",who:"",cq:"",scope:"",part:"",src:"",kind:"Custom",pic:"candle",err:""},whoNow=s.who||(find(cq)?find(cq).a:cq.length>2?cap:""),send=()=>{if(s.busy)return;const err=s.name.trim()?s.how.trim()?whoNow?s.scope?s.scope==="part"&&!s.part.trim()?"Say which tribe or region.":"":"Choose the whole country, or a tribe or region.":"Add the culture that does it.":"Add a line on what happens.":"Say what it is first.";if(err)return up({err});this.submit({kind:s.kind,pic:s.pic,name:s.name.trim(),how:s.how.trim(),who:whoNow,scope:s.scope,part:s.scope==="part"?s.part.trim():"",src:s.src.trim()})},prev={name:s.name.trim()||"Don’t whistle at night",how:s.how.trim()||"Whistling after dark is said to call snakes or spirits.",ref:ico(s.pic),...tag(s.who||"Korean"),meta:s.kind+", "+(s.scope==="part"?s.part.trim()||"a tribe or region":scopeT({who:s.who,scope:"all"})),src:s.src.trim(),hasSrc:!!s.src.trim()},queue=s.sug.map(g=>{const l=linkOf(g),gs=guess(g),fq=(s.find[g.id]||"").trim().toLowerCase(),chosen=all.find(c=>c.id===l),cand=[...new Set([gs&&gs.id,chosen&&chosen.id].filter(Boolean))].map(id=>all.find(c=>c.id===id)),dup=chosen&&g.st==="Waiting"&&!!chosen.e[g.who]&&!CAR(chosen,g.who),set=v=>()=>up({link:{...s.link,[g.id]:v},find:{...s.find,[g.id]:""}}),isNew=!C.some(c=>c.a===g.who)||g.st==="Approved"&&!C0.some(c=>c.a===g.who);return{...tag(g.who),st:g.st,isMine:!!g.mine,name:g.name,how:g.how,ref:ico(g.pic),meta:g.kind+", "+scopeT(g),src:g.src||(g.st==="Waiting"?"None given. Check it yourself before you approve.":"None given."),isDup:dup,dupT:dup?chosen.name+" already has "+tag(g.who).p+". Approving adds a second entry.":"",canDrop:g.st!=="Approved",dropIt:()=>this.dropItem(g.id),isNew,newT:g.who+" isn’t in the app yet. Approving adds it.",waiting:g.st==="Waiting",decided:g.st!=="Waiting",ready:s.ask!==g.id,asking:s.ask===g.id,places:[...cand.map(c=>({label:c.name,sub:"Add "+g.who+" to this page",ref:ico(c.pic),pick:set(c.id),...chip(l===c.id)})),{label:"A new page",sub:"Nobody else does it yet",ref:ico("plus"),pick:set("new"),...chip(l==="new")}],fq:s.find[g.id]||"",onFind:ev=>up({find:{...s.find,[g.id]:ev.target.value}}),hits:fq.length<2?[]:all.filter(c=>c.name.toLowerCase().includes(fq)).slice(0,3).map((c,i)=>({name:c.name,rule:i?"1px solid #D8DBE0":"0",pick:set(c.id)})),hasHits:fq.length>1&&all.some(c=>c.name.toLowerCase().includes(fq)),askIt:()=>up({ask:g.id}),cancel:()=>up({ask:0}),approve:()=>this.approve(g,l),undo:()=>this.undo(g),result:g.st==="Approved"?"On “"+(chosen?chosen.name:g.name)+"”":g.why||"",reasons:["We couldn’t confirm it","It’s already in the app","It’s a stereotype or an insult"].map(w=>({label:w,pick:()=>this.decline(g,w)})),status:g.st==="Waiting"?"In review":g.st==="Approved"?"In the app":"Declined",why:g.why||"",declined:g.st==="Declined",live:g.st==="Approved",view:opn({id:chosen?chosen.id:"s"+g.id}),redo:()=>{up({kind:g.kind,pic:g.pic,name:g.name,how:g.how,who:g.who,scope:g.scope,part:g.part,src:g.src,redo:g.id}),go("add")()}}}),shown=queue.filter(g=>g.st===s.tab),r=s.route==="review"&&!this.admin?"explore":s.route,waits=queue.filter(g=>g.waiting).length,reports=this.admin?this.reports():[],nv=r==="page"&&s.pair?1:r==="explore"||r==="page"||r==="culture"?0:r==="compare"?1:r==="review"?3:2,my=queue.filter(g=>g.isMine),pt=s.tags.includes(s.open)&&many(s.open)?s.open:"",po=s.off[pt]||[],setOff=v=>up({off:{...s.off,[pt]:v}}),allOff=s.tags.some(t=>many(t)&&people(t).every(n=>(s.off[t]||[]).includes(n)));return{box:el=>{this.box=el},nav:[["Explore","explore"],["Compare","compare"],["Add yours","add"]].map((n,i)=>({label:n[0],go:go(n[1]),cur:nv===i?"page":void 0,fg:nv===i?"#1D2024":"#5B6068",bar:nv===i?4:0})),isExplore:r==="explore",isPage:r==="page",isCulture:r==="culture",cul,back:()=>this.back(),backT,hasBack:this.trail.length>0||!["explore","compare","add"].includes(r),isCompare:r==="compare",isAdd:r==="add",isSent:r==="sent",isGot:r==="got",gotNote:s.gotNote||"",myReps:this.myReports().map(x=>({note:x.note,when:(x.name==="Quick fix"?"Quick fix":"About “"+x.name+"”")+", "+new Date(x.at).toLocaleDateString(void 0,{month:"short",day:"numeric"}),status:x.done?"Looked at":"In review"})),hasMyReps:this.myReports().length>0,isMine:r==="mine",isReview:r==="review",isRules:r==="rules",toExplore:go("explore"),toCompare:go("compare",{done:!1}),toAdd:go("add"),toMine:go("mine"),toReview:go("review"),toRules:go("rules"),q:s.q,onQ:type("q"),hits:hits.map((t,i)=>({...G[t]||FA[t]?{isC:!1}:{...tag(t),isC:!0},label:G[t]||FA[t]?t:tag(t).p,note:G[t]||FA[t]?mem(t).slice(0,3).join(", ")+(mem(t).length>3?" and more":""):"Culture",rule:i?"1px solid #D8DBE0":"0",add:()=>up({tags:[...s.tags,t],q:"",open:many(t)?t:""})})),hasHits:hits.length>0,tags:s.tags.map(t=>({...tag(t),label:G[t]||FA[t]?t:tag(t).p,multi:many(t),single:!many(t),open:s.open===t,turn:s.open===t?"rotate(180deg)":"none",toggle:()=>up({open:s.open===t?"":t}),aria:"Remove filter: "+(G[t]||FA[t]?t:tag(t).p),drop:()=>up({tags:s.tags.filter(x=>x!==t),open:s.open===t?"":s.open,off:{...s.off,[t]:[]}})})),hasPanel:!!pt,panel:{label:pt,cols:pt&&people(pt).filter(n=>/ American$/.test(n)).length>4?"repeat(auto-fill, minmax(min(100%, 210px), 1fr))":"repeat(2, minmax(0, 1fr))",items:pt?usSort(pt,people(pt)).map(n=>{const on=!po.includes(n);return{...tag(n),on,bg:on?"#1D2024":"#FFFFFF",line:on?"#1D2024":"#858A92",pick:()=>setOff(on?[...po,n]:po.filter(x=>x!==n))}}):[],flipT:po.length?"Check all":"Uncheck all",flip:()=>setOff(po.length?[]:people(pt)),done:()=>up({open:""})},hasTags:s.tags.length>0,filters:["All","Customs","Beliefs"].map(l=>({label:l,pick:()=>up({f:l}),...chip(s.f===l)})),feat:feat||{name:"",sub:"",ref:ico("candle"),who:[]},hasFeat:!!feat,rows:list.filter(c=>c!==feat).slice(0,s.n),always:!0,hasNext:list.length-(feat?1:0)>s.n,nextRows:()=>up({n:s.n+40}),countT:list.length===1?"1 custom or belief":list.length+" customs and beliefs",topics:["All topics",...DATA.T].map((l,i)=>({label:l,pick:()=>up({tp:i?l:"",n:40}),...chip(i?s.tp===l:!s.tp)})),allOff,noneYet:!list.length&&!allOff,page,more,moreT,moreN,moreAll,hasMore:more.length>0,duo,hasDuo:duo.length>0,duoT:"Comparing "+duo.map(x=>x.p).join(" and "),a,b,compare,done,entry:!done,msg:s.msg,hasMsg:!!s.msg,change:()=>up({done:!1}),shared,noShared:!shared.length,pairs:[["African American","Asian American"],["African American","Korean American"],["Chinese American","Vietnamese American"],["African American","Yoruba"],["Jamaican","Akan"],["Filipino American","Mexican"]].map(x=>({fa:tag(x[0]),fb:tag(x[1]),label:tag(x[0]).p+" and "+tag(x[1]).p,pick:()=>{this.mark(),up({a:tag(x[0]).p,b:tag(x[1]).p,msg:"",done:!0}),scrollTo(0,0),this.box&&(this.box.scrollTop=0)}})),kinds:["Custom","Belief"].map(l=>({label:l,pick:()=>up({kind:l}),...chip(s.kind===l)})),name:s.name,onName:type("name"),how:s.how,onHow:type("how"),src:s.src,onSrc:type("src"),draws:dr.map(d=>({label:d[1],ref:ico(d[0]),on:s.pic===d[0],bg:s.pic===d[0]?"#1D2024":"#F1F2F4",fg:s.pic===d[0]?"#FFFFFF":"#1D2024",pick:()=>up({pic:d[0]})})),cq:s.cq,onCq:type("cq"),cHits:ch.map((h,i)=>({...h,rule:i?"1px solid #D8DBE0":"0"})),hasC:ch.length>0,noWho:!s.who,hasWho:!!s.who,who:tag(s.who||"Korean"),dropWho:()=>up({who:""}),scopes:[["all",/ American$/.test(s.who)?"Whole community":"Whole country"],["part","A tribe or region"]].map(o=>({label:o[1],pick:()=>up({scope:o[0],err:""}),...chip(s.scope===o[0])})),isPart:s.scope==="part",part:s.part,onPart:type("part"),err:s.err,hasErr:!!s.err,send,sendT:s.busy?"Sending…":this.me?"Send it for review":"Sign in with Google and send",signedOut:!this.me,signedIn:!!this.me,signedAs:"Signed in as "+(this.email||"you")+".",signIn:()=>this.signIn(),signOut:()=>this.signOut(),prev:s.route==="sent"&&s.last?{...prev,...tag(s.last.who),name:s.last.name,how:s.last.how,ref:ico(s.last.pic),src:s.last.src,hasSrc:!!s.last.src,meta:s.last.kind+", "+scopeT(s.last)}:prev,another:()=>{up(blank),go("add")()},isAdmin:this.admin,reviewT:waits?"Review suggestions ("+waits+")":"Review suggestions",note:s.note,hasNote:!!s.note,hasMyData:this.hasMine(),wipeOff:!s.wipe,wipeOn:s.wipe,wipeAsk:()=>up({wipe:!0}),wipeNo:()=>up({wipe:!1}),wipeYes:()=>this.wipe(),rep:s.rep,onRep:type("rep","repErr"),repOff:!s.repOpen&&s.repFor!==cur.id,repOn:s.repOpen,repDone:!s.repOpen&&s.repFor===cur.id,repAsk:()=>up({repOpen:!0,rep:"",repErr:""}),repNo:()=>up({repOpen:!1}),repErr:s.repErr,hasRepErr:!!s.repErr,repSend:()=>this.report(cur),fixOff:!s.fixOpen&&s.repFor!=="add",fixOn:!!s.fixOpen,fixDone:!s.fixOpen&&s.repFor==="add",fixAsk:()=>up({fixOpen:!0,rep:"",repErr:""}),fixNo:()=>up({fixOpen:!1}),fixSend:()=>this.report({id:"add",name:"Quick fix"}),fixT:s.busy?"Sending…":"Send",reports:reports.map(x=>({name:x.name,note:x.note,open:x.page==="add"?go("explore"):go("page",{id:x.page}),done:()=>this.reportDone(x)})),hasReports:reports.length>0,my,noMy:!my.length,shown,empty:!shown.length,emptyT:s.tab==="Waiting"?"All caught up.":"Nothing "+s.tab.toLowerCase()+" yet.",tabs:["Waiting","Approved","Declined"].map(l=>({label:l+" "+queue.filter(g=>g.st===l).length,on:s.tab===l,pick:()=>up({tab:l,ask:0}),line:s.tab===l?"#1D2024":"transparent",fg:s.tab===l?"#1D2024":"#5B6068"}))}}}(saved=>{const app=window.__app=new App(saved&&typeof saved=="object"?saved:{});for(const k of["click","input","submit"])document.getElementById("app").addEventListener(k,ev=>{for(let n=ev.target;n&&n.id!=="app";n=n.parentNode){const f=n.__h&&n.__h[k==="input"?"change":k];if(typeof f=="function"){k==="submit"&&ev.preventDefault(),f(ev);return}}});addEventListener("hashchange",()=>app.hash());let w=innerWidth>=820;addEventListener("resize",()=>{w!==innerWidth>=820&&(w=!w,app.draw())}),app.draw(),app.connect()})(null)}

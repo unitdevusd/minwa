@@ -53,7 +53,7 @@ organizations|Kenjinkai||Clubs for people from the same prefecture held picnics 
 savings|Tanomoshi||Pooled money helped start farms and shops when banks wouldn't lend.
 towns|Japantowns||Little Tokyo in Los Angeles, and the Japantowns of San Francisco and San Jose, are the last three left.
 heritage|Nisei Week, Cherry Blossom Festival|August, April|Nisei Week in Los Angeles began in 1934. San Francisco's Cherry Blossom Festival began in 1968.
-starlovers|Tanabata|August|Little Tokyo hangs giant paper streamers during Nisei Week.
+starlovers|Tanabata|August|Little Tokyo hangs giant paper streamers during Nisei Week (a Japanese American festival in Los Angeles).
 drum|Taiko||Groups formed here from the late 1960s, and many began at Buddhist temples.
 fusion|||Spam musubi, California rolls and teriyaki plates.
 playcards|Hanafuda||A favorite with grandparents, above all in Hawaii.
@@ -61,7 +61,7 @@ twonames|||Some have an American first name and a Japanese middle name.
 saturday|Japanese school|Saturdays|Some schools are over a hundred years old.
 #kr
 lny|Seollal|January or February|Kids bow, elders hand over an envelope, and lunch is rice cake soup.
-env|Sebaetdon|Seollal|A good bow in hanbok is worth more.
+env|Sebaetdon|Seollal|A good bow in hanbok (traditional Korean dress) is worth more.
 hundred|Baek-il|100 days|Rice cakes and a photo set up in the living room.
 choose|Doljabi|First birthday|Doctor's stethoscope, pencil, thread, money, and sometimes a golf ball.
 birthdaysoup|Miyeok-guk||Mom calls to ask if you had your seaweed soup.
@@ -71,15 +71,15 @@ saturday|Hangul school|Saturdays|Often held in church classrooms.
 towns|Koreatown||Los Angeles has the largest. Others are in New York, New Jersey, Georgia and Texas.
 dayofremembrance|Sa-i-gu|April 29|It marks the 1992 Los Angeles unrest, when many Korean-owned shops burned.
 heritage|Korean American Day|January 13|It marks the arrival of the first large group in Hawaii in 1903.
-fusion|||Korean tacos, kimchi fries and budae jjigae.
+fusion|||Korean tacos, kimchi fries and budae jjigae (army base stew).
 cookout|LA galbi||Thin-cut short ribs on a park grill, with rice from the cooker.
 kimchi|Kimjang|Late fall|A second fridge in the garage holds the jars.
-moon|Chuseok|September or October|Church halls make songpyeon, and cities hold festivals.
+moon|Chuseok|September or October|Church halls make songpyeon (half-moon rice cakes), and cities hold festivals.
 bath|Jjimjilbang||Korean spas stay open late, and all kinds of neighbors come.
 organizations|||Grocers, dry cleaners and beauty supply owners formed their own associations.
 opening|||Rice cakes are handed to the neighbors.
 pour|||Two hands on the bottle, even at a backyard barbecue.
-nationaldress|Hanbok||Worn at first birthdays, weddings and Seollal.
+nationaldress|Hanbok||Worn at first birthdays, weddings and Seollal (the Korean Lunar New Year).
 careers|||Hagwon after school, and orchestra on Saturday.
 shoe|||The garage door is full of sandals.
 #vn
@@ -123,7 +123,7 @@ careers|Nursing||Generations of nurses, many trained for American hospitals.
 takeplate|Baon||Foil is ready before you say goodbye.
 moneydance|||Guests pin bills on the couple during a slow song.
 fiesta|Santo Niño|January|Parishes hold a procession and Sinulog dancing.
-fusion|||Sisig tacos, ube everything and spaghetti with hot dogs.
+fusion|||Sisig (sizzling chopped pork) tacos, ube everything and spaghetti with hot dogs.
 churchlife|||Choir, prayer groups and a lot of food after.
 excuseme|Tabi-tabi po||Some still say it in an American backyard.
 organizations|||Hometown clubs raise money for schools and storms back home.
@@ -138,7 +138,7 @@ circledance|Garba|Navratri, in the fall|Thousands dance in expo halls in New Jer
 raksha|||Rakhis are mailed across states.
 merit|Langar||Gurdwaras serve free meals to anyone who walks in.
 towns|Little India||Edison and Jersey City, New Jersey, Devon Avenue in Chicago and Jackson Heights in Queens.
-procession|Baraat||The baraat comes from India. The Indian American part is the horse and dhol arriving in a hotel driveway.
+procession|Baraat||The baraat comes from India. The Indian American part is the horse and dhol (a big two-sided drum) arriving in a hotel driveway.
 henna|Mehndi||The night before, with snacks and cousins' dances.
 sacredfire|Saat pheras||Planners ask the fire marshal about the flame.
 freedom|India Day Parade|August|New York's fills Madison Avenue each year.
@@ -158,7 +158,7 @@ billfight|||Uncles give the waiter a card in advance.
 shoe|||Temples have whole rooms of racks.
 kinterms|||Every family friend is auntie or uncle.
 #pk
-eidfitr|Chaand raat|Night before Eid|Banquet halls and malls fill with bangles, henna and last-minute clothes.
+eidfitr|Chaand raat|Night before Eid|Banquet halls and malls fill with bangles, henna (a plant dye that stains the skin) and last-minute clothes.
 iftar||Ramadan|Mosques, colleges and late-night pancake houses.
 freedom|Independence Day parades|August|Green and white fill the street in New York, Chicago and Houston.
 towns|||Devon Avenue in Chicago and Hillcroft in Houston.
@@ -176,7 +176,7 @@ fusion|||Fuchka carts next to taco trucks.
 saturday|||Bangla songs, dance and letters.
 eidadha|||Families go to farms together, or send money home.
 #np
-dashain|Dashain|September or October|Elders press tika on foreheads in living rooms and rented halls.
+dashain|Dashain|September or October|Elders press tika (a blessing mark on the forehead) on foreheads in living rooms and rented halls.
 lights|Tihar|October or November|Groups go house to house singing deusi bhailo.
 doublefold|Momo||Weekend folding, and momo festivals in New York.
 towns|||Jackson Heights, Queens, and the Dallas area.
@@ -309,7 +309,7 @@ coffee|||Served at every visit, and at condolences.
 textiles|Peddling||Many first arrivals sold lace and cloth door to door.
 fusion|||Newer families opened bakeries and sweet shops.
 #lb
-fiesta|Mahrajan|Summer|Church festivals with grape leaves, music and dabke.
+fiesta|Mahrajan|Summer|Church festivals with grape leaves, music and dabke (a stomping line dance).
 towns|||Dearborn, Michigan, and older communities in Ohio, Massachusetts and the South.
 circledance|Dabke||The line starts as soon as the drum does.
 fusion|Delta kibbe||Lebanese families in Mississippi made it a local dish.

@@ -33,7 +33,7 @@ in|Lehenga, sari||Red is the classic choice, especially in the north.
 pk|||Deep red is traditional for the main day.
 bd|Benarasi||A red silk sari is the classic bridal look.
 np|||Red saris, red beads and red sindoor mark a bride.
-tr|Bindallı||Red or purple velvet is worn on henna night, and a red sash goes on the white dress.
+tr|Bindallı||Red or purple velvet is worn on henna (a plant dye that stains the skin) night, and a red sash goes on the white dress.
 am|||Traditional Armenian brides wore red.
 aa|||Brides often plan two or three outfits.
 =doorgames|C|door|The groom has to pay or play to reach the bride|Her friends block the way. He needs cash, courage and a sense of humor.
@@ -78,7 +78,7 @@ us|Dollar dance||Common in Polish American and some Midwestern weddings.
 ba|||Nigerian American and other families "spray" the couple with bills. Elsewhere, guests fill a money tree.
 in|||Garlands may be made of crisp banknotes.
 pk|||Notes are strung into a garland for the groom.
-lb|||Guests toss bills during the zaffe.
+lb|||Guests toss bills during the zaffe (the wedding procession with drums and dancers).
 af|||Guests place money on the dancers.
 =procession|C|drum|The groom arrives with a band|The whole neighborhood should know there's a wedding.
 in|Baraat||He may come on a horse, or in a car, with dancers ahead.
@@ -169,7 +169,6 @@ us|||Something old, new, borrowed and blue. Then the bouquet flies.
 ba|||Family heirlooms and a seat of honor for those who have passed.
 ph|||Bouquet and garter games are common, along with dove releases.
 kr|||A chosen friend catches the bouquet and is expected to marry soon.
-il|||Guests lift the couple on chairs.
 tr|||Names of single friends are written under the bride's shoe.
 cy|||Single friends write their names on the bride's shoe.
 =dough|C|bread|Something sticks to the new home's door|If it sticks, so will the marriage.
@@ -271,7 +270,7 @@ hm||30 days|Boiled chicken with herbs is the main meal.
 th,la|Yu fai|Up to a month|Mothers rest near a fire and drink herbal teas.
 kh|Ang pleung|Several days|The bed is set above warm coals.
 my,bn,sg|Pantang|About 44 days|A masseuse, hot stones and belly wraps help recovery.
-id||40 days|Jamu drinks and massage are part of the routine.
+id||40 days|Jamu (Indonesian herbal tonics) drinks and massage are part of the routine.
 ph|||Guarding against "binat", or relapse, means no baths or chores too soon.
 mm|||Turmeric and warmth are used in the first weeks.
 in||40 days|Sweets with ghee, nuts and ginger build strength.
@@ -356,7 +355,7 @@ ba|||Stevie Wonder's "Happy Birthday" follows, or replaces, the old song.
 in|||Sweets go to the temple, school or office, and cake is fed by hand.
 cn,tw|||Peach-shaped buns are served to older people.
 vn|||Many families care more about the death day than the birthday.
-ph|||Pancit, spaghetti and lechon if there's money.
+ph|||Pancit (Filipino noodles), spaghetti and lechon if there's money.
 aa|||Grocery-store sheet cake, or a fruit cream cake from the Asian bakery.
 =sixty|C|cake|Turning sixty is a rebirth|The zodiac cycle starts over, and so do you.
 kr|Hwangap||A grand table and deep bows, though seventy is now more common.
@@ -465,7 +464,7 @@ sg,my|Cheng Beng|Early April|Colored paper is laid on the tombs.
 id|Nyekar, ziarah|Before Ramadan|Families scatter petals and pray.
 ph|Undas|Late October|Graves are scrubbed and repainted.
 ir||Last Friday of the year|Graves are washed with rosewater.
-af,tj,uz,az|||Families visit before Nowruz or on Eid.
+af,tj,uz,az|||Families visit before Nowruz (the New Year on the first day of spring) or on Eid.
 tr|Arife|The day before Eid|Families water the graves and pray.
 iq,sy,lb,jo,ps||Eid morning|Many visit after the Eid prayer.
 am|Merelots||Incense is burned at the stone.

@@ -1,6 +1,6 @@
 @Festivals
 =harvest|C|flower|A feast gives thanks for the harvest|The work is done, the pantry is full, and everybody eats.
-kr|Chuseok|September or October|Songpyeon, bows to ancestors and traffic jams to hometowns.
+kr|Chuseok|September or October|Songpyeon (half-moon rice cakes), bows to ancestors and traffic jams to hometowns.
 in|Pongal, Onam, Makar Sankranti|January, and August or September|Rice boils over in new pots, and cows are dressed up.
 lk|Thai Pongal|January|Tamil families cook sweet rice at sunrise.
 us|Thanksgiving|Fourth Thursday of November|Turkey, football, travel and saying what you're thankful for.
@@ -11,7 +11,7 @@ my|Gawai, Kaamatan|May and June|Dayak and Kadazan-Dusun people give thanks for r
 id|||Many islands hold rice feasts, such as Bali's and Sunda's Seren Taun.
 tw|||Amis, Bunun and other Indigenous peoples hold harvest festivals in summer.
 bd|Nabanna|November|New rice becomes cakes and pudding.
-np|||New rice is tasted before Dashain and at Yomari Punhi.
+np|||New rice is tasted before Dashain (Nepal’s biggest Hindu festival) and at Yomari Punhi.
 hm|Noj peb caug|November or December|The new year comes after the rice is in.
 il|Sukkot|September or October|Families eat in huts with leafy roofs.
 tl|Sau batar||The first corn is blessed and eaten together.
@@ -71,12 +71,12 @@ bt,bo|||Good deeds in the holy month count many times over.
 bd|||Buddhist families visit monasteries.
 mn|||Temples hold dances and prayers in early summer.
 =eidfitr|C|moon|Eid begins with prayer, new clothes and sweets|A month of fasting ends, and the visits begin.
-sa,ae,qa,kw,bh,om,ye|Eid al-Fitr||Children collect eidiya, and majlis doors stay open.
+sa,ae,qa,kw,bh,om,ye|Eid al-Fitr||Children collect eidiya, and majlis (a sitting room for guests) doors stay open.
 iq,sy,lb,jo,ps|Eid al-Fitr||Kleicha or ma'amoul cookies, swings and street rides.
 tr|Ramazan Bayramı||Kids go door to door for candy.
 ir,az|||Prayers, charity and family lunch.
 af,uz,tj,tm,kz,kg|||Tables of dried fruit and sweets wait for guests.
-pk|Meethi Eid||Moon night means bangles, henna and last-minute shopping.
+pk|Meethi Eid||Moon night means bangles, henna (a plant dye that stains the skin) and last-minute shopping.
 in|Eid||Sheer khurma and hugs, three times.
 bd|Eid||Shemai, new clothes and crowded ferries home.
 lk,np,ph,th,kh,mm|||Muslim communities pray, visit and share food.
@@ -85,9 +85,9 @@ my,sg,bn|Hari Raya||Open houses welcome friends of every faith.
 mv|||Community feasts, music and games on the beach.
 cn|||Hui, Uyghur and other Muslim families fry sanzi and visit.
 ba|||Prayer in the park, bean pie and family photos.
-aa|||Henna night, then halal brunch with friends.
+aa|||Henna (a plant dye that stains the skin) night, then halal brunch with friends.
 =eidadha|C|bowl|The meat is shared in thirds|One part for family, one for friends, one for those in need.
-sa|Eid al-Adha||It comes at the end of the Hajj in Mecca.
+sa|Eid al-Adha||It comes at the end of the Hajj (the pilgrimage to Mecca) in Mecca.
 ae,qa,kw,bh,om,ye,iq,sy,lb,jo,ps|||Prayers, lamb and visits.
 tr|Kurban Bayramı||Families often share in one cow.
 ir,az,af,uz,tj,tm,kz,kg|||Neighbors knock with fresh meat.
@@ -136,7 +136,7 @@ ge|||Eggs are dyed red with madder root.
 cy|||Red eggs, bonfires and egg cracking after midnight.
 lb,sy,jo,ps,iq|||Egg battles and stuffed cookies.
 ph|Salubong||At dawn, statues of Mary and Jesus meet, and an angel lifts the veil.
-ir,az,af,tj,kg|||Painted eggs sit on the Nowruz table.
+ir,az,af,tj,kg|||Painted eggs sit on the Nowruz (the New Year on the first day of spring) table.
 in|||Marzipan eggs in Kerala and Goa.
 =solstice|C|moon|The longest night needs company|Stay up, eat red or round things, and wait for the light.
 ir|Yalda|December 20 or 21|Pomegranates, watermelon and Hafez poems until late.
@@ -149,7 +149,7 @@ jp|Toji|December|Pumpkin, and a hot bath with yuzu.
 sg,my,vn|||Chinese families roll sweet rice balls.
 =dragonboat|C|water|Boats race to the beat of a drum|Paddles, rain prayers and sticky rice.
 cn|Duanwu|May or June|It honors the poet Qu Yuan.
-tw|Duanwu|May or June|Stand an egg upright at noon.
+tw|Duanwu|May or June|People try to stand an egg upright at noon for luck.
 sg,my|||Teams from around the world race.
 kr|Dano|May or June|Wash hair in iris water, ride swings and wrestle.
 jp|Peiron, hari||Nagasaki and Okinawa hold boat races.
@@ -200,7 +200,7 @@ cn,vn,kh,la,mn|||June 1 comes with shows and treats.
 tw|||April 4 comes with a day off.
 =dashain|C|star|Good beats evil, every year|Statues burn, drums roll and families gather.
 in|Dussehra, Durga Puja|September or October|Giant demon statues burn, while Kolkata builds art for the goddess.
-np|Dashain|September or October|Elders place red tika and barley sprouts on the family.
+np|Dashain|September or October|Elders place red tika (a blessing mark on the forehead) and barley sprouts on the family.
 bd|Durga Puja|September or October|Clay goddesses are danced to the river.
 bt|Tshechu||Masked dances teach how good wins.
 id|Galungan|Every 210 days|Penjor poles bend over every road in Bali.
@@ -254,12 +254,12 @@ il|Tu B'Av|Summer|An old holiday of love in white clothes.
 ba|Family reunion|Summer|Matching T-shirts, a banquet, a church service and the family tree.
 us|||Potato salad, name tags and cousins once removed.
 cn|Chunyun|Lunar New Year|The biggest yearly trip on earth.
-kr|||Seollal and Chuseok empty out Seoul.
+kr|||Seollal (the Korean Lunar New Year) and Chuseok empty out Seoul.
 id|Mudik|Eid|Whole families on one motorbike.
 bd|||Boats and trains overflow before Eid.
 vn|||Everyone heads to the home village for Tết.
 ph|||Balikbayan boxes arrive before the cousins do.
-np|||Dashain buses are packed to the roof.
+np|||Dashain (Nepal’s biggest Hindu festival) buses are packed to the roof.
 in|||Weddings count as reunions.
 kh|||Phnom Penh goes quiet for Khmer New Year.
 aa|||Aunties compare grades, jobs and wedding plans.
@@ -272,7 +272,7 @@ mn|Naadam|July|Wrestling, archery and horse races with child jockeys.
 kz,kg|Kokpar, kok-boru||Two teams fight over a goat carcass on horseback.
 af,tj|Buzkashi||Riders chase the same prize in a wild field.
 tm|||Akhal-Teke horses have their own holiday.
-uz|Kopkari||Played at weddings and Navruz.
+uz|Kopkari||Played at weddings and Navruz (the New Year on the first day of spring).
 bo||Summer|Riders lean down to grab scarves at full speed.
 in,pk|||Polo at high altitude, and tent pegging.
 jp|Yabusame||Archers shoot from galloping horses.
@@ -295,7 +295,7 @@ tl,lb|||Saints' days bring the whole village.
 ba|Call and response||"Can I get an amen?" It runs through church, blues, jazz and hip-hop.
 in,pk|Qawwali, kirtan||The group repeats each line until it lifts.
 sa,ae,bh,kw|Fijiri||Pearl divers sang to keep time.
-kr|Chuimsae||The audience shouts "Eolssigu!" at pansori.
+kr|Chuimsae||The audience shouts "Eolssigu!" at pansori (Korean sung storytelling).
 id|Kecak||A hundred voices chant "cak" around a fire.
 th,la|Mor lam||Singers trade jokes and flirt in verse.
 ph|Balagtasan||Poets debate, and the crowd takes sides.
@@ -306,7 +306,7 @@ ba|Lift Every Voice and Sing||James Weldon Johnson wrote the words in 1900. It's
 us|||Hand on heart before the ball game.
 th|||The anthem plays at 8 a.m. and 6 p.m. in public places.
 ph|||Sing with your hand on your chest at the movies.
-kr|Arirang||Every region has its own version.
+kr|Arirang||Arirang (Korea’s best-known folk song) is sung like an anthem at games and rallies. Every region has its own version.
 =merit|C|bowl|Giving is how you grow|Small gifts each day add up.
 th,la|Tak bat||Monks walk at dawn, and people fill their bowls.
 mm|||One of the most generous places in the world, by many surveys.
@@ -374,7 +374,7 @@ kr|Talchum||Common people made fun of nobles.
 jp|Noh, kagura||The mask seems to change as it tilts.
 bt,bo,mn|Cham, tsam||Monks dance as fierce protectors.
 th|Khon||Masked dancers act out the Ramakien.
-kh,la|||Monkeys, giants and princes tell the Ramayana story.
+kh,la|||Monkeys, giants and princes tell the Ramayana (an ancient Hindu epic) story.
 id|Topeng||Clowns carry the jokes.
 lk|Kolam, tovil||Eighteen masks for eighteen sicknesses.
 in|Chhau, Theyyam||Leaps, headdresses and hours of makeup.
@@ -393,7 +393,7 @@ ge|Perkhuli||Some circles stack a second row on their shoulders.
 il|Hora||At Jewish weddings, guests lift the bride and groom up on chairs and dance in a circle around them.
 cy|||Circles at weddings and village squares.
 kr|Ganggangsullae||Women hold hands under the full moon.
-jp|Bon odori||Circle the drum tower in yukata.
+jp|Bon odori||Circle the drum tower in yukata (a light cotton kimono).
 th|Ramwong||Hands curl as you step around.
 la|Lamvong||Partners circle, slowly and politely.
 kh|Romvong||Every wedding ends with it.
@@ -452,7 +452,7 @@ ba|||Griots, preachers, spoken word and rap.
 =trickster|C|hat|The small one outsmarts the strong one|Wit beats muscle.
 ba|Br'er Rabbit, Anansi||Enslaved people told these stories to teach survival.
 tr,az,ir,af,uz,tj,tm,kz,kg|Nasreddin Hodja||The wise fool on a backward donkey.
-iq,sy,lb,jo,ps,sa|Juha||The same jokes, a different name.
+iq,sy,lb,jo,ps,sa|Juha||A foolish but wise joker, the same one Turkey calls Nasreddin.
 id,my|Sang Kancil||A tiny mouse deer counts crocodiles.
 kh|Judge Rabbit||He argues his way out.
 la,th|Xieng Mieng||He tricks the king every time.
@@ -508,7 +508,7 @@ th|Chut Thai||Silk for weddings and temple days.
 la|Sinh||A woven skirt with a patterned hem.
 kh|Sampot||A color for each day of the week.
 mm|Longyi||Worn every day, tied in front.
-id,my,bn,sg|Kebaya, baju||Lace, songket and batik.
+id,my,bn,sg|Kebaya, baju||Lace, songket (silk woven with gold thread) and batik.
 ph|Barong, terno||Pineapple cloth and butterfly sleeves.
 in|Sari, kurta||More than a hundred ways to drape.
 pk|Shalwar kameez||Everyday comfort with grand versions.
@@ -519,7 +519,7 @@ bt|Gho, kira||Worn to school and offices.
 bo|Chuba||One sleeve off when it's warm.
 mn|Deel||The sash holds everything.
 af|||Mirrors and beads flash as you spin.
-uz,tj,tm|||Ikat silk and embroidered robes.
+uz,tj,tm|||Ikat (cloth dyed in patterns before weaving) silk and embroidered robes.
 kz,kg|||Velvet, silver and tall white headdresses.
 ir,az|||Many peoples, many skirts.
 ge|Chokha||With cartridge holders on the chest.
@@ -531,7 +531,7 @@ ye|||A curved dagger in the belt.
 hm|Paj ntaub||Coins sing when you walk.
 tl|Tais||Cloth for birth, marriage and burial.
 mv|Libaas||Gold and silver thread at the neck.
-ba|||Dashikis, kente stoles and African prints.
+ba|||Dashikis, kente (Ghana’s woven strip cloth) stoles and African prints.
 us|||Cowboy boots, and regalia at powwows.
 aa|||Hanbok with sneakers, sari with a blazer.
 =headwrap|C|hat|What's on your head says who you are|Faith, pride, status or Sunday.
@@ -541,7 +541,7 @@ af|Lungee, pakol||Fabric and wrap show your roots.
 sa,ae,qa,kw,bh|Ghutra||Held with a black cord.
 om|Mussar, kuma||Each cap pattern is different.
 ye,iq,sy,jo,ps|Keffiyeh||Checks and weaves carry meaning.
-uz,tj|Doppa||Black and white peppers for luck.
+uz,tj|Doppa||The black and white skullcap is stitched with pepper shapes to keep away bad luck.
 kg|Ak-kalpak||Never put it on the ground.
 kz|Saukele||The bride's tall, jeweled crown.
 tm|Telpek||A shaggy sheepskin hat, even in summer.
@@ -550,7 +550,7 @@ vn|Nón lá||Shade, rain cover and fan.
 ph|Salakot||Gourd or woven, for farm and stage.
 id|Udeng, blangkon||Folds show mood and rank.
 ir,pk,bd,my,bn,mv,tr|||Scarves and caps for prayer and pride.
-il|Kippah||Knit, velvet or suede.
+il|Kippah||The skullcap’s style, knit, velvet or suede, can hint at a person’s community.
 us|||Baseball caps off for the anthem.
 =textiles|C|knot|Cloth tells a story|Read the pattern, and you'll know the family.
 ba|Quilting||Gee's Bend quilts turned old clothes into modern art.
@@ -632,7 +632,7 @@ in|Rangoli, kolam||Rice flour also feeds the ants.
 np|Mandala||Newar homes draw them for Mha Puja.
 lk|Kolam||Drawn at the door each morning.
 bd|Alpona||White designs cover the street for language day.
-sg,my|||Colored rice fills mall floors at Deepavali.
+sg,my|||Colored rice fills mall floors at Deepavali (the festival of lights, also called Diwali).
 bo,bt|Sand mandala||Weeks of work are swept away in minutes.
 jp|||Raked gravel in temple gardens.
 uz,tj|||Petals and ribbons line the wedding path.
@@ -645,7 +645,7 @@ kr|Seoye||Ink is ground slowly to clear the mind.
 vn|Ông đồ|Tết|Scholars sell a word for the year.
 ir|Nastaliq||Poetry on tiles and paper.
 tr|Hat, ebru||Letters and marbled paper.
-iq,sy,sa,ae|||Verses become buildings.
+iq,sy,sa,ae|||Quran verses are written across mosque walls and domes.
 pk,af|||Trucks and mosques both get fine writing.
 mn|||Letters run top to bottom like rain.
 am|||The alphabet has its own monument.
@@ -680,7 +680,7 @@ aa|||Grandparents keep a set of glass cups at home.
 vn|Cạo gió||The first fix for any cold.
 kh|Kos khyol||The marks fade in days.
 cn,tw|Gua sha||Jade, horn or a spoon.
-id|Kerokan||"Catching wind" explains it all.
+id|Kerokan||It treats “masuk angin” (catching wind), the Indonesian name for a chill or cold.
 la,hm|||Silver and an egg may be used.
 my,sg|||Done by aunties and clinics.
 th|||Ya dom inhalers help as well.
@@ -710,7 +710,7 @@ aa|||Still true at age 35.
 =warmwater|C|water|Drink it warm|Ice water shocks the stomach.
 cn,tw|||Hot water fixes most problems.
 vn|||Warm water with honey or lemon.
-kr|||Barley tea, warm or cold.
+kr|||Warm barley tea is given to anyone feeling unwell.
 hm|||Warm water only after birth.
 in|||Warm water in the morning, from clay or copper pots.
 ir,uz,tj|||Hot tea cools you down.
@@ -741,7 +741,7 @@ aa|||Tiger Balm in every purse.
 =massage|C|hand|Strong hands set you right|It hurts, then it helps.
 th|Nuad Thai||Like yoga someone else does for you.
 la,kh|||Temple-taught pressure and stretch.
-cn|Tui na||Follow the channels.
+cn|Tui na||Pressing along the body’s energy lines.
 jp|Shiatsu||Fingers instead of needles.
 ph|Hilot||Reads the body for cold spots.
 id,my|Urut||Passed down in families.
@@ -759,7 +759,7 @@ kr|||Full hiking gear for a small hill.
 in|Yoga||And laughing clubs.
 sg,my|||Void deck and park groups.
 th|||Aerobics at dusk.
-ir|Zurkhaneh||Clubs, poetry and a drummer.
+ir|Zurkhaneh||Men swing heavy wooden clubs while a drummer recites poetry.
 ph|||Zumba in the plaza.
 us|||Mall walkers.
 ba|||Line dance class and walking groups.
@@ -821,9 +821,9 @@ us|||Patty-cake and Miss Susie.
 jp|Janken||Rock, paper, scissors decides it all.
 kr|||Ssei ssei ssei, and gawi bawi bo.
 cn|||"You clap one, I clap one."
-ph|||Nanay, Tatay and Bahay Kubo.
+ph|||Kids clap to songs like “Nanay, Tatay” and “Bahay Kubo.”
 id|Hompimpa||Palms up or palms down.
-in|||Aao Milo Shilo Shalo.
+in|||“Aao Milo Shilo Shalo” is a clapping rhyme every schoolgirl knows.
 aa|||Concentration, 64.
 =playcards|C|game|Cards come out after dinner|Talk trash, keep score, and never renege.
 ba|Spades, bid whist, tonk||You don't just sit at the table. You have to know how to play.
@@ -834,7 +834,7 @@ vn|Tiến lên||Winner goes first.
 ph|Tong-its, pusoy||At parties, and at wakes.
 cn|Doudizhu||Two farmers against a landlord.
 in|Teen patti|Diwali|Luck for the new year.
-np||Tihar and Dashain|Marriage is a card game too.
+np||Tihar and Dashain|“Marriage” is a popular card game.
 pk,bd|||Rung and Twenty-Nine.
 ir|Hokm||Partners read each other's eyes.
 sa,kw,ae,bh,qa|Baloot||The Gulf's favorite.
@@ -845,7 +845,7 @@ aa|||Big Two, at every sleepover.
 =tiles|C|game|Tiles and dominoes get loud|Slam them. That's part of it.
 ba|Bones||Dominoes, with talk as sharp as the play.
 cn|Mahjong||Four people and a whole night.
-tw|||Sixteen tiles, not thirteen.
+tw|||Taiwanese mahjong uses sixteen tiles a hand, not thirteen.
 jp|||Mahjong parlors and late nights.
 sg,my|||Animals and flowers add points.
 ph|||Often at wakes, to help the family.
@@ -859,14 +859,14 @@ tr|Tavla||Numbers are called in Persian.
 ir|Takhteh nard||Played for two thousand years or more.
 am,az,ge|Nardi||Every courtyard has a master.
 sy,lb,jo,ps,iq|Tawleh||Cafe tables and sidewalks.
-il|Shesh besh||Beaches and army bases.
-cy|Tavli||Coffee shop business.
+il|Shesh besh||Played everywhere, from beach cafés to army bases.
+cy|Tavli||Men play for hours at the village coffee shop.
 af,uz,tm|||Carved boxes and fast hands.
 =chess|C|game|Black stones, white stones, carved kings|Quiet games that start loud arguments.
 cn|Weiqi, xiangqi||Crowds give free advice in the park.
 kr|Baduk, janggi||Grandfathers own the park benches.
 jp|Go, shogi||Captured pieces switch sides.
-tw|||Temple steps and stone tables.
+tw|||Xiangqi (Chinese chess) is played on temple steps and park tables.
 vn|Cờ tướng||Human chess at festivals.
 in|Chaturanga, carrom||Chess began here.
 ir|Shatranj||"Checkmate" comes from Persian.
@@ -885,12 +885,12 @@ kh|Chol chhoung, angkunh||Teams throw scarves and knock seeds.
 lk|Pancha||Shells and dice at April New Year.
 tl|||Cards and dice on holidays.
 la|Petanque||At New Year and any weekend.
-np|Langur burja||Dice with a crown, flag and spades.
+np|Langur burja||Dice with a crown, flag and spades (a card game).
 mn|Dembee||Finger games and songs.
 =takraw|C|shoe|Keep it off the ground|Feet, knees and heads. No hands.
-kr|Jegichagi||Paper and a coin.
+kr|Jegichagi||Kick a coin wrapped in paper and keep it in the air.
 cn|Jianzi||Feathers on a weighted disk.
-vn|Đá cầu||Office workers on lunch break.
+vn|Đá cầu||Office workers kick a feathered shuttlecock on lunch break.
 my,th|Sepak takraw||Volleyball played upside down.
 id,sg,bn,la|Sepak takraw||Rattan ball, flying kicks.
 ph|Sipa||The old national sport.
@@ -899,12 +899,12 @@ jp|Kemari||Court nobles in tall hats.
 us|||Hacky sack.
 aa|||Shuttlecocks behind the community center.
 =kabaddi|C|shoe|Tag, but hold your breath|Run in, touch someone, and get out.
-in,bd|Kabaddi||Say it without stopping.
+in,bd|Kabaddi||Raiders say “kabaddi” over and over in one breath while tagging players.
 pk,np,lk,ir|Kabaddi||Villages have star players.
 id|Gobak sodor||Cross the lines without being tagged.
-ph|Patintero||Moonlight is best.
+ph|Patintero||Kids guard chalk lines, and it’s best played on moonlit nights.
 my,sg|Galah panjang||Chalk lines on any road.
-th|Ti chap||A hum replaces the word.
+th|Ti chap||Raiders hum in one breath instead of saying a word.
 kr|||Squid game started as a schoolyard drawing.
 us,ba|||Red Rover, freeze tag and hide-and-go-seek until the streetlights come on.
 =wrestle|C|rope|Two people, one circle|Skill, prayer and respect before the push.
@@ -946,11 +946,11 @@ us|||High school football, marching bands and chili at the stand.
 ba|||The band battles at halftime matter more than the score.
 aa|||Badminton, tennis and drumline moms.
 jp|Koshien|Summer|The nation stops for high school baseball.
-in|||School cricket and kabaddi finals.
+in|||School cricket and kabaddi (a South Asian tag game) finals.
 ph|||Barangay basketball leagues, in slippers.
 =superbowl|C|pot|The big game is a holiday|Nobody works well the next day.
 us|Super Bowl Sunday|February|Wings, dip, ads and a halftime show.
-ba|||Spades in the kitchen, the game in the den.
+ba|||Spades (a card game) in the kitchen, the game in the den.
 aa|||Wings, plus gochujang wings.
 pk,in,bd,lk|||Cricket finals empty the streets.
 ph|||Boxing nights stop traffic.
@@ -958,12 +958,12 @@ ph|||Boxing nights stop traffic.
 us|Prom|Spring|Limos, or a parent's minivan.
 ba|Prom send-off|Spring|The whole block comes out to see the outfit, the car and the red carpet.
 aa|||Ten group photos, then boba.
-ph|JS Prom|February|The cotillion needs weeks of practice.
+ph|JS Prom|February|The cotillion (a formal debut dance) needs weeks of practice.
 =graduation|C|hat|A graduate belongs to the whole family|One person walks. Everyone did the work.
 ba|||Air horns, stoles and yard signs. The whole row stands up and cheers.
 aa|||Leis, money bouquets and a family photo with the whole clan.
 us|||Caps in the air and an open house.
-kr|||Flowers, then jjajangmyeon.
+kr|||Flowers, then jjajangmyeon (black bean noodles) with the family.
 ph|||Medals are pinned on by parents.
 jp|||The second button goes to someone you like.
 in|||Garlands, sweets and a photo in the paper.
@@ -983,7 +983,7 @@ bd|||Frogs call the rain.
 
 @Black American traditions
 =kwanzaa|C|candle|Seven days for seven principles|Unity, self-determination, shared work, cooperative economics, purpose, creativity and faith.
-ba|Kwanzaa|December 26 to January 1|Maulana Karenga created it in 1966. Families light the kinara, pour libation and share the karamu feast.
+ba|Kwanzaa|December 26 to January 1|Maulana Karenga created it in 1966. Families light the kinara, pour libation (a drink poured out for the ancestors) and share the karamu feast.
 =thetalk|C|hello|Parents give "the talk"|Families prepare children for how others may treat them.
 ba|||Children learn how to stay calm and safe if police stop them.
 aa|||Families talk about hate crimes, and how to speak up.
@@ -1008,9 +1008,9 @@ vn,kh,la|||Families piece together who was lost.
 ba|Big Mama, Madea, Nana||She raised the children, and half the neighborhood.
 aa|||Halmoni, lola, popo, nani and bà raise the babies.
 ph|Lola||Spoils you, then tells your mom.
-kr|Halmeoni||Her hand taste can't be copied.
+kr|Halmeoni||Her cooking has “son-mat,” a hand taste nobody else can copy.
 cn|||Four names for grandma, by side and region.
-in|||Dadi and nani have different powers.
+in|||Dad’s mom (dadi) and mom’s mom (nani) each have their own say.
 il|Savta||Eat first, talk later.
 am,ge|Tatik, bebia||She keeps the recipes and the family stories.
 hm|Pog, niam tais||The one who knows the herbs.
@@ -1018,11 +1018,11 @@ us|||Nana, Mimi, Grammy and Memaw.
 =funeralfan|C|flower|Paper fans keep the church cool|A funeral home's ad on one side, Dr. King on the other.
 ba|||Ushers hand them out, and they move with the choir.
 jp|Uchiwa||Summer festivals and pop concerts.
-kr|Buchae||Given at Dano for the hot months.
+kr|Buchae||Given at Dano (a Korean spring festival) for the hot months.
 cn|||Folding fans hold poems.
 vn|||Fan sellers show up with the heat.
 in|||Hand fans of palm leaf and cloth.
-ph|Abaniko||Every lola's purse.
+ph|Abaniko||A folding fan every lola (grandmother) keeps in her purse.
 =peoplehood|C|hello|"Where are your people from?"|Two questions in and you're probably cousins.
 ba|||It means which town, church and family.
 ph|||Which province, and do you know my tita?
@@ -1031,7 +1031,7 @@ cn|||A shared hometown makes people feel close right away.
 lb,ps,sy,jo|||Which village, and which family?
 in|||Your last name starts the conversation.
 hm|||Same clan? Then you can't date.
-am|||-ian, -yan, and which city?
+am|||Last names ending in -ian or -yan start the talk, then which city your family came from.
 
 @Asian American life
 =saturday|C|book|Saturday means language school|While friends watch cartoons, you copy characters.
@@ -1050,24 +1050,24 @@ ba|||A government name and a street, family or church name.
 =removeshoesparty|C|house|The party has a shoe pile|Find your pair by feel.
 aa|||Aunties in one room, uncles in another, kids in the basement.
 ba|||Kids stay out of grown folks' business.
-in|||Dinner comes at 10 p.m.
+in|||Shoes pile up at the door, and dinner comes late in the night.
 =fusion|C|pot|Two kitchens make something new|Homesick cooks used what they could find.
 aa|||California rolls, Korean tacos, butter chicken pizza and Spam musubi.
 ba|||Yakamein in New Orleans mixes noodles, beef broth and Creole spice.
 us|||Tex-Mex, Cajun and New York pizza.
 ph|||Spaghetti with hot dogs.
 jp|||Curry, tonkatsu and omurice.
-in|||Gobi Manchurian.
+in|||Gobi Manchurian (an Indian-Chinese dish of fried cauliflower in soy-chili sauce).
 kr|||Corn cheese and bulgogi burgers.
 =towns|C|lantern|Every city has a street that feels like home|Signs change, smells change, and grandma can bargain.
 aa|||Chinatown, Koreatown, Little Saigon, Little Tokyo, Filipinotown and Little India.
 ba|||Harlem, Bronzeville, Sweet Auburn, Tulsa's Greenwood and Leimert Park.
 us|||Little Italy, Greektown, Little Havana and Pilsen.
 =newroots|C|lantern|Old festivals grew new roots|Same songs, new parking lots.
-aa|||Obon with chili and bingo, Hmong New Year in Fresno and St. Paul, Songkran in Los Angeles, Vaisakhi in Yuba City.
+aa|||Obon with chili and bingo, Hmong New Year in Fresno and St. Paul, Songkran (the Thai New Year water festival) in Los Angeles, Vaisakhi in Yuba City.
 hm||November and December|Ball tossing, pageants and papaya salad.
-jp|||Nisei Week has run in Los Angeles since 1934.
-ba|||Juneteenth began in Texas and is now a national holiday.
+jp|||Nisei Week (a Japanese American festival in Los Angeles) has run in Los Angeles since 1934.
+ba|||Juneteenth (the day marking the end of slavery in the US) began in Texas and is now a national holiday.
 =careers|C|book|School is a family project|One student sits the exam. Everyone prays, cooks and waits.
 aa|||Parents gave up a lot so the next generation could study.
 in|||Students seek blessings from elders, teachers and Saraswati before exams.

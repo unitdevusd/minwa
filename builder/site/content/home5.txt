@@ -1,6 +1,6 @@
 %L|eye|Mal de ojo||A strong look can make a baby cry all night. An egg or a red thread helps.
 %L|days|Novena||Nine nights of rosary, coffee and bread after a burial.
-%L|woodknock|Tocar madera||Knock on wood without legs.
+%L|woodknock|Tocar madera||Knock on wood that has no legs, so not a chair or table.
 %L|comingofage|Quinceañera|15th birthday|A Mass, a waltz with Dad and a court of friends.
 %L|purse|||A bag on the floor loses its money.
 %L|cheekkiss|||A kiss on the cheek for hello and again for goodbye.
@@ -145,7 +145,7 @@ pa|maskdance|Diablicos|Corpus Christi|Devils dance with castanets.
 pa|freedom|November holidays|November|Five patriotic days of drums and brass.
 pa|drum|||Congo drummers tell the story of escaped Africans.
 pa|maroons|Cimarrones, Congos||Towns on the Caribbean coast act out their ancestors' freedom.
-co|carnival|Carnaval de Barranquilla|Before Lent|Cumbia, marimondas and the funeral of Joselito.
+co|carnival|Carnaval de Barranquilla|Before Lent|Cumbia (a Colombian dance), marimondas and the funeral of Joselito.
 co|maskdance|Marimonda||Long nose, big ears and no respect.
 co|lights|Día de las Velitas|December 7|Candles line every sidewalk.
 co|nationaldress|Sombrero vueltiao||A woven hat with symbols of the Zenú.
@@ -209,9 +209,9 @@ py|littlefolk|Pombero||Leave him tobacco and honey, and he'll leave you alone.
 py|fiesta|Kambá la Mercé|September|Afro-Paraguayan drums honor Our Lady of Mercy.
 py|freedom|Independence Day|May 14 and 15|Mother's Day falls on the same day.
 py|dead|||Crosses get a white cloth on the Day of the Cross.
-py|cureall|Pohã ro'yrã||Fresh herbs pounded for tereré.
+py|cureall|Pohã ro'yrã||Fresh herbs pounded for tereré (iced mate tea).
 py|holidaytable|Chipa|Holy Week|Families bake it in the clay oven.
-cl|freedom|Fiestas Patrias|September 18|Empanadas, cueca and kites, for at least two days.
+cl|freedom|Fiestas Patrias|September 18|Empanadas, cueca (Chile’s handkerchief dance) and kites, for at least two days.
 cl|kites|Volantines|September|The sky fills in the national week.
 cl|nationaldress|Huaso||Short poncho, flat hat and spurs.
 cl|circledance|Cueca||A couple circles, handkerchiefs in the air.
@@ -225,13 +225,12 @@ cl|sharedwork|Minga||Neighbors once pulled whole houses with oxen.
 cl|textiles|||Mapuche silver and woven ponchos.
 ar|cookout|Asado|Sunday|The asador gets applause.
 ar|christmas|Nochebuena|December 24|Vitel toné, fireworks and summer heat.
-ar|fiesta|Friends' Day|July 20|Restaurants fill with old friends.
 ar|nationaldress|Gaucho||Poncho, wide trousers and a silver knife.
 ar|horses|Doma||Riders test wild horses at festivals.
 ar|circledance|Chacarera, tango||One in a ring, the other in an embrace.
 ar|pilgrimage|Luján|October|A long walk to the basilica.
 ar|altar|Gauchito Gil, Difunta Correa||Red flags and water bottles line the highways.
-ar|freedom|Independence Day|July 9|Locro and hot chocolate.
+ar|freedom|Independence Day|July 9|Locro (a thick corn stew) and hot chocolate.
 ar|luckyfood|Ñoquis|29th of each month|Put money under the plate.
 ar|playcards|Truco||Half the game is lying.
 ar|fusion|||Italian, Spanish and Jewish kitchens share one street.
@@ -239,7 +238,7 @@ uy|luckyfood|Ñoquis|29th of each month|A coin goes under the plate.
 uy|drum|Candombe||Three drums and an African heart.
 uy|carnival|Carnaval, Las Llamadas|January to March|One of the longest carnivals anywhere.
 uy|cookout|Asado||Wood, never gas.
-uy|horses|Semana Criolla|Holy Week|Gaucho riding fills the capital.
+uy|horses|Semana Criolla|Holy Week|Gaucho (an Argentine cowboy) riding fills the capital.
 uy|water|Iemanjá|February 2|Boats with candles and melon go out to sea.
 uy|nationaldress|Gaucho||Beret, scarf and boots.
 uy|freedom|Independence Day|August 25|Nostalgia Night parties come the night before.

@@ -1,6 +1,6 @@
 @African and Caribbean roots
 =carnival|C|mask|The whole island plays mas|Costumes, steel and sweat before the quiet days, or right after the cane was cut.
-tt|Carnival|Monday and Tuesday before Lent|J'ouvert mud before dawn, then costumed bands, calypso and steelpan.
+tt|Carnival|Monday and Tuesday before Lent|J'ouvert mud before dawn, then costumed bands, calypso (Trinidad’s storytelling songs) and steelpan.
 jm|Carnival|After Easter|Soca, feathers and road marches in Kingston.
 ht|Kanaval|Before Lent|Giant papier-mâché masks in Jacmel and bands on trucks in Port-au-Prince.
 bb|Crop Over|June to August|It began as the end of the sugar harvest and closes with Grand Kadooment.
@@ -9,8 +9,8 @@ cu|Carnaval de Santiago|July|Conga lines, drums and a Chinese horn.
 dr|Carnaval|February|Horned diablos cojuelos chase the crowd with whips and bladders.
 pr|Carnaval de Ponce|Before Lent|Vejigantes wear horned papier-mâché masks.
 gd|Spicemas|August|Jab Jab players cover themselves in oil and carry chains, turning the devil image back on slaveholders.
-lc|Carnival|July|Calypso, soca and J'ouvert.
-vc|Vincy Mas|June and July|Blocos, calypso tents and Mardi Gras Tuesday.
+lc|Carnival|July|Calypso (Trinidad’s storytelling songs), soca and J'ouvert.
+vc|Vincy Mas|June and July|Blocos, calypso (Trinidad’s storytelling songs) tents and Mardi Gras Tuesday.
 ag|Carnival|Late July to early August|Timed with emancipation.
 kn|Sugar Mas|December and January|Masquerades, clowns and moko jumbies at Christmas.
 dm|Mas Domnik|Before Lent|Sensay costumes of shredded cloth recall West African masks.
@@ -64,7 +64,7 @@ gar|||Songs remember exile from St. Vincent and the wish to return.
 ht|Ginen||The soul returns to Ginen, an Africa beneath the water.
 ibo|Igbo Landing||Visitors from Nigeria have held rites (ceremonies) at the Georgia site.
 =maroons|C|house|Free towns hid in the hills|People who escaped slavery built their own towns, and some signed treaties with empires.
-jm|Maroons|January 6 in Accompong|Descendants celebrate Cudjoe and the 1739 treaty.
+jm|Maroons|January 6 in Accompong|Descendants celebrate Cudjoe (an Akan day name) and the 1739 treaty.
 sr|Saamaka, Ndyuka and others||Six Maroon peoples still live along the rivers, with their own languages.
 ht|Mawon||The Unknown Maroon statue blows a conch to call for freedom.
 cu|Palenques||Hidden settlements in the mountains.
@@ -107,13 +107,13 @@ mbu,kon|Quingombo||The word behind "gumbo".
 ibo|Okwuru||The word "okra" comes from Igbo.
 yor|Obe ila||Draw soup for swallowing.
 wol,ser,mdk|Soupou kandia||Okra, palm oil and seafood over rice.
-aka,ewe,gaa|Okro soup||With banku or fufu.
+aka,ewe,gaa|Okro soup||With banku (fermented corn and cassava dough) or fufu.
 fon|Fevi||A sticky sauce for corn dough.
 hau|Miyan kubewa||Fresh or dried okra soup.
 efi|Okro soup||With seafood and leafy greens.
 men,tem,kro|||Over rice, with palm oil.
 bam|||Dried okra thickens sauces all year.
-til,tik|||Eaten with fufu.
+til,tik|||Eaten with fufu (pounded dough eaten with soup).
 jm|Pepperpot, steamed fish||Okra goes in both.
 ht|Kalalou||Okra stewed with meat or crab.
 tt,gd,lc,dm,vc|Callaloo||Greens, okra and coconut milk.
@@ -143,7 +143,7 @@ cu|Fufú de plátano||Plantain with garlic and pork.
 jm|Turned cornmeal, dukunu||Dukunu keeps an Akan name.
 ht|Tonmtonm||Pounded breadfruit with okra sauce.
 ag,vi,bb|Fungi, cou-cou||Cornmeal turned until it stands.
-tt|Pong plantain||Pounded plantain with callaloo.
+tt|Pong plantain||Pounded plantain with callaloo (a stew of greens).
 gy|Foo-foo||Pounded plantain balls in soup.
 sr|Tom tom||Pounded plantain in peanut soup.
 gar|Hudut||Mashed plantain with coconut fish stew.
@@ -154,7 +154,7 @@ yor|Ibeji, Taiwo and Kehinde||The first twin is sent to taste the world. The Yor
 fon|Hohovi||Twins are honored with small figures and shared food.
 ewe|Venavi||Figures are cared for if a twin dies.
 aka|Nta||Twins receive eto, mashed yam with eggs, on a special day.
-gaa|||A yearly twins festival is part of Homowo.
+gaa|||A yearly twins festival is part of Homowo (a Ga harvest festival).
 ibo|||Once feared, twins are now welcomed with joy.
 kon|Nsimba and Nzuzi||Set names for the first and second twin.
 til|||Parents of twins earn a title.
@@ -168,7 +168,7 @@ gaa|||Names also show which clan and which child you are.
 fon|Kossi, Kofi||Day names and order-of-birth names.
 hau|Danladi, Laraba||Sunday's son and Wednesday's daughter.
 jm|Quashie, Cudjoe, Cuffee||Akan day names filled plantation records.
-sr|Kwasi, Yaw, Afi||Still used, above all among Maroons.
+sr|Kwasi, Yaw, Afi||Still used, above all among Maroons (people who escaped slavery and built their own towns).
 gy|Cuffy||The national hero was named for Friday.
 ba|Cudjo, Cuffee, Phoebe||Day names appear in records from the Carolinas to Massachusetts, and as Gullah basket names.
 =basketname|C|hello|There's a name only family uses|The paper says one thing. The yard says another.
@@ -178,9 +178,9 @@ tt,bb,gd,lc,vc,ag,kn,dm,gy,bs,vi,bz|Home name, pet name||Some people only meet t
 ht|Non jwèt||A play name that sticks for life.
 cu,pr,dr|Apodo||Based on looks, habits or one bad day.
 yor|Oríkì||Praise names make a child stand taller.
-aka|||Praise names answer the drummer.
+aka|||Chiefs and elders have praise names that drummers call out at gatherings.
 ibo|||Title names are earned and called out loud.
-mq,gp|Non savann||The name people really use.
+mq,gp|Non savann||A childhood nickname that everyone uses instead of the real name.
 cw,aw|||Nicknames go on the obituary too.
 sr|Bakra nen and oso nen||An official name and a house name.
 =crossroads|B|door|The crossroads belongs to someone|Where paths meet, the spirits do business. Ask before you cross.
@@ -190,8 +190,8 @@ ewe|Legba||Clay figures guard the village entrance.
 kon|Dikenga||A cross in a circle marks the meeting of the living and the dead.
 ht|Papa Legba||He opens the gate before any ceremony.
 cu|Eleguá||A shell-eyed stone sits behind the door.
-tt|Eshu||Saluted first at an Orisha feast.
-ba|The crossroads||Hoodoo says a skill can be learned there, and blues legend says a guitar can be tuned.
+tt|Eshu||Saluted first at an Orisha (Yoruba spirits) feast.
+ba|The crossroads||Hoodoo (African American folk healing and magic) says a skill can be learned there, and blues legend says a guitar can be tuned.
 jm|||Offerings at a crossroads are left alone.
 =marketwomen|C|basket|Market women run the money|They set the prices, carry the news and pay the school fees.
 aka|Market queens||Each crop has its own queen.
@@ -228,7 +228,7 @@ men,tem,kro|||Kru sailors were famous for their songs, and rice farmers hoe to d
 aka,ewe,gaa,yor,ibo,fon,efi,til,tik,men,tem,kro,kon,mbu,mak,wol,mdk,ser,bam,hau,ful,bal|||Water, wood, trays and even sewing machines.
 mlg|||Baskets are balanced on the way to market.
 jm|Cotta||The head pad keeps an Akan or Kongo name.
-ht|||Madan Sara carry whole stalls.
+ht|||Madan Sara (Haitian women traders) carry whole stalls.
 tt,bb,gd,lc,vc,ag,kn,dm,gy,bs,bz,vi|||Grandmothers still can, hands-free.
 ba|||Seen in old Gullah and Charleston photographs.
 gar,sr|||Cassava and laundry from the river.

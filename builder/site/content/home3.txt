@@ -51,7 +51,6 @@
 %S|hotcold|||Don't go from the stove to the fridge.
 %S|rest|La cuarentena||Forty days of soup, rest and warm feet.
 %S|midnight|||Firecrackers, pots and a bucket of water out the door.
-%S|nose|||Lips point faster than fingers.
 yor,ibo,aka,gaa,ewe,fon,efi,kon,mbu,kro,men,tem,til,tik,bal,ser|firstsip|Libation||A little drink is poured for the ancestors before anyone else.
 mdk,wol,ful,bam,hau|iftar|Ramadan||Dates and porridge first, then a big shared bowl.
 tem,men,yor|iftar|Ramadan||Muslim families eat together, and neighbors send food.
@@ -61,7 +60,7 @@ mdk,wol,ful,bam,tem,men,yor,ser|eidfitr|||Prayer, new clothes and coins for chil
 hau|eidfitr|Sallah||Horsemen in bright robes ride before the emir at the Durbar.
 mdk,wol,ful,bam,hau,tem|fasting|Ramadan||Days of fasting, nights of visiting.
 ibo,ewe,efi,kon,mbu,kro,mlg|christmas|||City families travel home to the village.
-yor|christmas|||Jollof, rams or turkey, and carols at church.
+yor|christmas|||Jollof (rice cooked in spiced tomato sauce), rams or turkey, and carols at church.
 aka,gaa|christmas|Bronya||Children greet neighbors with "Afehyia pa".
 ibo,yor,aka,gaa,ewe,efi,kon,mbu,kro,til|churchlife|||Services run long, with dancing up to the offering.
 aka,ewe,gaa,ibo,yor,fon,kon,efi|watchnight|December 31||Crossover service: pray the old year out.
@@ -141,7 +140,7 @@ fon,bam|savings|Tontine||It pays for cloth, weddings and stock.
 kro|savings|Susu||Found in every market.
 jm|savings|Pardna||The banker holds the hand until your draw.
 ht|savings|Sòl, min||It can have over a hundred members.|Stabroek News
-tt,gd,lc,vc,dm,ag,kn|savings|Sou-sou||Everyone throws a hand.
+tt,gd,lc,vc,dm,ag,kn|savings|Sou-sou||Everyone “throws a hand” (pays in) each week, and each takes a turn getting the pot.
 bb|savings|Meeting turn||Usually led by an older woman everyone trusts.|Ethnology journal
 bs|savings|Asue||It has put many children through school.
 gy|savings|Box hand||Mothers pay school fees with it.|Stabroek News
@@ -160,7 +159,7 @@ til,tik|homegoing|Cry-die||A celebration held months or years later.
 mlg|homegoing|Famadihana||Families rewrap their ancestors in new cloth and dance with them.
 jm|homegoing|||A glass hearse, a sound system and a program with color photos.
 tt,gy,bb,bs|homegoing|||A brass band, church hats and a full choir.
-gar|homegoing|||Punta is danced at the ninth-night wake.
+gar|homegoing|||Punta (a fast Garifuna dance) is danced at the ninth-night wake.
 ht|homegoing|||Brass bands play as the coffin dances down the road.
 sr|homegoing|Dede oso||Bearers dance with the coffin so the spirit won't find its way back.
 mlg|gravevisit|||Tombs may be finer than the houses.
@@ -175,7 +174,7 @@ lc,dm,tt,gd|dead|All Saints' Night|November 1|Candles are lit along the graves.
 jm|days|Nine-night||On the last night a table is set for the spirit, and nobody eats before midnight.
 tt,gd,dm,gy,ag,bz,lc,vc|days|Nine-night||Prayers, coffee, rum and singing until morning.
 ht|days|Dènye priyè||Nine nights of prayer end with the last prayer.
-gar|days|Beluria||A wake with punta and stories on the ninth night.
+gar|days|Beluria||A wake with punta (a fast Garifuna dance) and stories on the ninth night.
 yor,hau,ful,mdk,wol,bam,tem|days|||Prayers are held on the third, seventh or eighth, and fortieth days.
 aka,ewe,gaa|days|One-week||Family gathers a week later to plan the funeral.
 aka|white|||White is for someone who lived long and well. Red and black show grief.
@@ -208,7 +207,7 @@ yor|doorgames|Alága||Two hired women tease, sing and charge the groom's side.
 hau,ibo,efi|doorgames|||Friends of the bride ask for money before he may see her.
 ibo|sharedcup|Palm wine||The bride carries a cup through the crowd to find her groom.
 yor,ibo,aka,gaa|kingqueen|||The couple sits on thrones, with beads and crowns.
-aka|textiles|Kente||Each pattern has a name and a message. Adinkra cloth is stamped with symbols.
+aka|textiles|Kente||Each pattern has a name and a message. Adinkra (Akan symbols with meanings) cloth is stamped with symbols.
 ewe|textiles|Kete||Woven with animals, hands and proverbs.
 yor|textiles|Adìrẹ, aṣọ òkè||Indigo resist cloth, and woven strips for weddings.
 bam|textiles|Bogolan||Mud-dyed cloth, painted with signs of protection.
@@ -217,13 +216,13 @@ til,tik|textiles|Ndop||Blue and white royal cloth.
 fon|textiles|Appliqué||Cloth pictures tell the story of the kings.
 tem,men|textiles|Gara, country cloth||Dyed with indigo and kola, or woven thick for gifts.
 hau|textiles|||Kano's dye pits are more than five hundred years old.
-efi|textiles|Ukara||Indigo cloth with nsibidi signs for Ekpe members.
+efi|textiles|Ukara||Indigo cloth with nsibidi signs for Ekpe (a society known for its masked dancers) members.
 ibo|textiles|Akwete, isiagu||Woven by women, and the lion's-head top for titled men.
 mlg|textiles|Lamba||A cloth for life, marriage and burial.
 wol,mdk,ful,ser|textiles|||Indigo, starch and a shine beaten in with wooden clubs.
 mak|textiles|Capulana||A printed cloth that does everything.
 aka|calligraphy|Adinkra||Symbols such as sankofa, "go back and get it", now seen across the diaspora.
-efi,ibo|calligraphy|Nsibidi||An old system of signs, carried to Cuba by Ekpe members.
+efi,ibo|calligraphy|Nsibidi||An old system of signs, carried to Cuba by Ekpe (a society known for its masked dancers) members.
 kon|calligraphy|||Drawn signs on the ground open a ceremony.
 ht|calligraphy|Vèvè||Cornmeal drawings call each spirit.
 mdk,wol,hau,ful|calligraphy|Ajami||Local languages written in Arabic letters.
@@ -239,7 +238,7 @@ ht|headwrap|Mouchwa||Each color may honor a different spirit.
 sr|headwrap|Angisa||The fold carries a message, such as "let them talk".
 mq,gp,dm,lc|headwrap|Tèt anlè||The number of points tells whether the heart is taken.
 tt,gd,bb,ag,bs,vi,kn,vc,bz|headwrap|||Worn at Spiritual Baptist services, or for heritage days.
-cu|headwrap|||White headwraps for new Santería initiates.
+cu|headwrap|||White headwraps for new Santería (an Afro-Cuban religion) initiates.
 ful|facepaint|||Young Wodaabe men paint their faces for the Gerewol dance.
 ibo|facepaint|Uli||Women drew curving designs with plant dye.
 mak|facepaint|Mussiro||A white bark paste smooths the skin.
@@ -272,7 +271,7 @@ ewe,fon|mancala|Adi||Carved boards are passed down.
 hau,ful|mancala|Dara||Often scooped out of sand.
 mbu|mancala|Kiela||Four rows and long thinking.
 mak|mancala|Ntxuva||Played by men in the shade.
-mlg|mancala|Katra||Beside fanorona, the island's own board game.
+mlg|mancala|Katra||Beside fanorona (a Malagasy board game), the island's own board game.
 bb,ag|mancala|Warri||It came with the enslaved, and Antigua has produced champions.
 tt,gd,lc,vc,dm,sr,jm|mancala|Warri, awari||Once played at wakes.
 ibo|harvest|Iri ji|August|No one eats new yam before the elder offers it.
@@ -385,7 +384,7 @@ bb|holidaytable|Great cake, jug-jug|Christmas|Fruit soaked in rum for months.
 cw,aw|holidaytable|Ayaka||Cornmeal and meat, wrapped in banana leaf.
 gd,lc,vc,ag,kn,dm,bz,vi,bs|holidaytable|Black cake|Christmas|Ham, black cake and ginger beer.
 mq,gp|holidaytable|Matoutou|Easter|Crab on the beach.
-sr|holidaytable|Pom||No birthday without pom.
+sr|holidaytable|Pom||Pom (a baked dish of chicken and grated root) is a must at every birthday.
 ht|holidaytable|Griot||Fried pork, pikliz and plantains.
 gy,tt|easter|||Kites fill the sky on Easter Monday in Guyana. In Tobago, goats race.
 ht,dr,cu,pr|easter|Semana Santa||Processions, beans and beach.
@@ -446,10 +445,10 @@ yor,fon,ewe,aka,ht,cu|shaman|||Spirits "ride" a person during the drumming.
 mlg|doorguard|||Northeast is the ancestors' corner.
 jm,gy,tt|doorguard|||A horseshoe, or salt by the door, stops the old higue.
 kon,fon,ewe|doorguard|||A figure or buried bundle protects the gate.
-cu,pr|doorguard|||Eleguá, a saint or a bundle of herbs.
+cu,pr|doorguard|||Eleguá (the spirit of the crossroads), a saint or a bundle of herbs.
 mlg|chess|Fanorona||A board game found across the island.
 mlg|righthand|||Give with the right hand, or both.
-jm|cookout|Jerk||Pimento wood, scotch bonnet and a drum pan. Maroons cooked it first.
+jm|cookout|Jerk||Pimento wood, scotch bonnet and a drum pan. Maroons (people who escaped slavery and built their own towns) cooked it first.
 wol,mdk,hau|cookout|Dibi, suya||Grilled meat, onions and pepper on paper.
 aka,yor,ibo|cookout|||Suya, kebabs and a speaker.
 jm,tt,ht,cu,pr,dr,gy|barber|||Politics, football, cricket and a fresh cut.
@@ -458,7 +457,7 @@ hau,ful,mdk,wol,bam|tattoo|Henna, lip marks||Patterns on hands, feet and gums.
 yor,ibo,aka,fon,ewe,til|tattoo|||Face marks once showed family and town.
 jm|soulfood|||Run-down, mackerel and green banana. Salt fish became the national dish.
 ht,bb,tt,gy,ag,bs,cu,dr,pr|soulfood|||Salt cod, pig feet and provisions became favorites.
-sr|soulfood|Heri heri||Root vegetables and salt fish, eaten on Keti Koti.
+sr|soulfood|Heri heri||Root vegetables and salt fish, eaten on Keti Koti (Suriname’s emancipation day).
 gar|soulfood|||Cassava bread, coconut and fish.
 jm,tt,bb,gy|stones|Jacks||Bounce the ball, and grab the jacks before it drops.
 aka,ewe,yor,ibo,gaa|handgames|Ampe||Girls jump, clap and land a foot.

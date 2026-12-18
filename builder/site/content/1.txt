@@ -172,15 +172,15 @@ aa||April|Temples and community groups host water festivals, food fairs and Vais
 cn|||Sweeping on New Year's Day could sweep away luck.
 tw|||Families clean, then put brooms away for the first days.
 jp|Osoji|December|The year ends with a deep clean of homes, schools and offices.
-kr|||Homes are cleaned before Seollal so the year starts fresh.
+kr|||Homes are cleaned before Seollal (the Korean Lunar New Year) so the year starts fresh.
 vn|||Nobody sweeps in the first days of Tết.
 sg,my|||Spring cleaning stops before New Year's Eve dinner.
 bo|||The kitchen is scrubbed on the 29th day of the last month.
 mn|Bituun||Homes and debts are cleaned up before the old year ends.
 ir|Khaneh tekani|March|"Shaking the house" means washing every rug and curtain.
 af,tj,uz,az|||Homes are washed from top to bottom before spring.
-kz,kg|||People say a clean home at Nauryz brings a healthy year.
-th|||Houses and temples are cleaned on the eve of Songkran.
+kz,kg|||People say a clean home at Nauryz (the New Year on the first day of spring) brings a healthy year.
+th|||Houses and temples are cleaned on the eve of Songkran (the Thai New Year water festival).
 in||Before Diwali|Homes are cleaned and often repainted to welcome Lakshmi.
 np||Before Tihar|Homes are cleaned and lit so Laxmi will enter.
 il||Before Passover|Every crumb of leavened bread is hunted down.
@@ -228,21 +228,21 @@ az||Novruz|The first guest of the year is thought to shape what comes.
 cn,tw|||Red is the favorite, and black is avoided.
 sg,my|||New clothes are bought weeks ahead, in bright colors.
 vn|||Families dress in áo dài for the first visits.
-kr|Seolbim||Children wear a new hanbok or outfit.
+kr|Seolbim||Children wear a new hanbok (traditional Korean dress) or outfit.
 ph|||Polka dots are worn at midnight because circles look like coins.
-ir,af,tj,uz|||Children get new outfits for Nowruz.
-th|||Flowered shirts are the look of Songkran.
+ir,af,tj,uz|||Children get new outfits for Nowruz (the New Year on the first day of spring).
+th|||Flowered shirts are the look of Songkran (the Thai New Year water festival).
 in||Diwali|New clothes are worn for prayers and visits.
-bd|||Red and white saris fill the streets on Pohela Boishakh.
-mn|Deel||A new or best deel is worn for Tsagaan Sar.
+bd|||Red and white saris fill the streets on Pohela Boishakh (the Bengali New Year).
+mn|Deel||A new or best deel is worn for Tsagaan Sar (the Mongolian Lunar New Year).
 ba||New Year's Eve and Easter|Church calls for a new outfit, shoes included.
 aa|||Grandma checks that everyone has on something red.
 =debts|C|coin|Pay what you owe before the year ends|Nobody wants to carry debt or anger into a new year.
 cn,tw|||Accounts are settled before New Year's Eve.
 vn|||Borrowing in the first days of Tết is avoided.
 kr|||Debts were traditionally cleared by the last day of the year.
-mn|||Quarrels and loans are settled before Tsagaan Sar.
-ir|||Nowruz visits are a time to end grudges.
+mn|||Quarrels and loans are settled before Tsagaan Sar (the Mongolian Lunar New Year).
+ir|||Nowruz (the New Year on the first day of spring) visits are a time to end grudges.
 il||Before Yom Kippur|People ask forgiveness from those they've hurt.
 bd,in|Haal khata||Shopkeepers close old account books and open new ones with sweets.
 ba|||Bills get paid and money stays in your pocket at midnight.
@@ -272,8 +272,8 @@ ir|Sizdah Bedar|13th day of Nowruz|Families picnic and throw sprouted greens int
 af|Sizdah Bedar|13th day of Nawroz|People spend the day in gardens and fields.
 jp|Hanami|March to May|Friends and coworkers eat under cherry blossoms.
 kr|Beotkkot|March and April|Towns hold cherry blossom festivals.
-cn|||Families fly kites and walk outdoors around Qingming.
+cn|||Families fly kites and walk outdoors around Qingming (the Chinese grave-sweeping festival).
 tw|||Flower season fills Yangmingshan with visitors.
-az|||Spring outings follow Novruz.
+az|||Spring outings follow Novruz (the New Year on the first day of spring).
 us||Spring|Washington, DC, celebrates cherry trees given by Japan in 1912.
 iq,sy||Newroz|Kurdish families head for the hills with food and music.

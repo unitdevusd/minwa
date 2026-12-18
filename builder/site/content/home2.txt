@@ -10,7 +10,7 @@ qa,bh,kw|cureall|||Black seed, honey and warm milk.
 qa,bh,kw,om,ye|calligraphy|||Verses hang framed near the door or in the sitting room.
 qa,bh,kw,om,ye|bridegift|Mahr||The gift, often gold, belongs to the bride herself.
 qa,bh,kw|drum|Pearl divers' songs||Deep singing, clapping and clay jars recall months at sea.
-sa,ye,om,ae,kw,qa,bh|hair|||Henna, oils and sidr leaves are old ways to care for hair.
+sa,ye,om,ae,kw,qa,bh|hair|||Henna (a plant dye that stains the skin), oils and sidr leaves are old ways to care for hair.
 qa,bh,kw,om,ae,sa,ye|refuse|||Hosts press food on you, and a first no is rarely believed.
 qa,bh,kw,om,ae,sa,ye|takeplate|||Covered dishes travel between neighbors, above all before sunset in Ramadan.
 qa,bh,kw,om,ae,sa,ye,jo,ps,lb,sy|kinterms|||Older people are called by words for aunt and uncle, related or not.
@@ -22,7 +22,7 @@ sa,ae,kw,qa,om|circledance|Sword dances||Men stand in rows, chant poetry and mov
 ye|circledance|Bara'||Men dance in step with curved daggers.
 qa,bh,kw,om,ae,ye|dream|||A good dream is told only to someone you trust.
 kw,bh,qa,sa,ye|losttooth|||Some children throw it at the sun and ask for a better one.
-sa,ye,om,qa,bh,kw|whistle|||Some elders say it calls the jinn.
+sa,ye,om,qa,bh,kw|whistle|||Some elders say it calls the jinn (unseen spirits in Islamic belief).
 om,qa,bh,ye|savings|Jam'iyya||Friends pay in each month, and one takes the whole pot.
 qa,bh,kw|firstrice|Tahnik||A bit of softened date touches the newborn's lips.
 bh,ye,sa|tiles|||Dominoes slap the table at the coffeehouse.
@@ -149,7 +149,7 @@ tm|circledance|Kushtdepdi||People step, turn and sing in a ring at weddings.
 tm|repast|||Neighbors cook in big pots for the mourners.
 tm|newhome|||A meal and a prayer welcome the family in.
 tm|cookout|||Lamb on skewers, or meat baked in hot sand.
-tm|clean|||Homes are scrubbed before Nowruz.
+tm|clean|||Homes are scrubbed before Nowruz (the New Year on the first day of spring).
 tm|warmwater|||Green tea, hot, even in desert heat.
 tm|gravevisit|||Families also visit the shrines of holy people.
 tm|weeklymeal|||Friday is a day for visits and plov.
@@ -201,7 +201,7 @@ bn|ricewaste|||Children are told the rice will cry.
 bn|whistle|||Not after dark, the old people say.
 bn|nailsnight|||Cut them in the daytime, elders say.
 bn|sweetnews|||Cakes go round to neighbors.
-bn|gravevisit|||Families clean graves around Ramadan and Hari Raya.
+bn|gravevisit|||Families clean graves around Ramadan and Hari Raya (the feast after Ramadan).
 bn|shaman|||Some still visit a traditional healer.
 bt|altar|Choesham||The best room holds the altar and seven bowls of water.
 bt|astro|||An astrologer reads a baby's birth chart.
@@ -256,14 +256,14 @@ il|newclothes|Rosh Hashanah||Many people put on something new, often white.
 il|luckydate|||Tuesday is a favorite wedding day, since "it was good" appears twice in its creation story.
 il|gravevisit|||Visitors leave a small stone, not flowers.
 il|cookout|Mangal|Independence Day|Smoke rises from every park.
-il|opening|||A mezuzah goes up on the doorpost of a new shop.
+il|opening|||A mezuzah (a small scroll case on the doorframe) goes up on the doorpost of a new shop.
 il|oralhistory|Passover|Spring|The story of leaving Egypt is told to children at the table.
 il|sweetnews|||Candy is thrown at a bar mitzvah or before a wedding.
 il|tiles|Rummikub||The tile game was created by an Israeli family.
 il|coffee|||Strong black coffee for soldiers, farmers and hikers.
 il|elders|||Grandparents often live close and help every day.
 il|kinterms|||Small children call parents' friends aunt and uncle.
-il|handkiss|||Many touch the mezuzah and kiss their fingers.
+il|handkiss|||Many touch the mezuzah (a small scroll case on the doorframe) and kiss their fingers.
 il|chess|||Parks and clubs are full of players.
 il|drum|||Darbukas come out on the beach on Fridays.
 il|takeplate|||Boxes of Shabbat food go home with soldiers and students.
@@ -271,7 +271,7 @@ il|onedish|||Salads fill the table and bread does the work.
 il|gifts|||Books are a common gift, and wine for Shabbat.
 il|refuse|||Grandmothers don't accept the first no.
 il|reuse|||Wire cages on the sidewalk collect empty bottles. Street shelves hold free books: take one, leave one.
-il|nationaldress|||No single outfit, but embroidered Yemenite and Ethiopian clothes shine at henna nights.
+il|nationaldress|||No single outfit, but embroidered Yemenite and Ethiopian clothes shine at henna (a plant dye that stains the skin) nights.
 il|playcards|Taki||A card game many children know.
 il|mirrors|||Mirrors are covered during the week of mourning.
 ps,jo,lb,sy|cureall|||Sage, thyme or mint tea for any stomach.
@@ -329,7 +329,6 @@ az|dream|||Whisper a bad dream to running water.
 mn|altar|||The place of honor at the back holds the altar and family photos.
 mn|babyname|||Some children got names such as "No Name" to fool bad spirits.
 mn|elders|||The youngest son often kept the family hearth.
-mn|gifts|Khadag||A blue silk scarf shows respect.
 mn|handkiss|Zolgokh||The younger person supports the elder's arms from below.
 mn|hotcold|||Fatty meat broth warms the body.
 mn|merit|||Families give to the monastery at new year.
