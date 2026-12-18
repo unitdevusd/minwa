@@ -663,6 +663,95 @@ jp|Takagari||Once a lord's sport.
 pk,sy,iq|||Desert hunters train saker falcons.
 cn|||Naxi hunters in Yunnan keep hawks.
 
+=gospel|C|note|Gospel choirs raise the roof|Church choirs sing the good news with full voices, clapping and swaying.
+ba|Gospel||Thomas Dorsey shaped it in 1930s Chicago, and Sunday choirs still carry it.
+za|Gospel||Mass choirs like Joyous Celebration fill stadiums, and gospel is one of the country's best-selling sounds.
+yor,ibo|Praise and worship||Church bands and choirs play for hours, and gospel stars fill concert halls.
+aka|Gospel||Choirs and gospel singers are as popular as any pop star.
+jm|Gospel||Church choirs sing at Sunday service, and gospel concerts fill halls at Easter.
+=blues|C|note|The blues, singing about hard times|Songs that turn trouble into music.
+ba|The blues||Born in the Mississippi Delta, then plugged in on Chicago's South Side.
+ne|Desert blues||Tuareg guitar bands like Bombino play long, rolling songs about the desert and exile.
+=jazz|C|note|Jazz|Music built on swing and making it up as you go.
+ba|Jazz|Early 1900s|Born in New Orleans, from brass bands, blues and ragtime.
+us|Jazz||Often called America's own classical music.
+cu|Afro-Cuban jazz||Cuban drummers like Chano Pozo brought their rhythms into jazz in the 1940s.
+jp|Jazz kissa||Quiet cafés where people come to listen to jazz records on big speakers.
+za|Township jazz||Players like Hugh Masekela mixed jazz with local rhythms.
+=hiphop|C|note|Hip hop|Rapping, DJing, breaking and graffiti.
+ba|Hip hop|1973|Born at block parties in the Bronx, and now heard all over the world.
+pr|Hip hop||Puerto Rican DJs, rappers and b-boys helped build it in the Bronx.
+jm|Toasting||Talking over records at sound systems, the style that came before rapping.
+aka|Hiplife||Rapping in Twi over highlife beats.
+kr|Hip hop||Rap contest shows on TV made rappers into stars.
+=drill|C|note|Drill|Dark, hard-hitting rap about street life.
+ba|Drill|2010s|It started on Chicago's South Side.
+aka|Asakaa||Kumasi's own drill, rapped in Twi.
+=rnb|C|note|R&B and soul|Love songs and church-trained voices.
+ba|R&B and soul||Motown in Detroit and Stax in Memphis, and singers like Aretha Franklin.
+jm|Rocksteady||It grew out of American soul and led to reggae.
+=rocknroll|C|note|Rock and roll|Loud guitars and a fast beat.
+ba|Rock and roll|1950s|Sister Rosetta Tharpe, Chuck Berry and Little Richard set the sound.
+us|Rock and roll||It became the sound of American teenagers.
+=house|C|note|House and techno|Dance music made with drum machines.
+ba|House and techno|1980s|Chicago house and Detroit techno were born in Black clubs.
+za|House and amapiano||House music rules the parties, and amapiano was born in the townships.
+=gogo|C|drum|Go-go|Nonstop funk with a pounding beat.
+ba|Go-go||Washington, DC's own sound, from Chuck Brown. Bands play songs back to back without stopping.
+=bounce|C|note|Bounce|Fast, chant-along party music.
+ba|Bounce||New Orleans call-and-response rap for dancing.
+=zydeco|C|note|Zydeco|Accordion and washboard dance music.
+ba|Zydeco||Louisiana Creole music with accordion and a metal rubboard.
+=doowop|C|note|Doo-wop|Singing in close harmony.
+ba|Doo-wop|1950s|Groups harmonized on street corners and in stairwells.
+=karaoke|C|note|Karaoke|Everyone takes a turn at the microphone.
+jp|Karaoke|1970s|It was invented in Japan. Friends rent a private room for hours.
+kr|Noraebang||Song rooms open late, for coworkers and friends.
+ph|Videoke||Many homes have a machine, and parties run late.
+vn|Karaoke||A speaker comes out at every party.
+cn,tw|KTV||Private rooms with snacks for birthdays and work nights.
+th|Karaoke||A favorite at restaurants and parties.
+=soundsystem|C|note|Sound systems|Giant speaker stacks bring the party to the street.
+jm|Sound system||Crews play records outdoors, with a selector and a toaster.
+ba|Block parties||DJ Kool Herc brought the sound system to the Bronx.
+co|Picó||Hand-painted speaker towers play champeta on the Caribbean coast.
+=salsa|C|note|Salsa|Dance music with Cuban roots and big horn sections.
+cu|Son||Salsa grew from son and other Cuban styles.
+pr|Salsa||New York's Puerto Rican musicians helped make it famous.
+co|Salsa||Cali calls itself the salsa capital of the world.
+ve|Salsa||A favorite at parties and on the radio.
+=cumbia|C|note|Cumbia|A dance rhythm that spread across Latin America.
+co|Cumbia||It was born on the Caribbean coast.
+mx|Cumbia sonidera||Sound crews play it at neighborhood dances.
+pe|Chicha||Cumbia played on electric guitars.
+ar|Cumbia villera||A tougher cumbia from Buenos Aires neighborhoods.
+=reggae|C|note|Reggae and dancehall|Music from Jamaica that went around the world.
+jm|Reggae and dancehall||Bob Marley took reggae worldwide, and dancehall rules the parties.
+=reggaeton|C|note|Reggaeton|A dance beat with Caribbean roots.
+pr|Reggaeton||San Juan made it a worldwide hit.
+pa|Reggae en español||Panama's Spanish reggae came before reggaeton.
+=afrobeat|C|note|Afrobeat and Afrobeats|West African music that took over dance floors.
+yor|Afrobeat||Fela Kuti created Afrobeat in Lagos. Today's Afrobeats stars fill stadiums.
+aka|Afrobeats||Ghanaian singers share the stage with Nigerian stars.
+=highlife|C|note|Highlife|Guitar and horn dance music.
+aka|Highlife||Born in Ghana, and played at weddings and funerals.
+ibo|Highlife||Eastern Nigeria has its own highlife bands.
+=rumba|C|note|Congolese rumba|Sweet guitars that made Africa dance.
+cg,kon|Rumba||It is shared by both Congos and is on UNESCO's heritage list.
+=kompa|C|note|Kompa|Haiti's dance music.
+ht|Kompa||Couples dance close to it at every party.
+=merengue|C|note|Merengue and bachata|The Dominican Republic's two big dances.
+dr|Merengue and bachata||Merengue is fast. Bachata started as guitar songs of heartbreak.
+=steelpan|C|note|Steel pan|Drums made from oil barrels.
+tt|Steel pan||Trinidad turned oil drums into an instrument, and steel bands compete at carnival.
+=mariachi|C|note|Mariachi|Strolling bands in matching suits.
+mx|Mariachi||Bands play for birthdays, weddings and serenatas.
+=tango|C|note|Tango|A close dance born by the river.
+ar,uy|Tango||It grew up in the ports of Buenos Aires and Montevideo.
+=filmsongs|C|note|Film songs everyone sings|Songs from movies become everyone's songs.
+in|Bollywood songs||Film songs play at every wedding and party.
+pk,bd,np,af|Bollywood songs||Hindi film songs are loved here too, and sung at weddings.
+
 @Health and healing
 =cupping|C|cup|Round marks mean you feel better|Warm cups pull out what's wrong.
 cn|Ba guan||Glass cups and a flame.
