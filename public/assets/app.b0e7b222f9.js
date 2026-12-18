@@ -25,7 +25,7 @@ bol|Todos Santos, Ñatitas|November 1, 2 and 8|Tables for souls, and flowers for
 py|||Crosses get a white cloth on the Day of the Cross.
 teo|Hungry Ghost Festival|Seventh lunar month|Offerings are laid out for wandering spirits.
 mx,gt,hn,sv,ni,cr,pa,co,ve,cl,ar,uy|Día de los Difuntos|November 1 and 2|Families bring flowers, food and talk to the cemetery.
-jpu|Obon|July and August|Buddhist temples hold bon odori in the street, and everyone is welcome to join the circle.`,shoe:`tw,vn,la,kh,mn|||Shoes come off before you step inside.
+jpu|Obon|July and August|Buddhist temples hold Obon festivals with bon odori, taiko and food booths, and everyone is welcome to join the dancing.`,shoe:`tw,vn,la,kh,mn|||Shoes come off before you step inside.
 th|||Off at homes, at temples and in some small shops.
 mm|||At pagodas, socks come off too.
 my,id,sg,bn|||Shoes wait outside the door of most homes.
@@ -280,7 +280,7 @@ uy|Ñoquis|29th of each month|A coin goes under the plate.
 hk|Poon choi|New Year|Layers of meat and seafood are packed into one big basin and shared.
 sha|Eight treasure rice|New Year|Sweet sticky rice with dried fruit ends the New Year meal.
 mx,gt,hn,sv,ni,cr,pa,co,ve,ec,bol,py|Twelve grapes|December 31|One wish for every stroke of midnight.
-jpu|Ozoni|New Year’s Day|Some families eat ozoni, a mochi soup, on New Year’s Day.`],["midnight","Custom","fire","Loud noise at midnight on New Year’s","Bangs, bells and shouts at midnight scare off bad spirits and wake up good luck.",0,`cn|||Firecrackers come from a tale about scaring off a beast called Nian.
+jpu|Oshogatsu|New Year’s Day|Ozoni, a soup with mochi, and a table of lucky dishes. Many families add sushi and Chinese roast pork.`],["midnight","Custom","fire","Loud noise at midnight on New Year’s","Bangs, bells and shouts at midnight scare off bad spirits and wake up good luck.",0,`cn|||Firecrackers come from a tale about scaring off a beast called Nian.
 tw|||Strings of firecrackers open the year and new shops.
 jp|Joya no Kane|December 31|Temple bells ring 108 times, once for each worldly desire.
 ph|||Families bang pots, blow horns and jump at midnight to grow taller.
@@ -554,14 +554,14 @@ us|||Many couples make a gift registry, or ask for money toward a trip.
 aa|||Cash in an envelope is common, and so is a gift registry.
 bn|||Guests slip an envelope into the couple’s hands.
 es|||Guests pay for their plate, and then some.
-eg,ly,tn,dz,ma,mr,eh,sd|||Money in an envelope helps the couple start out.
-jpu|Koden|Funerals|Families give money in an envelope and keep a careful list so it can be returned in kind.`],["bouquet","Custom","flower","Wedding charms and tosses for luck","Small charms and games carry luck from one couple to the next.",1,`us|||Something old, new, borrowed and blue. Then the bouquet flies.
+eg,ly,tn,dz,ma,mr,eh,sd|||Money in an envelope helps the couple start out.`],["bouquet","Custom","flower","Wedding charms and tosses for luck","Small charms and games carry luck from one couple to the next.",1,`us|||Something old, new, borrowed and blue. Then the bouquet flies.
 ba|||Family heirlooms and a seat of honor for those who have passed.
 ph|||Bouquet and garter games are common, along with dove releases.
 kr|||A chosen friend catches the bouquet and is expected to marry soon.
 il|||Guests lift the couple on chairs.
 tr|||Names of single friends are written under the bride’s shoe.
-cy|||Single friends write their names on the bride’s shoe.`],["dough","Custom","bread","Something sticky goes on the newlyweds’ door","If it sticks, so will the marriage.",1,`ps,lb,sy,jo|||The bride presses dough with leaves or flowers above the door.
+cy|||Single friends write their names on the bride’s shoe.
+jpu|Senbazuru|Weddings|A thousand folded paper cranes wish the couple a long life together. In Hawaii, brides fold one more for luck.`],["dough","Custom","bread","Something sticky goes on the newlyweds’ door","If it sticks, so will the marriage.",1,`ps,lb,sy,jo|||The bride presses dough with leaves or flowers above the door.
 af,tj|||Sweets are showered on the bride as she enters.
 in|||The bride tips over a pot of rice with her foot to bring plenty.
 np|||She steps in with her right foot.
@@ -777,6 +777,7 @@ jp|Toshikoshi soba|December 31|Easy-to-cut soba also means letting go of the old
 kr|Janchi guksu|Weddings|“When will you feed us noodles?” means “When will you marry?”
 sg,my|||Served at birthdays and Lunar New Year.
 fzh|Taiping noodles||Noodles with duck eggs are served at birthdays and weddings.
+jpu|Toshikoshi soba|New Year’s Eve|Buckwheat noodles for a long life, eaten before midnight.
 phu|Pancit||A favorite at birthday parties.`],["birthdaysoup","Custom","bowl","A special food for birthdays","The food says happy birthday before anyone sings.",2,`kr|Miyeokguk||Seaweed soup honors the mother, who ate it after birth.
 us|||Cake, candles, a secret wish and a song.
 ba|||Stevie Wonder’s “Happy Birthday” follows, or replaces, the old song.
@@ -865,7 +866,8 @@ aka,ewe,gaa|One-week||Family gathers a week later to plan the funeral.
 cu,dr,pr|Novena||Nine nights of prayer after a death, with coffee.
 eg,ly,tn,dz,ma,mr,eh,sd|||Prayers mark the third and fortieth days.
 et,er,so,dj|||The fortieth day brings prayers and a meal.
-mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|Novena||Nine nights of rosary, coffee and bread after a burial.`],["homegoing","Custom","note","A funeral can be a celebration","Tears and joy share the room. A life is praised, sung and danced home.",3,`ba|Homegoing||Choirs, testimonies, printed programs and fine clothes honor someone going home to God.
+mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|Novena||Nine nights of rosary, coffee and bread after a burial.
+jpu|Memorial services||Buddhist families hold services on the 49th day, then at one year, three years, seven years and beyond.`],["homegoing","Custom","note","A funeral can be a celebration","Tears and joy share the room. A life is praised, sung and danced home.",3,`ba|Homegoing||Choirs, testimonies, printed programs and fine clothes honor someone going home to God.
 ph|Lamay||A wake lasts days, with food, cards and stories through the night.
 id|Ngaben||Balinese cremations have tall towers, music and crowds.
 tw|||Some families hire marching bands or performers.
@@ -920,6 +922,7 @@ et,er,so,dj|||A tent goes up, and neighbors feed everyone.
 ke,ug,rw,bi,tz,mw,zm,zw,bw,na,za,ls,sz,ss,km,mu,sc,cv,st,ga,cg,cf,td,ne,bf,ci,gq|||Neighbors sleep at the house until the burial is done.
 yor,ibo,hau,efi,aka,ewe,gaa,fon,mdk,wol,ser,ful,bam,men,tem,kro,bal,kon,mbu,til,tik,mak,mlg|||Neighbors cook, sit and sleep over until the burial is done.
 mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|||Neighbors arrive with coffee, bread and chairs.
+jpu|Koden|Funerals|Mourners bring money in a white envelope to help the family. A small thank-you gift is sent back.
 phu|Pasiyam|Nine nights|Some families hold nine days of prayers after a death.`],["paper","Custom","fire","Paper gifts are burned for the dead","What turns to smoke here arrives there.",3,`cn|||Money, clothes, houses and even phones are made of paper.
 tw|||Each kind of paper money is for a certain god, ghost or ancestor.
 vn|Vàng mã||Paper goods are burned on death days and at Tết.
@@ -953,7 +956,8 @@ mlg|||Tombs may be finer than the houses.
 es|Todos los Santos|November 1|Families clean and flower the graves.
 eg,ly,tn,dz,ma,mr,eh,sd|||Families visit graves at the holidays.
 mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|All Souls’ Day|November 2|Graves are washed, painted and covered in flowers.
-cnu|Ching Ming|Early April|Some families bring food and incense to the cemetery in spring.`],["altar","Custom","candle","A place at home to honor ancestors","A shelf, a photo and a cup of tea keep them in the family.",3,`vn|Bàn thờ||The altar sits in the best spot in the house.
+cnu|Ching Ming|Early April|Some families bring food and incense to the cemetery in spring.
+jpu||Memorial Day and Obon|Families clean the headstones and leave flowers.`],["altar","Custom","candle","A place at home to honor ancestors","A shelf, a photo and a cup of tea keep them in the family.",3,`vn|Bàn thờ||The altar sits in the best spot in the house.
 cn|||Tablets or photos are given incense and fruit.
 tw|||Many homes light incense morning and night.
 jp|Butsudan||The first rice of the day is placed at the family altar.
@@ -1150,6 +1154,7 @@ yor,ibo,hau,efi,aka,ewe,gaa,fon,mdk,wol,ser,ful,bam,men,tem,kro,bal,kon,mbu,til,
 et,er,so,dj|||Neighbors harvest together for food and songs.
 ke,ug,rw,bi,tz,mw,zm,zw,bw,na,za,ls,sz,ss,km,mu,sc,cv,st,ga,cg,cf,td,ne,bf,ci,gq|||Fields and houses are done as a group, then everyone eats.
 mx,gt,hn,sv,ni,cr,pa,co,ve,py,ar,uy|||Neighbors raise roofs, clear roads and cook for the crew.
+jpu|Mochitsuki|Late December|Temple members and families gather to steam and pound rice into mochi for the new year.
 phu|Bayanihan||Community centers take the word as their name.
 btu|||Community gardens grow mustard greens and chilies.
 hmu|||Farmers’ markets in Minnesota and California rely on Hmong growers.`],["billfight","Custom","coin","Everyone fights to pay the bill","Grabbing the check shows love. Letting go too soon looks bad.",4,`cn|||People slip the waiter a card early.
@@ -1486,7 +1491,6 @@ aa|||Some families fold dumplings together on holidays.
 tm|||Dumplings are folded together for guests.
 az|Dushbara||Tiny dumplings, with as many as ten on one spoon.
 dbe|Jiaozi|New Year’s Eve|Families fold dumplings together, sometimes with a coin hidden in one.
-jpu|Mochitsuki|December|Families and temples pound and shape rice for the new year.
 phu|Lumpia||Lumpia is a party staple, often rolled together by relatives.
 npu|Momo||Weekend folding, and momo festivals in New York.
 bou|Momo||Families often make momo together for celebrations.
@@ -1774,7 +1778,6 @@ eg,ly,tn,dz,ma,mr,eh,sd|||Khalti, amm and lalla: older people get a family title
 et,er,so,dj|||Older people are called mother, father, aunt or uncle.
 ke,ug,rw,bi,tz,mw,zm,bw,na,za,ls,sz,ss,km,mu,sc,cv,st,ga,cg,cf,td,ne,bf,ci,gq|||Every elder is a mother, father, aunt or uncle.
 mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|Tío, tía||Mom’s friends count, too.
-jpu|Issei, Nisei, Sansei, Yonsei||Each generation counted from the first to arrive has its own name.
 phu|Tito and tita||Used for relatives and close family friends.
 inu|||Family friends are often called auntie or uncle.`],["feet","Belief","shoe","Don’t touch heads or point your feet at people","The head is seen as the highest part of a person, and the feet as the lowest.",6,`th|||Never point feet at people or Buddha images.
 la|||Don’t touch anyone’s head or step over them.
@@ -2273,7 +2276,6 @@ ph|Usog||A stranger’s greeting may make a baby ill.
 cn,tw|Shou jing||A scared child is taken for a soul-calming rite (a small ceremony).
 vn|||Babies may be carried with garlic or a knife for safety.
 th,la|||Baby powder or soot on the forehead confuses spirits.
-jp|||A child’s nighttime crying once called for a worm-sealing prayer.
 ba|||A child born with a veil, or caul, can see spirits.
 in,bd|||A black thread or bit of iron guards the crib.
 mn|||Soot is drawn on the nose at night so spirits see a rabbit.
@@ -2583,7 +2585,7 @@ mu|Divali|October or November|Clay lamps in every window, and sweets for neighbo
 es|||Towns compete for the brightest Christmas streets.
 sv|Día de los Farolitos|September 7|Towns glow with paper lanterns.
 co|Día de las Velitas|December 7|Candles line every sidewalk.
-jpu|Toro nagashi|August|Lanterns are floated for family and for peace.
+jpu|Toro nagashi|Summer, and Memorial Day in Honolulu|Lanterns are floated for loved ones. Honolulu’s Memorial Day floating draws tens of thousands.
 phu|Parol|December|Star lanterns hang in windows, and some towns hold lantern parades.
 inu|Diwali|October or November|Temples, schools and city squares hold celebrations, and many homes light up for days.
 npu|Tihar|October or November|Groups go house to house singing deusi bhailo.
@@ -2752,7 +2754,7 @@ tw|Qixi||Parents thank the goddess who guards children.
 jp|Tanabata|July or August|Wishes hang on bamboo.
 kr|Chilseok||If it rains, the lovers are crying.
 vn|Thất Tịch||Young people eat red beans for luck in love.
-jpu|Tanabata|August|Little Tokyo hangs giant paper streamers.`],["rain","Custom","water","Water and rain festivals","Throw it, pour it or dance for it.",9,`th,la|Bun Bang Fai|May|Homemade rockets are fired to ask the sky for rain.
+jpu|Tanabata|August|Little Tokyo hangs giant paper streamers during Nisei Week.`],["rain","Custom","water","Water and rain festivals","Throw it, pour it or dance for it.",9,`th,la|Bun Bang Fai|May|Homemade rockets are fired to ask the sky for rain.
 kh,mm|||April’s water is for elders first, then everyone.
 am|Vardavar|July|Buckets from balconies. Nobody stays dry.
 cn|||Dai, De’ang and other peoples splash for luck.
@@ -2786,6 +2788,7 @@ in||November 14|Schools put on shows and teachers perform.
 th||Second Saturday of January|Kids climb on tanks and planes.
 cn,vn,kh,la,mn|||June 1 comes with shows and treats.
 tw|||April 4 comes with a day off.
+jpu|Girls’ Day and Boys’ Day|March 3 and May 5|In Hawaii, families still set out dolls for girls and fly carp streamers for boys.
 tru|Children’s Day|April 23|Schools and clubs put children on stage.`],["dashain","Custom","star","A festival of good beating evil","Statues burn, drums roll and families gather.",9,`in|Dussehra, Durga Puja|September or October|Giant demon statues burn, while Kolkata builds art for the goddess.
 np|Dashain|September or October|Elders place red tika and barley sprouts on the family.
 bd|Durga Puja|September or October|Clay goddesses are danced to the river.
@@ -2879,7 +2882,7 @@ us|||Towns hold St. Patrick’s, Oktoberfest, powwows and county fairs.
 ph|||October is Filipino American History Month.
 sc|Festival Kreol|October|A week for the language and food.
 twu|Taiwanese American Heritage Week|May|Night markets, concerts and talks in several cities.
-jpu|Nisei Week|August|A Los Angeles festival that began in 1934.
+jpu|Nisei Week, Cherry Blossom Festival|August, April|Nisei Week in Los Angeles began in 1934. San Francisco’s Cherry Blossom Festival began in 1968.
 kru|Korean American Day|January 13|It marks the arrival of the first large group in Hawaii in 1903.
 phu|Filipino American History Month|October|It recalls Filipino sailors who landed at Morro Bay, California, in 1587.
 inu|Nagar Kirtan|November|Yuba City, California, hosts one of the largest Sikh parades outside India.
@@ -2944,6 +2947,7 @@ ve|Misas de aguinaldo|December|Dawn Mass, once reached on roller skates in Carac
 jm,tt,bb,bs,gy,gd,lc,vc,ag,kn,dm,bz,vi,cu,dr,pr,ht,sr,mq,gp,cw,aw,gar|||Sunday best, and a pew that belongs to your family.
 ke,ug,rw,bi,tz,mw,zm,zw,bw,na,za,ls,sz,ss,km,mu,sc,cv,st,ga,cg,cf,td,ne,bf,ci,gq|||Choirs in uniform, and services that take all morning.
 mx,gt,hn,sv,ni,cr,pa,co,ec,pe,bol,py,cl,ar,uy|||Baptisms, first communions and the feast after.
+jpu|Buddhist churches||Temples took the name “church” during World War II. They still host Obon, mochitsuki and youth basketball teams.
 kru|Korean church||A Sunday service, a full lunch and the news from everyone.
 phu|||Choir, prayer groups and a lot of food after.
 idu|||Many Indonesian churches share a meal after the service.
@@ -2980,7 +2984,6 @@ us|||Hand on heart before the ball game.
 th|||The anthem plays at 8 a.m. and 6 p.m. in public places.
 ph|||Sing with your hand on your chest at the movies.
 kr|Arirang||Every region has its own version.
-jp|||Radio exercise music gets everyone moving.
 za|Nkosi Sikelel’ iAfrika||One anthem in five languages.
 cv|Morna||Songs of sodade, the ache of missing home.
 mx|El Grito|September 15|The president rings the bell and shouts “¡Viva México!”
@@ -3054,7 +3057,6 @@ bt|||Tall white flags stand for the dead.
 np|||Strings cross passes and stupas.
 mn|||Blue scarves flutter on stone piles.
 in|||Ladakh and Sikkim hang flags on roofs and bridges.
-jp|Koinobori||Carp streamers swim for children’s strength.
 us|||Trail camps and backyards borrowed the look.
 bou|||Some homes hang them on porches and in yards.`],["liondance","Custom","mask","The lion dances for luck","Two people, one lion, plenty of drumming.",11,`cn|||Northern lions do acrobatics, and southern lions eat greens.
 tw,sg,my|||Lions leap across tall poles.
@@ -3239,7 +3241,7 @@ uy|Candombe||Three drums and an African heart.
 ke,rw,mw,zm,zw,bw,na,za,ls,sz,km,mu,sc,cv,st,ga,cg,cf,td,ne,ci,gq|||Drums open every celebration.
 eg,ly,tn,dz,ma,mr,eh|||Hand drums and clapping carry every wedding.
 kro,bal,mak,mlg|||Nothing begins until the drum does.
-jpu|Taiko||Groups formed here from the late 1960s, and many began at temples.`],["epic","Custom","book","Long stories that are sung from memory","Some take days, and a few singers know them all.",11,`kg|Manas||Longer than most books ever written.
+jpu|Taiko||Groups formed here from the late 1960s, and many began at Buddhist temples.`],["epic","Custom","book","Long stories that are sung from memory","Some take days, and a few singers know them all.",11,`kg|Manas||Longer than most books ever written.
 mn|||Sung with a horse-head fiddle, and throat singing for two notes at once.
 kz|Aitys||Poets duel with a dombra.
 tj,uz,tm|Gorogly||Heroes ride through the night.
@@ -3894,7 +3896,7 @@ id|Gobak sodor||Cross the lines without being tagged.
 ph|Patintero||Moonlight is best.
 my,sg|Galah panjang||Chalk lines on any road.
 th|Ti chap||A hum replaces the word.
-jp,kr|||Squid game started as a schoolyard drawing.
+kr|||Squid game started as a schoolyard drawing.
 us,ba|||Red Rover, freeze tag and hide-and-go-seek until the streetlights come on.`],["wrestle","Custom","rope","Traditional wrestling","Skill, prayer and respect before the push.",13,`jp|Sumo||Salt first, then thunder.
 kr|Ssireum||Hold the sash and lift.
 mn|Bökh||Winners dance like eagles.
@@ -4022,7 +4024,8 @@ hm|||Same clan? Then you can’t date.
 am|||-ian, -yan, and which city?
 yor,ibo,hau,efi,aka,ewe,gaa,fon,mdk,wol,ser,ful,bam,men,tem,kro,bal,kon,mbu,til,tik,mak,mlg|||Your family name tells people your town and your story.
 jm,tt,bb,bs,gy,gd,lc,vc,ag,kn,dm,bz,vi,cu,dr,pr,ht,sr,mq,gp,cw,aw,gar|||“Who you belong to?” places you in seconds.
-ke,ug,rw,bi,tz,mw,zm,zw,bw,na,za,ls,sz,ss,km,mu,sc,cv,st,ga,cg,cf,td,ne,bf,ci,gq|||Your clan name tells people who you may marry.`],["saturday","Custom","book","Language school on weekends","While friends watch cartoons, you copy characters.",16,`aa|||Some kids go. Plenty never do.
+ke,ug,rw,bi,tz,mw,zm,zw,bw,na,za,ls,sz,ss,km,mu,sc,cv,st,ga,cg,cf,td,ne,bf,ci,gq|||Your clan name tells people who you may marry.
+jpu|“What generation are you?”||Issei, Nisei, Sansei and Yonsei count from the first to arrive. Elders also asked which camp your family was in.`],["saturday","Custom","book","Language school on weekends","While friends watch cartoons, you copy characters.",16,`aa|||Some kids go. Plenty never do.
 am,lb|||Community schools teach the alphabet and dance.
 ba|||Saturday freedom schools taught history and reading.
 cnu|Chinese school|Weekends|Reading, writing and a lot of copied characters.
@@ -4091,7 +4094,7 @@ us|||Little Italy, Greektown, Little Havana and Pilsen.
 fzh|Little Fuzhou||East Broadway in Manhattan and Sunset Park in Brooklyn have large Fuzhounese communities.
 cnu|Chinatown||San Francisco’s is the oldest in the country. New York, Boston, Chicago, Philadelphia and many others have one too.
 twu|||San Gabriel Valley and Flushing have whole blocks of Taiwanese food.
-jpu|Little Tokyo and Japantown||Los Angeles, San Francisco and San Jose still have one.
+jpu|Japantowns||Little Tokyo in Los Angeles, and the Japantowns of San Francisco and San Jose, are the last three left.
 kru|Koreatown||Los Angeles has the largest. Others are in New York, New Jersey, Georgia and Texas.
 vnu|Little Saigon||The one in Orange County, California, is the largest. Houston and San Jose have big ones.
 phu|Little Manila||Stockton had an early one. Los Angeles has Historic Filipinotown, and Daly City has a large community.

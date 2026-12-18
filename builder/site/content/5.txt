@@ -307,7 +307,6 @@ us|||Hand on heart before the ball game.
 th|||The anthem plays at 8 a.m. and 6 p.m. in public places.
 ph|||Sing with your hand on your chest at the movies.
 kr|Arirang||Every region has its own version.
-jp|||Radio exercise music gets everyone moving.
 =merit|C|bowl|Giving is how you grow|Small gifts each day add up.
 th,la|Tak bat||Monks walk at dawn, and people fill their bowls.
 mm|||One of the most generous places in the world, by many surveys.
@@ -357,7 +356,6 @@ bt|||Tall white flags stand for the dead.
 np|||Strings cross passes and stupas.
 mn|||Blue scarves flutter on stone piles.
 in|||Ladakh and Sikkim hang flags on roofs and bridges.
-jp|Koinobori||Carp streamers swim for children's strength.
 us|||Trail camps and backyards borrowed the look.
 
 @Music, dress and craft
@@ -907,7 +905,7 @@ id|Gobak sodor||Cross the lines without being tagged.
 ph|Patintero||Moonlight is best.
 my,sg|Galah panjang||Chalk lines on any road.
 th|Ti chap||A hum replaces the word.
-jp,kr|||Squid game started as a schoolyard drawing.
+kr|||Squid game started as a schoolyard drawing.
 us,ba|||Red Rover, freeze tag and hide-and-go-seek until the streetlights come on.
 =wrestle|C|rope|Two people, one circle|Skill, prayer and respect before the push.
 jp|Sumo||Salt first, then thunder.

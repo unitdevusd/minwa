@@ -1,10 +1,8 @@
 # Softer wording for single American groups. code|id|text. No text = take it out.
 cn|careers|
 kr|careers|
-jp|reuse|
 vn|reuse|
 kr|shoe|
-jp|shoe|
 cn|cutfruit|
 ph|cutfruit|
 in|billfight|

@@ -9,9 +9,6 @@ cn|month|Some families hold a banquet with dyed red eggs.
 cn|teaceremony|Some couples do one before or after a white-dress ceremony.
 tw|potluck|-
 tw|lny|Some families make hot pot at home, and community groups hold banquets.
-jp|gravevisit|-
-jp|luckyfood|Some families eat ozoni, a mochi soup, on New Year’s Day.
-jp|twonames|Some have an American first name and a Japanese middle name.
 kr|env|Kids bow to their elders and get money in return.
 kr|moon|Some churches and cities hold Chuseok festivals.
 kr|opening|Some owners hand out rice cakes to neighbors.

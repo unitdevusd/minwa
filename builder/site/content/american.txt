@@ -34,28 +34,31 @@ merit|||Buddhist volunteer groups show up after fires and floods.
 saturday|||Traditional characters, bopomofo and sometimes Taiwanese Hokkien.
 towns|||San Gabriel Valley and Flushing have whole blocks of Taiwanese food.
 #jp
-dead|Obon|July and August|Buddhist temples hold bon odori in the street, and everyone is welcome to join the circle.
+dead|Obon|July and August|Buddhist temples hold Obon festivals with bon odori, taiko and food booths, and everyone is welcome to join the dancing.
 circledance|Bon odori|Summer|Temples hold practice nights so newcomers can learn the steps.
-doublefold|Mochitsuki|December|Families and temples pound and shape rice for the new year.
-luckyfood|Ozoni|New Year's Day|Soup with mochi, then an open house with trays of food all day.
+sharedwork|Mochitsuki|Late December|Temple members and families gather to steam and pound rice into mochi for the new year.
+luckyfood|Oshogatsu|New Year's Day|Ozoni, a soup with mochi, and a table of lucky dishes. Many families add sushi and Chinese roast pork.
+longnoodles|Toshikoshi soba|New Year's Eve|Buckwheat noodles for a long life, eaten before midnight.
+childday|Girls' Day and Boys' Day|March 3 and May 5|In Hawaii, families still set out dolls for girls and fly carp streamers for boys.
+bouquet|Senbazuru|Weddings|A thousand folded paper cranes wish the couple a long life together. In Hawaii, brides fold one more for luck.
+churchlife|Buddhist churches||Temples took the name "church" during World War II. They still host Obon, mochitsuki and youth basketball teams.
+peoplehood|"What generation are you?"||Issei, Nisei, Sansei and Yonsei count from the first to arrive. Elders also asked which camp your family was in.
+repast|Koden|Funerals|Mourners bring money in a white envelope to help the family. A small thank-you gift is sent back.
+days|Memorial services||Buddhist families hold services on the 49th day, then at one year, three years, seven years and beyond.
+gravevisit||Memorial Day and Obon|Families clean the headstones and leave flowers.
 dayofremembrance|Day of Remembrance|February 19|It marks the 1942 order that sent about 120,000 people of Japanese descent to camps.
 pilgrimage|Camp pilgrimages||Families visit Manzanar, Tule Lake, Minidoka and other sites.
+lights|Toro nagashi|Summer, and Memorial Day in Honolulu|Lanterns are floated for loved ones. Honolulu's Memorial Day floating draws tens of thousands.
 organizations|Kenjinkai||Clubs for people from the same prefecture held picnics and helped in hard times.
 savings|Tanomoshi||Pooled money helped start farms and shops when banks wouldn't lend.
-towns|Little Tokyo and Japantown||Los Angeles, San Francisco and San Jose still have one.
-heritage|Nisei Week|August|A Los Angeles festival that began in 1934.
-starlovers|Tanabata|August|Little Tokyo hangs giant paper streamers.
-drum|Taiko||Groups formed here from the late 1960s, and many began at temples.
+towns|Japantowns||Little Tokyo in Los Angeles, and the Japantowns of San Francisco and San Jose, are the last three left.
+heritage|Nisei Week, Cherry Blossom Festival|August, April|Nisei Week in Los Angeles began in 1934. San Francisco's Cherry Blossom Festival began in 1968.
+starlovers|Tanabata|August|Little Tokyo hangs giant paper streamers during Nisei Week.
+drum|Taiko||Groups formed here from the late 1960s, and many began at Buddhist temples.
 fusion|||Spam musubi, California rolls and teriyaki plates.
-kinterms|Issei, Nisei, Sansei, Yonsei||Each generation counted from the first to arrive has its own name.
-cashgift|Koden|Funerals|Families give money in an envelope and keep a careful list so it can be returned in kind.
 playcards|Hanafuda||A favorite with grandparents, above all in Hawaii.
-twonames|||Many use an American first name and a Japanese middle name.
+twonames|||Some have an American first name and a Japanese middle name.
 saturday|Japanese school|Saturdays|Some schools are over a hundred years old.
-lights|Toro nagashi|August|Lanterns are floated for family and for peace.
-reuse|Mottainai||Grandma washes foil and saves every rubber band.
-shoe|||Slippers by the door and a spot to sit.
-gravevisit||Memorial Day and Obon|Families clean the stones and leave flowers.
 #kr
 lny|Seollal|January or February|Kids bow, elders hand over an envelope, and lunch is rice cake soup.
 env|Sebaetdon|Seollal|A good bow in hanbok is worth more.
