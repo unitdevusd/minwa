@@ -64,7 +64,7 @@ const newId = () => Array.from(crypto.getRandomValues(new Uint8Array(8)), b => b
 const NOTE = 'We can’t reach saved suggestions right now. Try again in a minute.';
 class Base {
   constructor(start) {
-    this.state = { route: 'explore', id: 'dead', tp: '', n: 40, q: '', f: 'All', tags: [], open: '', off: {}, a: '', b: '', done: false, msg: '', kind: 'Custom', pic: 'candle', name: '', how: '', who: '', cq: '', scope: '', part: '', src: '', err: '', tab: 'Waiting', ask: 0, find: {}, link: {}, busy: false, last: null, redo: '', note: '', wipe: false, rep: '', repOpen: false, repWho: '', repFor: '', repErr: '', ...start, ...tidy(location.hash) };
+    this.state = { route: 'explore', id: 'dead', tp: '', n: 40, q: '', f: 'All', tags: [], open: '', off: {}, a: '', b: '', done: false, msg: '', kind: 'Custom', pic: 'candle', name: '', how: '', who: '', cq: '', scope: '', part: '', src: '', err: '', tab: 'Waiting', ask: 0, find: {}, link: {}, busy: false, last: null, redo: '', note: '', wipe: false, rep: '', repOpen: false, repFor: '', repErr: '', ...start, ...tidy(location.hash) };
     this.docs = {}; this.ok = []; this.me = null; this.admin = false; this.db = null; this.ready = false;
   }
   setState(o) { Object.assign(this.state, o); this.draw(); window.claude?.hot?.snapshot?.(() => ({ ...this.state, busy: false })); }
@@ -83,7 +83,7 @@ class Base {
     return out.sort((x, y) => y.at - x.at);
   }
   hasMine() { const d = this.docs[this.me]; return !!d && (Object.keys(d.items || {}).length + Object.keys(d.reports || {}).length) > 0; }
-  reports() { const out = []; for (const uid in this.docs) for (const [id, x] of Object.entries(this.docs[uid].reports || {})) if (x && !x.done) out.push({ id, uid, page: str(x.page, 60), name: str(x.name, 80), who: str(x.who, 80), note: str(x.note, 400), at: +x.at || 0 }); return out.sort((x, y) => y.at - x.at); }
+  reports() { const out = []; for (const uid in this.docs) for (const [id, x] of Object.entries(this.docs[uid].reports || {})) if (x && !x.done) out.push({ id, uid, page: str(x.page, 60), name: str(x.name, 80), note: str(x.note, 400), at: +x.at || 0 }); return out.sort((x, y) => y.at - x.at); }
   mineRef() { return this.db && this.me ? this.db.doc('sug/' + this.me) : null; }
   why(e) { return !this.db || !this.me ? 'You need to be signed in to Claude to send this.' : e && e.code === 'invalid_argument' ? 'For now, Minwa only takes suggestions from people the owner has invited to edit.' : 'It didn’t send. Check your connection and try again.'; }
   async putMine(o) { const ref = this.mineRef(); if (!ref) throw {}; const now = await ref.get(); return now.exists ? ref.update(o) : ref.set(o); }
@@ -95,9 +95,9 @@ class Base {
     try { await this.putMine({ items: { [id]: { ...g, st: 'Waiting', why: '', at: Date.now() } } }); this.setState({ busy: false, last: g, redo: '', name: '', how: '', who: '', cq: '', scope: '', part: '', src: '', kind: 'Custom', pic: 'candle' }); this.go('sent'); }
     catch (e) { this.setState({ busy: false, err: this.why(e) }); }
   }
-  async report(page, who) {
+  async report(page) {
     const note = this.state.rep.trim(); if (!note) return this.setState({ repErr: 'Say what’s wrong first.' }); if (this.state.busy) return; this.setState({ busy: true });
-    try { await this.putMine({ reports: { [newId()]: { page: page.id, name: page.name, who: who || '', note, at: Date.now(), done: false } } }); this.setState({ busy: false, repOpen: false, repWho: '', repFor: page.id + '|' + (who || ''), rep: '' }); }
+    try { await this.putMine({ reports: { [newId()]: { page: page.id, name: page.name, note, at: Date.now(), done: false } } }); this.setState({ busy: false, repOpen: false, fixOpen: false, repFor: page.id, rep: '' }); }
     catch (e) { this.setState({ busy: false, repErr: this.why(e) }); }
   }
   async act(f) { if (this.state.busy) return; this.setState({ busy: true, note: '' }); try { await f(); this.setState({ busy: false, ask: 0 }); } catch (e) { this.setState({ busy: false, note: 'That didn’t save. Try again.' }); } }
