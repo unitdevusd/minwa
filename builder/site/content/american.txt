@@ -37,7 +37,7 @@ towns|||San Gabriel Valley and Flushing have whole blocks of Taiwanese food.
 dead|Obon|July and August|Buddhist temples hold Obon festivals with bon odori, taiko and food booths, and everyone is welcome to join the dancing.
 circledance|Bon odori|Summer|Temples hold practice nights so newcomers can learn the steps.
 sharedwork|Mochitsuki|Late December|Temple members and families gather to steam and pound rice into mochi for the new year.
-luckyfood|Oshogatsu|New Year's Day|Next to the ozoni, many families set out sushi, Chinese roast pork and other local favorites.
+luckyfood|Oshogatsu|New Year's Day|Ozoni and lucky dishes come from Japan. The Japanese American part is adding sushi and Chinese roast pork to the table.
 longnoodles|Toshikoshi soba|New Year's Eve|Buckwheat noodles for a long life, eaten before midnight.
 childday|Girls' Day and Boys' Day|March 3 and May 5|In Hawaii, families still set out dolls for girls and fly carp streamers for boys.
 bouquet|Senbazuru|Weddings|A thousand folded paper cranes wish the couple a long life together. In Hawaii, brides fold one more for luck.
@@ -48,7 +48,7 @@ days|Memorial services||Buddhist families hold services on the 49th day, then at
 gravevisit||Memorial Day and Obon|Families clean the headstones and leave flowers.
 dayofremembrance|Day of Remembrance|February 19|It marks the 1942 order that sent about 120,000 people of Japanese descent to camps.
 pilgrimage|Camp pilgrimages||Families visit Manzanar, Tule Lake, Minidoka and other sites.
-lights|Toro nagashi|Summer, and Memorial Day in Honolulu|Lanterns are floated for loved ones. Honolulu's Memorial Day floating draws tens of thousands.
+lights|Toro nagashi|Summer, and Memorial Day in Honolulu|Lantern floating comes from Japan. The Japanese American part is holding it on Memorial Day, and Honolulu's draws tens of thousands.
 organizations|Kenjinkai||Clubs for people from the same prefecture held picnics and helped in hard times.
 savings|Tanomoshi||Pooled money helped start farms and shops when banks wouldn't lend.
 towns|Japantowns||Little Tokyo in Los Angeles, and the Japantowns of San Francisco and San Jose, are the last three left.
@@ -83,7 +83,7 @@ nationaldress|Hanbok||Worn at first birthdays, weddings and Seollal.
 careers|||Hagwon after school, and orchestra on Saturday.
 shoe|||The garage door is full of sandals.
 #vn
-lny|Tết|January or February|Little Saigon fills with flower markets, firecrackers and áo dài.
+lny|Tết|January or February|Tết comes from Vietnam. The Vietnamese American part is Little Saigon's street fairs and parades, with flower markets and áo dài.
 env|Lì xì|Tết|Kids give a wish for long life first, then get the envelope.
 firstfoot|Xông đất|Tết morning|Someone with good luck is asked to walk in first.
 altar|Bàn thờ||A shelf with photos, fruit and incense, in almost any size of home.
@@ -138,7 +138,7 @@ circledance|Garba|Navratri, in the fall|Thousands dance in expo halls in New Jer
 raksha|||Rakhis are mailed across states.
 merit|Langar||Gurdwaras serve free meals to anyone who walks in.
 towns|Little India||Edison and Jersey City, New Jersey, Devon Avenue in Chicago and Jackson Heights in Queens.
-procession|Baraat||A horse, a dhol and a hotel driveway.
+procession|Baraat||The baraat comes from India. The Indian American part is the horse and dhol arriving in a hotel driveway.
 henna|Mehndi||The night before, with snacks and cousins' dances.
 sacredfire|Saat pheras||Planners ask the fire marshal about the flame.
 freedom|India Day Parade|August|New York's fills Madison Avenue each year.
@@ -287,7 +287,7 @@ prayerflags|||Strung across porches, yards and fire escapes.
 heritage|Lhakar|Wednesdays|Some speak, dress and eat Tibetan on this day.
 #ir
 nowruz|Nowruz|Around March 20|A haft-sin table at home, at school and in the office.
-firejump|Chaharshanbe Suri|Tuesday night before Nowruz|Beach fire pits in Southern California fill up.
+firejump|Chaharshanbe Suri|Tuesday night before Nowruz|Jumping over fire comes from Iran. The Iranian American part is gathering at beach fire pits in Southern California.
 picnic|Sizdah Bedar|13th day of the new year|Families take over whole parks.
 solstice|Yalda|December 20 or 21|Pomegranates, Hafez and staying up late.
 towns|Tehrangeles||Westwood, Los Angeles, has Persian bookstores and ice cream.

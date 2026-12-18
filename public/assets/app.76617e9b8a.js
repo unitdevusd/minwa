@@ -187,7 +187,7 @@ bjg|Temple fairs||Parks hold fairs with snacks, crafts and shows.
 cnu|Chinese New Year parade|January or February|San Francisco’s parade goes back to the 1800s. Its golden dragon needs a huge crew.
 twu||January or February|Some families make hot pot at home, and community groups hold banquets.
 kru|Seollal|January or February|Some families bow to elders and eat rice cake soup.
-vnu|Tết|January or February|Little Saigon fills with flower markets, firecrackers and áo dài.
+vnu|Tết|January or February|Tết comes from Vietnam. The Vietnamese American part is Little Saigon’s street fairs and parades, with flower markets and áo dài.
 hmu|Hmong New Year|November and December|Fresno and St. Paul host some of the largest, with ball tossing and dress shows.
 sgu|Lohei|Lunar New Year|The salad is tossed as high as it can go.
 mnu|Tsagaan Sar|January or February|Some community groups hold Tsagaan Sar gatherings.
@@ -280,7 +280,7 @@ uy|Ñoquis|29th of each month|A coin goes under the plate.
 hk|Poon choi|New Year|Layers of meat and seafood are packed into one big basin and shared.
 sha|Eight treasure rice|New Year|Sweet sticky rice with dried fruit ends the New Year meal.
 mx,gt,hn,sv,ni,cr,pa,co,ve,ec,bol,py|Twelve grapes|December 31|One wish for every stroke of midnight.
-jpu|Oshogatsu|New Year’s Day|Next to the ozoni, many families set out sushi, Chinese roast pork and other local favorites.`],["midnight","Custom","fire","Loud noise at midnight on New Year’s","Bangs, bells and shouts at midnight scare off bad spirits and wake up good luck.",0,`cn|||Firecrackers come from a tale about scaring off a beast called Nian.
+jpu|Oshogatsu|New Year’s Day|Ozoni and lucky dishes come from Japan. The Japanese American part is adding sushi and Chinese roast pork to the table.`],["midnight","Custom","fire","Loud noise at midnight on New Year’s","Bangs, bells and shouts at midnight scare off bad spirits and wake up good luck.",0,`cn|||Firecrackers come from a tale about scaring off a beast called Nian.
 tw|||Strings of firecrackers open the year and new shops.
 jp|Joya no Kane|December 31|Temple bells ring 108 times, once for each worldly desire.
 ph|||Families bang pots, blow horns and jump at midnight to grow taller.
@@ -345,7 +345,7 @@ jp|||Some temple festivals include walking across hot coals.
 es|San Juan|June 23|Jump the bonfire, then run into the sea.
 sv|Bolas de fuego|August 31|Teams throw fireballs in Nejapa.
 py|San Juan ára|June 24|Walk on coals, climb the greased pole, chase the burning ball.
-iru|Chaharshanbe Suri|Tuesday night before Nowruz|Beach fire pits in Southern California fill up.`],["picnic","Custom","tree","Families picnic outside to welcome spring","Staying indoors on this day is a bad idea, or at least a waste.",0,`ir|Sizdah Bedar|13th day of Nowruz|Families picnic and throw sprouted greens into running water.
+iru|Chaharshanbe Suri|Tuesday night before Nowruz|Jumping over fire comes from Iran. The Iranian American part is gathering at beach fire pits in Southern California.`],["picnic","Custom","tree","Families picnic outside to welcome spring","Staying indoors on this day is a bad idea, or at least a waste.",0,`ir|Sizdah Bedar|13th day of Nowruz|Families picnic and throw sprouted greens into running water.
 af|Sizdah Bedar|13th day of Nawroz|People spend the day in gardens and fields.
 jp|Hanami|March to May|Friends and coworkers eat under cherry blossoms.
 kr|Beotkkot|March and April|Towns hold cherry blossom festivals.
@@ -384,7 +384,7 @@ th|Yok nam cha||Thai Chinese couples serve tea to elders.
 id|Teapai||Chinese Indonesian couples serve tea before the reception.
 aa|||Some Chinese and Vietnamese American couples add one to a white-dress wedding.
 yue|||The couple serve tea to their elders and get red envelopes back.
-cnu||Wedding day|Some couples do one before or after a white-dress ceremony.
+cnu||Wedding day|The tea ceremony comes from China. The Chinese American part is fitting it in before or after a white-dress wedding.
 vnu|Đám hỏi||Some families still hold an engagement ceremony with trays of gifts.`],["reddress","Custom","dress","The bride wears red","Red means joy, luck and new life, so white waits its turn.",1,`cn|Qipao, qun kwa||Gold dragons and phoenixes are stitched on the cloth.
 tw,sg|||Many brides change into red for the tea ceremony.
 vn|Áo dài||A red áo dài is often worn with a round headpiece.
@@ -462,7 +462,7 @@ ba|Second line||In New Orleans, a brass band leads guests with umbrellas and han
 aa|||Common at Indian American weddings, often outside a hotel.
 eg|Zaffa||Drums, horns and a belly dancer lead the couple in.
 ly|||Cars, drums and singing follow the bride.
-inu|Baraat||A horse, a dhol and a hotel driveway.`],["ululate","Custom","hello","Women make a high, trilling call to celebrate","It’s called ululating. You’ll hear it at weddings and when there’s good news.",1,`lb,sy,jo,ps|Zaghareet||Older women often sing a rhyme before the call.
+inu|Baraat||The baraat comes from India. The Indian American part is the horse and dhol arriving in a hotel driveway.`],["ululate","Custom","hello","Women make a high, trilling call to celebrate","It’s called ululating. You’ll hear it at weddings and when there’s good news.",1,`lb,sy,jo,ps|Zaghareet||Older women often sing a rhyme before the call.
 iq|Halahil||The call starts as soon as the bride appears.
 ye,om,ae,sa,kw,qa,bh|||It is heard at weddings and births.
 il|Kululu||Mizrahi families call out at weddings and bar mitzvahs.
@@ -2585,7 +2585,7 @@ mu|Divali|October or November|Clay lamps in every window, and sweets for neighbo
 es|||Towns compete for the brightest Christmas streets.
 sv|Día de los Farolitos|September 7|Towns glow with paper lanterns.
 co|Día de las Velitas|December 7|Candles line every sidewalk.
-jpu|Toro nagashi|Summer, and Memorial Day in Honolulu|Lanterns are floated for loved ones. Honolulu’s Memorial Day floating draws tens of thousands.
+jpu|Toro nagashi|Summer, and Memorial Day in Honolulu|Lantern floating comes from Japan. The Japanese American part is holding it on Memorial Day, and Honolulu’s draws tens of thousands.
 phu|Parol|December|Star lanterns hang in windows, and some towns hold lantern parades.
 inu|Diwali|October or November|Temples, schools and city squares hold celebrations, and many homes light up for days.
 npu|Tihar|October or November|Groups go house to house singing deusi bhailo.
