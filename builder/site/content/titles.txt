@@ -21,7 +21,7 @@ tooth|A party for the baby's first tooth|
 losttooth|What to do with a lost baby tooth|
 haircut|The baby's first haircut is a ceremony|
 firststeps|A ceremony for the baby's first steps|
-nopraise|Keeping a baby safe from praise|Praise is thought to draw envy or bad luck. So people add a protective word or charm, or call the baby something plain.
+nopraise|Praising a baby can bring it bad luck|Many believe a compliment can draw envy or evil spirits to a baby. So people add a blessing after praising, use a charm, or give the baby a plain nickname.
 babyname|How a baby gets its name|
 birthdaysoup|A special food for birthdays|
 sixty|A big celebration at age 60|In the Asian zodiac, the cycle starts over at sixty, so it's like being born again.

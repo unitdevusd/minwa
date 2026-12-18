@@ -671,7 +671,7 @@ cu,dr,pr|La cuarentena||Forty days of soup, rest and warm feet.
 et,er,so,dj|||Forty days of rest, porridge and visitors.
 ke,ug,rw,bi,tz,mw,zm,zw,bw,na,za,ls,sz,ss,km,mu,sc,cv,st,ga,cg,cf,td,ne,bf,ci,gq|||A new mother is bathed, fed and kept at home.
 gaa,ser,ful,bam,tem,kro,bal,kon,mbu,tik|||A new mother is bathed, fed and kept from work.
-mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|La cuarentena||Forty days with soup, a covered back and no chores.`],["nopraise","Belief","baby","Keeping a baby safe from praise","Praise is thought to draw envy or bad luck. So people add a protective word or charm, or call the baby something plain.",2,`th|||Elders may call a baby “ugly” so spirits lose interest.
+mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|La cuarentena||Forty days with soup, a covered back and no chores.`],["nopraise","Belief","baby","Praising a baby can bring it bad luck","Many believe a compliment can draw envy or evil spirits to a baby. So people add a blessing after praising, use a charm, or give the baby a plain nickname.",2,`th|||Elders may call a baby “ugly” so spirits lose interest.
 vn|||Babies once got ugly nicknames for safety.
 cn|||Humble nicknames such as “Dog’s leftovers” kept bad luck away.
 ph|Pwera usog||People say “pwera usog” after praising a child, or dab on a little saliva.
