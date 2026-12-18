@@ -282,6 +282,11 @@ ps|guesttea|||Sweet tea with sage or mint.
 ps|books|||Bread and holy books are picked up, kissed and placed high.
 ps|firstcustomer|Istiftah||The first sale of the day brings a blessing.
 ps|reuse|||Old dresses give their embroidery to new ones.
+ps|harvest|Olive harvest|October|Whole families go out to pick olives together, then share the first fresh oil.
+ps|days|Arbaeen||Family and neighbors gather for three days of mourning, and again on the fortieth day.
+ps|chess|Tawla||Backgammon games clatter in cafés and on doorsteps.
+ps|tiles|||Friends play dominoes for hours at the café.
+ps|dayofremembrance|Nakba Day|May 15|Families remember the villages they left in 1948, often holding up old house keys.
 ps,lb,jo|calligraphy|||Verses and poems hang on the wall.
 ps,lb,jo|drum|Tableh||A hand drum turns any gathering into a party.
 ps,lb,jo,sy|dream|||Tell a good dream only to someone who loves you.

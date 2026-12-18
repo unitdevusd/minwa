@@ -855,6 +855,7 @@ tl|Kore metan|One year|Black clothes come off in a ceremony.
 hm|||A funeral may last several days and nights, with the qeej pipes guiding the soul.
 mv|||Prayers are held on set days after a death.
 tm|||Meals are given on the third, seventh and fortieth days.
+ps|Arbaeen||Family and neighbors gather for three days of mourning, and again on the fortieth day.
 jm|Nine-night||On the last night a table is set for the spirit, and nobody eats before midnight.
 tt,gd,dm,gy,ag,bz,lc,vc|Nine-night||Prayers, coffee, rum and singing until morning.
 ht|Dènye priyè||Nine nights of prayer end with the last prayer.
@@ -2534,6 +2535,7 @@ am||August|Grapes are blessed in church before anyone eats them.
 pk|Baisakhi|April|Wheat harvest fairs fill Punjab.
 bt|Thrue Bab|September|A blessed rainy day marks the end of the monsoon.
 aa|||Turkey, football and family. Some tables add rice or egg rolls.
+ps|Olive harvest|October|Whole families go out to pick olives together, then share the first fresh oil.
 ibo|Iri ji|August|No one eats new yam before the elder offers it.
 aka|Odwira||New yams, cleansing and a royal parade.
 gaa|Homowo|August|“Hooting at hunger”, with kpokpoi sprinkled for the ancestors.
@@ -2854,6 +2856,7 @@ tw|||February 28 honors those killed in 1947.
 kh||May 20|Victims of the Khmer Rouge are remembered.
 bd||February 21|Barefoot crowds bring flowers for the language martyrs.
 jp||August|Bells ring in Hiroshima and Nagasaki.
+ps|Nakba Day|May 15|Families remember the villages they left in 1948, often holding up old house keys.
 rw|Kwibuka|April 7|One hundred days honor those killed in the 1994 genocide.
 cnu|Exclusion Act anniversary|May 6|Some groups mark the 1882 law that barred most Chinese workers for decades.
 jpu|Day of Remembrance|February 19|It marks the 1942 order that sent about 120,000 people of Japanese descent to camps.
@@ -3840,6 +3843,7 @@ us|||Dominoes in Texas, and mahjong clubs.
 aa|||Some families play mahjong on holidays.
 bh,ye,sa|||Dominoes slap the table at the coffeehouse.
 il|Rummikub||The tile game was created by an Israeli family.
+ps|||Friends play dominoes for hours at the café.
 jm,tt,bb,bs,gy,gd,lc,vc,ag,kn,dm,bz,vi,cu,dr,pr,ht,sr,mq,gp,cw,aw,gar|Dominoes||Slammed, never placed.
 eg,ly,tn,dz,ma,mr,eh,sd|||Dominoes clack in the café until late.
 mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|Dominó||Four friends, a small table and big claims.
@@ -3864,6 +3868,7 @@ mn|Shatar||Camels stand in for bishops.
 bo|Mig mang||Go on a bigger board.
 pk,bd,np,lk|Ludo, carrom||Played on every porch.
 il|||Parks and clubs are full of players.
+ps|Tawla||Backgammon games clatter in cafés and on doorsteps.
 mlg|Fanorona||A board game found across the island.`],["yut","Custom","game","Holiday games","Sticks, dice and a lot of shouting.",13,`kr|Yunnori||Four sticks decide pig, dog, sheep, cow or horse.
 jp|Sugoroku, hanetsuki||Lose a point, get ink on your face.
 vn|Bầu cua||Bet on the gourd, crab, shrimp or fish.
