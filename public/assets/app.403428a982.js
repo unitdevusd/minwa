@@ -3129,7 +3129,7 @@ in|Garba||Nine nights of clapping circles.
 af|Attan||Faster and faster until hair flies.
 ph|Cañao||Highland families circle to gongs.
 tl|Tebe||Feet stamp and arms link.
-ba|Ring shout||Enslaved people prayed in a moving circle. Now it’s the soul train line, too.
+ba|Ring shout, cypher||Enslaved people prayed in a moving circle. Today breakers and other street dancers form a cypher, a ring where they take turns dancing in the middle.
 us|||Square dance, and the hokey pokey.
 sa,ae,kw,qa,om|Sword dances||Men stand in rows, chant poetry and move with swords or canes.
 ye|Bara’||Men dance in step with curved daggers.
