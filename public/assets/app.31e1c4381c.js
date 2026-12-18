@@ -52,8 +52,8 @@ am|Char achk||A blue eye charm is pinned on babies or hung at home.
 ge|Avi tvali||Eye beads are common gifts for a new baby.
 uz,tj|Koz / Chashm||Beads and small charms are sewn on children’s clothes.
 kz,kg,tm|Köz||Beads or owl feathers may be fixed to a child’s hat or cradle.
-sy,lb,jo,ps,iq|Al-ayn||A blue bead or an open hand charm hangs by the door.
-il|Ayin hara||People say “bli ayin hara” after good news, or hang a hamsa.
+sy,lb,jo,ps,iq|Al-ayn||People worry that envy can bring bad luck, so a blue eye bead or a hand-shaped charm hangs by the door to block it.
+il|Ayin hara||After sharing good news, people add “bli ayin hara,” meaning “without the evil eye,” so no one’s envy spoils it.
 sa,ae,qa,kw,bh,om,ye|Al-ayn||People say “mashallah” when they praise something, so no envy sticks.
 cy|Mati||Olive leaves are burned and passed over someone who feels its effects.
 mn|||Compliments on a baby are played down so nothing bad takes notice.
@@ -2145,7 +2145,7 @@ ir,iq,sy|||Prayers kept in small silver cases.
 uz,tj,tm|Tumar||Triangular pendants sewn to clothes.
 hm|||Silver locks and necklaces keep the soul in place.
 bo,bt,np,mn|||Amulet boxes and blessed cords.
-il|Hamsa||A hand, often with an eye.
+il|Hamsa||A charm shaped like an open hand, often with an eye in the palm. It’s hung at home or worn as a necklace to keep bad luck away.
 kh,la|||Blessed strings, tiger teeth and sacred tattoos.
 ge,am|||A cross, worn from baptism.
 lk|Yantra, suraya||Metal cases with blessed writing.
@@ -2153,7 +2153,7 @@ us|||A rabbit’s foot, horseshoe or lucky socks.
 ba|||A mojo hand, dime anklet or a piece of red flannel in older Southern tradition.
 mv|Fanditha||Written charms are asked for health, love and safe fishing.
 cy|||Crosses and blue beads are pinned on babies.
-ps|Khamsa||An open hand is worn or hung for protection.
+ps|Khamsa||A charm shaped like an open hand, often blue. It’s worn as a necklace or hung at home to keep bad luck away.
 lb,jo|||A blue bead is pinned near the baby’s heart.
 az|||Blue beads and wild rue.
 mm|||Tattoos and small charms guard the wearer.
@@ -3118,7 +3118,7 @@ tr|Halay, horon||Pinkies linked, handkerchief in front.
 am|Kochari||Locked arms and a steady bounce.
 az|Yallı||One of the oldest dances in the region.
 ge|Perkhuli||Some circles stack a second row on their shoulders.
-il|Hora||The couple gets lifted on chairs.
+il|Hora||At Jewish weddings, guests lift the bride and groom up on chairs and dance in a circle around them.
 cy|||Circles at weddings and village squares.
 kr|Ganggangsullae||Women hold hands under the full moon.
 jp|Bon odori||Circle the drum tower in yukata.

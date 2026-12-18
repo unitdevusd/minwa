@@ -275,7 +275,7 @@ il|nationaldress|||No single outfit, but embroidered Yemenite and Ethiopian clot
 il|playcards|Taki||A card game many children know.
 il|mirrors|||Mirrors are covered during the week of mourning.
 ps,jo,lb,sy|cureall|||Sage, thyme or mint tea for any stomach.
-ps|amulet|Khamsa||An open hand is worn or hung for protection.
+ps|amulet|Khamsa||A charm shaped like an open hand, often blue. It’s worn as a necklace or hung at home to keep bad luck away.
 ps|elders|||Extended families often build one floor at a time.
 ps|smoke|||Incense is passed over guests and newborns.
 ps|guesttea|||Sweet tea with sage or mint.
