@@ -3,7 +3,7 @@
   "name": "minwa",
   "main": "worker/index.js",
   "compatibility_date": "2026-06-01",
-  "keep_vars": true,
+  "keep_vars": true, // keeps GOOGLE_CLIENT_SECRET, which is set in the Cloudflare dashboard
   "preview_urls": false,
   // The site's own address. www.minwa.org is sent to minwa.org by the worker.
   "routes": [{ "pattern": "minwa.org", "custom_domain": true }, { "pattern": "www.minwa.org", "custom_domain": true }],
@@ -12,5 +12,5 @@
   // Cloudflare creates this database on the first deploy.
   "d1_databases": [{ "binding": "DB", "database_name": "minwa" }],
   // Who can approve and decline. Separate more than one with commas.
-  "vars": { "ADMIN_EMAILS": "waitheguy@gmail.com" }
+  "vars": { "ADMIN_EMAILS": "waitheguy@gmail.com", "GOOGLE_CLIENT_ID": "1021126268793-nrv30or87turmghi9vqq0nksjcjqd1v1.apps.googleusercontent.com" }
 }

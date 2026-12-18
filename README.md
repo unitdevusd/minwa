@@ -15,7 +15,7 @@ People can browse straight away. Every later push to `main` goes live by itself.
 1. At console.cloud.google.com, create a project and fill in the OAuth consent screen (Google Auth Platform). Choose External, then publish the app so anyone can sign in.
 2. Create a client: type Web application, with this redirect address:
    `https://minwa.YOUR-NAME.workers.dev/api/callback`
-3. In Cloudflare, open the minwa Worker, then Settings > Variables and Secrets. Add two secrets: `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET`. Never put them in this repository.
+3. In Cloudflare, open the minwa Worker, then Settings > Variables and Secrets. Add the secret `GOOGLE_CLIENT_SECRET`. The client ID is already in `wrangler.jsonc`. Never put them in this repository.
 
 With your own domain: add it to the Worker under Settings > Domains & Routes, and add `https://YOUR-DOMAIN/api/callback` to the Google client.
 
