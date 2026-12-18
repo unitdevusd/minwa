@@ -4,9 +4,10 @@ from content import DATA,G,FA,ICX
 from codes import CODE
 DATA['CODE']=CODE
 FLG=json.load(open('flags.json'))
-def DBL(): # both flags side by side for each Asian American community
+def DBL(): # the US flag in front (American first), the heritage flag peeking out behind it, for each hyphenated American culture
     us=FLG['order'].index('us')
-    return ''.join('<symbol id="PREd%d" viewBox="0 0 124 40"><path fill="#fff" d="M0 0h124v40H0z"/><use href="#PREf%d" width="60" height="40"/><use href="#PREf%d" x="64" width="60" height="40"/></symbol>'%(FLG['order'].index(c),FLG['order'].index(c),us) for c in DATA['U'])+''.join('<symbol id="PREv%d" viewBox="0 0 60 84"><path fill="#fff" d="M0 0h60v84H0z"/><use href="#PREf%d" width="60" height="40"/><use href="#PREf%d" y="44" width="60" height="40"/></symbol>'%(FLG['order'].index(c),FLG['order'].index(c),us) for c in DATA['U'])
+    one=lambda k,c: '<symbol id="PRE%s%d" viewBox="0 0 88 56"><use href="#PREf%d" x="28" width="60" height="40"/><rect x="28" y="0" width="60" height="40" fill="none" stroke="#1D2024" stroke-opacity=".3" stroke-width="1" vector-effect="non-scaling-stroke"/><use href="#PREf%d" y="16" width="60" height="40"/><rect x="0" y="16" width="60" height="40" fill="none" stroke="#1D2024" stroke-width="1.2" vector-effect="non-scaling-stroke"/></symbol>'%(k,FLG['order'].index(c),FLG['order'].index(c),us)
+    return ''.join(one('d',c)+one('v',c) for c in DATA['U'])
 src=open('../app.py').read().split("if __name__=='__main__':")[0]
 def r(o,n,c=1):
     global src
@@ -30,7 +31,7 @@ r("+nb('toReview","+IF('isAdmin',nb('toReview")
 j=src.index("+IF('isAdmin',nb('toReview"); k=src.index(")",j+len("+IF('isAdmin',nb(")); src=src[:k+1]+")"+src[k+1:]
 r("width: 390px; height: %dpx; box-sizing","width: 100%; height: 100dvh; box-sizing"); r("overflow: hidden\">\\n'%H0+sym","overflow: hidden\">\\n'+sym")
 r("min-height: %dpx; font-family: \\'Public","min-height: 100dvh; font-family: \\'Public"); r("sans-serif\">\\n'%H0+sym+hdr","sans-serif\">\\n'+sym+hdr")
-r("width=\"%d\" height=\"%d\" viewBox=\"0 0 60 40\" style=\"display: block;","viewBox=\"{{%s.vb}}\" style=\"height: %dpx; width: auto; display: block;"); r("%(w,round(w*2/3),v,v)","%(v,round(w*2/3),v,v)")
+r("width=\"%d\" height=\"%d\" viewBox=\"0 0 60 40\" style=\"display: block;","viewBox=\"{{%s.vb}}\" style=\"height: %dpx; width: auto; display: block;"); r("outline: 1px solid #C7CBD1; border-radius: 2px\"><use href=\"{{%s.flag}}\">","outline: {{%s.ol}}; border-radius: 2px\"><use href=\"{{%s.flag}}\">"); r("%(w,round(w*2/3),v,v)","%(v,round(w*2/3),v,v,v)")
 r("Source: {{r.src}}</div>')+","Source: {{r.src}}</div>')+IF('r.hasKept','<div style=\"font-size: 14px; line-height: 19px; color: #50555D\">{{r.kept}}</div>')+")
 r("+FG('r',fw)+","+PF('r',fw).replace('height: %dpx; width: auto'%round(fw*2/3),'width: %dpx; height: auto; align-self: flex-start'%fw)+")
 r('<span style="padding-left: 6px">{{p.label}}','<span style="padding-left: 6px; text-align: left">{{p.label}}')
@@ -129,7 +130,7 @@ if (!t) all.push({ id: 's' + g.id, kind: g.kind, pic: g.pic, name: g.name, intro
 if (!C.some(c => c.a === g.who)) C.push({ a: g.who, p: g.who, k: [] }); });
 """+L[b:]
 l("const type = (k, e) => ev => up({ [k]: ev.target.value,","const MAX = { name: 80, how: 400, part: 60, src: 200, cq: 40, rep: 400 };\nconst type = (k, e) => ev => up({ [k]: ev.target.value.slice(0, MAX[k] || 80),")
-l("rows: mine.map(n => ({ ...tag(n), title: tag(n).p + (cur.e[n][0] ? ': ' + cur.e[n][0] : ''), when: cur.e[n][1], hasWhen: !!cur.e[n][1], how: cur.e[n][2], src: cur.e[n][3] || '', hasSrc: !!cur.e[n][3] }))","rows: [...mine.filter(n => !/ American$/.test(n) || !mine.includes(n.replace(/ American$/, ''))).flatMap(n => mine.includes(us(n)) ? [n, us(n)] : [n]).map(n => [n, cur.e[n]]), ...(cur.x || [])].map(([n, v]) => ({ ...tag(n), title: tag(n).p + (v[0] ? ': ' + v[0] : ''), when: v[1], hasWhen: !!v[1], how: v[2], src: v[3] || '', hasSrc: !!v[3], kept: CAR(cur, us(n)) ? '' : '', hasKept: false })).map(x => x.vb === VB ? x : { ...x, vb: '0 0 60 84', flag: x.flag.replace(/d(\\d+)$/, 'v$1') })")
+l("rows: mine.map(n => ({ ...tag(n), title: tag(n).p + (cur.e[n][0] ? ': ' + cur.e[n][0] : ''), when: cur.e[n][1], hasWhen: !!cur.e[n][1], how: cur.e[n][2], src: cur.e[n][3] || '', hasSrc: !!cur.e[n][3] }))","rows: [...mine.filter(n => !/ American$/.test(n) || !mine.includes(n.replace(/ American$/, ''))).flatMap(n => mine.includes(us(n)) ? [n, us(n)] : [n]).map(n => [n, cur.e[n]]), ...(cur.x || [])].map(([n, v]) => ({ ...tag(n), title: tag(n).p + (v[0] ? ': ' + v[0] : ''), when: v[1], hasWhen: !!v[1], how: v[2], src: v[3] || '', hasSrc: !!v[3], kept: CAR(cur, us(n)) ? '' : '', hasKept: false })).map(x => x.vb === VB ? x : { ...x, vb: '0 0 88 56', flag: x.flag.replace(/d(\\d+)$/, 'v$1') })")
 a=L.index("const save = () =>"); b=L.index("const prev = {"); L=L[:a]+"""const whoNow = s.who || (find(cq) ? find(cq).a : cq.length > 2 ? cap : '');
 const send = () => { if (s.busy) return; const err = !s.name.trim() ? 'Say what it is first.' : !s.how.trim() ? 'Add a line on what happens.' : !whoNow ? 'Add the culture that does it.' : !s.scope ? 'Choose the whole country, or a tribe or region.' : s.scope === 'part' && !s.part.trim() ? 'Say which tribe or region.' : '';
 if (err) return up({ err }); this.submit({ kind: s.kind, pic: s.pic, name: s.name.trim(), how: s.how.trim(), who: whoNow, scope: s.scope, part: s.scope === 'part' ? s.part.trim() : '', src: s.src.trim() }); };
@@ -178,7 +179,7 @@ l("mine = Object.keys(cur.e);","mine = ownN(cur);")
 l("w: Object.keys(c.e).filter(n => mine.includes(n))","w: ownN(c).filter(n => mine.includes(n))")
 l("g.who === 'Asian American' ? 'whole community'","/ American$/.test(g.who) ? 'whole community'")
 l("s.who === 'Asian American' ? 'Whole community'","/ American$/.test(s.who) ? 'Whole community'")
-a=L.index("const tag = n =>"); b=L.index("\n",a); L=L[:a]+"""const VB = '0 0 60 40', tag = n => { const c = C.find(x => x.a === n) || { a: n, p: n }, h = n.replace(/ American$/, ''), d = h !== n && n !== 'Asian American' && fi(n) < 0 && fi(h) >= 0; return { a: c.a, p: c.p, vb: d ? '0 0 124 40' : VB, flag: '#' + P + (d ? 'd' + fi(h) : fi(n) < 0 ? 'blank' : 'f' + fi(n)), ini: d || fi(n) >= 0 ? '' : n.split(/\\s+/).map(w => w[0]).join('').slice(0, 2).toUpperCase() }; };"""+L[b:]
+a=L.index("const tag = n =>"); b=L.index("\n",a); L=L[:a]+"""const VB = '0 0 60 40', tag = n => { const c = C.find(x => x.a === n) || { a: n, p: n }, h = n.replace(/ American$/, ''), d = h !== n && n !== 'Asian American' && fi(n) < 0 && fi(h) >= 0; return { a: c.a, p: c.p, vb: d ? '0 0 88 56' : VB, ol: d ? 'none' : '1px solid #C7CBD1', flag: '#' + P + (d ? 'd' + fi(h) : fi(n) < 0 ? 'blank' : 'f' + fi(n)), ini: d || fi(n) >= 0 ? '' : n.split(/\\s+/).map(w => w[0]).join('').slice(0, 2).toUpperCase() }; };"""+L[b:]
 l("{ flag: '#' + P + 'blank', ini: '' }","{ flag: '#' + P + 'blank', ini: '', vb: VB }")
 l(": n.split(/\\s+/).map(w => w[0]).join('').slice(0, 2).toUpperCase() }; };",": n.split(/\\s+/).map(w => w[0]).join('').slice(0, 2).toUpperCase(), prof: () => this.visit('culture', { cul: slug(n) }), profT: c.p + ' profile' }; };")
 l("{ flag: '#' + P + 'blank', ini: '', vb: VB }","{ flag: '#' + P + 'blank', ini: '', vb: VB, prof: null, profT: '' }")
