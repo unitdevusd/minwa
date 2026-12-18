@@ -231,7 +231,7 @@ l("aria: 'Remove filter: ' + t,","aria: 'Remove filter: ' + (G[t] || FA[t] ? t :
 l("({ ...tag(c.a), label: c.a,","({ ...tag(c.a), label: c.p,")
 l("up({ a: x[0], b: x[1], msg: '', done: true })","up({ a: tag(x[0]).p, b: tag(x[1]).p, msg: '', done: true })")
 l("' already has ' + g.who +","' already has ' + tag(g.who).p +")
-l("x.k.some(n => n.startsWith(w))).slice(0, 3);","x.k.some(n => n.startsWith(w))).slice(0, 6);")
+l("x.k.some(n => n.startsWith(w))) && (!other || (x.a !== other && all.some(p => p.e[x.a] && p.e[other])))).slice(0, 3);","x.k.some(n => n.startsWith(w))) && (!other || (x.a !== other && all.some(p => p.e[x.a] && p.e[other])))).slice(0, 6);")
 # a different featured custom each visit
 l("const feat = !q && s.f !== 'Customs' ? list.find(c => c.id === 'dead') : null;","""const turn = this.deal(), feat = q ? null : list.filter(c => turn.has(c.id)).sort((x, y) => turn.get(x.id) - turn.get(y.id))[0] || null; this.shown = feat ? feat.id : '';
 if (feat) feat.sub = (feat.intro.match(/^.*?[.!?](?=\\s|$)/) || [feat.intro])[0];""")

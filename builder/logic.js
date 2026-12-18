@@ -62,11 +62,11 @@ const cur = all.find(c => c.id === s.id) || all[0], mine = Object.keys(cur.e);
 const page = { name: cur.name, intro: cur.intro, hasIntro: !!cur.intro, ref: ico(cur.pic), rows: mine.map(n => ({ ...tag(n), title: tag(n).p + (cur.e[n][0] ? ': ' + cur.e[n][0] : ''), when: cur.e[n][1], hasWhen: !!cur.e[n][1], how: cur.e[n][2], src: cur.e[n][3] || '', hasSrc: !!cur.e[n][3] })) };
 const more = all.filter(c => c.id !== cur.id).map(c => ({ c, w: Object.keys(c.e).filter(n => mine.includes(n)) })).filter(o => o.w.length > 1).sort((x, y) => y.w.length - x.w.length).slice(0, 3).map(o => ({ name: o.c.name, ref: ico(o.c.pic), who: o.w.map(tag), open: go('page', { id: o.c.id }) }));
 /* compare */
-const field = k => { const v = s[k], c = find(v), w = clean(v), h = c || !w ? [] : C.filter(x => starts(x.a, w) || x.k.some(n => n.startsWith(w))).slice(0, 3);
+const field = k => { const v = s[k], c = find(v), w = clean(v), oc = find(s[k === 'a' ? 'b' : 'a']), other = oc ? oc.a : '', h = c || !w ? [] : C.filter(x => (starts(x.a, w) || x.k.some(n => n.startsWith(w))) && (!other || (x.a !== other && all.some(p => p.e[x.a] && p.e[other])))).slice(0, 3);
 return { text: v, known: !!c, filled: !!v, a: c ? c.a : '', ...(c ? tag(c.a) : { flag: '#' + P + 'blank', ini: '' }), line: c ? '#1D2024' : '#858A92', type: type(k, 'msg'), clear: () => up({ [k]: '', msg: '' }), open: h.length > 0, hits: h.map((x, i) => ({ ...tag(x.a), rule: i ? '1px solid #D8DBE0' : '0', pick: () => up({ [k]: x.a, msg: '' }) })) }; };
 const a = field('a'), b = field('b'), done = s.done && a.known && b.known;
 const bad = [a, b].find(x => x.filled && !x.known);
-const compare = ev => { if (ev && ev.preventDefault) ev.preventDefault(); const msg = !a.filled || !b.filled ? 'Type a culture in both boxes first.' : bad ? 'We don’t have “' + bad.text.trim() + '” yet. You can suggest it in Add yours.' : a.a === b.a ? 'Pick two different cultures.' : ''; up(msg ? { msg, done: false } : { done: true, msg: '' }); };
+const compare = ev => { if (ev && ev.preventDefault) ev.preventDefault(); const msg = !a.filled || !b.filled ? 'Type a culture in both boxes first.' : bad ? 'We don’t have “' + bad.text.trim() + '” yet. You can suggest it in Add yours.' : a.a === b.a ? 'Pick two different cultures.' : !all.some(p => p.e[a.a] && p.e[b.a]) ? a.a + ' and ' + b.a + ' don’t share anything in Minwa yet. Try another culture.' : ''; up(msg ? { msg, done: false } : { done: true, msg: '' }); };
 const shared = all.filter(c => c.e[a.a] && c.e[b.a]).map(c => ({ name: c.name, ref: ico(c.pic), at: c.e[a.a][2], bt: c.e[b.a][2], open: go('page', { id: c.id }) }));
 /* add */
 const dr = DRAWS, cq = s.cq.trim(), cl = cq.toLowerCase(), cap = cq.charAt(0).toUpperCase() + cq.slice(1);
