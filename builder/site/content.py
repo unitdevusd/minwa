@@ -33,6 +33,24 @@ for l in open('content/amfix.txt'):
     c,k,v=_t(l).split('|'); e=P[k]['e'] if k in P else X[k]; assert c+'u' in e,(c,k)
     if v: e[c+'u']=list(e[c+'u']); e[c+'u'][2]=v
     else: del e[c+'u']
+# line-by-line check of every group's own lines
+_all=set()
+for l in open('content/verdict.txt'):
+    if l[0]=='#': continue
+    c,k,v=_t(l).split('|') if l.count('|')==2 else (l.strip().split('|')+[''])[:3]
+    if k=='*': _all.add(c); _keep={}; continue
+    e=P[k]['e'] if k in P else X[k]; assert c+'u' in e,(c,k)
+    if c in _all and v=='=': e[c+'u']=(list(e[c+'u'])+['']*4)[:4]+['OK']
+    if v=='-': del e[c+'u']
+    elif v not in ('=',''): e[c+'u']=(list(e[c+'u'])+['']*4)[:4]; e[c+'u'][2]=v; e[c+'u'].append('OK')
+for k in list(P)+list(X):
+    e=P[k]['e'] if k in P else X.get(k,{})
+    for c in _all:
+        if c+'u' in e and (len(e[c+'u'])<5 or e[c+'u'][4]!='OK'): del e[c+'u']
+for k in list(P)+list(X):
+    e=P[k]['e'] if k in P else X.get(k,{})
+    for n,v in list(e.items()):
+        if len(v)>4 and v[4]=='OK': e[n]=v[:4]
 # everyday American life, which Asian Americans share with everyone else
 AMER='midnight babyshower bouquet losttooth comingofage homecoming harvest halloween freedom love cookout potluck takeplate superbowl fridaynight prom graduation tipping streetlights kabaddi doubledutch handgames playcards lineup wish woodknock anthem reunion groundhog coffee weeklymeal soup birthdaysoup cashgift dap opening thirteen repast'.split()
 assert all('us' in P[k]['e'] for k in AMER)

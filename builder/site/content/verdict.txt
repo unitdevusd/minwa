@@ -1,0 +1,126 @@
+# Checked line by line. code|id|text. "-" = remove. "*" = remove every line for that group except the ones listed after it. Unlisted lines stay as they are.
+cn|christmas|-
+cn|tiles|Some families play at holidays and family gatherings.
+cn|gravevisit|Some families bring food and incense to the cemetery in spring.
+cn|zodiac|-
+cn|heritage|-
+cn|dayofremembrance|Some groups mark the 1882 law that barred most Chinese workers for decades.
+cn|month|Some families hold a banquet with dyed red eggs.
+cn|teaceremony|Some couples do one before or after a white-dress ceremony.
+tw|potluck|-
+tw|lny|Some families make hot pot at home, and community groups hold banquets.
+jp|gravevisit|-
+jp|luckyfood|Some families eat ozoni, a mochi soup, on New Year’s Day.
+jp|twonames|Some have an American first name and a Japanese middle name.
+kr|env|Kids bow to their elders and get money in return.
+kr|moon|Some churches and cities hold Chuseok festivals.
+kr|opening|Some owners hand out rice cakes to neighbors.
+kr|lny|Some families bow to elders and eat rice cake soup.
+mn|hair|-
+mn|organizations|-
+mn|lny|Some community groups hold Tsagaan Sar gatherings.
+mn|saturday|Some weekend schools teach language, dance and the horsehead fiddle.
+bo|altar|Some homes keep a small altar with water bowls.
+bo|doublefold|Families often make momo together for celebrations.
+bo|buddha|-
+bo|heritage|Some speak, dress and eat Tibetan every Wednesday.
+bo|prayerflags|Some homes hang them on porches and in yards.
+hm|fusion|Hmong egg rolls are a favorite at fundraisers and parties.
+vn|buddha|Temples hold celebrations with flowers and vegetarian food.
+vn|teaceremony|Some families still hold an engagement ceremony with trays of gifts.
+th|newhome|Some families invite monks to bless a new home.
+th|lights|Some temples and cities hold Loy Krathong events.
+th|spirithouse|Many Thai restaurants keep one by the door.
+la|cookout|-
+la|merit|Temple festivals raise money with food stalls.
+la|dayofremembrance|-
+kh|strings|Some people wear a red string from a monk until it falls off.
+mm|merit|Some monasteries are in ordinary houses.
+mm|organizations|-
+mm|april|Some communities hold water festivals at monasteries.
+my|*
+my|eidfitr|Some families host an open house with rendang and ketupat.
+my|organizations|=
+sg|*
+sg|freedom|=
+sg|organizations|=
+sg|lny|=
+id|churchlife|Many Indonesian churches share a meal after the service.
+id|iftar|-
+id|textiles|-
+ph|repast|Some families hold nine days of prayers after a death.
+ph|takeplate|-
+ph|excuseme|-
+ph|lineup|-
+ph|doublefold|Lumpia is a party staple, often rolled together by relatives.
+ph|cookout|-
+bn|*
+tl|*
+in|repast|-
+in|shoe|-
+in|sacredfire|Many weddings still have the couple walk around a small fire.
+pk|iftar|Mosques and colleges host iftars.
+pk|doorgames|Some wedding parties still hide the groom’s shoes for a fee.
+bd|fusion|-
+np|savings|-
+lk|newhome|Some families boil milk over on a new stove.
+bt|freedom|-
+bt|fusion|-
+af|savings|-
+af|textiles|-
+af|bread|-
+af|kites|Some communities hold kite days.
+af|eidfitr|Families visit each other with trays of cookies and dried fruit.
+kz|*
+kz|nowruz|Some community groups celebrate Nauryz.
+uz|*
+uz|onedish|Plov is the dish for weddings and big gatherings.
+uz|towns|=
+uz|nowruz|Some community groups celebrate Navruz.
+tm|*
+kg|*
+kg|towns|=
+kg|organizations|=
+kg|nowruz|Some community groups celebrate Nooruz.
+tj|*
+tj|nowruz|Some community groups celebrate Navruz.
+ir|cupreading|-
+iq|fusion|-
+iq|guesttea|Tea in small glasses is offered to guests.
+sy|fusion|-
+sy|coffee|-
+sy|weeklymeal|-
+sy|organizations|-
+lb|weeklymeal|-
+jo|churchlife|-
+jo|freedom|-
+jo|fusion|-
+jo|towns|-
+jo|bridegift|Some families still send elders to ask formally for the bride.
+ps|fusion|-
+ps|weeklymeal|-
+ps|circledance|Youth troupes perform at weddings and festivals.
+il|fusion|-
+tr|fusion|-
+ge|freedom|-
+ge|fusion|-
+ge|saturday|-
+am|fusion|-
+az|*
+az|guesttea|=
+az|organizations|=
+az|dayofremembrance|=
+az|nowruz|=
+cy|freedom|-
+cy|fusion|-
+sa|*
+sa|freedom|Student clubs at many universities mark National Day.
+om|*
+ae|*
+qa|*
+bh|*
+kw|*
+mv|*
+ye|wrapgift|-
+ye|translate|-
+ye|nationaldress|Curved daggers and sashes are worn at some weddings.

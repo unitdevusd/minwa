@@ -102,7 +102,7 @@ const unpack = (t, e) => t.split('\\n').forEach(l => { const f = l.split('|'), v
 base.forEach(c => { c.t = DATA.T[DATA.O[c.id]]; if (DATA.X[c.id]) unpack(DATA.X[c.id], c.e); });
 DATA.P.forEach(([id, kind, pic, name, intro, t, x]) => { const e = {}; unpack(x, e); base.push({ id, kind, pic, name, intro, t: DATA.T[t], e }); });
 const CAR = (c, n) => !!(c.e[n] && c.e[n][4]);
-DATA.U.forEach(u => { const n = DATA.N[u][0], m = n + ' American'; base.forEach(c => { if (c.e[n] && !c.e[m] && DATA.KEEP.includes(c.id)) c.e[m] = ['', '', CODE[n] + ' tradition: ' + c.e[n][2], '', n]; }); });
+// home-country customs are no longer copied to American groups: only checked lines are shown
 [...DATA.U.map(u => DATA.N[u][0] + ' American'), 'Asian American'].forEach(m => base.forEach(c => { if (c.e.American && !c.e[m] && DATA.AMER.includes(c.id)) c.e[m] = ['', '', 'USA tradition: ' + c.e.American[2], '', 'American']; }));
 const ownN = c => Object.keys(c.e).filter(n => !CAR(c, n));
 base.forEach(c => { c.h = unacc([c.name, c.kind, c.intro, c.t, ...new Set(Object.values(c.e).map(v => v[0] || ''))].join(' ')); });
