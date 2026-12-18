@@ -114,7 +114,7 @@ const CAR = (c, n) => !!(c.e[n] && c.e[n][4]);
 // home-country customs are no longer copied to American groups: only checked lines are shown
 const CNCORE = ['lny', 'env', 'gravevisit', 'moon', 'dragonboat', 'zodiac', 'paper', 'four', 'chop', 'luckynumbers'];
 DATA.SUBCN.filter(m => m !== 'Macanese').forEach(m => base.forEach(c => { if (c.e.Chinese && !c.e[m] && CNCORE.includes(c.id)) c.e[m] = ['', '', 'CHN tradition: ' + c.e.Chinese[2], '', 'Chinese']; }));
-[...DATA.U.map(u => DATA.N[u][0] + ' American'), 'Asian American'].forEach(m => base.forEach(c => { if (c.e.American && !c.e[m] && DATA.AMER.includes(c.id)) c.e[m] = ['', '', 'USA tradition: ' + c.e.American[2], '', 'American']; }));
+// American groups no longer get copies of what all Americans do: only lines that are their own
 const ownN = c => Object.keys(c.e).filter(n => !CAR(c, n));
 base.forEach(c => { c.h = unacc([c.name, c.kind, c.intro, c.t, ...new Set(Object.values(c.e).map(v => v[0] || ''))].join(' ')); });
 base.sort((x, y) => ownN(y).length - ownN(x).length);

@@ -84,3 +84,14 @@ for _p in P.values():
         _a, _b = sorted(['il', 'ps'], key=_k.index); _i = _k.index(_a); _i = 4 if _i == 5 else _i  # keep the pair together inside the first six shown
         _k = [x for x in _k if x not in ('il', 'ps')]; _k[_i:_i] = [_a, _b]
         _p['e'] = {x: _p['e'][x] for x in _k}
+# An American group's line stays on a page that also has its home culture only when it is done differently
+# from both the home country and other Americans. Everything else on such a page is the same custom twice.
+AMKEEP=set(tuple(x.split(':')) for x in '''cn:lny vn:lny jp:luckyfood ir:firejump cn:teaceremony in:procession in:babyname in:comingofage cn:homegoing
+jp:savings kr:savings in:opening jp:sharedwork bt:sharedwork hm:sharedwork cn:organizations kr:organizations in:organizations ge:bread
+ye:coffee ye:iftar tr:iftar kr:cookout cn:holidaytable bt:elders ph:gifts th:spirithouse hm:shaman jp:lights bd:eidadha kh:dragonboat
+bt:dashain in:freedom pk:freedom jp:dayofremembrance kr:dayofremembrance ph:heritage kr:churchlife th:merit mm:merit jp:pilgrimage
+vn:pilgrimage lb:fiesta jp:drum ph:stepping in:stepping kh:stepping sy:textiles cn:twonames jp:fusion kr:fusion ph:fusion in:fusion in:careers'''.split())
+for _k in list(P)+list(X):
+    _e=P[_k]['e'] if _k in P else X[_k]
+    for _c in [c for c in list(_e) if c.endswith('u') and c[:-1] in _e and c!='us' and c[:-1] in N]:
+        if (_c[:-1],_k) not in AMKEEP: del _e[_c]
