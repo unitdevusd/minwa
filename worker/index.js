@@ -31,7 +31,7 @@ async function who(req, env) {
 /* ---- checking what people send ---- */
 const plain = v => v !== null && typeof v === 'object' && !Array.isArray(v);
 const KEY = /^[A-Za-z0-9_-]{1,64}$/;
-const FIELDS = { items: { kind: 40, pic: 40, name: 200, how: 2000, who: 200, scope: 40, part: 200, src: 1000, st: 20, why: 300, at: 0 }, reports: { page: 200, name: 200, note: 2000, at: 0, done: 0 } };
+const FIELDS = { items: { kind: 40, pic: 40, name: 200, how: 2000, who: 200, scope: 40, part: 200, src: 1000, st: 20, why: 300, at: 0 }, reports: { page: 200, name: 200, who: 200, note: 2000, at: 0, done: 0 } };
 function entry(sort, v) {
   if (!plain(v)) throw new Fail(400, 'bad entry'); const out = {};
   for (const k in v) {
