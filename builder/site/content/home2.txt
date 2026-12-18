@@ -2,7 +2,7 @@ qa,bh,ae,om,kw|guesttea|Karak||Strong milk tea with cardamom is poured for anyon
 ye|guesttea|Shai adeni||Milky spiced tea, boiled in a pot.
 sa|guesttea|||Mint tea follows the coffee.
 bh,qa,kw,om,ae,ye|books|||The Quran sits on a high shelf and never on the floor.
-qa,bh,kw,ye,jo,ps,lb|babyname|Kunya||Parents become known as "father of" or "mother of" their oldest child.
+qa,bh,kw,ye,jo,ps,lb|babyname|Kunya||When the first child, usually a son, is born, people start calling the parents by his name. Ahmad’s dad becomes Abu Ahmad, “father of Ahmad,” and his mom becomes Umm Ahmad.
 qa,bh,kw,om|elders|||Married sons often live in or right beside the family house.
 qa,bh,kw,om,ae,sa,ye,jo,ps,lb,sy|eldersfirst|||The oldest person, or the guest, is served first.
 qa,bh,kw,om,ae|cheekkiss|||Friends of the same sex greet with cheek kisses, and some families touch noses.

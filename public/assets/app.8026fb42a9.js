@@ -735,7 +735,7 @@ ph|||Nicknames such as Bong, Baby or Jun-Jun last a lifetime.
 ba|||Names honor elders, Africa, faith or pure creativity.
 us|||Juniors and IIIs carry a family name on.
 aa|||Often an English first name, sometimes with a family-language middle name.
-qa,bh,kw,ye,ps,lb|Kunya||Parents become known as “father of” or “mother of” their oldest child.
+qa,bh,kw,ye,ps,lb|Kunya||When the first child, usually a son, is born, people start calling the parents by his name. Ahmad’s dad becomes Abu Ahmad, “father of Ahmad,” and his mom becomes Umm Ahmad.
 tl|||Baptism gives a saint’s or Portuguese name, kept beside a family name.
 cy|||A first child is often named after a grandparent.
 tm|||Names often carry a wish, such as long life.
