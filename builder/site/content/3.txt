@@ -6,7 +6,7 @@ ph|Paluwagan||Coworkers and neighbors draw lots for their turn.
 vn|Hụi, họ||Members may bid for an early turn.
 cn|Hui||Village and family circles helped people start out.
 tw|Biaohui||Members bid for the pot.
-jp|Tanomoshi, mujin||Old credit circles helped immigrants open businesses.
+jp|Tanomoshi, mujin||Old village credit circles, where each member took a turn with the pot.
 id|Arisan||The monthly draw is also a social event.
 in|Chit fund, kitty party||From registered funds to friends over lunch.
 pk|Committee, BC||Families, shops and offices run them.

@@ -37,7 +37,7 @@ towns|||San Gabriel Valley and Flushing have whole blocks of Taiwanese food.
 dead|Obon|July and August|Buddhist temples hold Obon festivals with bon odori, taiko and food booths, and everyone is welcome to join the dancing.
 circledance|Bon odori|Summer|Temples hold practice nights so newcomers can learn the steps.
 sharedwork|Mochitsuki|Late December|Temple members and families gather to steam and pound rice into mochi for the new year.
-luckyfood|Oshogatsu|New Year's Day|Ozoni, a soup with mochi, and a table of lucky dishes. Many families add sushi and Chinese roast pork.
+luckyfood|Oshogatsu|New Year's Day|Next to the ozoni, many families set out sushi, Chinese roast pork and other local favorites.
 longnoodles|Toshikoshi soba|New Year's Eve|Buckwheat noodles for a long life, eaten before midnight.
 childday|Girls' Day and Boys' Day|March 3 and May 5|In Hawaii, families still set out dolls for girls and fly carp streamers for boys.
 bouquet|Senbazuru|Weddings|A thousand folded paper cranes wish the couple a long life together. In Hawaii, brides fold one more for luck.

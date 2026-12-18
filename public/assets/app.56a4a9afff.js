@@ -280,7 +280,7 @@ uy|Ñoquis|29th of each month|A coin goes under the plate.
 hk|Poon choi|New Year|Layers of meat and seafood are packed into one big basin and shared.
 sha|Eight treasure rice|New Year|Sweet sticky rice with dried fruit ends the New Year meal.
 mx,gt,hn,sv,ni,cr,pa,co,ve,ec,bol,py|Twelve grapes|December 31|One wish for every stroke of midnight.
-jpu|Oshogatsu|New Year’s Day|Ozoni, a soup with mochi, and a table of lucky dishes. Many families add sushi and Chinese roast pork.`],["midnight","Custom","fire","Loud noise at midnight on New Year’s","Bangs, bells and shouts at midnight scare off bad spirits and wake up good luck.",0,`cn|||Firecrackers come from a tale about scaring off a beast called Nian.
+jpu|Oshogatsu|New Year’s Day|Next to the ozoni, many families set out sushi, Chinese roast pork and other local favorites.`],["midnight","Custom","fire","Loud noise at midnight on New Year’s","Bangs, bells and shouts at midnight scare off bad spirits and wake up good luck.",0,`cn|||Firecrackers come from a tale about scaring off a beast called Nian.
 tw|||Strings of firecrackers open the year and new shops.
 jp|Joya no Kane|December 31|Temple bells ring 108 times, once for each worldly desire.
 ph|||Families bang pots, blow horns and jump at midnight to grow taller.
@@ -1022,7 +1022,7 @@ ph|Paluwagan||Coworkers and neighbors draw lots for their turn.
 vn|Hụi, họ||Members may bid for an early turn.
 cn|Hui||Village and family circles helped people start out.
 tw|Biaohui||Members bid for the pot.
-jp|Tanomoshi, mujin||Old credit circles helped immigrants open businesses.
+jp|Tanomoshi, mujin||Old village credit circles, where each member took a turn with the pot.
 id|Arisan||The monthly draw is also a social event.
 in|Chit fund, kitty party||From registered funds to friends over lunch.
 pk|Committee, BC||Families, shops and offices run them.

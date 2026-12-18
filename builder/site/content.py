@@ -95,3 +95,10 @@ for _k in list(P)+list(X):
     _e=P[_k]['e'] if _k in P else X[_k]
     for _c in [c for c in list(_e) if c.endswith('u') and c[:-1] in _e and c!='us' and c[:-1] in N]:
         if (_c[:-1],_k) not in AMKEEP: del _e[_c]
+# ...and anywhere else: lines for customs the home country does the same way are not the American group's own.
+AMSAME=set(tuple(x.split(':')) for x in '''jp:sharedwork jp:repast jp:drum jp:dead jp:savings jp:organizations kr:savings in:opening in:comingofage
+vn:moneydance iq:holidaytable bt:lights np:circledance hm:takraw ps:oralhistory bo:heritage mm:heritage id:churchlife iq:churchlife
+cy:churchlife cy:dayofremembrance mm:dayofremembrance az:dayofremembrance tr:eye cn:env kr:env kr:moon kr:bath'''.split())
+for _c,_k in AMSAME:
+    _e=P[_k]['e'] if _k in P else X[_k]
+    assert _c+'u' in _e,(_c,_k); del _e[_c+'u']
