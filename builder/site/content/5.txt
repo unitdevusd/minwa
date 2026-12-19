@@ -681,9 +681,9 @@ jp|Jazz kissa||Quiet cafés where people come to listen to jazz records on big s
 za|Township jazz||Players like Hugh Masekela mixed jazz with local rhythms.
 et|Ethio-jazz|1960s and 70s|Mulatu Astatke mixed jazz with Ethiopian scales.
 =hiphop|C|note|Hip hop|Rapping, DJing, breaking and graffiti.
-ba|Hip hop|1973|Born at block parties in the Bronx, and now heard all over the world.
-pr|Hip hop||Puerto Rican DJs, rappers and b-boys helped build it in the Bronx.
-jm|Toasting||Talking over records at sound systems, the style that came before rapping.
+ba|Hip hop|1973|Born at block parties in the South Bronx, where Black, Puerto Rican and Caribbean kids grew up on the same blocks. Now it's heard all over the world.
+pr|Hip hop|1970s|Puerto Ricans in New York were in it from the first parties. B-boy Crazy Legs of the Rock Steady Crew took breaking around the world, DJ Charlie Chase spun for the Cold Crush Brothers, and later Big Pun and Fat Joe went platinum.
+jm|Toasting||Talking over records at sound systems, the style that came before rapping. DJ Kool Herc, born in Jamaica, threw the August 1973 Bronx party often called hip hop's birthday.
 aka|Hiplife||Rapping in Twi over highlife beats.
 kr|Hip hop||Rap contest shows on TV made rappers into stars.
 wol,ser|Rap||Senegal’s rappers rap in Wolof, and a rap movement helped get young people voting in 2011.
@@ -725,7 +725,7 @@ ba|Block parties||DJ Kool Herc brought the sound system to the Bronx.
 co|Picó||Hand-painted speaker towers play champeta on the Caribbean coast.
 =salsa|C|note|Salsa|Dance music with Cuban roots and big horn sections.
 cu|Son||Salsa grew from son and other Cuban styles.
-pr|Salsa||New York's Puerto Rican musicians helped make it famous.
+pr|Salsa||Puerto Rican musicians in New York turned Cuban son into salsa.
 co|Salsa||Cali calls itself the salsa capital of the world.
 ve|Salsa||A favorite at parties and on the radio.
 pa|Salsa||Panama’s Rubén Blades is one of salsa’s great singers.
@@ -781,6 +781,8 @@ dr|Merengue típico||Old-style merengue is played on the accordion.
 us|Cajun music||Louisiana dance halls play accordion and fiddle.
 fi|Humppa||Fast accordion dance music for summer dance pavilions.
 
+=boogaloo|C|note|Boogaloo|Latin rhythms meet Black soul.
+ba,pr|Boogaloo|1960s|In New York, Puerto Rican bands mixed Latin rhythms with soul and sang in English and Spanish. “I Like It Like That” was a hit.
 @Health and healing
 =cupping|C|cup|Round marks mean you feel better|Warm cups pull out what's wrong.
 cn|Ba guan||Glass cups and a flame.

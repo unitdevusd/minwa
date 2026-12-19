@@ -1,6 +1,6 @@
 import pycountry
 from content import N,ASIA
-OWN3=dict(yue='YUE',tsn='TSN',hok='HOK',fzh='FZH',teo='TEO',hak='HAK',sha='SHA',sch='SCH',xia='XNG',dbe='DBE',bjg='BJG',hai='HAI',kr='KRN',bo='TIB',hm='HMG',bol='BOL',aa='AZN-AM',ba='AFR-AM',yor='YOR',ibo='IGB',hau='HAU',efi='EFI',aka='AKN',ewe='EWE',gaa='GAA',fon='FON',mdk='MDK',wol='WOL',ser='SRR',ful='FUL',bam='BAM',men='MND',tem='TEM',kro='KRU',bal='BAL',kon='KNG',mbu='MBU',til='BML',tik='TIK',mak='MAK',mlg='MDG',dr='DOM',gar='GRF',mu='MUS')
+OWN3=dict(hw='HAW',ok='OKI',yue='YUE',tsn='TSN',hok='HOK',fzh='FZH',teo='TEO',hak='HAK',sha='SHA',sch='SCH',xia='XNG',dbe='DBE',bjg='BJG',hai='HAI',kr='KRN',bo='TIB',hm='HMG',bol='BOL',aa='AZN-AM',ba='AFR-AM',yor='YOR',ibo='IGB',hau='HAU',efi='EFI',aka='AKN',ewe='EWE',gaa='GAA',fon='FON',mdk='MDK',wol='WOL',ser='SRR',ful='FUL',bam='BAM',men='MND',tem='TEM',kro='KRU',bal='BAL',kon='KNG',mbu='MBU',til='BML',tik='TIK',mak='MAK',mlg='MDG',dr='DOM',gar='GRF',mu='MUS')
 CODE={}
 for c in N:
     if c[:-1] in ASIA and c.endswith('u') and c not in OWN3: continue
