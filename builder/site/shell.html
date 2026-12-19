@@ -58,7 +58,7 @@ const patch = (host, list) => {
 const DRAWN = ['candle', 'bowl', 'shoe', 'eye', 'tree', 'moon', 'fire', 'env', 'tooth', 'chop', 'bath', 'hello'];
 const str = (x, n) => typeof x === 'string' ? x.slice(0, n) : '';
 const clean1 = (id, g) => ({ id, kind: g.kind === 'Belief' ? 'Belief' : 'Custom', pic: DRAWN.includes(g.pic) ? g.pic : 'candle', name: str(g.name, 80) || 'Untitled', how: str(g.how, 400), who: str(g.who, 40) || 'Unknown', scope: g.scope === 'part' ? 'part' : 'all', part: str(g.part, 60), src: str(g.src, 200), at: +g.at || 0 });
-const HASH = { explore: 'explore', compare: 'compare', add: 'add', mine: 'my-suggestions', review: 'review', rules: 'house-rules' };
+const HASH = { explore: 'explore', compare: 'compare', add: 'add', mine: 'my-suggestions', review: 'review', rules: 'house-rules', advertise: 'advertise', adsent: 'thanks' };
 const tidy = h => { h = h.replace(/^#/, ''); if (h.startsWith('page-')) return { route: 'page', id: h.slice(5) }; const r = Object.keys(HASH).find(k => HASH[k] === h); return { route: r || 'explore' }; };
 const newId = () => Array.from(crypto.getRandomValues(new Uint8Array(8)), b => b.toString(16).padStart(2, '0')).join('');
 const NOTE = 'We can’t reach saved suggestions right now. Try again in a minute.';
@@ -68,7 +68,9 @@ class Base {
     this.docs = {}; this.ok = []; this.me = null; this.admin = false; this.db = null; this.ready = false;
   }
   setState(o) { Object.assign(this.state, o); this.draw(); window.claude?.hot?.snapshot?.(() => ({ ...this.state, busy: false })); }
-  draw() { if (this.q) return; this.q = true; queueMicrotask(() => { this.q = false; const wide = innerWidth >= 820; patch(document.getElementById('app'), plan2(wide, this.renderVals())); if (this.land) { this.land = false; const h = document.querySelector('#app h1'); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); } } }); }
+  draw() { if (this.q) return; this.q = true; queueMicrotask(() => { this.q = false; const wide = innerWidth >= 820; patch(document.getElementById('app'), plan2(wide, this.renderVals())); this.fold(); clearTimeout(this.ft); this.ft = setTimeout(() => this.fold(), 400); if (this.land) { this.land = false; const h = document.querySelector('#app h1'); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); } } }); }
+  // An ad never shows on the first screen of a page: if it would be visible before any scrolling, it stays hidden.
+  fold() { const box = this.box, top = box ? box.scrollTop : scrollY; document.querySelectorAll('#app [aria-label^="Your ad here"]').forEach(el => { el.style.display = 'flex'; const y = el.getBoundingClientRect().top + top; if (y < innerHeight) el.style.display = 'none'; }); }
   go(route, more) {
     this.land = true; this.setState({ route, msg: '', err: '', note: '', wipe: false, repOpen: false, ...(more || {}) });
     const h = route === 'page' ? 'page-' + this.state.id : HASH[route]; if (h && location.hash !== '#' + h) location.hash = h;
@@ -95,6 +97,14 @@ class Base {
     try { await this.putMine({ items: { [id]: { ...g, st: 'Waiting', why: '', at: Date.now() } } }); this.setState({ busy: false, last: g, redo: '', name: '', how: '', who: '', cq: '', scope: '', part: '', src: '', kind: 'Custom', pic: 'candle' }); this.go('sent'); }
     catch (e) { this.setState({ busy: false, err: this.why(e) }); }
   }
+  async sendAd() {
+    const s = this.state, v = { biz: (s.adBiz || '').trim(), who: (s.adWho || '').trim(), mail: (s.adMail || '').trim(), tel: (s.adTel || '').trim(), what: (s.adWhat || '').trim(), pages: (s.adPages || '').trim() };
+    if (!v.biz || !v.who || !v.what) return this.setState({ adErr: 'Fill in your business name, your name and what you’d like to promote.' });
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.mail)) return this.setState({ adErr: 'Check your email address.' });
+    if (s.busy || !this.db) return; this.setState({ busy: true });
+    try { await this.db.doc('ads/' + newId()).set({ ...v, at: Date.now() }); this.setState({ busy: false, route: 'adsent', adSentTo: v.mail, adBiz: '', adWho: '', adMail: '', adTel: '', adWhat: '', adPages: '', adErr: '' }); }
+    catch (e) { this.setState({ busy: false, adErr: 'That didn’t send. Check your connection and try again.' }); }
+  }
   async report(page) {
     const note = this.state.rep.trim(); if (!note) return this.setState({ repErr: 'Say what’s wrong first.' }); if (this.state.busy) return; this.setState({ busy: true });
     try { await this.putMine({ reports: { [newId()]: { page: page.id, name: page.name, note, at: Date.now(), done: false } } }); this.setState({ busy: false, repOpen: false, fixOpen: false, repFor: page.id, rep: '' }); }
@@ -113,6 +123,7 @@ class Base {
     if (!db) return; this.db = db; this.me = (await user?.id?.()) || null; this.admin = !!(await user?.canEdit?.()); this.draw();
     const late = setTimeout(() => this.setState({ note: NOTE }), 10000), good = sn => { if (!sn.metadata.fromCache) { clearTimeout(late); if (this.state.note === NOTE) this.setState({ note: '' }); } }, bad = () => { clearTimeout(late); this.setState({ note: NOTE }); };
     db.collection('approved').onSnapshot(sn => { this.ok = sn.docs.map(d => { const g = d.data(); return { ...clean1(d.id, g), link: str(g.link, 60) || 'new', okAt: +g.okAt || 0 }; }); good(sn); this.draw(); }, bad);
+    if (this.admin) db.collection('ads').onSnapshot(sn => { this.ads = sn.docs.map(d => { const v = d.data() || {}; const t = (x, n) => String(x || '').slice(0, n); return { id: d.id, biz: t(v.biz, 200), who: t(v.who, 200), mail: t(v.mail, 200), tel: t(v.tel, 40), what: t(v.what, 2000), pages: t(v.pages, 500), at: +v.at || 0 }; }); this.draw(); }, () => {});
     if (this.admin) db.collection('sug').onSnapshot(sn => { this.docs = {}; sn.docs.forEach(d => { this.docs[d.id] = d.data(); }); this.draw(); }, bad);
     else if (this.me) db.doc('sug/' + this.me).onSnapshot(d => { this.docs = d.exists ? { [this.me]: d.data() } : {}; this.draw(); }, bad);
   }
@@ -128,7 +139,7 @@ const boot = saved => {
     for (let n = ev.target; n && n.id !== 'app'; n = n.parentNode) { const f = n.__h && n.__h[k === 'input' ? 'change' : k]; if (typeof f === 'function') { if (k === 'submit') ev.preventDefault(); f(ev); return; } }
   });
   addEventListener('hashchange', () => app.hash());
-  let w = innerWidth >= 820; addEventListener('resize', () => { if (w !== innerWidth >= 820) { w = !w; app.draw(); } });
+  let w = innerWidth >= 820; addEventListener('resize', () => { if (w !== innerWidth >= 820) { w = !w; app.draw(); } else app.fold(); });
   app.draw(); app.connect();
 };
 const hot = window.claude?.hot;

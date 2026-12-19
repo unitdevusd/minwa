@@ -18,7 +18,8 @@ const tables = db => ready || (ready = db.batch([
   'CREATE TABLE IF NOT EXISTS sessions (id TEXT PRIMARY KEY, uid TEXT NOT NULL, ends INTEGER NOT NULL)',
   'CREATE INDEX IF NOT EXISTS sessions_uid ON sessions (uid)',
   'CREATE TABLE IF NOT EXISTS sug (uid TEXT PRIMARY KEY, body TEXT NOT NULL)',
-  'CREATE TABLE IF NOT EXISTS approved (id TEXT PRIMARY KEY, body TEXT NOT NULL)'
+  'CREATE TABLE IF NOT EXISTS approved (id TEXT PRIMARY KEY, body TEXT NOT NULL)',
+  'CREATE TABLE IF NOT EXISTS ads (id TEXT PRIMARY KEY, body TEXT NOT NULL, at INTEGER NOT NULL)'
 ].map(q => db.prepare(q))).catch(e => { ready = null; throw e; }));
 
 const isAdmin = (env, email) => String(env.ADMIN_EMAILS || '').toLowerCase().split(',').map(s => s.trim()).filter(Boolean).includes(String(email).toLowerCase());
@@ -101,7 +102,8 @@ async function api(req, env, url) {
   if (go === 'GET start') { // everything a page needs, in one request
     const list = (await env.DB.prepare('SELECT id, body FROM approved').all()).results.map(r => ({ id: r.id, v: JSON.parse(r.body) }));
     const sug = !me ? [] : (await (me.admin ? env.DB.prepare('SELECT uid, body FROM sug') : env.DB.prepare('SELECT uid, body FROM sug WHERE uid = ?').bind(me.uid)).all()).results.map(r => ({ id: r.uid, v: JSON.parse(r.body) }));
-    return json({ me, approved: list, sug });
+    const ads = me && me.admin ? (await env.DB.prepare('SELECT id, body FROM ads ORDER BY at DESC').all()).results.map(r => ({ id: r.id, v: JSON.parse(r.body) })) : [];
+    return json({ me, approved: list, sug, ads });
   }
   if (go === 'POST signout') { await env.DB.prepare('DELETE FROM sessions WHERE id = ?').bind(await sha(cookie(req, COOKIE))).run(); return json({}, 200, { 'Set-Cookie': setCookie(COOKIE, '', 0) }); }
   if (go === 'DELETE me') { need(true); await env.DB.batch(['sug', 'sessions', 'users'].map(t => env.DB.prepare(`DELETE FROM ${t} WHERE uid = ?`).bind(me.uid))); return json({}, 200, { 'Set-Cookie': setCookie(COOKIE, '', 0) }); }
@@ -115,6 +117,21 @@ async function api(req, env, url) {
       if (typeof link !== 'string' || link.length > 100 || typeof okAt !== 'number') throw new Fail(400, 'bad body');
       await env.DB.prepare('INSERT INTO approved (id, body) VALUES (?, ?) ON CONFLICT (id) DO UPDATE SET body = excluded.body').bind(id, JSON.stringify({ ...entry('items', rest), link, okAt })).run(); return json({});
     }
+  }
+  if (what === 'ads') { // businesses asking about ads: anyone can send one, only admins read or remove them
+    if (m === 'PUT') {
+      const v = await body(req); if (!plain(v)) throw new Fail(400, 'bad body');
+      const LIM = { biz: 200, who: 200, mail: 200, tel: 40, what: 2000, pages: 500 }, out = {};
+      for (const k in v) { if (k === 'at') continue; if (!(k in LIM) || typeof v[k] !== 'string' || v[k].length > LIM[k]) throw new Fail(400, 'bad field ' + k); out[k] = v[k]; }
+      if (!out.biz || !out.who || !out.what || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(out.mail || '')) throw new Fail(400, 'missing');
+      const recent = await env.DB.prepare('SELECT COUNT(*) AS n FROM ads WHERE at > ?').bind(now() - 3600).first();
+      if (recent && recent.n >= 30) throw new Fail(429, 'too many');
+      const t = now(); out.at = t * 1000;
+      const r = await env.DB.prepare('INSERT OR IGNORE INTO ads (id, body, at) VALUES (?, ?, ?)').bind(id, JSON.stringify(out), t).run();
+      if (!r.meta || !r.meta.changes) throw new Fail(409, 'exists'); return json({});
+    }
+    need(me && me.admin);
+    if (m === 'DELETE') { await env.DB.prepare('DELETE FROM ads WHERE id = ?').bind(id).run(); return json({}); }
   }
   if (what === 'sug') {
     need(me && (me.admin || me.uid === id));

@@ -35,4 +35,8 @@ ok('patch missing',req('PATCH','/api/sug/'+B,I,b)[0],404); ok('patch',req('PATCH
 ok('forged cookie',start('__Host-minwa=abc')['me'],None); ok('sql',req('GET',"/api/sug/x'%20OR%201=1",ck=boss)[0],404)
 req('POST','/api/signout',ck=b); ok('signed out',start(b)['me'],None); ok('delete me',req('DELETE','/api/me',ck=a)[0],200); ok('gone',(start(a)['me'],A in [x['id'] for x in start(boss)['sug']]),(None,False)); req('DELETE','/api/approved/x1',ck=boss)
 s,_,h=req('GET','/'); ok('headers',"script-src 'self'" in h['Content-Security-Policy'],True); ok('deep link',req('GET','/anything')[0],200)
+AD={'biz':'Abol Café','who':'Selam','mail':'s@abol.example','tel':'','what':'Coffee ceremony','pages':'','at':1}
+ok('ad anon',req('PUT','/api/ads/ad1',AD,'')[0],200); ok('ad again',req('PUT','/api/ads/ad1',AD,'')[0],409); ok('ad bad mail',req('PUT','/api/ads/ad2',{**AD,'mail':'x'})[0],400); ok('ad extra',req('PUT','/api/ads/ad3',{**AD,'evil':'1'})[0],400)
+ok('ad cross-site',req('PUT','/api/ads/ad4',AD,o='https://evil.example')[0],403); ok('ads hidden',start(b).get('ads'),[]); ok('ads admin',[x['id'] for x in start(boss)['ads']],['ad1'])
+ok('ad signed-out del',req('DELETE','/api/ads/ad1',ck=b)[0],401); ok('ad admin del',req('DELETE','/api/ads/ad1',ck=boss)[0],200); ok('ad gone',start(boss)['ads'],[])
 print('API checks',n)
