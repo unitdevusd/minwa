@@ -1171,7 +1171,6 @@ th|||Foreigners learn the nickname.
 ba|||A government name and a street, family or church name.
 =removeshoesparty|C|house|The party has a shoe pile|Find your pair by feel.
 aa|||Aunties in one room, uncles in another, kids in the basement.
-ba|||Kids stay out of grown folks' business.
 in|||Shoes pile up at the door, and dinner comes late in the night.
 =fusion|C|pot|Two kitchens make something new|Homesick cooks used what they could find.
 aa|||California rolls, Korean tacos, butter chicken pizza and Spam musubi.

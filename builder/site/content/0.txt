@@ -1,0 +1,59 @@
+@Don’t
+=fingerpoint|C|hand|Don’t point with one finger|It feels rude or aggressive.
+my,id|||Point with your right thumb instead, fingers folded under.
+cn,jp,in|||Point with your whole open hand.
+ph,pr,pa,ni|||People point with their lips instead (Filipinos call it “nguso”).
+=beckon|C|hand|Don’t call someone over with a curled finger|That’s how you call a dog.
+ph|||It’s seen as so rude it can start a fight. Wave with your palm facing down instead.
+kr,jp,cn,sg,my|||Beckon with your palm facing down and fingers moving toward you.
+=chopsticks|C|bowl|Don’t stand chopsticks up in rice|It looks like the incense sticks at a funeral.
+jp,cn,kr,tw,vn|||Lay them across the bowl or on a rest instead. Passing food from one pair of chopsticks to another is also funeral-only in Japan.
+=redink|C|book|Don’t write a name in red ink|Red ink was used for the names of the dead.
+kr|||Writing a living person’s name in red is like wishing them dead. Red name stamps are fine.
+cn,tw,jp|||Names in red can bring bad luck. In old China, condemned prisoners’ names were written in red.
+=badsigns|C|hand|Don’t give a thumbs up|A friendly sign in America can be a crude insult elsewhere.
+ir,iq,af|||A thumbs up is as rude as the middle finger. Younger people may use it the American way.
+tr|||The “OK” circle sign can be a crude insult.
+=pourown|C|cup|Don’t pour your own drink|You fill other people’s glasses, and they fill yours.
+kr,jp,cn|||Watch for empty glasses around you. In Korea, turn away from elders when you drink.
+=twohands|C|hand|Don’t hand things over with one hand|Using both hands shows respect.
+kr,jp,cn,tw,vn|||Give and take gifts, business cards and money with both hands, or with the right hand while the left touches your wrist.
+=stepover|C|house|Don’t step over a person, or over food|It’s a sign of disrespect.
+in|||Don’t step over someone sitting or lying down, or over books.
+th,la|||Walk around people sitting on the floor, and lower your body when passing in front of elders.
+=nosetable|C|bowl|Don’t blow your nose at the table|Step away and do it privately.
+jp,kr|||Blowing your nose in front of others while eating is seen as rude. Sniffling is more acceptable.
+=walkeat|C|bowl|Don’t eat while walking|Food is for sitting down.
+jp|||People stand by the stall or vending machine until they finish.
+=upsideshoe|C|shoe|Don’t leave a shoe upside down|A sole facing the sky is an insult.
+sa,ae,kw,eg,iq,jo,lb,sy|||Grandmothers flip it right side up on sight. The dirty sole shouldn’t face people, or the sky.
+=flipfish|C|fish|Don’t flip a whole fish over|It looks like a boat capsizing.
+cn,hk,tw|||Lift the spine out and eat the meat underneath instead. Some northern Chinese families don’t mind.
+vn|||Pull out the bones to reach the other side. Flipping it is said to bring bad luck to fishermen.
+=stepmoney|C|coin|Don’t step on money|Feet are low, and money can carry a sacred image.
+th|||The king’s picture is on every coin and bill. Stepping on one to stop it blowing away is a serious insult, and can break the law.
+=crossfingers|C|hand|Don’t cross your fingers|It isn’t good luck everywhere.
+vn|||Crossed fingers are a crude gesture, especially pointed at someone.
+=pork|C|bowl|Don’t serve pork, or beef, without asking|Many people’s faith forbids it.
+sa,ae,kw,qa,bh,om,ye,iq,jo,eg,ir,af,pk,bd,id,my,tr|||Muslims don’t eat pork, and meat should be halal. Check what’s in the sauce and the oil too.
+il|||Many keep kosher: no pork or shellfish, and no meat with milk.
+in,np|||Many Hindus don’t eat beef, and many people are fully vegetarian.
+=alcohol|C|cup|Don’t offer alcohol without asking|For many guests, it’s forbidden.
+sa,ae,kw,qa,bh,om,ye,iq,jo,eg,ir,af,pk,bd,id,my|||Most Muslims don’t drink. Have juice, tea or soda ready instead.
+=monk|C|hand|Women, don’t touch a monk|Even handing him something directly is off limits.
+th,la,kh,mm,lk|||Set the item down near him, or give it to a man to pass along. Monks sit apart on buses and boats.
+=pda|C|heart|Don’t kiss or cuddle in public|Affection is for home.
+sa,ae,kw,qa,ir,af,pk|||Even holding hands can draw attention, though men often walk hand in hand as friends.
+in,id,my|||Couples keep it low-key in public, especially around elders.
+=salary|C|coin|Don’t ask how much someone makes|Money talk is private.
+us|||Income, rent and what someone paid for their house are off limits with people you don’t know well. So is a woman’s age or weight.
+=whitewedding|C|dress|Don’t wear white to a wedding|It takes attention from the bride, or means death.
+us|||White is for the bride only.
+cn,vn,kr|||White is the color of funerals, so wear red or bright colors instead.
+=hatindoors|C|hat|Don’t wear a hat indoors|Taking it off is a sign of respect.
+us|||Hats come off at the dinner table, in church and for the national anthem.
+=late|C|book|Don’t be late|Being on time means being early.
+jp|||Trains apologize for being a minute late. Arrive five or ten minutes early.
+us|||At work and for appointments, late is rude. At a party, a little late is fine.
+=phonetrain|C|hello|Don’t talk on the phone on the train|Keep it quiet for everyone else.
+jp|||Set your phone to silent, and step off or wait to take a call.

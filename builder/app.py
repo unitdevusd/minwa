@@ -102,7 +102,7 @@ LOGIC=open('../logic.js').read()
 def emit(fn,title,web,route,h,init):
     pre=fn[0].lower()+re.sub('[^A-Z0-9]','',fn).lower()+str(len(fn))
     w=1280 if web else 390
-    z=page(t,title,w,app(web,route,h).replace('PRE',pre)).replace('"height":844','"height":%d'%h).replace('body{margin:0}','body{margin:0;background:#FFFFFF}\ninput::placeholder,textarea::placeholder{color:#6B7078;opacity:1}')
+    z=page(t,title,w,app(web,route,h).replace('PRE',pre)).replace('"height":844','"height":%d'%h).replace('body{margin:0}','body{margin:0;background:#FFFFFF}\ninput::placeholder,textarea::placeholder{color:#C4C8CE;opacity:1}')
     i=z.index('class Component')
     js=LOGIC.replace('INIT',json.dumps(dict(init,route='signin' if route=='sign' else route),ensure_ascii=False)).replace("'PRE'","'%s'"%pre).replace('ISWEB','true' if web else 'false').replace('DRAWS',json.dumps(DR))
     z=z[:i]+js.strip()+z[z.index('\n</script>',i):]

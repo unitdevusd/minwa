@@ -470,7 +470,7 @@ in|||If your foot touches a person or book, you apologize with a gesture.
 np,bt,bo|||Feet stay away from altars, the hearth and people.
 id|||A child's head is touched gently, and soles aren't shown.
 my,bn|||Pass in front of elders with a lowered hand and back.
-sa,ae,kw,iq,jo,sy,om|||Showing the sole of your shoe is insulting.
+sa,ae,kw,iq,jo,sy,om,eg,lb,tr,ir|||Showing the sole of your shoe is insulting. Keep your feet flat on the floor when you sit, and never touch anyone with your shoe.
 hm|||Ask before touching a child's head.
 mn|||Don't point your feet at the hearth.
 =books|B|book|A book is never put on the floor|Paper holds knowledge, so it's treated like something holy.

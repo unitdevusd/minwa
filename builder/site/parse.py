@@ -5,7 +5,7 @@ SUBCN='yue tsn hk mo hok fzh teo hak sha sch xia dbe bjg hai'.split()
 IDT=dict(dead='Farewells and ancestors',shoe='Manners and respect',eye='Luck and signs',tree='Home and spirits',bowl='Manners and respect',chop='Food and table',env='New year',four='Luck and signs',moon='Festivals',bath='Health and healing',grave='Farewells and ancestors')
 def load(d):
     P=collections.OrderedDict(); EXT={}; cur=None; top=None; T=[]; bad=[]
-    for n in '1234567':
+    for n in '01234567': # 0.txt holds the “Don’t” topic, listed first
         for ln,l in enumerate(open(d+'/%s.txt'%n),1):
             l=re.sub(r'(^|[\s(|])"',r'\1“',l.rstrip('\n').strip()).replace('"','”').replace("'",'’')
             if not l: continue

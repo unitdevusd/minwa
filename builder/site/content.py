@@ -1,6 +1,7 @@
 import json
 from parse import SUBCN,load,N,IDT,american,KEEP,SMALL,more,AFR,CAR,NAF,HORN,BAF,LAT
 P,X,T,_=load('content')
+for _i in ('feet','wrapgift','threshold','whistle','righthand'): P[_i]['topic']='Don’t'  # taboos that also belong on the Don’t tab
 OWN,_b=american(P,X); assert not _b,_b
 LATE=[]
 def _h(k,c,v,g=False):
@@ -118,5 +119,6 @@ for _k,_g in _json.load(open('content/links.json')).items():
     _g=[[t,_fix.get(t.lower(),g)] for t,g in _g if t.lower() not in _skip and g in P]; _g=[x for x in _g if x[1]!=_p]
     if _g: DATA['LK'].setdefault(_p,{})[_name(_c)]=_g
 # package the pages again now that every change above is applied
+for _gone in ('organizations',): P.pop(_gone,None); X.pop(_gone,None)  # removed at the owner's request: not distinctive enough
 DATA['P']=[[i,p['kind'],p['pic'],p['name'],p['intro'],T.index(p['topic']),pack(p['e'])] for i,p in P.items()]
 DATA['X']={k:pack(e) for k,e in X.items()}
