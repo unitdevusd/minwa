@@ -239,6 +239,18 @@ def _venn():
             out.append(dict(a=DATA['N'][x][0],b=DATA['N'][y][0],fa=f(x),fb=f(y),ca=COL.get(x,'#8899AA'),cb=COL.get(y,'#AA9988'),n=n,top=top)); break
     return out
 S=S.replace('const VENN = /*VENN*/[];','const VENN = '+json.dumps(_venn())+';')
+import unicodedata
+def _slug(s): s=unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode().lower(); return re.sub(r'[^a-z0-9]+','-',s).strip('-')
+from content import X as XGS
+_pages=sorted(set(PGS)|set(XGS)); _cul={}
+def _appkey(n): # the app's own culture key: no accents, lowercase, anything else between letters becomes '-'
+    t=unicodedata.normalize('NFD',n); t=''.join(ch for ch in t if not 0x300<=ord(ch)<=0x36f).replace('đ','d').lower()
+    return re.sub(r'-+','-',''.join(ch if ch.isalnum() else '-' for ch in t))
+for _c,_v in DATA['N'].items(): _k=_appkey(_v[0]); _cul.setdefault(_k.strip('-'),_k)
+_routes={'explore','compare','add','my-suggestions','review','house-rules','advertise','thanks','api','assets'}
+assert not (set(_pages)&set(_cul)) and not (set(_pages)&_routes) and not (set(_cul)&_routes), 'two screens would share one address'
+assert len(_cul)==len(DATA['N']), 'two cultures would share one address'
+S=S.replace('const PATHS = /*PATHS*/false, ADDR = /*ADDR*/{ pages: [], cul: {} };','const PATHS = '+('true' if PROD else 'false')+', ADDR = '+json.dumps({'pages':_pages,'cul':_cul},ensure_ascii=False)+';')
 S=S.replace("  reports() {","  linkParts(page, who, how) { const L = ((DATA.LK || {})[page] || {})[who] || [], out = []; let rest = String(how || ''); for (const [t, id] of L) { const i = rest.toLowerCase().indexOf(String(t).toLowerCase()); if (i < 0) continue; if (i) out.push({ t: rest.slice(0, i), plain: true, lk: false }); const pg = DATA.P.find(p => p[0] === id); out.push({ t: rest.slice(i, i + t.length), plain: false, lk: true, tip: pg ? 'See: ' + pg[3] : '', go: () => this.go('page', { id }) }); rest = rest.slice(i + t.length); } if (rest) out.push({ t: rest, plain: true, lk: false }); return out; }\n  reports() {",1)
 def z(o,n):
     global S
@@ -246,11 +258,11 @@ def z(o,n):
 z("if (h.startsWith('page-'))","if (h.startsWith('culture-')) { try { return { route: 'culture', cul: decodeURIComponent(h.slice(8)) }; } catch (e) { return { route: 'explore' }; } } if (h.startsWith('page-'))")
 z("id: 'dead', tp: '',","id: 'dead', cul: '', ctp: '', tp: '',")
 z("this.docs = {}; this.ok = [];","this.trail = []; this.docs = {}; this.ok = [];")
-z("  hash() { const t = tidy(location.hash); if (this.state.route === t.route && (!t.id || t.id === this.state.id)) return;","""  mark() { const s = this.state, e = {}; for (const k of ['route', 'id', 'pair', 'cul', 'ctp', 'tags', 'off', 'open', 'q', 'tp', 'f', 'n', 'a', 'b', 'done', 'tab']) e[k] = s[k]; e.y = innerWidth >= 820 ? scrollY : this.box ? this.box.scrollTop : 0; this.trail.push(e); if (this.trail.length > 60) this.trail.shift(); }
+z("  hash() { const t = tidy(loc()); if (this.state.route === t.route && (!t.id || t.id === this.state.id)) return;","""  mark() { const s = this.state, e = {}; for (const k of ['route', 'id', 'pair', 'cul', 'ctp', 'tags', 'off', 'open', 'q', 'tp', 'f', 'n', 'a', 'b', 'done', 'tab']) e[k] = s[k]; e.y = innerWidth >= 820 ? scrollY : this.box ? this.box.scrollTop : 0; this.trail.push(e); if (this.trail.length > 60) this.trail.shift(); }
   visit(route, more) { this.go(route, { ...(route === 'culture' ? { ctp: '' } : {}), ...more }); }
   put(e) { const { y, route, ...rest } = e; this.hop = true; this.go(route, rest); setTimeout(() => { if (this.box) this.box.scrollTop = y; scrollTo(0, y); }); }
   back() { const e = this.trail.pop(); if (e) this.put(e); else this.go('explore', { tags: [], q: '' }); if (!e) this.trail = []; }
-  hash() { const t = tidy(location.hash); if (this.state.route === t.route && (!t.id || t.id === this.state.id) && (!t.cul || t.cul === this.state.cul)) return; for (let i = this.trail.length - 1; i >= 0; i--) { const e = this.trail[i]; if (e.route === t.route && (!t.id || t.id === e.id) && (!t.cul || t.cul === e.cul)) { this.trail.length = i; return this.put(e); } }""")
+  hash() { const t = tidy(loc()); if (this.state.route === t.route && (!t.id || t.id === this.state.id) && (!t.cul || t.cul === this.state.cul)) return; for (let i = this.trail.length - 1; i >= 0; i--) { const e = this.trail[i]; if (e.route === t.route && (!t.id || t.id === e.id) && (!t.cul || t.cul === e.cul)) { this.trail.length = i; return this.put(e); } }""")
 z("    this.land = true; this.setState({ route,","    const was = this.state, m = more || {}; if (!this.hop && (route !== was.route || (route === 'page' && m.id !== was.id) || (route === 'culture' && m.cul !== was.cul))) this.mark(); this.hop = false; this.land = true; this.setState({ route,")
 z("route === 'page' ? 'page-' + this.state.id :","route === 'page' ? 'page-' + this.state.id : route === 'culture' ? 'culture-' + encodeURIComponent(this.state.cul) :")
 l("up(msg ? { msg, done: false } : { done: true, msg: '' });","if (msg) return up({ msg, done: false }); if (!s.done) this.mark(); up({ done: true, msg: '' }); if (this.box) this.box.scrollTop = 0;")

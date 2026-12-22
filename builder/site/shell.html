@@ -59,12 +59,19 @@ const DRAWN = ['candle', 'bowl', 'shoe', 'eye', 'tree', 'moon', 'fire', 'env', '
 const str = (x, n) => typeof x === 'string' ? x.slice(0, n) : '';
 const clean1 = (id, g) => ({ id, kind: g.kind === 'Belief' ? 'Belief' : 'Custom', pic: DRAWN.includes(g.pic) ? g.pic : 'candle', name: str(g.name, 80) || 'Untitled', how: str(g.how, 400), who: str(g.who, 40) || 'Unknown', scope: g.scope === 'part' ? 'part' : 'all', part: str(g.part, 60), src: str(g.src, 200), at: +g.at || 0 });
 const HASH = { explore: 'explore', compare: 'compare', add: 'add', mine: 'my-suggestions', review: 'review', rules: 'house-rules', advertise: 'advertise', adsent: 'thanks' };
+// Addresses: on minwa.org each screen has a clean path (/explore, /coffee, /okinawan). The draft keeps #, since it runs inside a viewer.
+const PATHS = /*PATHS*/false, ADDR = /*ADDR*/{ pages: [], cul: {} };
+const slugOf = n => String(n).normalize('NFKD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '');
+const toPath = h => { if (h.indexOf('page-') === 0) return '/' + h.slice(5); if (h.indexOf('culture-') === 0) { try { return '/' + decodeURIComponent(h.slice(8)).toLowerCase().replace(/^-+|-+$/g, ''); } catch (e) { return '/explore'; } } return '/' + h; };
+const loc = () => { if (!PATHS) return location.hash.replace(/^#/, ''); const p = location.pathname.replace(/^\/+|\/+$/g, '').toLowerCase(); if (!p) return ''; if (ADDR.pages.includes(p)) return 'page-' + p; if (ADDR.cul[p]) return 'culture-' + encodeURIComponent(ADDR.cul[p]); return p; };
+const setLoc = h => { if (!PATHS) { if (location.hash !== '#' + h) location.hash = h; return; } const p = toPath(h); if (location.pathname !== p) history.pushState(null, '', p); };
+if (PATHS && location.hash.length > 1) history.replaceState(null, '', toPath(location.hash.slice(1)) + location.search); // old # links still work
 const tidy = h => { h = h.replace(/^#/, ''); if (h.startsWith('page-')) return { route: 'page', id: h.slice(5) }; const r = Object.keys(HASH).find(k => HASH[k] === h); return { route: r || 'explore' }; };
 const newId = () => Array.from(crypto.getRandomValues(new Uint8Array(8)), b => b.toString(16).padStart(2, '0')).join('');
 const NOTE = 'We can’t reach saved suggestions right now. Try again in a minute.';
 class Base {
   constructor(start) {
-    this.state = { route: 'explore', id: 'dead', tp: '', n: 40, q: '', f: 'All', tags: [], open: '', off: {}, a: '', b: '', done: false, msg: '', kind: 'Custom', pic: 'candle', name: '', how: '', who: '', cq: '', scope: '', part: '', src: '', err: '', tab: 'Waiting', ask: 0, find: {}, link: {}, busy: false, last: null, redo: '', note: '', wipe: false, rep: '', repOpen: false, repFor: '', repErr: '', ...start, ...tidy(location.hash) };
+    this.state = { route: 'explore', id: 'dead', tp: '', n: 40, q: '', f: 'All', tags: [], open: '', off: {}, a: '', b: '', done: false, msg: '', kind: 'Custom', pic: 'candle', name: '', how: '', who: '', cq: '', scope: '', part: '', src: '', err: '', tab: 'Waiting', ask: 0, find: {}, link: {}, busy: false, last: null, redo: '', note: '', wipe: false, rep: '', repOpen: false, repFor: '', repErr: '', ...start, ...tidy(loc()) };
     this.docs = {}; this.ok = []; this.me = null; this.admin = false; this.db = null; this.ready = false;
   }
   setState(o) { Object.assign(this.state, o); this.draw(); window.claude?.hot?.snapshot?.(() => ({ ...this.state, busy: false })); }
@@ -75,10 +82,10 @@ class Base {
   toChips() { setTimeout(() => { const el = document.getElementById('chips'); if (!el) return; const box = this.box && this.box.scrollHeight > this.box.clientHeight + 4 ? this.box : null, r = el.getBoundingClientRect(), top0 = box ? box.getBoundingClientRect().top : 0, off = r.top - top0 - 12; if (Math.abs(off) < 24) return; const smooth = !matchMedia('(prefers-reduced-motion: reduce)').matches; if (box) box.scrollBy({ top: off, behavior: smooth ? 'smooth' : 'auto' }); else scrollBy({ top: off, behavior: smooth ? 'smooth' : 'auto' }); }, 30); }
   go(route, more) {
     this.land = true; this.setState({ route, msg: '', err: '', note: '', wipe: false, repOpen: false, ...(more || {}) });
-    const h = route === 'page' ? 'page-' + this.state.id : HASH[route]; if (h && location.hash !== '#' + h) location.hash = h;
+    const h = route === 'page' ? 'page-' + this.state.id : HASH[route]; if (h) setLoc(h);
     if (this.box) this.box.scrollTop = 0; scrollTo(0, 0);
   }
-  hash() { const t = tidy(location.hash); if (this.state.route === t.route && (!t.id || t.id === this.state.id)) return; if (this.state.route === 'sent' && t.route === 'add') return; this.land = true; this.setState({ ...t, err: '', msg: '', note: '', repOpen: false }); if (this.box) this.box.scrollTop = 0; scrollTo(0, 0); }
+  hash() { const t = tidy(loc()); if (this.state.route === t.route && (!t.id || t.id === this.state.id)) return; if (this.state.route === 'sent' && t.route === 'add') return; this.land = true; this.setState({ ...t, err: '', msg: '', note: '', repOpen: false }); if (this.box) this.box.scrollTop = 0; scrollTo(0, 0); }
   sug() {
     const ok = new Map(this.ok.map(g => [g.id, g])), out = [];
     for (const uid in this.docs) for (const [id, g] of Object.entries(this.docs[uid].items || {})) { if (!g || typeof g !== 'object') continue; const y = ok.get(id); ok.delete(id);
@@ -137,7 +144,7 @@ const plan2 = (wide, vals) => { const out = []; document.getElementById(wide ? '
 /* ---- landing: everyone who opens minwa.org sees what Minwa is before anything else ---- */
 const VENN = /*VENN*/[];
 const welcome = (app, force) => {
-  if ((!force && !['', '#'].includes(location.hash)) || !VENN.length || document.getElementById('welcome')) return; // minwa.org itself always opens on this page; links to a page or #explore go straight there
+  if ((!force && loc()) || !VENN.length || document.getElementById('welcome')) return; // minwa.org itself always opens on this page; links to a page or #explore go straight there
   const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
   const fl = f => '<svg class="wf" viewBox="' + f[1] + '" aria-hidden="true"><use href="#' + f[0] + '" width="' + f[2] + '" height="' + f[3] + '"></use></svg>';
   const w = document.createElement('div'); w.id = 'welcome'; w.setAttribute('role', 'dialog'); w.setAttribute('aria-modal', 'true'); w.setAttribute('aria-labelledby', 'wh');
@@ -164,7 +171,7 @@ const boot = saved => {
   for (const k of ['click', 'input', 'submit']) document.getElementById('app').addEventListener(k, ev => {
     for (let n = ev.target; n && n.id !== 'app'; n = n.parentNode) { const f = n.__h && n.__h[k === 'input' ? 'change' : k]; if (typeof f === 'function') { if (k === 'submit') ev.preventDefault(); f(ev); return; } }
   });
-  addEventListener('hashchange', () => app.hash());
+  addEventListener('hashchange', () => { if (PATHS && location.hash.length > 1) history.replaceState(null, '', toPath(location.hash.slice(1))); app.hash(); }); addEventListener('popstate', () => app.hash());
   let w = innerWidth >= 820; addEventListener('resize', () => { if (w !== innerWidth >= 820) { w = !w; app.draw(); } else app.fold(); });
   app.draw(); app.connect(); welcome(app); window.__landing = () => welcome(app, true);
 };

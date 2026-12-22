@@ -23,7 +23,7 @@
     collection: c => ({ onSnapshot: f => listen(() => f({ docs: now[c].map(x => snap(x.id, x.v)) })) })
   };
   // Sign-in happens in this same tab, on every phone and computer: no pop-up windows to get lost.
-  const signIn = () => { location.assign('/api/login?back=' + encodeURIComponent(location.hash.replace(/^#/, ''))); return new Promise(() => {}); };
+  const signIn = () => { location.assign('/api/login?back=' + encodeURIComponent(location.pathname.replace(/^\/+|\/+$/g, '').toLowerCase())); return new Promise(() => {}); };
   // Coming back to the page picks up anything new.
   document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - at > 30000) load().catch(() => {}); });
   const api = {
