@@ -1,3 +1,11 @@
+import playwright.async_api as _pa  # tests start on Explore, so the landing page stays out of the way (test_landing checks it)
+_onc=_pa.Browser.new_context
+async def _nc(self,*a,**k):
+    c=await _onc(self,*a,**k); await c.add_init_script("if(!location.hash&&location.protocol!=='about:')history.replaceState(null,'',location.pathname+location.search+'#explore')"); return c
+_pa.Browser.new_context=_nc
+async def _np(self,*a,**k):
+    c=await _nc(self,*a,**k); return await c.new_page()
+_pa.Browser.new_page=_np
 import asyncio, re
 from playwright.async_api import async_playwright
 async def main():
