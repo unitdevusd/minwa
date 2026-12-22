@@ -19,7 +19,7 @@ lc,dm,tt,gd|All Saints’ Night|November 1|Candles are lit along the graves.
 zw|Kurova guva||A year later, the spirit is welcomed home as a guardian.
 gq|Abira||A ceremony clears the community of bad spirits.
 es|Todos los Santos|November 1|Chrysanthemums, and sweets called saint’s bones.
-ec|Día de los Difuntos|November 2|Bread babies and thick purple colada morada.
+ec|Día de los Difuntos|November 2|Bread babies and thick purple colada morada (a spiced purple corn drink).
 pe|Día de los Muertos|November 1|Bread babies and lunch at the grave.
 bol|Todos Santos, Ñatitas|November 1, 2 and 8|Tables for souls, and flowers for decorated skulls.
 py|||Crosses get a white cloth on the Day of the Cross.
@@ -40,9 +40,9 @@ sa,ae,qa,kw,bh,om,ye,iq|||Guests slip off their shoes before the carpet, unless 
 tl|||Shoes often stay at the door of family homes.
 eg,ly,tn,dz,ma,mr,eh,sd|||Shoes come off before the rug.`,eye:`us|||Some families pass it down from Mediterranean, Latin American or Middle Eastern roots.
 ba|||Some elders say not to let just anyone admire a baby or touch your hair.
-ir|Cheshm zakhm||People say “mashallah” and burn esfand seeds after praise.
-af|Nazar||Blue beads and smoke from spand seeds guard children and homes.
-pk|Nazar||Parents say “mashallah” and may dab a black spot on a baby.
+ir|Cheshm zakhm||People say “mashallah” (“God has willed it”) and burn esfand (wild rue) seeds after praise.
+af|Nazar||Blue beads and smoke from spand (wild rue) seeds guard children and homes.
+pk|Nazar||Parents say “mashallah” (“God has willed it”) and may dab a black spot on a baby.
 bd|Nojor||A dot of kajal is placed off-center on a baby’s forehead.
 np|Aankha lagne||Black kajal on a child’s eyes is thought to turn away envy.
 lk|Aes vaha||Scary masks hang on new houses to draw away the envious eye.
@@ -53,7 +53,7 @@ uz,tj|Koz / Chashm||Beads and small charms are sewn on children’s clothes.
 kz,kg,tm|Köz||Beads or owl feathers may be fixed to a child’s hat or cradle.
 sy,lb,jo,ps,iq|Al-ayn||People worry that envy can bring bad luck, so a blue eye bead or a hand-shaped charm hangs by the door to block it.
 il|Ayin hara||After sharing good news, people add “bli ayin hara,” meaning “without the evil eye,” so no one’s envy spoils it.
-sa,ae,qa,kw,bh,om,ye|Al-ayn||People say “mashallah” when they praise something, so no envy sticks.
+sa,ae,qa,kw,bh,om,ye|Al-ayn||People say “mashallah” (“God has willed it”) when they praise something, so no envy sticks.
 cy|Mati||Olive leaves are burned and passed over someone who feels its effects.
 mn|||Compliments on a baby are played down so nothing bad takes notice.
 mv|||Verses are read over a child who cries for no reason.
@@ -67,7 +67,7 @@ cu,dr,pr|Mal de ojo||Babies wear a jet or red bead against a strong look.
 eg,ly,tn,dz,ma,mr,eh,sd|||A hand, an eye or a blue bead keeps envy away.
 et,er,so,dj|||A jealous eye can make a child sick.
 mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|Mal de ojo||A strong look can make a baby cry all night. An egg or a red thread helps.`,tree:`ph|Balete||Old balete trees are said to house spirits, so people ask leave to pass.
-th|Nang Ta-khian||A female spirit is said to live in the takhian tree. People leave dresses for her.
+th|Nang Ta-khian||A female spirit is said to live in the takhian tree (a tall forest tree). People leave dresses for her.
 kh|Neak ta||Guardian spirits live in old trees, rocks and hills.
 la|Phi||Certain forests are kept untouched because spirits live there.
 mm|Nats||Nat spirits guard trees, hills and water, with shrines beneath big trees.
@@ -78,9 +78,9 @@ bt|||Some peaks are never climbed, out of respect for the deities there.
 tw|||Very old trees are honored as tree gods and wrapped in red cloth.
 hm|||Spirits live in forests, water and hills, and are asked before land is used.
 tl|Lulik||Sacred trees, stones and springs are protected by strict local rules.
-np|||Peepal and banyan trees are worshipped and circled with thread.
+np|||Peepal (sacred fig) and banyan trees are worshipped and circled with thread.
 kg,kz|||Springs and lone trees are treated as holy places.
-wol,ser|Baobab||Griots were once laid to rest inside them.
+wol,ser|Baobab||Griots (hereditary praise singers and historians) were once laid to rest inside them.
 yor,ibo,fon|Iroko||Nobody cuts one without asking.
 aka,ewe|||Sacred groves are never cleared.
 jm,cu,ht,bz,tt|Ceiba||The silk cotton tree is home to spirits.
@@ -96,7 +96,7 @@ mn|||Travelers are given milk tea and food, even if nobody expected them.
 bo,bt|||Your cup is topped up after each sip.
 pk|Mehman nawazi||A guest is called a blessing from God.
 bd|||The host serves guests first and keeps adding rice.
-np|||Guests are treated as gods, following the saying “Atithi devo bhava”.
+np|||Guests are treated as gods, following the saying “Atithi devo bhava” (“The guest is god”).
 lk|||Even a short visit means tea and something sweet.
 af|Melmastia||Hosting a guest is a point of honor in Pashtun tradition.
 ir|Mehman navazi||Fruit, nuts, tea and sweets appear before the real meal.
@@ -104,21 +104,21 @@ uz,tj,tm,kz,kg|||The table is set with bread and sweets as soon as a guest arriv
 ge|||A saying calls a guest a gift from God.
 am|||The table is filled until no cloth shows.
 az|||Tea comes first, then far more food than anyone can finish.
-sy,lb,jo,ps,iq|||“Ahlan wa sahlan” is followed by coffee, food and more food.
+sy,lb,jo,ps,iq|||“Ahlan wa sahlan” (“Welcome”) is followed by coffee, food and more food.
 sa,ae,qa,kw,bh,om,ye|||By old custom, a traveler may be hosted for three days before being asked their business.
 il|Hachnasat orchim||Welcoming guests is counted as a good deed.
 cy|Kopiaste||“Come and join us” is called out to people passing a meal.
 us|Southern hospitality||In the South, guests are met with sweet tea and a full plate.
 ba|||“Did you eat?” comes before “How are you?” and you take a plate home.
 mv|||Visitors are offered tuna, flatbread and something sweet.
-tl|Bua malus||Betel leaf and areca nut are offered to a guest before any talk.
+tl|Bua malus||Betel leaf and areca nut (a palm nut) are offered to a guest before any talk.
 ful|||Milk is the first thing offered.
 yor,ibo,hau,efi,aka,ewe,gaa,fon,mdk,wol,ser,bam,men,tem,kro,bal,kon,mbu,til,tik,mak,mlg|||A visitor is offered water, then food.
 jm,tt,bb,bs,gy,gd,lc,vc,ag,kn,dm,bz,vi,cu,dr,pr,ht,sr,mq,gp,cw,aw,gar|||Nobody visits without being fed.
 et,er,so,dj|||A guest must eat, then eat more.
 ke,ug,rw,bi,tz,mw,zm,zw,bw,na,za,ls,sz,ss,km,mu,sc,cv,st,ga,cg,cf,td,ne,bf,ci,gq|||A guest is fed before being asked why they came.
 eg,ly,tn,dz,ma,mr,eh,sd|||A stranger is fed first and asked questions later.
-mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|||“¿Ya comiste?” is not really a question.`,chop:`vn|||It looks like incense at an altar.
+mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|||“¿Ya comiste?” (Have you eaten?) is not really a question.`,chop:`vn|||It looks like incense at an altar.
 tw|||It’s called “foot-end rice”, set out at funerals.
 sg,my|||Chinese families avoid it because it looks like joss sticks.`,env:`vn|Lì xì|Tết|Elders give red envelopes after children wish them long life.
 tw|Hong bao|Lunar New Year|Amounts are even numbers, but never four.
@@ -132,17 +132,17 @@ hm||Hmong New Year|Elders give money with words of blessing.
 bn|Duit raya|Hari Raya|Children get money in small envelopes, often green.`,four:`tw|||Hospitals often skip the fourth floor.
 sg,my|||Some buildings label the fourth floor “3A”.
 vn|||Some people avoid it because of the Chinese word for death.
-hk|||Many buildings skip floors with a four in them.`,moon:`tw|Moon Festival||Families barbecue outside and eat mooncakes and pomelo.
+hk|||Many buildings skip floors with a four in them.`,moon:`tw|Moon Festival||Families barbecue outside and eat mooncakes (sweet festival pastries) and pomelo (a large citrus fruit).
 vn|Tết Trung Thu||Children carry lanterns and watch lion dances.
 sg,my|Mooncake Festival||Children walk with lanterns after dark.
-ph|||Chinese Filipinos play a dice game for mooncakes.
-th|||Thai Chinese families offer mooncakes to the moon.
+ph|||Chinese Filipinos play a dice game for mooncakes (sweet festival pastries).
+th|||Thai Chinese families offer mooncakes (sweet festival pastries) to the moon.
 kh|Bon Sampeah Preah Khae||Families pray to the full moon and eat flattened rice with banana.
 la|That Luang Festival||Crowds gather at the great stupa on the full moon of the twelfth lunar month.
 hk|Tai Hang fire dragon|Mid-Autumn|A dragon stuck with burning incense winds through the streets.
-hok|Bo bing|Mid-Autumn|Families roll dice in a bowl to win mooncakes.
+hok|Bo bing|Mid-Autumn|Families roll dice in a bowl to win mooncakes (sweet festival pastries).
 bjg|Tu’er ye|Mid-Autumn|Clay rabbit figures are a gift for children.
-cnu|Mid-Autumn Festival|September or October|Chinatowns hold street fairs, and mooncake tins get passed between families.`,bath:`tw|||Beitou and other towns grew up around public hot springs.
+cnu|Mid-Autumn Festival|September or October|Chinatowns hold street fairs, and mooncake (a sweet festival pastry) tins get passed between families.`,bath:`tw|||Beitou and other towns grew up around public hot springs.
 ge|||Tbilisi is known for its domed sulfur baths.
 sy,iq,ps|Hammam||The bathhouse was a place to prepare brides and share news.
 ir|Hammam||Bathhouses hosted celebrations, including the groom’s bath.
@@ -168,10 +168,10 @@ cn,vn,kr|||White is the color of funerals, so wear red or bright colors instead.
 us|||At work and for appointments, late is rude. At a party, a little late is fine.`],["phonetrain","Custom","hello","Don’t talk on the phone on the train","Keep it quiet for everyone else.",0,"jp|||Set your phone to silent, and step off or wait to take a call."],["lny","Custom","lantern","The new year follows the moon","The first new moon of the season brings everyone home. Days are spent on food, visits and good wishes.",1,`cn|Spring Festival|January or February|The reunion dinner on the last night is the biggest family meal of the year.
 tw|Nongli Xinnian|January or February|Married daughters visit their parents on the second day.
 kr|Seollal|January or February|Families bow to elders, honor ancestors and eat rice cake soup.
-vn|Tết|January or February|Homes fill with peach or apricot blossom and kumquat trees.
+vn|Tết|January or February|Homes fill with peach or apricot blossom and kumquat (a small citrus fruit) trees.
 sg,my|Chinese New Year|January or February|Guests bring two mandarin oranges and leave with two.
 id|Imlek|January or February|Chinese Indonesian families gather, and the day is a national holiday.
-ph|Chinese New Year|January or February|Binondo, Manila’s Chinatown, fills with dragon dances and tikoy cakes.
+ph|Chinese New Year|January or February|Binondo, Manila’s Chinatown, fills with dragon dances and tikoy cakes (sticky rice cake).
 th|Trut Jin|January or February|Thai Chinese families pay respects first, then visit and celebrate.
 mn|Tsagaan Sar|January to March|The “White Month” starts with visits to the oldest relatives.
 bo|Losar|February or March|Prayers, barley offerings and visits can last for two weeks.
@@ -186,15 +186,15 @@ yue|Flower markets||Streets fill with flower stalls on the nights before New Yea
 hok|Jade Emperor’s birthday|Ninth day of New Year|Families pray to the Jade Emperor, often with sugarcane on the altar.
 bjg|Temple fairs||Parks hold fairs with snacks, crafts and shows.
 cnu|Chinese New Year parade|January or February|San Francisco’s parade goes back to the 1800s. Its golden dragon needs a huge crew.
-vnu|Tết|January or February|Tết comes from Vietnam. The Vietnamese American part is Little Saigon’s street fairs and parades, with flower markets and áo dài.
+vnu|Tết|January or February|Tết (the Lunar New Year) comes from Vietnam. The Vietnamese American part is Little Saigon’s street fairs and parades, with flower markets and áo dài (a long Vietnamese tunic dress).
 hmu|Hmong New Year|November and December|Fresno and St. Paul host some of the largest, with ball tossing and dress shows.`],["nowruz","Custom","flower","The new year starts on the first day of spring","Nowruz, or “new day”, arrives at the spring equinox. It has been kept for more than 3,000 years.",1,`ir|Nowruz|Around March 20|Families set a haft-sin table with seven items that start with S.
 af|Nawroz|Around March 20|Families make haft mewa, a drink of seven dried fruits and nuts.
-az|Novruz|Around March 20|Trays hold sprouted wheat, painted eggs and diamond-shaped pakhlava.
+az|Novruz|Around March 20|Trays hold sprouted wheat, painted eggs and diamond-shaped pakhlava (layered nut pastry).
 tj|Navruz|Around March 20|Neighbors stir sumanak, a sweet wheat pudding, all night.
-uz|Navro’z|March 21|Women sing while stirring sumalak in a giant pot until dawn.
+uz|Navro’z|March 21|Women sing while stirring sumalak (wheat sprout pudding) in a giant pot until dawn.
 kz|Nauryz|March 21 to 23|People share nauryz kozhe, a soup made with seven ingredients.
 kg|Nooruz|March 21|Homes are cleansed with juniper smoke, and horse games follow.
-tm|Nowruz|March 21 and 22|Families cook semeni and visit one another.
+tm|Nowruz|March 21 and 22|Families cook semeni (wheat sprout pudding) and visit one another.
 tr|Nevruz|March 21|Bonfires and songs mark the day, especially in Kurdish communities.
 iq|Newroz|March 21|Kurds carry torches up the mountain in Akre and wear bright dress.
 sy|Newroz|March 21|Kurdish families picnic and dance around fires.
@@ -213,7 +213,7 @@ eg|Sham el-Nessim|Monday after Coptic Easter|Families picnic by the Nile with sa
 tw|||Families clean, then put brooms away for the first days.
 jp|Osoji|December|The year ends with a deep clean of homes, schools and offices.
 kr|||Homes are cleaned before Seollal (the Korean Lunar New Year) so the year starts fresh.
-vn|||Nobody sweeps in the first days of Tết.
+vn|||Nobody sweeps in the first days of Tết (the Lunar New Year).
 sg,my|||Spring cleaning stops before New Year’s Eve dinner.
 bo|||The kitchen is scrubbed on the 29th day of the last month.
 mn|Bituun||Homes and debts are cleaned up before the old year ends.
@@ -241,7 +241,7 @@ mn|Buuz|Tsagaan Sar|Families make hundreds, even thousands, of steamed dumplings
 il|||Apples dipped in honey ask for a sweet year at Rosh Hashanah.
 ir|Sabzi polo ba mahi|Nowruz|Herbed rice with fish stands for rebirth and life.
 lk|Kiribath|April New Year|Milk rice is the first food shared, often fed by hand.
-am|||The New Year table holds dried fruit, nuts, dolma and a large ham.
+am|||The New Year table holds dried fruit, nuts, dolma (stuffed grape leaves) and a large ham.
 ge|Gozinaki|New Year|Walnuts in honey are eaten for a sweet year.
 cy|Vasilopita|January 1|Whoever finds the coin in the cake has luck all year.
 us||January 1|In the South it’s black-eyed peas, greens and cornbread. Elsewhere, pork and sauerkraut.
@@ -280,20 +280,20 @@ ir||Nowruz|A person with a “light foot” is asked to enter first.
 cn|||Cheerful, lucky visitors are welcomed early in the day.
 az||Novruz|The first guest of the year is thought to shape what comes.`],["newclothes","Custom","dress","You start the year in new clothes","Fresh clothes mean a fresh start.",1,`cn,tw|||Red is the favorite, and black is avoided.
 sg,my|||New clothes are bought weeks ahead, in bright colors.
-vn|||Families dress in áo dài for the first visits.
+vn|||Families dress in áo dài (a long Vietnamese tunic dress) for the first visits.
 kr|Seolbim||Children wear a new hanbok (traditional Korean dress) or outfit.
 ph|||Polka dots are worn at midnight because circles look like coins.
 ir,af,tj,uz|||Children get new outfits for Nowruz (the New Year on the first day of spring).
 th|||Flowered shirts are the look of Songkran (the Thai New Year water festival).
 in||Diwali|New clothes are worn for prayers and visits.
 bd|||Red and white saris fill the streets on Pohela Boishakh (the Bengali New Year).
-mn|Deel||A new or best deel is worn for Tsagaan Sar (the Mongolian Lunar New Year).
+mn|Deel||A new or best deel (a long Mongolian robe) is worn for Tsagaan Sar (the Mongolian Lunar New Year).
 ba||New Year’s Eve and Easter|Church calls for a new outfit, shoes included.
 bo|Losar||The new dress or robe waits for the first morning.
 il|Rosh Hashanah||Many people put on something new, often white.
 es|||Red underwear, ideally a gift.
 mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|||Yellow underwear for money, red for love.`],["debts","Custom","coin","Pay what you owe before the year ends","Nobody wants to carry debt or anger into a new year.",1,`cn,tw|||Accounts are settled before New Year’s Eve.
-vn|||Borrowing in the first days of Tết is avoided.
+vn|||Borrowing in the first days of Tết (the Lunar New Year) is avoided.
 kr|||Debts were traditionally cleared by the last day of the year.
 mn|||Quarrels and loans are settled before Tsagaan Sar (the Mongolian Lunar New Year).
 ir|||Nowruz (the New Year on the first day of spring) visits are a time to end grudges.
@@ -360,11 +360,11 @@ id|Teapai||Chinese Indonesian couples serve tea before the reception.
 yue|||The couple serve tea to their elders and get red envelopes back.
 cnu||Wedding day|The tea ceremony comes from China. The Chinese American part is fitting it in before or after a white-dress wedding.`],["reddress","Custom","dress","The bride wears red","Red means joy, luck and new life, so white waits its turn.",2,`cn|Qipao, qun kwa||Gold dragons and phoenixes are stitched on the cloth.
 tw,sg|||Many brides change into red for the tea ceremony.
-vn|Áo dài||A red áo dài is often worn with a round headpiece.
+vn|Áo dài||A red áo dài (a long Vietnamese tunic dress) is often worn with a round headpiece.
 in|Lehenga, sari||Red is the classic choice, especially in the north.
 pk|||Deep red is traditional for the main day.
 bd|Benarasi||A red silk sari is the classic bridal look.
-np|||Red saris, red beads and red sindoor mark a bride.
+np|||Red saris, red beads and red sindoor (red powder in the hair part) mark a bride.
 tr|Bindallı||Red or purple velvet is worn on henna (a plant dye that stains the skin) night, and a red sash goes on the white dress.
 am|||Traditional Armenian brides wore red.`],["doorgames","Custom","door","The groom must pay or play games to reach the bride","Her friends block the way. He needs cash, courage and a sense of humor.",2,`cn|Chuangmen||Bridesmaids set silly tests until enough red envelopes appear.
 sg,my|Gatecrash||Tasks often include sour, sweet, bitter and spicy foods.
@@ -385,7 +385,7 @@ la|Baci||Guests tie strings for weddings, births, trips and farewells.
 kh|Chang dai||Guests tie red or white threads on the couple.
 hm|Khi tes||White strings protect babies, newlyweds and the sick.
 in|Mauli, raksha||A red and yellow thread is tied during prayers.
-np|Doro||Priests tie a sacred thread at Janai Purnima.
+np|Doro||Priests tie a sacred thread at Janai Purnima (a sacred thread festival).
 lk|Pirith nool||Monks bless a white thread during chanting.
 bo,bt|Sungdü||A blessed cord from a lama is worn until it falls off.
 mm|||Blessed threads are tied on at pagodas.
@@ -409,7 +409,7 @@ af|||Guests place money on the dancers.
 yor|Spraying||Guests press bills on the couple’s foreheads.
 ibo,efi|Spraying||Crisp notes fall while the couple dances.
 aka,gaa,ewe|||Notes are pinned or waved while the band plays.
-wol,mdk|||Guests press money on griots who sing their praises.
+wol,mdk|||Guests press money on griots (hereditary praise singers and historians) who sing their praises.
 ke|||Guests line up with gifts, dancing all the way.
 mw|Perekani-perekani||Guests throw cash to music at weddings.
 mx|Baile del billete||Guests pin bills on the couple.`],["procession","Custom","drum","The groom arrives with a band","The whole neighborhood should know there’s a wedding.",2,`in|Baraat||He may come on a horse, or in a car, with dancers ahead.
@@ -426,7 +426,7 @@ uz,tj|Karnay||Long brass horns announce the wedding.
 ba|Second line||In New Orleans, a brass band leads guests with umbrellas and handkerchiefs.
 eg|Zaffa||Drums, horns and a belly dancer lead the couple in.
 ly|||Cars, drums and singing follow the bride.
-inu|Baraat||The baraat comes from India. The Indian American part is the horse and dhol (a big two-sided drum) arriving in a hotel driveway.`],["ululate","Custom","hello","Women make a high, trilling call to celebrate","It’s called ululating. You’ll hear it at weddings and when there’s good news.",2,`lb,sy,jo,ps|Zaghareet||Older women often sing a rhyme before the call.
+inu|Baraat||The baraat (the groom’s wedding procession) comes from India. The Indian American part is the horse and dhol (a big two-sided drum) arriving in a hotel driveway.`],["ululate","Custom","hello","Women make a high, trilling call to celebrate","It’s called ululating. You’ll hear it at weddings and when there’s good news.",2,`lb,sy,jo,ps|Zaghareet||Older women often sing a rhyme before the call.
 il|Kululu||Mizrahi families call out at weddings and bar mitzvahs.
 iq|Halahil||The call starts as soon as the bride appears.
 ye,om,ae,sa,kw,qa,bh|||It is heard at weddings and births.
@@ -477,7 +477,7 @@ ke,tz,mw,zm,na,mu,sc,cv,st,ga,cg,cf,td,ne,bf,ci,gq|||Families negotiate gifts, m
 np|||The couple circle the fire as priests chant.
 bd|Saat paak||A Hindu bride is carried around the groom seven times.
 lk|Poruwa||Buddhist couples stand on a decorated platform and have their fingers tied.
-il|||The bride may circle the groom three or seven times under the chuppah.
+il|||The bride may circle the groom three or seven times under the chuppah (the wedding canopy).
 am,ge,cy|||The priest leads the crowned couple around the altar table.
 ba|Jumping the broom||Couples leap over a decorated broom together.
 sd|Jirtig||Red silk, beads and milk bless the couple.
@@ -490,7 +490,7 @@ az|||A mirror is carried ahead of the bride to light her way.
 tj|||The couple look in a mirror so their life will be bright.`],["sharedcup","Custom","tea","The couple drink from the same cup","One cup, two people, one life.",2,`jp|San-san-kudo||The couple take three sips from each of three sake cups.
 kr|Hapgeunrye||They drink from two halves of one gourd.
 cn|Jiaobei||Couples link arms and drink.
-il|||The couple sip wine under the chuppah.
+il|||The couple sip wine under the chuppah (the wedding canopy).
 am,ge,cy|||They share wine during the church service.
 ph|||Unity candles, a cord and a veil join the couple in church.
 us|||The couple link arms for a toast.
@@ -638,28 +638,28 @@ gaa,ser,ful,bam,tem,kro,bal,kon,mbu,tik|||A new mother is bathed, fed and kept f
 mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|La cuarentena||Forty days with soup, a covered back and no chores.`],["nopraise","Belief","baby","Praising a baby can bring it bad luck","Many believe a compliment can draw envy or evil spirits to a baby. So people add a blessing after praising, use a charm, or give the baby a plain nickname.",3,`th|||Elders may call a baby “ugly” so spirits lose interest.
 vn|||Babies once got ugly nicknames for safety.
 cn|||Humble nicknames such as “Dog’s leftovers” kept bad luck away.
-ph|Pwera usog||People say “pwera usog” after praising a child, or dab on a little saliva.
+ph|Pwera usog||People say “pwera usog” (“away from the evil eye”) after praising a child, or dab on a little saliva.
 in,bd|||A black dot spoils the child’s perfect look.
-pk,af,tj|||“Mashallah” must follow any compliment.
-id,my,bn|||Saying “masya Allah” keeps praise safe.
+pk,af,tj|||“Mashallah” (“God has willed it”) must follow any compliment.
+id,my,bn|||Saying “masya Allah” (“God has willed it”) keeps praise safe.
 tr|Maşallah||A pin with the word goes on the baby’s clothes.
 ir,iq,sy,lb,jo,ps|||Say “mashallah”, or the parents will worry.
 il|||“Pu, pu, pu” follows a compliment.
-sa,ae,qa,kw,bh,om,ye|||Praise without “mashallah” makes people uneasy.
+sa,ae,qa,kw,bh,om,ye|||Praise without “mashallah” (“God has willed it”) makes people uneasy.
 mn|||Some children are named “Nobody” or “Not This One” to confuse spirits.
-kz,kg|||Elders say “tfu, tfu” to push back bad luck.
+kz,kg|||Elders say “tfu, tfu” (a mock spit) to push back bad luck.
 hm|||Praise may make a spirit want to keep the child.
 la|||A baby may be called unattractive to keep spirits away.
-mv|||Elders add “mashallah” so a compliment does no harm.
+mv|||Elders add “mashallah” (“God has willed it”) so a compliment does no harm.
 cy|Ftou ftou||A small pretend spit follows a compliment.
 tm|||A baby may wear charms sewn on a cap.
 uz|||Babies wear black and white beads.
 bt|||A bit of soot may be put on a baby’s nose.
 bo|||A black smudge on the nose hides a baby from harm.
 ge|||A quiet pretend spit keeps harm away.
-az|||People say “mashallah” after a compliment.
+az|||People say “mashallah” (“God has willed it”) after a compliment.
 yor,ibo,hau,efi,aka,ewe,gaa,fon,mdk,wol,ser,ful,bam,men,tem,kro,bal,kon,mbu,til,tik,mak,mlg|||Too much praise for a baby makes elders uneasy.
-eg,ly,tn,dz,ma,mr,eh,sd|||“Mashallah” goes with every compliment.
+eg,ly,tn,dz,ma,mr,eh,sd|||“Mashallah” (“God has willed it”) goes with every compliment.
 et,er,so,dj|||Praise for a baby comes with a blessing.
 ke,ug,rw,bi,tz,mw,zm,zw,bw,na,za,ls,sz,ss,km,mu,sc,cv,st,ga,cg,cf,td,ne,bf,ci,gq|||Too much praise for a baby invites trouble.
 mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|||Touch the baby after you say how cute it is.`],["babyshower","Custom","baby","The baby gets a party before birth","Gifts, games and blessings surround the mother.",3,`us|Baby shower||Games, diaper cakes, and lately gender reveals.
@@ -697,7 +697,7 @@ mn|||Some children got names such as “No Name” to fool bad spirits.
 yor|Ìsọmọlórúkọ|8th day|Honey, salt, water and kola are tasted, and elders each give a name.
 aka,gaa,ewe|Outdooring|8th day|The baby is carried outside for the first time and named.
 wol|Ngente|7th day|The name is whispered, hair is shaved, and lakh porridge is served.
-mdk|Kulliyo|7th day|An elder shaves the head and a griot calls out the name.
+mdk|Kulliyo|7th day|An elder shaves the head and a griot (a hereditary praise singer and historian) calls out the name.
 hau,ful,bam|Naming day|7th day|A ram, prayers and kola nuts.
 ibo|||Names are sentences, such as Chukwuemeka, “God has done well”.
 fon,efi,til,tik,men,tem,kon,ser|||Names remember a grandparent, a wish or what was happening that day.
@@ -734,7 +734,7 @@ ba|||Stevie Wonder’s “Happy Birthday” follows, or replaces, the old song.
 in|||Sweets go to the temple, school or office, and cake is fed by hand.
 cn,tw|||Peach-shaped buns are served to older people.
 vn|||Many families care more about the death day than the birthday.
-ph|||Pancit (Filipino noodles), spaghetti and lechon if there’s money.`],["sixty","Custom","cake","A big celebration at age 60","In the Asian zodiac, the cycle starts over at sixty, so it’s like being born again.",3,`kr|Hwangap||A grand table and deep bows, though seventy is now more common.
+ph|||Pancit (Filipino noodles), spaghetti and lechon (roast pig) if there’s money.`],["sixty","Custom","cake","A big celebration at age 60","In the Asian zodiac, the cycle starts over at sixty, so it’s like being born again.",3,`kr|Hwangap||A grand table and deep bows, though seventy is now more common.
 jp|Kanreki||Red hats and vests recall baby clothes.
 cn|Da shou||Big birthdays begin at sixty.
 vn|Mừng thọ||Families honor elders at 60, 70, 80 and beyond.
@@ -754,7 +754,7 @@ us|Sweet sixteen|Age 16|A party, and maybe a driver’s license. Prom and gradua
 ba|Cotillion||Debutantes are presented in white after months of service and lessons.
 mx|Quinceañera|Age 15|A church service, a court of friends and a waltz.
 cn|Guan and ji li||Some young people are reviving ancient capping rites (coming-of-age ceremonies).
-ke|||Maasai warriors leap high in the adumu and later shave their long hair.
+ke|||Maasai warriors leap high in the adumu (a jumping dance) and later shave their long hair.
 zm|Chisungu||Older women teach a bride-to-be in songs and clay figures.
 za|Ulwaluko||Xhosa boys spend weeks apart and come home as men.
 ls|Lebollo||Young people return in new blankets.
@@ -799,7 +799,7 @@ kz,kg|||Meals are held on the 7th and 40th days, and a large ash at one year.
 il|Shiva, shloshim|7 and 30 days|Family sit at home on low seats while others bring food.
 ps|Arbaeen||Family and neighbors gather for three days of mourning, and again on the fortieth day.
 tl|Kore metan|One year|Black clothes come off in a ceremony.
-hm|||A funeral may last several days and nights, with the qeej pipes guiding the soul.
+hm|||A funeral may last several days and nights, with the qeej pipes (bamboo pipes) guiding the soul.
 mv|||Prayers are held on set days after a death.
 tm|||Meals are given on the third, seventh and fortieth days.
 jm|Nine-night||On the last night a table is set for the spirit, and nobody eats before midnight.
@@ -839,8 +839,8 @@ us|||Casseroles arrive with names taped to the dish.
 il|Se’udat havra’ah||The first meal is brought by friends, often eggs and lentils.
 ps,iq,sy,lb,jo|||Bitter coffee is served, with food from relatives.
 kr|Yukgaejang||Funeral guests are served spicy beef soup.
-tr|||Neighbors cook for days, and helva is made for the dead.
-ir,af|Halva||Sweet halva and dates are passed around.
+tr|||Neighbors cook for days, and helva (a dense sweet) is made for the dead.
+ir,af|Halva||Sweet halva (a dense sweet) and dates are passed around.
 sa,ae,qa,kw,bh,om,ye|Azza||Guests visit for three days with condolences.
 pk,bd,in|||The family’s stove stays cold, so others bring food.
 am|Hokejash||A meal is shared in the name of the soul.
@@ -852,11 +852,11 @@ mv|||Neighbors cook for the family and come to pray.
 tl|||Relatives arrive with rice, animals and candles.
 cy|||Coffee, olives, bread and wine after the burial.
 tm|||Neighbors cook in big pots for the mourners.
-uz|||Morning plov is served to hundreds of mourners.
+uz|||Morning plov (rice pilaf) is served to hundreds of mourners.
 bn|Tahlil||Neighbors gather to pray and eat after a death.
 bt|||Neighbors bring rice, butter and help for weeks.
 bo|||Friends bring scarves, tea and money.
-az|Ehsan||Tea, halva and a meal are given in the person’s name.
+az|Ehsan||Tea, halva (a dense sweet) and a meal are given in the person’s name.
 mn|||Visitors bring money, milk and tea.
 mm|||The house stays open, with food and tea for a week.
 jm,tt,bb,bs,gy,gd,lc,vc,ag,kn,dm,bz,vi|||Wake, nine-night or set-up: food, hymns, dominoes and stories.
@@ -866,7 +866,7 @@ ke,ug,rw,bi,tz,mw,zm,zw,bw,na,za,ls,sz,ss,km,mu,sc,cv,st,ga,cg,cf,td,ne,bf,ci,gq
 yor,ibo,hau,efi,aka,ewe,gaa,fon,mdk,wol,ser,ful,bam,men,tem,kro,bal,kon,mbu,til,tik,mak,mlg|||Neighbors cook, sit and sleep over until the burial is done.
 mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|||Neighbors arrive with coffee, bread and chairs.`],["paper","Custom","fire","Paper gifts are burned for the dead","What turns to smoke here arrives there.",4,`cn|||Money, clothes, houses and even phones are made of paper.
 tw|||Each kind of paper money is for a certain god, ghost or ancestor.
-vn|Vàng mã||Paper goods are burned on death days and at Tết.
+vn|Vàng mã||Paper goods are burned on death days and at Tết (the Lunar New Year).
 sg,my|||Metal bins are set out in the seventh month.
 hm|||Folded spirit money shaped like boats is burned.
 th,id,ph|||Chinese families burn paper at graves and festivals.`],["gravevisit","Custom","flower","Families clean the graves","Weeds come out, flowers go in, and lunch is often served right there.",4,`cn|Qingming|Early April|Families sweep tombs and leave food and tea.
@@ -943,7 +943,7 @@ vn|||Some step over a small fire or smoke.
 hm|||Water or a small fire is used to part from the spirit.
 th|||Guests rinse their hands or face with herbal water.
 mm|||Some wash hands and face with blessed water after a funeral.
-jm|||Turn around three times, or walk in backward, so the duppy can’t follow.
+jm|||Turn around three times, or walk in backward, so the duppy (a ghost) can’t follow.
 tt,gd,bb,gy,lc|||Enter your house backward after midnight.
 ht,gar|||Wash with leaves before you go in.`],["mirrors","Belief","moon","Mirrors are covered after a death","So the soul won’t be trapped, or so the living won’t think of looks.",4,`il|||Mirrors stay covered during shiva.
 ba|||Elders cover mirrors, and may stop the clock.
@@ -997,7 +997,7 @@ et|Equb||Coworkers and neighbors draw names for the pot.
 er|Ekub||Women often run it.
 so|Hagbad, ayuuto||Women fund shops and weddings.
 dj|||Women’s groups share a pot.
-ke|Chama||Investment clubs buy land and matatus.
+ke|Chama||Investment clubs buy land and matatus (minibus taxis).
 tz|Upatu||Market women pay in daily.
 ug|||Circle members visit each other’s homes with gifts.
 zm|Chilimba||Two or more friends swap paydays.
@@ -1024,7 +1024,7 @@ vn|||An altar to the god of wealth sits on the floor facing the door.
 th|||Monks bless the shop, and Nang Kwak beckons customers.
 kh,la,mm|||Monks are invited to chant and are offered food.
 in|Puja||Coconuts are broken and account books are blessed.
-np|||Tools, machines and books are blessed at Dashain (Nepal’s biggest Hindu festival) and Tihar.
+np|||Tools, machines and books are blessed at Dashain (Nepal’s biggest Hindu festival) and Tihar (a Nepali festival of lights).
 pk,bd|Milad, Quran khwani||Verses are read and sweets are given out.
 ph|||A priest sprinkles holy water, and coins may be scattered.
 id|Tumpeng||A cone of yellow rice is cut for the first guest of honor.
@@ -1127,7 +1127,7 @@ tr|||Tea is served while you talk about carpets.
 ir,af,uz|||Bazaars expect polite back-and-forth.
 sy,lb,jo,iq,ye,sa,om,ps|||The souk is for talk as much as trade.
 cn|||Markets expect bargaining, while stores don’t.
-mx|||“¿Cuánto es lo menos?”
+mx|||“¿Cuánto es lo menos?” (“What’s your lowest price?”)
 gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py|||Smile, offer less and walk away slowly.
 yor,ibo,hau,efi,aka,ewe,gaa,fon,mdk,wol,ser,ful,bam,men,tem,kro,bal,kon,mbu,til,tik,mak,mlg|||The first price is a greeting.
 et,er,so,dj|||Nobody pays the first price.
@@ -1222,7 +1222,7 @@ jp|||Green tea and a small sweet are set in front of you.
 kr|||Barley tea, ginseng or coffee, with fruit.
 vn|||A tiny cup of green tea starts every talk.
 in|Chai||Milk tea with spices comes at any hour.
-pk|||Doodh patti, and pink tea in Kashmiri homes.
+pk|||Doodh patti (milk-boiled tea), and pink tea in Kashmiri homes.
 bd|Cha||Roadside tea stalls are where news spreads.
 np|Chiya||Milk tea comes morning and afternoon.
 lk|||Ceylon tea, often with a piece of jaggery.
@@ -1235,7 +1235,7 @@ kz,kg,tm|||A half-full bowl means stay longer. A full one hints it’s time to g
 mn|Suutei tsai||Salty milk tea comes before any talk.
 bo,bt|||Butter tea is salty, rich and always topped up.
 my|Teh tarik||Tea is “pulled” between cups to make it foam.
-sg|||Kopi or teh at the kopitiam.
+sg|||Kopi or teh (coffee or tea) at the kopitiam (a coffee shop).
 iq|||Strong tea in small glasses.
 mm|||Teahouses serve sweet milk tea and free plain tea.
 th|||Cold water or iced tea greets guests.
@@ -1258,7 +1258,7 @@ mr|Ataya||Three glasses: bitter as life, strong as love, gentle as death.
 eh|||Tea is never hurried in the tent.
 so|Shaah||Spiced tea with milk.
 ke|Chai||Milk, ginger and plenty of sugar.
-tz|||Spiced tea and fried mandazi.
+tz|||Spiced tea and fried mandazi (fried dough).
 td|||Red hibiscus or strong green tea.
 ne|||Tuareg tea in three rounds.
 yue|||Tap two fingers on the table to thank whoever pours your tea.
@@ -1268,7 +1268,7 @@ hak|Lei cha||Tea is pounded with herbs, nuts and seeds.
 sch|Teahouses||Chengdu teahouses fill with people playing cards over long afternoons.
 hai|Laoba tea||Old-style teahouses serve cheap tea and snacks all day.`],["coffee","Custom","tea","Coffee has its own ceremony","How it’s poured, held and refused all mean something.",6,`sa,ae,qa,om|Gahwa||Light, cardamom-scented coffee is poured with the left hand and served with the right.
 kw,bh,jo|Gahwa||Shake the small cup side to side when you’ve had enough.
-ye|||Coffee trade grew from the port of Mocha. Many also drink qishr, made from the husks.
+ye|||Coffee trade grew from the port of Mocha. Many also drink qishr (coffee husk tea), made from the husks.
 tr|||Foam on top is a must. A bride-to-be may serve the groom a salty one.
 sy,lb,ps,iq|||Cardamom coffee welcomes guests and marks grief.
 il|||Strong black coffee for soldiers, farmers and hikers.
@@ -1278,13 +1278,13 @@ id,tl|||Grown in the hills and served strong and sweet.
 us|||Free refills and “let’s get coffee” mean let’s talk.
 eg|Ahwa||Backgammon, tea with mint and a water pipe.
 sd|Jabana||Ginger coffee from a clay pot, sold by women under trees.
-et|Buna||Three rounds: abol, tona and baraka, the blessing.
+et|Buna||Three rounds: abol, tona and baraka (first, second and third cups), the blessing.
 er|Bun||Three rounds, with popcorn.
-hk|Milk tea||Strong, silky milk tea is the drink of the local diner, the cha chaan teng.
+hk|Milk tea||Strong, silky milk tea is the drink of the local diner, the cha chaan teng (a Hong Kong diner).
 cu,dr,pr|||Small, sweet and offered at any hour.
 ly,tn,dz,ma,mr,eh|||Coffeehouses are for news, chess and football.
 so,dj|||Beans are roasted in front of guests, and the smoke is fanned toward you.
-yeu|Yemeni coffeehouses||Open late, with adeni chai and honeycomb bread.`],["cupreading","Belief","tea","Fortunes are read in a coffee or tea cup","Turn it over, let it cool, and someone will read the shapes.",6,`tr|||“Don’t believe in fortunes, but don’t go without one.”
+yeu|Yemeni coffeehouses||Open late, with adeni chai (spiced milk tea from Aden) and honeycomb bread.`],["cupreading","Belief","tea","Fortunes are read in a coffee or tea cup","Turn it over, let it cool, and someone will read the shapes.",6,`tr|||“Don’t believe in fortunes, but don’t go without one.”
 sy,lb,jo,ps,iq|||Neighbors read cups over morning coffee.
 il|||Many families have an aunt who reads coffee.
 am,cy,az|||A road means travel, and a bird means news.
@@ -1292,10 +1292,10 @@ ir|||Coffee and tea leaves are both read.
 in,cn|||Some people read tea leaves.
 ge|||Turkish-style coffee is read by a friend.`],["iftar","Custom","moon","Breaking the Ramadan fast together at sunset","During Ramadan, the day’s first bite is shared, often with strangers.",6,`sa,ae,qa,kw,bh,om,ye|||Dates and water come first, and mosques set out meals for all.
 iq,sy,lb,jo,ps|||Lentil soup, salads and stuffed sweets fill the table.
-tr|||Lines form for warm Ramadan pide bread.
-ir|||Zoolbia and bamieh sweets go with tea.
+tr|||Lines form for warm Ramadan pide (flatbread) bread.
+ir|||Zoolbia (fried syrupy swirls) and bamieh (fried dough soaked in syrup) sweets go with tea.
 af,tj,uz,tm,kz,kg,az|||Neighbors invite each other in turns.
-pk|||Pakoras, fruit chaat and rose drinks are musts.
+pk|||Pakoras (fried fritters), fruit chaat (tangy snacks) and rose drinks are musts.
 in|||Streets near old mosques turn into night food markets.
 bd|||Puffed rice, chickpeas and fritters are mixed in one big bowl.
 id|Buka puasa||Old friends plan reunions around it.
@@ -1305,7 +1305,7 @@ ph,th,kh,mm,lk|||Muslim communities share rice porridge and sweets.
 ba|||Black Muslim communities break the fast together, often with bean pie.
 mdk,wol,ful,bam,hau|Ramadan||Dates and porridge first, then a big shared bowl.
 tem,men,yor|Ramadan||Muslim families eat together, and neighbors send food.
-so|||Sambusa, dates and watermelon.
+so|||Sambusa (fried pastries), dates and watermelon.
 dj|||Samosas and soup at sunset.
 km|||Soup, banana and fish.
 td|||Millet porridge and dates.
@@ -1315,7 +1315,7 @@ yeu||Ramadan|Dearborn’s night markets stay open until early morning.
 tru||Ramadan|Community centers invite the neighbors.`],["fasting","Custom","moon","People fast as a form of prayer","Skipping food for a day, or some foods for weeks, clears the mind.",6,`sa,ae,qa,kw,bh,om,ye,iq,sy,lb,jo,ps,tr,ir,af,pk,bd,az,uz,tj,tm,kz,kg|Ramadan||Adults fast from dawn to sunset for a month.
 il|Yom Kippur||No food or drink for about 25 hours.
 id,my,bn,mv,sg|Ramadan||Many children try a half-day fast first.
-in|||Navratri, Ekadashi, Karva Chauth, Ramadan, and Jain fasts all have their own rules.
+in|||Navratri (a nine-night Hindu festival), Ekadashi (a Hindu fasting day), Karva Chauth (a day wives fast for their husbands), Ramadan, and Jain fasts all have their own rules.
 np|Teej||Women fast for their husbands and families, and dance in red.
 am,ge,cy|Lent||Church tradition gives up meat and dairy before Easter.
 mm,th,la,kh|||Some people keep extra rules on holy days, such as no food after noon.
@@ -1346,15 +1346,15 @@ in|||Sunday lunch may be the only meal everyone sits for.
 ye|||Friday lunch after prayers, with honey and bread to start.
 mv|||Friday breakfast of tuna, coconut and flatbread.
 tl|||Sunday lunch follows Mass.
-tm|||Friday is a day for visits and plov.
+tm|||Friday is a day for visits and plov (rice pilaf).
 ma|Couscous|Friday|After prayers, seven vegetables and the whole family.
 dz|Couscous|Friday|Every region swears by its own sauce.
 tn|Couscous|Sunday|With fish on the coast.
 yue|Yum cha|Weekend mornings|Families meet over dim sum and tea.
 hk|Yum cha||Weekend dim sum with the whole family.
 eg,ly,mr,eh,sd|Friday lunch||After prayers, everyone eats at the grandparents’ house.`],["doublefold","Custom","bowl","The family makes dumplings together","Folding is the real party. Lumpy ones belong to whoever made them.",6,`cn|Jiaozi||Families in the north fold on New Year’s Eve.
-tw|||Dumplings, zongzi and rice cakes are made in batches.
-kr|Mandu, songpyeon||Pretty songpyeon means a pretty daughter, or so they say.
+tw|||Dumplings, zongzi (sticky rice in bamboo leaves) and rice cakes are made in batches.
+kr|Mandu, songpyeon||Pretty songpyeon (half-moon rice cakes) means a pretty daughter, or so they say.
 jp|Gyoza||A favorite family cooking night.
 mn|Buuz||Everyone folds for days before Tsagaan Sar (the Mongolian Lunar New Year).
 np,bo,bt|Momo||Friends fold and steam by the hundred.
@@ -1363,7 +1363,7 @@ af|Mantu, ashak||Women fold together before a feast.
 tr|Mantı||Tiny ones prove a cook’s skill.
 ge|Khinkali||Count the top knots to see who ate most.
 am|||Little boat-shaped manti are baked crisp.
-sg,my,id,ph|||Wontons, siomay and lumpia bring the cousins to the table.
+sg,my,id,ph|||Wontons (dumplings), siomay (steamed dumplings) and lumpia (spring rolls) bring the cousins to the table.
 vn|||Families wrap spring rolls for every big day.
 tm|||Dumplings are folded together for guests.
 az|Dushbara||Tiny dumplings, with as many as ten on one spoon.
@@ -1395,7 +1395,7 @@ ke,ug,rw,bi,tz,mw,zm,zw,bw,na,za,ls,sz,ss,km,mu,sc,st,ga,cg,cf,td,ne,bf,ci,gq|||
 ph|Balot, pabaon||The host packs food before you can say no.
 lb,sy,ps,jo|||Refusing leftovers will not work.
 il|||Boxes of Shabbat food go home with soldiers and students.
-in,pk,bd|||Steel tiffins go home full, and come back with something in them.
+in,pk,bd|||Steel tiffins (lunch boxes) go home full, and come back with something in them.
 kr|||Moms send kimchi and side dishes by the box.
 vn|||Parents pack fruit, rice and dried fish for the trip back.
 us|||Thanksgiving leftovers are the best part.
@@ -1438,15 +1438,15 @@ mm|Mohinga||Fish noodle soup from morning to night.
 es|Caldo, sopa de ajo||Garlic soup for cold mornings.
 yue|Lou fo tong||A slow-boiled soup starts many family dinners.
 jm,tt,bb,bs,gy,gd,lc,vc,ag,kn,dm,bz,vi|||Saturday is soup day.
-mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|||Caldo for colds, heartbreak and hangovers.`],["sweetnews","Custom","cake","Good news comes with sweets","A new job, a baby or an exam? Someone will hand you dessert.",6,`in|Muh meetha karo||“Make your mouth sweet”, people say.
+mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|||Caldo (soup) for colds, heartbreak and hangovers.`],["sweetnews","Custom","cake","Good news comes with sweets","A new job, a baby or an exam? Someone will hand you dessert.",6,`in|Muh meetha karo||“Make your mouth sweet”, people say.
 pk,bd|Mithai, mishti||Boxes go to every neighbor.
 np,lk|||Sweets are fed by hand.
-tr|||Ashura (a Shia day of mourning) pudding, lokma and baklava are given out.
+tr|||Ashura (a Shia day of mourning) pudding, lokma (fried dough balls) and baklava are given out.
 ir,af|||Buying the sweets is called giving “shirini”.
 sy,lb,jo,ps,iq|||Trays of baklava, or rice pudding for a birth.
 il|||Candy is thrown at a bar mitzvah or before a wedding.
-sa,ae,kw,qa,om|||Halwa, dates and chocolates are sent around.
-uz,tj,az|||Halva and candies fill the table.
+sa,ae,kw,qa,om|||Halwa (a dense sweet), dates and chocolates are sent around.
+uz,tj,az|||Halva (a dense sweet) and candies fill the table.
 kr|||Sticky rice cake or taffy helps students “stick” to a pass.
 jp|||Red bean rice marks happy days.
 cn,tw|||Wedding candy or cakes announce a marriage.
@@ -1487,25 +1487,25 @@ tm|||Lamb on skewers, or meat baked in hot sand.
 il|Mangal|Independence Day|Smoke rises from every park.
 jm|Jerk||Pimento wood, scotch bonnet and a drum pan. Maroons (people who escaped slavery and built their own towns) cooked it first.
 wol,mdk,hau|Dibi, suya||Grilled meat, onions and pepper on paper.
-aka,yor,ibo|||Suya, kebabs and a speaker.
-ke|Nyama choma||Grilled goat, kachumbari and a long Sunday.
+aka,yor,ibo|||Suya (spiced grilled meat), kebabs and a speaker.
+ke|Nyama choma||Grilled goat, kachumbari (tomato and onion salad) and a long Sunday.
 bw|Seswaa||Beef boiled and pounded by men at big events.
 na|Braai, kapana||Grilled meat straight from the fire.
 za|Braai|September 24|Heritage Day is also called Braai Day.
 pe|Pachamanca||Meat and potatoes cook in the ground with hot stones.
 cl|Curanto||Shellfish and meat steam in a hole in Chiloé.
-ar|Asado|Sunday|The asador gets applause.
+ar|Asado|Sunday|The asador (grill master) gets applause.
 uy|Asado||Wood, never gas.
 tt,bb,bs,gy,gd,lc,vc,ag,kn,dm,bz,vi,cu,dr,pr,ht,sr,mq,gp,cw,aw,gar|||Beach, river or yard, with one person guarding the pot.
 kru|LA galbi||Thin-cut short ribs on a park grill, with rice from the cooker.`],["cutfruit","Custom","bowl","A plate of cut fruit means “I love you”","Some parents don’t say it. They peel oranges.",6,`cn,tw,sg|||Every meal ends with fruit.
 kr|||Guests are served apple and pear, peeled in one ribbon.
-vn|||A bowl of peeled pomelo says more than words.
+vn|||A bowl of peeled pomelo (a large citrus fruit) says more than words.
 jp|||Melon is cut for guests.
 ir|||Guests get a plate, a knife and a pile of fruit.
 th,la,kh|||Fruit comes with salt, sugar and chili.`],["kimchi","Custom","pot","Families make a winter’s worth of food together","Relatives turn up with knives and aprons, and go home with jars.",6,`kr|Kimjang|November|Hundreds of cabbages are salted, stuffed and shared.
 jp|Miso, umeboshi||Families make miso in winter and salt plums in June.
 cn|||Cured meats hang from balconies before the new year.
-vn|||Pickled onions and mustard greens are made for Tết.
+vn|||Pickled onions and mustard greens are made for Tết (the Lunar New Year).
 in|Achaar|Summer|Mango pickles dry on rooftops.
 am,ge,az,tr|||Jars of pickles, jam and tomato sauce line the cellar.
 ir,iq|Torshi||Vegetables are pickled in vinegar.
@@ -1514,20 +1514,20 @@ us|||Canning and jam-making with the harvest.
 ba|||Grandmothers put up peaches, okra and chow-chow.
 cy|||Halloumi, olives and pickles are made for the year.
 bt|||Red chilies dry on every roof in autumn.
-tn|Oula|Summer|Families dry peppers, harissa and couscous for the year.
+tn|Oula|Summer|Families dry peppers, harissa (chili paste) and couscous for the year.
 dbe|Suancai|Late autumn|Cabbage is pickled in big jars to last the winter.`],["holidaytable","Custom","bread","The dish every holiday needs","Ask who made it before you take any.",6,`us||Thanksgiving|Turkey, stuffing, cranberry sauce and pumpkin pie.
 ba||Thanksgiving, Christmas|Dressing, candied yams, mac and cheese, and sweet potato pie, not pumpkin.
-ph||Christmas|Ham, queso de bola, bibingka and puto bumbong.
+ph||Christmas|Ham, queso de bola (Edam cheese), bibingka (baked rice cake) and puto bumbong (purple sticky rice).
 cn,tw,sg||Dragon Boat Festival|Sticky rice wrapped in leaves.
 kr||Chuseok|Songpyeon (half-moon rice cakes) steamed on pine needles.
-in||Diwali|Laddoo, barfi, chakli and more.
+in||Diwali|Laddoo (sweet balls), barfi (milk fudge), chakli (crunchy spiral snack) and more.
 pk,bd||Eid|Sweet vermicelli starts the morning.
-id,my,bn||Eid|Ketupat rice cakes and beef rendang.
-lb,sy,ps,jo||Eid and Easter|Ma’amoul cookies stuffed with dates or nuts.
-il||Hanukkah|Latkes and jelly donuts fried in oil.
+id,my,bn||Eid|Ketupat rice cakes and beef rendang (slow-cooked spiced beef).
+lb,sy,ps,jo||Eid and Easter|Ma’amoul (filled semolina) cookies stuffed with dates or nuts.
+il||Hanukkah|Latkes (potato pancakes) and jelly donuts fried in oil.
 ge||Christmas and New Year|Walnut turkey and cheese bread.
 am||Christmas Eve, January 5|Fish, rice and spinach.
-cy||Easter|Cheese-filled flaounes.
+cy||Easter|Cheese-filled flaounes (Easter cheese pastries).
 vn||Tết|Sticky rice cake, pickles and candied fruit.
 tl|Katupa||Coconut rice is cooked in woven palm parcels.
 jm|Bun and cheese|Easter|Spiced bun with a thick slice of cheese.
@@ -1539,7 +1539,7 @@ cw,aw|Ayaka||Cornmeal and meat, wrapped in banana leaf.
 gd,lc,vc,ag,kn,dm,bz,vi,bs|Black cake|Christmas|Ham, black cake and ginger beer.
 mq,gp|Matoutou|Easter|Crab on the beach.
 sr|Pom||Pom (a baked dish of chicken and grated root) is a must at every birthday.
-ht|Griot||Fried pork, pikliz and plantains.
+ht|Griot||Fried pork, pikliz (spicy pickled slaw) and plantains.
 gt|Fiambre|November 1|A cold salad with dozens of ingredients.
 sv|Panes con pavo|December|Turkey sandwiches dripping with sauce.
 ni|Nacatamal, gallina rellena|December 24|Steamed overnight.
@@ -1552,7 +1552,7 @@ th|Wai||The higher the hands, the greater the respect.
 la|Nop||Palms meet at the chest with a small bow.
 kh|Sampeah||Hand height changes for friends, elders, monks and kings.
 mm|||Palms are joined for monks and elders.
-in|Namaste||Also vanakkam, namaskar, sat sri akal and adaab.
+in|Namaste||Also vanakkam (a Tamil greeting), namaskar (a Hindu greeting with joined palms), sat sri akal (a Sikh greeting) and adaab (a Muslim greeting).
 np|Namaste||Palms together, for hello and goodbye.
 lk|Ayubowan||“May you live long”, with palms together.
 bt|||A slight bow with hands open and palms up.
@@ -1599,9 +1599,9 @@ et,er,so,dj|||Bow a little, or kiss the hand or knee of an elder.
 ke,rw,bi,tz,mw,zm,bw,na,za,ls,sz,ss,km,mu,sc,cv,st,ga,cg,cf,td,ne,bf,ci,gq|||Greet first, and take your time about it.
 mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|||Greet everyone in the room, one by one.`],["kinterms","Custom","hello","Elders are called auntie, uncle, Miss or Mister","Calling an elder by first name sounds wrong, related or not.",7,`aa|||Across almost every Asian American community, parents’ friends are “auntie” and “uncle.”
 ba|||Elders are Miss Brenda or Mr. James, not just their first name. Close family friends become aunties, uncles and “play cousins”.
-in|||Aunty, uncle, bhaiya, didi, and special words for each side.
-pk,bd|||Apa, bhai, khala and chacha are used for strangers too.
-np|||Dai, didi, bhai and bahini are used with everyone.
+in|||Aunty, uncle, bhaiya, didi (older brother, older sister), and special words for each side.
+pk,bd|||Apa, bhai, khala (aunt) and chacha (uncle) are used for strangers too.
+np|||Dai, didi, bhai and bahini (older brother, older sister, younger brother, younger sister) are used with everyone.
 lk|||Akka, aiya, nangi and malli (older sister, older brother, younger sister, younger brother) are used for friends too.
 ph|Kuya, ate||Also tito, tita, lolo and lola, for anyone.
 vn|||You pick your own word for “I” by age and relation.
@@ -1679,7 +1679,7 @@ tr|||One on each side, for friends and family.
 am,ge|||One is enough.
 az,ir,af,tj|||Two or three among relatives and close friends.
 sa,ye|||Several, starting on one side.
-ph|Beso||A quick cheek touch among friends and titas.
+ph|Beso||A quick cheek touch among friends and titas (aunts).
 qa,bh,kw,om,ae|||Friends of the same sex greet with cheek kisses, and some families touch noses.
 es|Dos besos||Two kisses, right cheek first.
 cu,dr,pr|||One kiss for everyone in the room.
@@ -1765,7 +1765,7 @@ et,er,so,dj|||A gift is put aside, not opened in front of the giver.`],["nightsw
 np,bd,pk|||Sweeping after dark sends money away.
 ph|||Grandparents will stop you mid-sweep.
 id,my|||Sweeping at night chases off fortune.
-vn|||The rule is strictest during Tết.
+vn|||The rule is strictest during Tết (the Lunar New Year).
 tr,az,ir|||Wealth leaves with the dust.
 th|||Good luck goes out with the dirt.
 ba|||Don’t sweep trash out the door after dark.
@@ -1800,7 +1800,7 @@ id,my|||Night whistling may call something unseen.
 sa,ye,om,qa,bh,kw|||Some elders say it calls the jinn (unseen spirits in Islamic belief).
 bn|||Not after dark, the old people say.
 yor,ibo,aka,ewe,fon,hau|||Whistling at night calls snakes or spirits.
-jm,tt,gy,bb|||Night whistling calls a duppy or jumbie.
+jm,tt,gy,bb|||Night whistling calls a duppy (a ghost) or jumbie (a spirit).
 za,zw,sz,ls,bw,mw,zm|||Elders say whistling at night calls snakes or witches.`],["umbrella","Belief","water","Never open an umbrella indoors","Rain belongs outside, and so does bad luck.",8,`us|||Bad luck rains down on the house.
 ba|||Elders will make you take it back outside.
 cn,tw|||The word sounds like “scatter”, and ghosts hide underneath.
@@ -2041,7 +2041,7 @@ lb|||Incense is used in church and at home.
 sd|Dukhan||Brides sit over scented wood smoke before the wedding.
 so|Uunsi||Scented smoke for clothes, hair and home after dinner.
 mx|Copal||Resin smoke opens ceremonies and welcomes the dead.
-gt|Pom||Copal rises at the church steps in Chichicastenango.
+gt|Pom||Copal (tree resin incense) rises at the church steps in Chichicastenango.
 hn,sv,ni,cr,pa,co,ve,ec,pe|||Herbs or incense clear a house with heavy air.
 et,er,dj|||Frankincense burns with coffee and prayer.`],["moonpoint","Belief","moon","Don’t point at the moon","It might come down and cut your ear.",8,`cn,tw|||Wake up with a cut behind your ear? You pointed.
 hm|||The moon will slice your ear.
@@ -2066,7 +2066,7 @@ kr|Pungsu||Mountains behind and water in front is best.
 vn|Phong thủy||Direction depends on your birth year.
 jp|Kaso||The northeast is the demon’s gate.
 in|Vastu||The kitchen goes southeast, and prayer goes northeast.
-np,lk|||Vastu rules shape many homes.
+np,lk|||Vastu rules (traditional building rules) shape many homes.
 ph|||Stairs shouldn’t end on a multiple of three: oro, plata, mata.
 th|||Never sleep with your head to the west.
 id|||Balinese homes follow mountain and sea directions.
@@ -2077,7 +2077,7 @@ kr|||The north is for the dead.
 np,lk,bd|||South or east is better.
 tw,cn|||Feet toward the door is the bigger problem.`],["ghostlady","Belief","mask","The ghost of a woman in white","Nearly every country has her. Nobody wants to give her a ride.",8,`ph|White Lady||Balete Drive in Quezon City is her street.
 id|Kuntilanak||Her laugh is loud when she’s far, soft when she’s near.
-my,sg|Pontianak||The smell of frangipani gives her away.
+my,sg|Pontianak||The smell of frangipani (a sweet-smelling flower) gives her away.
 th|Mae Nak||She waited for her husband even after death.
 jp|Yurei||Long black hair and a white robe.
 kr|Cheonyeo gwisin||A maiden who died before marriage.
@@ -2094,7 +2094,7 @@ tt,gd,lc|La Diablesse||She hides one cow foot under a long dress.
 dm,mq,gp|Ladjablès||She leads men off the path at night.
 jm|White Witch of Rose Hall||The most famous ghost story on the island.
 pr,dr|||The Ciguapa of Dominican tales has long hair and backward feet.
-bz|Xtabai||She waits under the ceiba tree.
+bz|Xtabai||She waits under the ceiba tree (a giant sacred tree).
 cu,ht|||A woman in white on an empty road.
 gar|Agayuma||She takes the shape of someone you love.
 mx|La Llorona||She weeps by the river for her children.
@@ -2132,21 +2132,21 @@ mn|||Soot is drawn on the nose at night so spirits see a rabbit.
 id,my|||Babies laughing alone are playing with spirit siblings.
 us|||A caul was once kept by sailors for luck.
 tj|||Family keep watch over a baby’s first weeks.
-jm|||A baby who smiles at nothing is seeing a duppy.
+jm|||A baby who smiles at nothing is seeing a duppy (a ghost).
 tt,gy,bb,gd,ag,ht|||Babies and dogs see spirits.`],["doorguard","Custom","door","Something by the front door keeps harm out","A sign, a color or a face tells trouble to keep walking.",9,`cn|Menshen||Paper generals stand on each door.
 tw|||Door gods are painted on temple doors.
-jp|||Lion dogs, rope and, in Okinawa, shisa on the roof.
+jp|||Lion dogs, rope and, in Okinawa, shisa (lion-dog guardians) on the roof.
 kr|||Poems for spring are pasted on gates, and salted fish with thread hangs inside.
 il|Mezuzah||A scroll in a case is touched on the way in.
 ps,ir,iq,sy,lb,jo,ye|||Verses, hands or beads sit over the entrance.
 vn|||A small mirror hangs above the door.
 in|Toran||Mango leaves, or a lemon with seven green chilies.
-np|||Pictures of snake gods are pasted up at Nag Panchami.
+np|||Pictures of snake gods are pasted up at Nag Panchami (a snake festival).
 lk|||Demon masks face the street.
 bt|||Bold painted symbols on walls keep gossip and evil away.
 bo|||Yak horns, scripture and painted signs sit over doors.
 th,la,kh|||Cloths with sacred drawings hang over the entrance.
-mm|||Branches of thabyay leaves bring victory and safety.
+mm|||Branches of thabyay (a sacred tree) leaves bring victory and safety.
 ph|||Palms blessed on Palm Sunday stay on the door all year.
 tr,az|||A horseshoe or blue bead hangs outside.
 kz,kg,uz,tm|||Wild rue, chili peppers or horns hang at the door.
@@ -2156,14 +2156,14 @@ hm|||Woven bamboo stars and bracelets mark a home under protection.
 tj|||Wild rue hangs above the door.
 mn|||Blue scarves and horseshoes hang inside the door.
 mlg|||Northeast is the ancestors’ corner.
-jm,gy,tt|||A horseshoe, or salt by the door, stops the old higue.
+jm,gy,tt|||A horseshoe, or salt by the door, stops the old higue (a blood-sucking witch).
 kon,fon,ewe|||A figure or buried bundle protects the gate.
 cu,pr|||Eleguá (the spirit of the crossroads), a saint or a bundle of herbs.
 ma|Khamsa||A hand on the door turns back envy.
 tn|||Fish and hands are painted on blue doors.
 ok|Shīsā||A pair of lion-dogs on the roof or gate: one mouth open, one closed.`],["bottletree","Custom","tree","Bottles hung in a tree catch bad spirits","Light draws them in, and morning sun finishes them off.",9,`ba|||Blue glass bottles on branches trap wandering spirits. It’s a Gullah tradition with African roots.|Beaufort.com
 us|||Southern gardens picked up the look.
-jm|||Bottles and bright objects are hung to keep duppies off.
+jm|||Bottles and bright objects are hung to keep duppies (ghosts) off.
 tt,ag,bs|||A blue bottle in the garden guards crops from thieves and bad eyes.
 kon|||Shining objects on graves and trees hold spirits, a likely root of the custom.`],["newhome","Custom","house","A ceremony for moving into a new home","Bread, rice, milk or a kettle goes in before the couch.",9,`in|Griha pravesh||Milk boils over, and a cow or coconut may bless the steps.
 lk|||Milk is boiled until it spills in a new clay pot.
@@ -2323,7 +2323,7 @@ bn|||Some still visit a traditional healer.
 bt|Pawo and pamo||Village healers speak for local spirits.
 mlg|Tromba||Spirits of old kings speak through someone.
 yor,fon,ewe,aka,ht,cu|||Spirits “ride” a person during the drumming.
-zw|Bira||Mbira music calls the ancestors through the night.
+zw|Bira||Mbira (a thumb piano) music calls the ancestors through the night.
 za|Sangoma||Healers throw bones and speak with ancestors.
 sz|Sangoma||Healers train for years.
 mx|Curandera||Herbs, prayer and an egg for a cleansing.
@@ -2372,7 +2372,7 @@ my|Gawai, Kaamatan|May and June|Dayak and Kadazan-Dusun people give thanks for r
 id|||Many islands hold rice feasts, such as Bali’s and Sunda’s Seren Taun.
 tw|||Amis, Bunun and other Indigenous peoples hold harvest festivals in summer.
 bd|Nabanna|November|New rice becomes cakes and pudding.
-np|||New rice is tasted before Dashain (Nepal’s biggest Hindu festival) and at Yomari Punhi.
+np|||New rice is tasted before Dashain (Nepal’s biggest Hindu festival) and at Yomari Punhi (a rice harvest festival).
 hm|Noj peb caug|November or December|The new year comes after the rice is in.
 il|Sukkot|September or October|Families eat in huts with leafy roofs.
 ps|Olive harvest|October|Whole families go out to pick olives together, then share the first fresh oil.
@@ -2385,7 +2385,7 @@ pk|Baisakhi|April|Wheat harvest fairs fill Punjab.
 bt|Thrue Bab|September|A blessed rainy day marks the end of the monsoon.
 ibo|Iri ji|August|No one eats new yam before the elder offers it.
 aka|Odwira||New yams, cleansing and a royal parade.
-gaa|Homowo|August|“Hooting at hunger”, with kpokpoi sprinkled for the ancestors.
+gaa|Homowo|August|“Hooting at hunger”, with kpokpoi (a festive corn dish) sprinkled for the ancestors.
 ewe|||Yam festivals reunite families.
 yor,efi,fon,til,tik|||New yam or corn is blessed first.
 men,tem,bal,kro|||New rice is cooked for the ancestors.
@@ -2422,7 +2422,7 @@ ph|Parol|September to January|Star lanterns hang in every window.
 tl|||Candles burn along the graves on All Souls’ Day.
 bn|||Oil lamps line the yard at the end of Ramadan.
 bo|||Butter lamps are lit for the dead and on holy days.
-gy,tt,sr|Divali|October or November|Deyas line yards and roads in Indian Caribbean communities.
+gy,tt,sr|Divali|October or November|Deyas (clay oil lamps) line yards and roads in Indian Caribbean communities.
 bs,lc,vc,dm,gd|Festival of Lights||Lanterns and boat lights brighten December.
 eg|Fanous|Ramadan|Colored lanterns hang in every street.
 mu|Divali|October or November|Clay lamps in every window, and sweets for neighbors of every faith.
@@ -2434,9 +2434,9 @@ np|Fagu Purnima|March|Hills celebrate one day, plains the next.
 bd|Dol Jatra|March|Students smear colors and sing.
 pk|Holi|March|Hindu families and friends celebrate in Sindh.
 lk,sg,my|||Indian communities host color parties.
-gy,tt,sr|Phagwah|March|Powder, water and chowtal singing.`],["raksha","Custom","knot","A day for brothers and sisters","She ties a thread, and he promises to look out for her.",10,`in|Raksha Bandhan, Bhai Dooj|August, and October or November|Rakhis are mailed around the world.
+gy,tt,sr|Phagwah|March|Powder, water and chowtal (an Indo-Caribbean spring folk style) singing.`],["raksha","Custom","knot","A day for brothers and sisters","She ties a thread, and he promises to look out for her.",10,`in|Raksha Bandhan, Bhai Dooj|August, and October or November|Rakhis (sacred wrist threads) are mailed around the world.
 np|Bhai Tika|Last day of Tihar|A seven-color mark is placed on the forehead.
-bd|Bhai Phonta||Sisters dot their brothers’ foreheads for long life.`],["buddha","Custom","flower","The Buddha’s birthday is celebrated","Flowers, water and kindness for all living things.",10,`kr|Seokga Tansinil|April or May|Temples serve free bibimbap.
+bd|Bhai Phonta||Sisters dot their brothers’ foreheads for long life.`],["buddha","Custom","flower","The Buddha’s birthday is celebrated","Flowers, water and kindness for all living things.",10,`kr|Seokga Tansinil|April or May|Temples serve free bibimbap (rice mixed with vegetables).
 jp|Hana Matsuri|April 8|Sweet tea is poured over a baby Buddha.
 cn,tw||Eighth day of the fourth month|Bathe the baby Buddha three times.
 vn|Phật Đản|May|Flower floats and lanterns.
@@ -2449,24 +2449,24 @@ in|Buddha Purnima|May|Prayers at Bodh Gaya.
 sg,my,id|Vesak|May|Parades, donations and lanterns at Borobudur.
 bt,bo|||Good deeds in the holy month count many times over.
 bd|||Buddhist families visit monasteries.
-mn|||Temples hold dances and prayers in early summer.`],["eidfitr","Custom","moon","Eid al-Fitr, the feast after Ramadan","A month of fasting ends, and the visits begin.",10,`sa,ae,qa,kw,bh,om,ye|Eid al-Fitr||Children collect eidiya, and majlis (a sitting room for guests) doors stay open.
-iq,sy,lb,jo,ps|Eid al-Fitr||Kleicha or ma’amoul cookies, swings and street rides.
+mn|||Temples hold dances and prayers in early summer.`],["eidfitr","Custom","moon","Eid al-Fitr, the feast after Ramadan","A month of fasting ends, and the visits begin.",10,`sa,ae,qa,kw,bh,om,ye|Eid al-Fitr||Children collect eidiya (holiday money), and majlis (a sitting room for guests) doors stay open.
+iq,sy,lb,jo,ps|Eid al-Fitr||Kleicha (Iraqi date cookies) or ma’amoul (filled semolina) cookies, swings and street rides.
 tr|Ramazan Bayramı||Kids go door to door for candy.
 ir,az|||Prayers, charity and family lunch.
 af,uz,tj,tm,kz,kg|||Tables of dried fruit and sweets wait for guests.
 pk|Meethi Eid||Moon night means bangles, henna (a plant dye that stains the skin) and last-minute shopping.
-in|Eid||Sheer khurma and hugs, three times.
-bd|Eid||Shemai, new clothes and crowded ferries home.
+in|Eid||Sheer khurma (vermicelli milk pudding) and hugs, three times.
+bd|Eid||Shemai (vermicelli pudding), new clothes and crowded ferries home.
 lk,np,ph,th,kh,mm|||Muslim communities pray, visit and share food.
 id|Lebaran||Millions travel home, and people ask each other’s forgiveness.
 my,sg,bn|Hari Raya||Open houses welcome friends of every faith.
 mv|||Community feasts, music and games on the beach.
-cn|||Hui, Uyghur and other Muslim families fry sanzi and visit.
+cn|||Hui, Uyghur and other Muslim families fry sanzi (fried dough twists) and visit.
 ba|||Prayer in the park, bean pie and family photos.
 mdk,wol,ful,bam,tem,men,yor,ser|||Prayer, new clothes and coins for children.
 hau|Sallah||Horsemen in bright robes ride before the emir at the Durbar.
-gy,tt,sr|||Sawine and an open house for neighbors of every faith.
-so|Ciid||Halwa, perfume and visits.
+gy,tt,sr|||Sawine (vermicelli pudding) and an open house for neighbors of every faith.
+so|Ciid||Halwa (a dense sweet), perfume and visits.
 dj|||New clothes and visits.
 tz|||Zanzibar’s parks fill for four nights.
 km|Ide||Whole villages pray together.
@@ -2521,12 +2521,12 @@ vn|||Crowds fill the streets around churches.
 cn|||Some give apples on Christmas Eve, because “apple” sounds like “peace”.
 ibo,ewe,efi,kon,mbu,kro,mlg|||City families travel home to the village.
 yor|||Jollof (rice cooked in spiced tomato sauce), rams or turkey, and carols at church.
-aka,gaa|Bronya||Children greet neighbors with “Afehyia pa”.
+aka,gaa|Bronya||Children greet neighbors with “Afehyia pa” (“Happy New Year”).
 eg||January 7|Copts break a long fast after midnight church.
 et|Genna|January 7|White robes, candles and a hockey-like game.
 er|Lidet|January 7|Church through the night, then a feast.
-es|Nochebuena|December 24|Seafood, turrón and Midnight Mass.
-ar|Nochebuena|December 24|Vitel toné, fireworks and summer heat.
+es|Nochebuena|December 24|Seafood, turrón (nougat) and Midnight Mass.
+ar|Nochebuena|December 24|Vitel toné (veal in tuna sauce), fireworks and summer heat.
 mo|||Catholic families mix Portuguese and Chinese food and customs.
 jm,tt,bb,bs,gy,gd,lc,vc,ag,kn,dm,bz,vi,cu,dr,pr,ht,sr,mq,gp,cw,aw,gar|||Houses are painted, curtains changed, and cooking takes days.
 ke,ug,rw,bi,tz,mw,zm,zw,bw,na,za,ls,sz,ss,km,mu,sc,cv,st,ga,cg,cf,td,ne,bf,ci,gq|||Everyone travels home to the village.
@@ -2550,7 +2550,7 @@ mx,gt,hn,sv,ni,cr,pa,co,ve,ec,pe,bol,py,cl,ar,uy|Semana Santa||Processions, carp
 af,tj|Yalda|December|Stories, fruit and family.
 az|Çillə gecəsi|December|Watermelon is saved for this night.
 cn|Dongzhi|December 21 or 22|Dumplings in the north, rice balls in the south.
-tw|Dongzhi|December|Eat tangyuan and turn a year older.
+tw|Dongzhi|December|Eat tangyuan (sweet rice balls) and turn a year older.
 kr|Dongji|December|Red bean porridge keeps ghosts out.
 jp|Toji|December|Pumpkin, and a hot bath with yuzu.
 sg,my,vn|||Chinese families roll sweet rice balls.
@@ -2608,9 +2608,9 @@ tw|||April 4 comes with a day off.`],["dashain","Custom","star","A festival of g
 np|Dashain|September or October|Elders place red tika (a blessing mark on the forehead) and barley sprouts on the family.
 bd|Durga Puja|September or October|Clay goddesses are danced to the river.
 bt|Tshechu||Masked dances teach how good wins.
-id|Galungan|Every 210 days|Penjor poles bend over every road in Bali.
-kh|||The dry season brings stories of the Reamker.
-lk|||Navaratri honors three goddesses.
+id|Galungan|Every 210 days|Penjor poles (decorated bamboo pole) bend over every road in Bali.
+kh|||The dry season brings stories of the Reamker (the Cambodian Ramayana epic).
+lk|||Navaratri (a nine-night Hindu festival) honors three goddesses.
 btu||September or October|Many Bhutanese American families are Nepali-speaking and came as refugees from 2008.`],["freedom","Custom","fire","Independence and freedom days","Flags, food and speeches for a day people waited for.",10,`ba|Juneteenth|June 19|In 1865, news of freedom reached Galveston, Texas. Red drinks, barbecue and parades.
 us|Independence Day|July 4|Fireworks, parades and hot dogs.
 in|||Flags rise on August 15, and kites fly in Delhi.
@@ -2640,7 +2640,7 @@ yor,ibo,hau,efi|Independence Day|October 1|Green and white.
 wol,ser|Independence Day|April 4|Parades in Dakar.
 za|Freedom Day|April 27|The first vote for everyone came in 1994.
 ss|Independence Day|July 9|The world’s newest country, since 2011.
-mx|Independence Day|September 16|The day after the Grito comes the parade.
+mx|Independence Day|September 16|The day after the Grito (the cry of independence) comes the parade.
 gt|Independence Day|September 15|Torch runs and school bands.
 hn|Independence Day|September 15|Drumlines march for hours.
 sv|Independence Day|September 15|Bands, batons and flags.
@@ -2651,7 +2651,7 @@ co|Independence Day|July 20|Flags on every house.
 ve|Independence Day|July 5|Parades and flags.
 ec|First Cry of Independence|August 10|The first call came in 1809.
 pe|Fiestas Patrias|July 28|Every house must fly the flag.
-bol|Independence Day|August 6|Marches and salteñas.
+bol|Independence Day|August 6|Marches and salteñas (baked meat pastries).
 py|Independence Day|May 14 and 15|Mother’s Day falls on the same day.
 cl|Fiestas Patrias|September 18|Empanadas, cueca (Chile’s handkerchief dance) and kites, for at least two days.
 ar|Independence Day|July 9|Locro (a thick corn stew) and hot chocolate.
@@ -2704,10 +2704,10 @@ ph|||Mass weddings and traffic jams.
 il|Tu B’Av|Summer|An old holiday of love in white clothes.`],["reunion","Custom","house","The whole family comes home","Planes, matching shirts and too many people in one kitchen.",10,`ba|Family reunion|Summer|Matching T-shirts, a banquet, a church service and the family tree.
 us|||Potato salad, name tags and cousins once removed.
 cn|Chunyun|Lunar New Year|The biggest yearly trip on earth.
-kr|||Seollal (the Korean Lunar New Year) and Chuseok empty out Seoul.
+kr|||Seollal (the Korean Lunar New Year) and Chuseok (the Korean harvest festival) empty out Seoul.
 id|Mudik|Eid|Whole families on one motorbike.
 bd|||Boats and trains overflow before Eid.
-vn|||Everyone heads to the home village for Tết.
+vn|||Everyone heads to the home village for Tết (the Lunar New Year).
 ph|||Balikbayan boxes arrive before the cousins do.
 np|||Dashain (Nepal’s biggest Hindu festival) buses are packed to the roof.
 in|||Weddings count as reunions.
@@ -2746,19 +2746,19 @@ ve|Misas de aguinaldo|December|Dawn Mass, once reached on roller skates in Carac
 jm,tt,bb,bs,gy,gd,lc,vc,ag,kn,dm,bz,vi,cu,dr,pr,ht,sr,mq,gp,cw,aw,gar|||Sunday best, and a pew that belongs to your family.
 ke,ug,rw,bi,tz,mw,zm,zw,bw,na,za,ls,sz,ss,km,mu,sc,cv,st,ga,cg,cf,td,ne,bf,ci,gq|||Choirs in uniform, and services that take all morning.
 mx,gt,hn,sv,ni,cr,pa,co,ec,pe,bol,py,cl,ar,uy|||Baptisms, first communions and the feast after.
-jpu|Buddhist churches||Temples took the name “church” during World War II. They still host Obon, mochitsuki and youth basketball teams.
+jpu|Buddhist churches||Temples took the name “church” during World War II. They still host Obon (a summer festival for ancestors), mochitsuki (rice cake pounding) and youth basketball teams.
 kru|Korean church||A Sunday service, a full lunch and the news from everyone.
 syu|||Early families founded Orthodox, Melkite and Maronite churches.
 btu|||Hindu, Buddhist, Kirat and Christian families all have groups.`],["call","Custom","note","Call and response","One person calls out, and everyone answers.",11,`ba|Call and response||“Can I get an amen?” It runs through church, blues, jazz and hip-hop.
 in,pk|Qawwali, kirtan||The group repeats each line until it lifts.
 sa,ae,bh,kw|Fijiri||Pearl divers sang to keep time.
-kr|Chuimsae||The audience shouts “Eolssigu!” at pansori (Korean sung storytelling).
+kr|Chuimsae||The audience shouts “Eolssigu!” (“Hooray!”) at pansori (Korean sung storytelling).
 id|Kecak||A hundred voices chant “cak” around a fire.
 th,la|Mor lam||Singers trade jokes and flirt in verse.
 ph|Balagtasan||Poets debate, and the crowd takes sides.
 jp|Kakegoe||Fans shout an actor’s name at the right second.
 us|||Crowds sing and shout back at games and marches.
-yor|Àlọ́ o||The storyteller calls, and children answer “Àlọ̀!”
+yor|Àlọ́ o||The storyteller calls, and children answer “Àlọ̀!” (“A story!”)
 hau|“Ga ta, ga ta nan ku”||“Here she is.” “Let her come, so we can hear.”
 aka,ewe,gaa|||Listeners interrupt a story with a song.
 wol,mdk|“Léebóon!” “Lippóon!”||The set words that open a Wolof tale.
@@ -2769,7 +2769,7 @@ bs|Rhyming||Sponge fishermen’s songs, led by one voice.
 cu|Coro-pregón||The singer calls, the chorus answers, the rumba lifts.
 pr|Bomba||The dancer challenges the drummer, who must answer.
 dr|Palos||Long drums and a singer lead the crowd.
-gar|||Women answer the lead singer at a dügü.
+gar|||Women answer the lead singer at a dügü (a Garifuna ancestor ceremony).
 cf|||Forest peoples sing in many interlocking voices.
 ke,ug,rw,bi,tz,mw,zm,zw,bw,na,za,ls,sz,ss,km,mu,sc,cv,st,ga,cg,td,ne,bf,ci,gq,ibo,efi,fon,ser,ful,bam,men,tem,kro,bal,kon,mbu,til,tik,mak,mlg|||A story starts only when the listeners answer.`],["anthem","Custom","note","Songs that make everyone stand","First note, and the room is on its feet.",11,`ba|Lift Every Voice and Sing||James Weldon Johnson wrote the words in 1900. It’s known as the Black national anthem.
 us|||Hand on heart before the ball game.
@@ -2849,13 +2849,13 @@ tw,sg,my|||Lions leap across tall poles.
 vn|Múa lân||A round-faced man teases the lion.
 jp|Shishimai||A bite on the head brings health.
 kr|Saja-noreum||Bukcheong’s lion chases out spirits.
-id|Barong, barongsai||Bali’s barong fights the witch Rangda.
+id|Barong, barongsai||Bali’s barong (a lion-like protector spirit) fights the witch Rangda.
 ph,th|||Chinese communities dance at every opening.
 bo|Seng ge||The snow lion dances in white fur.
 yue|Southern lion||The lion with big eyes and a mirror on its forehead comes from Guangdong.`],["maskdance","Custom","mask","Masked dances","Gods, demons, nobles and fools take the stage.",12,`kr|Talchum||Common people made fun of nobles.
 jp|Noh, kagura||The mask seems to change as it tilts.
 bt,bo,mn|Cham, tsam||Monks dance as fierce protectors.
-th|Khon||Masked dancers act out the Ramakien.
+th|Khon||Masked dancers act out the Ramakien (the Thai Ramayana epic).
 kh,la|||Monkeys, giants and princes tell the Ramayana (an ancient Hindu epic) story.
 id|Topeng||Clowns carry the jokes.
 lk|Kolam, tovil||Eighteen masks for eighteen sicknesses.
@@ -2877,7 +2877,7 @@ fon|Zangbeto||Haystack figures spin through town as night guards.
 kon|||White-faced masks speak for the ancestors.
 tt|Midnight Robber||He scares you with a speech, then takes your coin.
 pr|Vejigante|July, Loíza|Coconut-shell masks at the festival of Santiago.
-mw|Gule Wamkulu||Nyau dancers appear as animals and spirits.
+mw|Gule Wamkulu||Nyau (a secret masked society) dancers appear as animals and spirits.
 zm|Makishi||Masked figures bring boys back from initiation.
 st|Tchiloli||Islanders perform an old tale of Charlemagne in masks.
 ga|Fang, Punu||White-faced masks honor ancestors.
@@ -2986,7 +2986,7 @@ mv|Bodu beru||Big drums start slow and end in wild dancing.
 cy|Tamboutsia||A frame drum, once a farm sieve, goes with violin and lute.
 bn|Hadrah||Frame drums and chanting lead the groom in.
 bt|||Monks drum for masked dances at each valley’s festival.
-il|||Darbukas come out on the beach on Fridays.
+il|||Darbukas (goblet drums) come out on the beach on Fridays.
 ps,lb,jo|Tableh||A hand drum turns any gathering into a party.
 ge|Doli||A hand drum pushes the dancers faster.
 yor|Dùndún||The talking drum copies the tones of speech.
@@ -2999,7 +2999,7 @@ ibo|Ekwe, udu||A slit log and a clay pot talk to each other.
 fon|||Each spirit has its own beat.
 efi|Ekpe drums||The sound of the society’s unseen leopard.
 kon|Ngoma||The drum and the dance share one name.
-mbu|Ngoma, hungu||Drums and a musical bow, a relative of Brazil’s berimbau.
+mbu|Ngoma, hungu||Drums and a musical bow, a relative of Brazil’s berimbau (a one-string musical bow).
 til,tik|||Royal drums call people to the palace.
 men,tem|Sangbai||For society dances and weddings.
 hau,ful|Kalangu||The hourglass talking drum praises guests.
@@ -3019,7 +3019,7 @@ ke,rw,mw,zm,zw,bw,na,za,ls,sz,km,mu,sc,cv,st,ga,cg,cf,td,ne,ci,gq|||Drums open e
 eg,ly,tn,dz,ma,mr,eh|||Hand drums and clapping carry every wedding.
 kro,bal,mak,mlg|||Nothing begins until the drum does.`],["epic","Custom","book","Long stories that are sung from memory","Some take days, and a few singers know them all.",12,`kg|Manas||Longer than most books ever written.
 mn|||Sung with a horse-head fiddle, and throat singing for two notes at once.
-kz|Aitys||Poets duel with a dombra.
+kz|Aitys||Poets duel with a dombra (a two-string lute).
 tj,uz,tm|Gorogly||Heroes ride through the night.
 ir|Shahnameh||Told in teahouses with painted cloths.
 am|Daredevils of Sassoun||Farm families passed it on by heart.
@@ -3031,14 +3031,14 @@ bo|Gesar||Some singers say they learned it in a dream.
 ph|Hudhud, Darangen||Women of Ifugao sing at harvest and wakes.
 jp|Heike, rakugo||One person sits and plays every role.
 cn|||Storytellers stop right at the good part.
-ba|||Griots, preachers, spoken word and rap.
-mdk|Sunjata||Griots have sung the founding of Mali for over seven hundred years.
-bam,wol,ful,ser|||Families of griots keep the names of kings.
+ba|||Griots (hereditary praise singers and historians), preachers, spoken word and rap.
+mdk|Sunjata||Griots (hereditary praise singers and historians) have sung the founding of Mali for over seven hundred years.
+bam,wol,ful,ser|||Families of griots (hereditary praise singers and historians) keep the names of kings.
 yor|Ìjálá||Hunters chant the praises of animals and Ogun.
 kon,mbu|||Queen Nzinga and the old kingdoms live on in stories.
 cu,pr,dr|Décima||Ten-line verses are made up on the spot.
 tt|Calypso||The newspaper you can dance to.
-mr|||Griots play the tidinit and the ardin.
+mr|||Griots (hereditary praise singers and historians) play the tidinit (a small lute) and the ardin (a harp played by women).
 eh|||Hassaniya poets recite about rain, camels and home.
 so|Gabay||A nation of poets, where verses can start or stop a feud.
 dj|||Afar and Somali poets praise and tease.
@@ -3132,9 +3132,9 @@ jp|Bunraku||Three people move one puppet.
 tw|Budaixi||Glove puppets with lasers and smoke.
 lk|Rukada||String puppets from one town’s families.`],["nationaldress","Custom","dress","Traditional clothes for special days","You know it’s a big day when it comes out of the closet.",12,`jp|Kimono, yukata||Left side over right. The other way is for funerals.
 kr|Hanbok||Soft curves and bright ribbons.
-cn|Qipao, hanfu||Young people wear hanfu to the park.
+cn|Qipao, hanfu||Young people wear hanfu (traditional Han Chinese clothing) to the park.
 tw|||Indigenous dress shines at harvest festivals.
-vn|Áo dài||Worn for school, weddings and Tết.
+vn|Áo dài||Worn for school, weddings and Tết (the Lunar New Year).
 th|Chut Thai||Silk for weddings and temple days.
 la|Sinh||A woven skirt with a patterned hem.
 kh|Sampot||A color for each day of the week.
@@ -3163,10 +3163,10 @@ ye|||A curved dagger in the belt.
 hm|Paj ntaub||Coins sing when you walk.
 tl|Tais||Cloth for birth, marriage and burial.
 mv|Libaas||Gold and silver thread at the neck.
-ba|||Dashikis, kente (Ghana’s woven strip cloth) stoles and African prints.
+ba|||Dashikis (loose printed shirts), kente (Ghana’s woven strip cloth) stoles and African prints.
 us|||Cowboy boots, and regalia at powwows.
 cy|Vraka||Baggy black trousers for men on festival days.
-jm,tt,ht,cu,pr,dr,bb,gy|||Bandana, karabela, guayabera or madras on heritage days.
+jm,tt,ht,cu,pr,dr,bb,gy|||Bandana, karabela (a Haitian dress), guayabera (a pleated shirt) or madras on heritage days.
 lc,dm,gd,mq,gp,ag|Wob dwiyet, madras||Madras cloth, white lace and gold.
 sr|Koto||A layered dress made wide on purpose.
 gar|||Yellow, white and black.
@@ -3178,7 +3178,7 @@ ls|Basotho blanket||Worn at births, weddings and on horseback.
 sz|Emahiya||Red, black and white cloth with the shield.
 cg|La Sape||Elegant men treat dressing as an art.
 es|||Flamenco dresses at the fair, regional dress at fiestas.
-mx|||China poblana, charro suits and embroidered blouses.
+mx|||China poblana (a traditional embroidered dress), charro (horseman) suits and embroidered blouses.
 gt|Traje||Worn daily by many Maya women.
 hn|||Full skirts trimmed with ribbon or corn husks.
 sv|||White cotton with bright embroidery.
@@ -3189,7 +3189,7 @@ co|Sombrero vueltiao||A woven hat with symbols of the Zenú.
 ve|Liqui liqui, joropo dress||For the plains and for weddings.
 ec|||Embroidered blouses, gold beads and felt hats.
 pe|||Layered skirts and hats that show the village.
-bol|Pollera, bowler hat||Worn with pride by cholitas.
+bol|Pollera, bowler hat||Worn with pride by cholitas (Indigenous Bolivian women in traditional dress).
 py|Ao po’i||Fine embroidered cotton.
 cl|Huaso||Short poncho, flat hat and spurs.
 ar|Gaucho||Poncho, wide trousers and a silver knife.
@@ -3216,7 +3216,7 @@ tl|Kaibauk||A crescent crown is worn with feathers for ceremonies.
 ge|Svan hat||A grey felt cap from the mountains.
 yor|Gèlè||Tied high and sharp for parties.
 aka,gaa,ewe|Duku||A headwrap for church and market.
-ibo,efi|||Two wrappers, coral beads and a tall headtie.
+ibo,efi|||Two wrappers, coral beads and a tall headtie (a head wrap).
 hau|||Caps with fine embroidery, and turbans for title holders.
 wol,ser,mdk|Moussor||Folded to match the gown.
 til,tik|||Beaded and feathered hats show rank.
@@ -3271,7 +3271,7 @@ til,tik|Ndop||Blue and white royal cloth.
 fon|Appliqué||Cloth pictures tell the story of the kings.
 tem,men|Gara, country cloth||Dyed with indigo and kola, or woven thick for gifts.
 hau|||Kano’s dye pits are more than five hundred years old.
-efi|Ukara||Indigo cloth with nsibidi signs for Ekpe (a society known for its masked dancers) members.
+efi|Ukara||Indigo cloth with nsibidi (an old Igbo sign script) signs for Ekpe (a society known for its masked dancers) members.
 ibo|Akwete, isiagu||Woven by women, and the lion’s-head top for titled men.
 mlg|Lamba||A cloth for life, marriage and burial.
 wol,mdk,ful,ser|||Indigo, starch and a shine beaten in with wooden clubs.
@@ -3315,7 +3315,7 @@ hm|||Turbans and buns shown off at New Year.
 am,ge|||Two long braids mark a traditional dancer.
 kz,kg,uz|||Forty braids for girls, two for wives.
 us|||Homecoming updos and “new hair, new me”.
-sa,ye,om,ae,kw,qa,bh|||Henna (a plant dye that stains the skin), oils and sidr leaves are old ways to care for hair.
+sa,ye,om,ae,kw,qa,bh|||Henna (a plant dye that stains the skin), oils and sidr (jujube) leaves are old ways to care for hair.
 tm|||Braids once showed whether a woman was married.
 mm|||Some days are said to be wrong for washing it.
 td|Chébé||Powder and oil keep long braids strong.
@@ -3339,7 +3339,7 @@ kh,la|||Sacred script for protection.
 tw|Ptasan||Atayal and Seediq earned face tattoos.
 jp|||Ainu women and Okinawan women had their own.
 id|||Mentawai and Dayak tattoos guide the soul.
-my|||Iban bungai terung marks a journey.
+my|||Iban bungai terung (eggplant flower) marks a journey.
 mm|||Chin women once tattooed their faces.
 tl|||Tattoos showed family and place.
 in|Godna||Dots and lines, for life and after.
@@ -3431,7 +3431,7 @@ za|Hip hop||Rappers switch between English, Zulu and township slang.`],["drill",
 aka|Asakaa||Kumasi’s own drill, rapped in Twi.`],["rnb","Custom","note","R&B and soul","Love songs and church-trained voices.",12,`ba|R&B and soul||Motown in Detroit and Stax in Memphis, and singers like Aretha Franklin.
 jm|Rocksteady||It grew out of American soul and led to reggae.`],["rocknroll","Custom","note","Rock and roll","Loud guitars and a fast beat.",12,`ba|Rock and roll|1950s|Sister Rosetta Tharpe, Chuck Berry and Little Richard set the sound.
 us|Rock and roll||It became the sound of American teenagers.`],["house","Custom","note","House and techno","Dance music made with drum machines.",12,`ba|House and techno|1980s|Chicago house and Detroit techno were born in Black clubs.
-za|House and amapiano||House music rules the parties, and amapiano was born in the townships.`],["gogo","Custom","drum","Go-go","Nonstop funk with a pounding beat.",12,"ba|Go-go||Washington, DC’s own sound, from Chuck Brown. Bands play songs back to back without stopping."],["bounce","Custom","note","Bounce","Fast, chant-along party music.",12,"ba|Bounce||New Orleans call-and-response rap for dancing."],["zydeco","Custom","note","Zydeco","Accordion and washboard dance music.",12,"ba|Zydeco||Louisiana Creole music with accordion and a metal rubboard."],["doowop","Custom","note","Doo-wop","Singing in close harmony.",12,"ba|Doo-wop|1950s|Groups harmonized on street corners and in stairwells."],["karaoke","Custom","note","Karaoke","Everyone takes a turn at the microphone.",12,`jp|Karaoke|1970s|It was invented in Japan. Friends rent a private room for hours.
+za|House and amapiano||House music rules the parties, and amapiano (a South African house music style) was born in the townships.`],["gogo","Custom","drum","Go-go","Nonstop funk with a pounding beat.",12,"ba|Go-go||Washington, DC’s own sound, from Chuck Brown. Bands play songs back to back without stopping."],["bounce","Custom","note","Bounce","Fast, chant-along party music.",12,"ba|Bounce||New Orleans call-and-response rap for dancing."],["zydeco","Custom","note","Zydeco","Accordion and washboard dance music.",12,"ba|Zydeco||Louisiana Creole music with accordion and a metal rubboard."],["doowop","Custom","note","Doo-wop","Singing in close harmony.",12,"ba|Doo-wop|1950s|Groups harmonized on street corners and in stairwells."],["karaoke","Custom","note","Karaoke","Everyone takes a turn at the microphone.",12,`jp|Karaoke|1970s|It was invented in Japan. Friends rent a private room for hours.
 kr|Noraebang||Song rooms open late, for coworkers and friends.
 ph|Videoke||Many homes have a machine, and parties run late.
 vn|Karaoke||A speaker comes out at every party.
@@ -3441,7 +3441,7 @@ us|Karaoke night||Bars hold karaoke nights with a sign-up sheet.
 id|Karaoke||Families and friends rent rooms by the hour.
 my,sg|KTV||Private rooms for birthdays and work nights.`],["soundsystem","Custom","note","Sound systems","Giant speaker stacks bring the party to the street.",12,`jm|Sound system||Crews play records outdoors, with a selector and a toaster.
 ba|Block parties||DJ Kool Herc brought the sound system to the Bronx.
-co|Picó||Hand-painted speaker towers play champeta on the Caribbean coast.`],["salsa","Custom","note","Salsa","Dance music with Cuban roots and big horn sections.",12,`cu|Son||Salsa grew from son and other Cuban styles.
+co|Picó||Hand-painted speaker towers play champeta (an Afro-Colombian dance music) on the Caribbean coast.`],["salsa","Custom","note","Salsa","Dance music with Cuban roots and big horn sections.",12,`cu|Son||Salsa grew from son and other Cuban styles.
 pr|Salsa||Puerto Rican musicians in New York turned Cuban son into salsa.
 co|Salsa||Cali calls itself the salsa capital of the world.
 ve|Salsa||A favorite at parties and on the radio.
@@ -3458,11 +3458,11 @@ pa|Reggae en español||Panama’s Spanish reggae came before reggaeton.`],["afro
 aka|Afrobeats||Ghanaian singers share the stage with Nigerian stars.`],["highlife","Custom","note","Highlife","Guitar and horn dance music.",12,`aka|Highlife||Born in Ghana, and played at weddings and funerals.
 ibo|Highlife||Eastern Nigeria has its own highlife bands.`],["rumba","Custom","note","Congolese rumba","Sweet guitars that made Africa dance.",12,`cg,kon|Rumba||It is shared by both Congos and is on UNESCO’s heritage list.
 ke,tz|Rumba||Congolese bands played in Nairobi and Dar es Salaam, and the sound shaped local music.`],["kompa","Custom","note","Kompa","Haiti’s dance music.",12,"ht|Kompa||Couples dance close to it at every party."],["merengue","Custom","note","Merengue and bachata","The Dominican Republic’s two big dances.",12,"dr|Merengue and bachata||Merengue is fast. Bachata started as guitar songs of heartbreak."],["steelpan","Custom","note","Steel pan","Drums made from oil barrels.",12,`tt|Steel pan||Trinidad turned oil drums into an instrument, and steel bands compete at carnival.
-gd,lc,ag,vc|Steel band||Steel bands play at carnival and Christmas.`],["mariachi","Custom","note","Mariachi","Strolling bands in matching suits.",12,"mx|Mariachi||Bands play for birthdays, weddings and serenatas."],["tango","Custom","note","Tango","A close dance born by the river.",12,`ar,uy|Tango||It grew up in the ports of Buenos Aires and Montevideo.
+gd,lc,ag,vc|Steel band||Steel bands play at carnival and Christmas.`],["mariachi","Custom","note","Mariachi","Strolling bands in matching suits.",12,"mx|Mariachi||Bands play for birthdays, weddings and serenatas (serenades)."],["tango","Custom","note","Tango","A close dance born by the river.",12,`ar,uy|Tango||It grew up in the ports of Buenos Aires and Montevideo.
 fi|Finnish tango||Finland has its own slower, sadder tango, with a yearly festival in Seinäjoki.`],["filmsongs","Custom","note","Film songs everyone sings","Songs from movies become everyone’s songs.",12,`in|Bollywood songs||Film songs play at every wedding and party.
 pk,bd,np,af|Bollywood songs||Hindi film songs are loved here too, and sung at weddings.`],["zouk","Custom","note","Zouk","A smooth dance music from the French Caribbean.",12,`mq,gp|Zouk|1980s|Born in Martinique and Guadeloupe, and made famous by the band Kassav’.
 cv|Cabo love||Cape Verde’s own slow zouk fills the dance floors.`],["kizomba","Custom","note","Kizomba","A slow, close partner dance.",12,"mbu|Kizomba|1980s|It was born in Angola from semba."],["accordion","Custom","note","Accordion music","The accordion leads the dance.",12,`co|Vallenato||Accordion, a drum and a scraper tell stories from the coast.
-mx|Norteño||Accordion and twelve-string bajo sexto from the north.
+mx|Norteño||Accordion and twelve-string bajo sexto (a bass guitar) from the north.
 dr|Merengue típico||Old-style merengue is played on the accordion.
 us|Cajun music||Louisiana dance halls play accordion and fiddle.
 fi|Humppa||Fast accordion dance music for summer dance pavilions.`],["boogaloo","Custom","note","Boogaloo","Latin rhythms meet Black soul.",12,"ba,pr|Boogaloo|1960s|In New York, Puerto Rican bands mixed Latin rhythms with soul and sang in English and Spanish. “I Like It Like That” was a hit."],["cupping","Custom","cup","Cupping to heal the body","Warm cups leave round marks on the skin, and people say they pull out what’s wrong.",13,`cn|Ba guan||Glass cups and a flame.
@@ -3503,7 +3503,7 @@ ir,uz,tj|||Hot tea cools you down.
 mn|||Milk tea, all day.
 tm|||Green tea, hot, even in desert heat.
 bo|||Hot water first thing in the morning.`],["cureall","Custom","bowl","A home remedy for everything","Rub it on, drink it or both.",13,`ba|||Vicks, castor oil, ginger ale and prayer.
-ph|||Vicks, efficascent oil and lambanog.
+ph|||Vicks, efficascent oil (a menthol rub) and lambanog (coconut liquor).
 vn|||Green eagle oil.
 th|||Ya dom inhalers and tiger balm.
 sg,my|||Axe oil and Tiger Balm.
@@ -3619,13 +3619,13 @@ in,lk,np|||Skipping songs at school.
 jm,tt,bb|||Skipping with a long rope and rhymes.`],["handgames","Custom","hand","Clapping games","Songs you learned from older girls.",14,`ba|||Miss Mary Mack, Rockin’ Robin and Down Down Baby.
 us|||Patty-cake and Miss Susie.
 jp|Janken||Rock, paper, scissors decides it all.
-kr|||Ssei ssei ssei, and gawi bawi bo.
+kr|||Ssei ssei ssei, and gawi bawi bo (rock, paper, scissors).
 cn|||“You clap one, I clap one.”
-ph|||Kids clap to songs like “Nanay, Tatay” and “Bahay Kubo.”
+ph|||Kids clap to songs like “Nanay, Tatay” (“Mother, Father”) and “Bahay Kubo.” (“Nipa Hut”)
 id|Hompimpa||Palms up or palms down.
 in|||“Aao Milo Shilo Shalo” is a clapping rhyme every schoolgirl knows.
 aka,ewe,yor,ibo,gaa|Ampe||Girls jump, clap and land a foot.
-za|||Girls clap, stamp and sing ibeshu steps.
+za|||Girls clap, stamp and sing ibeshu (a clapping game) steps.
 mx|||Clapping games like “Chocolate” fill recess.
 jm,tt,bb,bs,gy,gd,lc,vc,ag,kn,dm,bz,vi|||Ring games under the moon, such as Brown Girl in the Ring.`],["playcards","Custom","game","Playing cards together","Talk trash, keep score, and never renege.",14,`ba|Spades, bid whist, tonk||You don’t just sit at the table. You have to know how to play.
 us|||Poker, rummy, euchre and Uno fights.
@@ -3661,7 +3661,7 @@ sg,my|||Animals and flowers add points.
 ph|||Often at wakes, to help the family.
 vn,th|||Dominoes and mahjong at New Year.
 iq,tr|Okey, domino||Cafes rattle with it.
-az,am,ge|||Loto and dominoes in the yard.
+az,am,ge|||Loto (bingo) and dominoes in the yard.
 us|||Dominoes in Texas, and mahjong clubs.
 bh,ye,sa|||Dominoes slap the table at the coffeehouse.
 il|Rummikub||The tile game was created by an Israeli family.
@@ -3691,7 +3691,7 @@ ps|Tawla||Backgammon games clatter in cafés and on doorsteps.
 mlg|Fanorona||A board game found across the island.`],["yut","Custom","game","Holiday games","Sticks, dice and a lot of shouting.",14,`kr|Yunnori||Four sticks decide pig, dog, sheep, cow or horse.
 jp|Sugoroku, hanetsuki||Lose a point, get ink on your face.
 vn|Bầu cua||Bet on the gourd, crab, shrimp or fish.
-cn|||Dice for mooncakes in Xiamen.
+cn|||Dice for mooncakes (sweet festival pastries) in Xiamen.
 hm|Pov pob||Toss a ball to someone you like.
 kh|Chol chhoung, angkunh||Teams throw scarves and knock seeds.
 lk|Pancha||Shells and dice at April New Year.
@@ -3775,7 +3775,7 @@ vn|||Low dragonflies mean rain.
 kr|||Swallows flying low mean rain.
 ph|||Ants marching mean a storm.
 mn,kz,kg|||Elders read the winter in livestock and stars.
-bd|||Frogs call the rain.`],["kwanzaa","Custom","candle","Seven days for seven principles","Unity, self-determination, shared work, cooperative economics, purpose, creativity and faith.",16,"ba|Kwanzaa|December 26 to January 1|Maulana Karenga created it in 1966. Families light the kinara, pour libation (a drink poured out for the ancestors) and share the karamu feast."],["thetalk","Custom","hello","Parents give “the talk”","Families prepare children for how others may treat them.",16,"ba|||Children learn how to stay calm and safe if police stop them."],["divinenine","Custom","hand","Fraternities and sororities","Letters, colors, calls and service.",16,`ba|The Divine Nine||Nine historically Black fraternities and sororities, founded from 1906 on.
+bd|||Frogs call the rain.`],["kwanzaa","Custom","candle","Seven days for seven principles","Unity, self-determination, shared work, cooperative economics, purpose, creativity and faith.",16,"ba|Kwanzaa|December 26 to January 1|Maulana Karenga created it in 1966. Families light the kinara (a seven-candle holder), pour libation (a drink poured out for the ancestors) and share the karamu feast."],["thetalk","Custom","hello","Parents give “the talk”","Families prepare children for how others may treat them.",16,"ba|||Children learn how to stay calm and safe if police stop them."],["divinenine","Custom","hand","Fraternities and sororities","Letters, colors, calls and service.",16,`ba|The Divine Nine||Nine historically Black fraternities and sororities, founded from 1906 on.
 us|||Greek life, reunions and secret handshakes.
 aa|||Asian American fraternities and sororities date to the 1910s and 1920s.|Rho Psi Society`],["secondline","Custom","note","Dancing behind a brass band in the street","If you follow the band, you’re the second line.",16,`ba|Second line||New Orleans clubs parade on Sundays. Jazz funerals begin slow and end in dance.
 us|||Wedding parties across the country borrow it.
@@ -3783,7 +3783,7 @@ tt|||Steel bands pull a crowd behind them.
 ht|Rara|Lent|Bamboo trumpets lead a walking crowd.
 cu|Comparsa||The conga line picks up everyone.
 pr|Parranda|December|Singers wake friends at midnight, and each house joins the next.
-bs|||People rush behind the Junkanoo band.`],["geechee","Custom","basket","Gullah Geechee ways live on the coast","Islands from North Carolina to Florida kept language, food and craft close to West Africa.",16,"ba|||Sweetgrass baskets, red rice, praise houses, ring shouts and a creole language."],["reddrink","Custom","cake","Red drinks with meaning","Red stands for blood, strength and joy.",16,`ba|Red drink|Juneteenth|Hibiscus tea, strawberry soda and red velvet cake. The drinks may recall the hibiscus and kola nut teas of West Africa.|Smithsonian magazine
+bs|||People rush behind the Junkanoo (a Bahamian street parade) band.`],["geechee","Custom","basket","Gullah Geechee ways live on the coast","Islands from North Carolina to Florida kept language, food and craft close to West Africa.",16,"ba|||Sweetgrass baskets, red rice, praise houses, ring shouts and a creole language."],["reddrink","Custom","cake","Red drinks with meaning","Red stands for blood, strength and joy.",16,`ba|Red drink|Juneteenth|Hibiscus tea, strawberry soda and red velvet cake. The drinks may recall the hibiscus and kola nut teas of West Africa.|Smithsonian magazine
 wol,ser|Bissap||Cold hibiscus for guests.
 hau,yor|Zobo||Hibiscus with ginger and cloves.
 bam,mdk|Dabileni, wonjo||Sold in bags at every corner.
@@ -3842,20 +3842,20 @@ ke,ug,rw,bi,tz,mw,zm,zw,bw,na,za,ls,sz,ss,km,mu,sc,cv,st,ga,cg,cf,td,ne,bf,ci,gq
 jpu|“What generation are you?”||Issei, Nisei, Sansei and Yonsei count from the first to arrive. Elders also asked which camp your family was in.`],["culturenight","Custom","mask","Culture nights on campus","Once a year, a college student club puts on a big show of dances, songs, skits and fashion from their heritage. Friends and families fill the auditorium.",17,`aa|||Asian American student clubs at many colleges each put on their own culture night.
 cnu|Chinese Culture Night||Chinese student clubs put on lion dances, ribbon dances and skits.
 kru|Korean Culture Night|Spring|Korean student clubs put on drumming, fan dances, K-pop covers and skits.
-vnu|Vietnamese Culture Night|Spring|Vietnamese student associations stage a play, fan dances and an áo dài fashion show.
+vnu|Vietnamese Culture Night|Spring|Vietnamese student associations stage a play, fan dances and an áo dài (a long Vietnamese tunic dress) fashion show.
 phu|Pilipino Culture Night (PCN)|Spring|Students spend months rehearsing folk dances like tinikling (dancing between clapping bamboo poles) and a play about growing up Filipino American.
 inu|Culture shows||South Asian student groups put on shows with Bollywood, bhangra and classical dance.`],["saturday","Custom","book","Language school on weekends","While friends watch cartoons, you copy characters.",17,`aa|||Nearly every community runs weekend language schools, though plenty of kids never go.
 am,lb|||Community schools teach the alphabet and dance.
 ba|||Saturday freedom schools taught history and reading.
 cnu|Chinese school|Weekends|Reading, writing and a lot of copied characters.
-twu|||Traditional characters, bopomofo and sometimes Taiwanese Hokkien.
+twu|||Traditional characters, bopomofo (a phonetic alphabet) and sometimes Taiwanese Hokkien.
 jpu|Japanese school|Saturdays|Some schools are over a hundred years old.
 kru|Hangul school|Saturdays|Often held in church classrooms.
 vnu|Việt ngữ|Weekends|Classes at temples and churches.
 inu|Sunday school|Weekends|Language, scripture and classical dance at the temple.
 pku|||Quran class and Urdu on weekends.
 bdu|||Bangla songs, dance and letters.
-mnu|||Some weekend schools teach language, dance and the horsehead fiddle.
+mnu|||Some weekend schools teach language, dance and the horsehead fiddle (a two-string fiddle).
 bou|Sunday school|Weekends|Tibetan letters, songs and dance.
 ilu|Hebrew school|Afternoons and weekends|Hebrew clubs and scouts keep the language going.
 cyu|Greek school|Afternoons and Saturdays|Language, dance and poems for national days.
@@ -3875,13 +3875,13 @@ cnu|||Some families carry a “paper name” taken to get past the exclusion law
 jpu|||Some have an American first name and a Japanese middle name.
 vnu|||Last name first at home, last name last at school.`],["removeshoesparty","Custom","house","Everyone’s shoes pile up at the door at parties","Find your pair by feel.",17,`aa|||In many homes, shoes come off at the door.
 in|||Shoes pile up at the door, and dinner comes late in the night.
-hw|Slippers at the door||Everyone leaves their slippers (flip-flops) outside, at home and at parties.`],["fusion","Custom","pot","Dishes that mix two cultures","Homesick cooks used what they could find.",17,`aa|||California rolls, Korean tacos and Spam musubi.
-ba|||Yakamein in New Orleans mixes noodles, beef broth and Creole spice.
+hw|Slippers at the door||Everyone leaves their slippers (flip-flops) outside, at home and at parties.`],["fusion","Custom","pot","Dishes that mix two cultures","Homesick cooks used what they could find.",17,`aa|||California rolls, Korean tacos and Spam musubi (rice wrapped with seaweed).
+ba|||Yakamein (beef noodle soup) in New Orleans mixes noodles, beef broth and Creole spice.
 us|||Tex-Mex, Cajun and New York pizza.
 ph|||Spaghetti with hot dogs.
-jp|||Curry, tonkatsu and omurice.
+jp|||Curry, tonkatsu (breaded pork cutlet) and omurice (an omelet over rice).
 in|||Gobi Manchurian (an Indian-Chinese dish of fried cauliflower in soy-chili sauce).
-kr|||Corn cheese and bulgogi burgers.
+kr|||Corn cheese and bulgogi (marinated beef) burgers.
 mu|Dholl puri||Indian, Creole, Chinese and French on one plate.
 sc|||Creole curries with breadfruit and grilled fish.
 pe|Chifa, Nikkei||Chinese and Japanese Peruvians shaped the national menu.
@@ -3891,22 +3891,22 @@ mo|Minchi||Ground meat, potatoes and soy sauce, a Macanese home dish.
 hai|Hainanese chicken rice||Cooks from Hainan made it famous in Singapore and Malaysia.
 cnu|||Chop suey, egg foo young and orange chicken were built for American kitchens.
 twu|Bubble tea||Taiwanese shops in California helped make it an American habit.
-jpu|||Spam musubi, California rolls and teriyaki plates.
+jpu|||Spam musubi (rice wrapped with seaweed), California rolls and teriyaki plates.
 kru|||Korean tacos, kimchi fries and budae jjigae (army base stew).
 vnu|Viet-Cajun crawfish||Gulf Coast families added garlic butter and citrus to the boil.
 phu|||Sisig (sizzling chopped pork) tacos, ube everything and spaghetti with hot dogs.
 inu|||Masala fries, curry pizza and paneer tacos.
 pku|||Halal smash burgers and tandoori wings.
-lku|||Lamprais and hoppers at weekend pop-ups.
-afu|||Bolani at the farmers market.
+lku|||Lamprais (rice baked in banana leaf) and hoppers at weekend pop-ups.
+afu|||Bolani (stuffed flatbread) at the farmers market.
 hmu|||Hmong egg rolls are a favorite at fundraisers and parties.
 khu|The pink box||California donut shops made it famous, many of them Cambodian-run.
 thu|||Pad thai became many Americans’ first Thai dish.
 mmu|||Tea leaf salad found fans in San Francisco.
 lbu|Delta kibbe||Lebanese families in Mississippi made it a local dish.
-yeu|||Saltah and mandi in strip malls, and bodega chopped cheese.
+yeu|||Saltah (meat stew) and mandi in strip malls, and bodega chopped cheese.
 bou|||Momo (Himalayan dumplings) trucks and beef noodle shops in Queens.
-mnu|||Buuz sold at festivals and from home kitchens.`],["towns","Custom","lantern","Neighborhoods that feel like home","Signs change, smells change, and grandma can bargain.",17,`aa|||Chinatown, Koreatown, Little Saigon, Little Tokyo, Filipinotown and Little India.
+mnu|||Buuz (steamed dumplings) sold at festivals and from home kitchens.`],["towns","Custom","lantern","Neighborhoods that feel like home","Signs change, smells change, and grandma can bargain.",17,`aa|||Chinatown, Koreatown, Little Saigon, Little Tokyo, Filipinotown and Little India.
 ba|||Harlem, Bronzeville, Sweet Auburn, Tulsa’s Greenwood and Leimert Park.
 us|||Little Italy, Greektown, Little Havana and Pilsen.
 fzh|Little Fuzhou||East Broadway in Manhattan and Sunset Park in Brooklyn have large Fuzhounese communities.
@@ -3945,11 +3945,11 @@ uzu|||Brooklyn, and Rego Park in Queens, home to many Bukharian Jews.
 kgu|||Chicago and New York have Kyrgyz community centers.
 ilu|||Los Angeles, New York, New Jersey and South Florida.`],["newroots","Custom","lantern","Old festivals in a new country","Same songs, new parking lots.",17,`hm||November and December|Ball tossing, pageants and papaya salad.
 ba|||Juneteenth (the day marking the end of slavery in the US) began in Texas and is now a national holiday.
-jpu|Obon festivals||Temple Obon festivals add American touches, like chili and bingo.
+jpu|Obon festivals||Temple Obon (a summer festival for ancestors) festivals add American touches, like chili and bingo.
 hmu|Hmong New Year|Late fall|Fresno and St. Paul hold some of the biggest Hmong New Year festivals anywhere.
 thu|Songkran|April|Thai Town in Los Angeles holds a Songkran street festival.`],["careers","Custom","book","The whole family helps you do well in school","One student sits the exam. Everyone prays, cooks and waits.",17,`in|||Students seek blessings from elders, teachers and Saraswati before exams.
 kr|||Planes are held back during the college entrance exam’s listening test.
-cn|Gaokao|June|Roads near schools go quiet, and moms wear qipao for luck.
+cn|Gaokao|June|Roads near schools go quiet, and moms wear qipao (a fitted dress) for luck.
 ba|||“You have to be twice as good.” HBCUs opened doors others kept shut.
 phu|Nursing||Generations of nurses, many trained for American hospitals.
 inu|||Indian American kids have won many national spelling bees.`],["lei","Custom","flower","Giving flowers to wear around the neck","Love you can wear.",17,`us|||A Native Hawaiian tradition of welcome and honor.
@@ -3959,25 +3959,25 @@ th|Phuang malai||Jasmine and rose for elders and spirits.
 lk,bd|||Garlands at airports and weddings.
 id|||Jasmine ropes for brides.
 mn,bo,bt|||Silk scarves take the place of flowers.
-hw|Lei|Lei Day, May 1|Given for arrivals, birthdays, graduations and goodbyes.`],["carnival","Custom","mask","Carnival","Costumes, steel and sweat before the quiet days, or right after the cane was cut.",18,`tt|Carnival|Monday and Tuesday before Lent|J’ouvert mud before dawn, then costumed bands, calypso (Trinidad’s storytelling songs) and steelpan.
+hw|Lei|Lei Day, May 1|Given for arrivals, birthdays, graduations and goodbyes.`],["carnival","Custom","mask","Carnival","Costumes, steel and sweat before the quiet days, or right after the cane was cut.",18,`tt|Carnival|Monday and Tuesday before Lent|J’ouvert (the dawn start of carnival) mud before dawn, then costumed bands, calypso (Trinidad’s storytelling songs) and steelpan.
 jm|Carnival|After Easter|Soca, feathers and road marches in Kingston.
 ht|Kanaval|Before Lent|Giant papier-mâché masks in Jacmel and bands on trucks in Port-au-Prince.
-bb|Crop Over|June to August|It began as the end of the sugar harvest and closes with Grand Kadooment.
+bb|Crop Over|June to August|It began as the end of the sugar harvest and closes with Grand Kadooment (the carnival’s final parade).
 bs|Junkanoo|December 26 and January 1|Groups rush down Bay Street in crepe-paper costumes before sunrise.
 cu|Carnaval de Santiago|July|Conga lines, drums and a Chinese horn.
-dr|Carnaval|February|Horned diablos cojuelos chase the crowd with whips and bladders.
-pr|Carnaval de Ponce|Before Lent|Vejigantes wear horned papier-mâché masks.
+dr|Carnaval|February|Horned diablos cojuelos (limping devils) chase the crowd with whips and bladders.
+pr|Carnaval de Ponce|Before Lent|Vejigantes (masked devil figures) wear horned papier-mâché masks.
 gd|Spicemas|August|Jab Jab players cover themselves in oil and carry chains, turning the devil image back on slaveholders.
-lc|Carnival|July|Calypso (Trinidad’s storytelling songs), soca and J’ouvert.
+lc|Carnival|July|Calypso (Trinidad’s storytelling songs), soca and J’ouvert (the dawn start of carnival).
 vc|Vincy Mas|June and July|Blocos, calypso (Trinidad’s storytelling songs) tents and Mardi Gras Tuesday.
 ag|Carnival|Late July to early August|Timed with emancipation.
-kn|Sugar Mas|December and January|Masquerades, clowns and moko jumbies at Christmas.
+kn|Sugar Mas|December and January|Masquerades, clowns and moko jumbies (masked spirit dancers) at Christmas.
 dm|Mas Domnik|Before Lent|Sensay costumes of shredded cloth recall West African masks.
 mq|Vaval|Before Lent|A giant puppet king is burned on Ash Wednesday.
 gp|Carnaval|January to Ash Wednesday|Groups march with skin drums and whips.
 cw|Carnival|January to Ash Wednesday|Tumba songs compete to be the year’s road march.
 aw|Carnival|January to Ash Wednesday|Lighting parades and brass bands.
-vi|Carnival|April or May on St. Thomas|Moko jumbies on stilts lead the parade.
+vi|Carnival|April or May on St. Thomas|Moko jumbies (masked spirit dancers) on stilts lead the parade.
 gy|Mashramani|February 23|Floats and steel bands mark the republic.
 bz|September celebrations|September|Carnival road march for independence.
 ba|Mardi Gras and Caribbean parades||New Orleans in February or March, and Brooklyn’s Eastern Parkway on Labor Day.
@@ -3987,7 +3987,7 @@ ci|Popo Carnaval|April or May|Bonoua celebrates with costumes and bands.
 es|Carnaval|Before Lent|Cádiz sings jokes, and Tenerife crowns a queen in a giant costume.
 hn|La Ceiba|May|A street fair and parade for San Isidro.
 pa|Carnaval|Before Lent|Two streets of Las Tablas compete for four days.
-co|Carnaval de Barranquilla|Before Lent|Cumbia (a Colombian dance), marimondas and the funeral of Joselito.
+co|Carnaval de Barranquilla|Before Lent|Cumbia (a Colombian dance), marimondas (masked carnival dancers) and the funeral of Joselito.
 bol|Carnaval de Oruro|Before Lent|Devils, Morenada and thousands of dancers for the Virgin of the Mine.
 uy|Carnaval, Las Llamadas|January to March|One of the longest carnivals anywhere.`],["jonkonnu","Custom","drum","Jonkonnu, masked dancing at Christmas","Masked dancers, goatskin drums and a holiday the enslaved made their own.",18,`jm|Jonkonnu|Christmas|Cowhead, Horsehead, Pitchy Patchy and the King and Queen dance from yard to yard.
 bs|Junkanoo|Boxing Day and New Year’s Day|Goatskin drums, cowbells and brass.
@@ -4045,12 +4045,12 @@ pa|Cimarrones, Congos||Towns on the Caribbean coast act out their ancestors’ f
 co|San Basilio de Palenque||A town freed in the 1600s still speaks its own language.`],["afrolatino","Custom","hand","Black and Latino at once","Millions of Latin Americans have African ancestors, and many call themselves Afro-Latino.",18,`pr|Bomba||It came from enslaved Africans on the sugar plantations, and Loíza is its heart. Many families are Black, white and Taíno (the island’s first people) all at once.
 ba|Arturo Schomburg||Born in Puerto Rico, he called himself Afro-Puerto Rican. His books became the Schomburg Center for Research in Black Culture in Harlem.
 dr|Palos||Long drums play at saints’ festivals, kept by Congo brotherhoods like the one in Villa Mella.
-cu|||Santería and rumba carry Yoruba and Kongo roots.
+cu|||Santería (an Afro-Cuban religion) and rumba carry Yoruba and Kongo roots.
 pa|Congos||Coastal towns act out how their ancestors won their freedom.
 co|Palenque||San Basilio de Palenque, a town freed in the 1600s, still speaks its own language.
 pe|Cajón||A wooden box became a drum in Afro-Peruvian hands.
 hn|Garifuna||Garifuna towns line the Caribbean coast.
-mx|Costa Chica||Afro-Mexican towns sit on the Pacific coast of Guerrero and Oaxaca. The 2020 census was the first full count of Afro-Mexicans.`],["redrice","Custom","pot","Rice cooked in one pot","Tomato, stock and whatever you have. Everyone is sure theirs is the best.",18,`wol|Ceebu jën||Fish, vegetables and rice in one pot, the parent of jollof.
+mx|Costa Chica||Afro-Mexican towns sit on the Pacific coast of Guerrero and Oaxaca. The 2020 census was the first full count of Afro-Mexicans.`],["redrice","Custom","pot","Rice cooked in one pot","Tomato, stock and whatever you have. Everyone is sure theirs is the best.",18,`wol|Ceebu jën||Fish, vegetables and rice in one pot, the parent of jollof (spiced tomato rice).
 aka,gaa,ewe|Jollof||Ghana and Nigeria never stop arguing about it.
 yor,ibo,efi|Party jollof||Best with a little smoke from the bottom of the pot.
 hau|Dafaduka||Rice cooked in seasoned stock.
@@ -4077,7 +4077,7 @@ mbu,kon|Quingombo||The word behind “gumbo”.
 ibo|Okwuru||The word “okra” comes from Igbo.
 yor|Obe ila||Draw soup for swallowing.
 wol,ser,mdk|Soupou kandia||Okra, palm oil and seafood over rice.
-aka,ewe,gaa|Okro soup||With banku (fermented corn and cassava dough) or fufu.
+aka,ewe,gaa|Okro soup||With banku (fermented corn and cassava dough) or fufu (pounded dough).
 fon|Fevi||A sticky sauce for corn dough.
 hau|Miyan kubewa||Fresh or dried okra soup.
 efi|Okro soup||With seafood and leafy greens.
@@ -4096,21 +4096,21 @@ cw,aw|Guiambo||Thick okra soup with fish.
 sr|Okersoep||With peanuts or salt meat.
 st|Calulu||Smoked fish, okra and greens.
 ci|Sauce gombo||Beside rice, foutou (pounded plantain or yam) or placali.`],["pounding","Custom","pot","Pounded or mashed food, like fufu","A mortar, a pestle and two people who trust each other’s timing.",18,`aka|Fufu||Cassava and plantain, pounded and turned by hand.
-yor|Iyán||Pounded yam, with egusi or efo.
+yor|Iyán||Pounded yam, with egusi (melon seed soup) or efo (spinach stew).
 ibo|Ụtara ji||Pounded yam for the new yam feast.
 ewe,gaa|Fufu, banku||Eaten with the right hand and soup.
 fon|Agoun||Pounded yam with peanut sauce.
 kon|Fufu, chikwanga||Cassava, smooth and filling.
 mbu|Funje||Cassava or corn dough, stirred hard.
-efi|||Pounded yam with edikang ikong.
-til,tik|Fufu, achu||Corn fufu or taro pounded smooth.
+efi|||Pounded yam with edikang ikong (vegetable soup).
+til,tik|Fufu, achu||Corn fufu (pounded dough) or taro pounded smooth.
 men,tem,kro|Fufu||Sour cassava with pepper soup.
 wol,ser,mdk,bam,hau,ful|||Millet is pounded at dawn, and the beat carries over the village.
 mak|Xima||Stiff corn or cassava.
-pr|Mofongo||Fried plantain mashed in a pilón.
+pr|Mofongo||Fried plantain mashed in a pilón (a wooden mortar).
 dr|Mangú||Mashed plantain for breakfast.
 cu|Fufú de plátano||Plantain with garlic and pork.
-jm|Turned cornmeal, dukunu||Dukunu keeps an Akan name.
+jm|Turned cornmeal, dukunu||Dukunu (a sweet corn pudding) keeps an Akan name.
 ht|Tonmtonm||Pounded breadfruit with okra sauce.
 ag,vi,bb|Fungi, cou-cou||Cornmeal turned until it stands.
 tt|Pong plantain||Pounded plantain with callaloo (a stew of greens).
@@ -4127,7 +4127,7 @@ cg|Fufu||Cassava with smoked fish.
 cf|Gozo||Cassava with peanut and greens.
 bf|Tô||Millet dough with okra sauce.
 ci|Foutou, attiéké||Plantain and cassava in every form.
-gq|||Cassava and malanga.`],["twins","Belief","baby","Twins are special","Two at once is a sign, and families treat it that way.",18,`yor|Ibeji, Taiwo and Kehinde||The first twin is sent to taste the world. The Yoruba have one of the highest twin rates anywhere.
+gq|||Cassava and malanga (a root vegetable).`],["twins","Belief","baby","Twins are special","Two at once is a sign, and families treat it that way.",18,`yor|Ibeji, Taiwo and Kehinde||The first twin is sent to taste the world. The Yoruba have one of the highest twin rates anywhere.
 fon|Hohovi||Twins are honored with small figures and shared food.
 ewe|Venavi||Figures are cared for if a twin dies.
 aka|Nta||Twins receive eto, mashed yam with eggs, on a special day.
@@ -4136,7 +4136,7 @@ ibo|||Once feared, twins are now welcomed with joy.
 kon|Nsimba and Nzuzi||Set names for the first and second twin.
 til|||Parents of twins earn a title.
 ht|Marasa||Twins are powerful spirits, fed before others.
-cu|Jimaguas||The Ibeji are honored with sweets and toys.
+cu|Jimaguas||The Ibeji (sacred twins) are honored with sweets and toys.
 ba|||Some families say the child born after twins has a gift.
 ke,ug,tz,rw,bi,zm,mw,zw|||Twins get special names, songs or rites (ceremonies).
 ci,bf,ga,cg,gq,cf|||Twins are thought to have special power.`],["dayname","Custom","star","You’re named for the day you were born","Kofi came on a Friday, and everyone knows it.",18,`aka|Kwasi, Adwoa, Kofi||The day gives you a soul name.
@@ -4184,7 +4184,7 @@ mq,gp|Marchandes||Spices, madras and a nickname for every customer.
 gar|||Women carry cassava bread and sell it warm.
 ke,ug,rw,bi,tz,mw,zm,zw,bw,na,za,ls,sz,ss,km,mu,sc,cv,st,ga,cg,cf,td,ne,bf,ci,gq|||Women sell food, cloth and news.
 efi,ser,ful,bam,bal,kon,mbu,til,tik,mak,mlg|||Women sell food, cloth and news, and run the stalls.`],["fieldsong","Custom","note","Work songs","One voice calls the line, and the hoe falls with the answer.",18,`ba|Field hollers, work songs||The road to blues and gospel.
-jm|Digging songs||A bomma leads and the bobbin answers.
+jm|Digging songs||A bomma (lead singer) leads and the bobbin answers.
 ht|Konbit songs||Drums and conch call neighbors to the field.
 tt,gd,vc|||Sea shanties for hauling boats and nets.
 cu,pr,dr|||Songs for cane, oxen and coffee.
@@ -4223,7 +4223,7 @@ ss|Dinka, Nuer||Boys take the name of an ox and sing about it.
 et|Hamar||A young man runs across the backs of bulls to become an adult.
 na|Himba, Herero||Horn-shaped hats honor the herd.
 za|Zulu, Xhosa||There are dozens of names for hide patterns.
-sz|||The family kraal is the center of the home.
+sz|||The family kraal (cattle enclosure) is the center of the home.
 ls|||Boys herd in the mountains, wrapped in blankets.
 bw|Kgotla||A cow may be given to settle a wrong.
 zw|||A beast is given to the bride’s mother.
@@ -4246,13 +4246,13 @@ bam,wol,mdk,ful|||Amber, glass and gold are worn in the hair.
 eg|||Blue beads keep off the eye, as they did in ancient times.
 ma,dz,tn|||Amber, coral and silver belong to Amazigh brides.
 ba|||Beads click at the ends of braids, and waist beads have come back.`],["threekings","Custom","star","The Three Kings bring gifts","Children leave out shoes, and something for the camels.",19,`es|Reyes Magos|January 5 and 6|Parades throw candy, and the ring cake hides a bean and a figure.
-mx|Día de Reyes|January 6|Whoever finds the baby in the rosca buys tamales in February.
+mx|Día de Reyes|January 6|Whoever finds the baby in the rosca (a ring-shaped king cake) buys tamales in February.
 pr|Día de Reyes|January 6|Children put grass in a box for the camels.
 dr,cu|Día de Reyes|January 6|Shoes or grass are left out the night before.
 ar,uy,py|Reyes Magos|January 6|Water and grass wait by the shoes.
 ve,co,ec,pe,bol,cl,gt,hn,sv,ni,cr,pa|Día de Reyes|January 6|Mass, sweet bread and the end of the Christmas season.
 ph|Three Kings|Early January|It closes one of the longest Christmas seasons in the world.
-gq|Reyes|January 6|A Spanish custom kept with street dancing.`],["posadas","Custom","door","Acting out Mary and Joseph’s search for a room","Neighbors sing Mary and Joseph’s search for a room, and one door finally opens.",19,`mx|Las Posadas|December 16 to 24|Songs at the door, then a piñata, punch and tamales.
+gq|Reyes|January 6|A Spanish custom kept with street dancing.`],["posadas","Custom","door","Acting out Mary and Joseph’s search for a room","Neighbors sing Mary and Joseph’s search for a room, and one door finally opens.",19,`mx|Las Posadas|December 16 to 24|Songs at the door, then a piñata (a candy-filled figure to break), punch and tamales.
 gt|Posadas|December 15 to 24|Turtle-shell drums and candles lead the figures from house to house.
 sv,hn|Posadas|December 16 to 24|A different home hosts each night.
 ni|La Gritería|December 7|“What causes such joy?” people shout, and homes hand out sweets.
@@ -4273,7 +4273,7 @@ cl|Esquinazo||Music surprises a guest at the door.
 es|La Tuna||University musicians in capes sing beneath balconies.
 py|Serenata||Harp and guitar, in Guaraní.
 ph|Harana||A young man sings with friends while the family listens.
-pr,dr,cu|Serenata||Boleros after dark.
+pr,dr,cu|Serenata||Boleros (slow romantic songs) after dark.
 ar,uy|Serenata||Folk songs at midnight for a friend.`],["oldyear","Custom","fire","Burning a dummy of the old year","Stuff it with rags, put a face on it, and let it go at midnight.",19,`ec|Año Viejo|December 31|Painted dummies burn in every street, while “widows” beg for coins.
 co|Año Viejo|December 31|A rag man is stuffed with what you want to leave behind.
 pe|Muñecos|December 31|Dolls of politicians burn best.
@@ -4304,7 +4304,7 @@ uy|Mate||The thermos lives under your arm.
 py|Tereré||Ice-cold, with herbs pounded in a mortar.
 cl|Mate||Kept in the south and in the countryside.
 bol|Mate||Shared in the lowlands near Argentina and Paraguay.
-sy,lb|Yerba mate||Families who returned from Argentina brought it home.`],["pachamama","Belief","flower","Feeding Mother Earth","Before you drink, pour a little out. Before you plant, ask.",19,`pe|Pago a la tierra|August|Coca leaves, sweets and corn beer are buried for Pachamama.
+sy,lb|Yerba mate||Families who returned from Argentina brought it home.`],["pachamama","Belief","flower","Feeding Mother Earth","Before you drink, pour a little out. Before you plant, ask.",19,`pe|Pago a la tierra|August|Coca leaves, sweets and corn beer are buried for Pachamama (Mother Earth).
 bol|Challa|August, and Carnival Tuesday|Homes, cars and shops are sprinkled and decorated.
 ec|Pachamama||Nature has rights in the national constitution.
 ar,cl|Pachamama|August 1|In the north, food and drink go into a hole in the ground.
@@ -4317,9 +4317,9 @@ co,ve,ec,pe,cl,py,bol|Sobremesa||Leaving early needs an excuse.
 gt,hn,sv,ni,cr,pa|Sobremesa||Coffee and sweet bread keep people seated.
 cu,dr,pr|Sobremesa||Coffee, dominoes and louder voices.
 gq|Sobremesa||Talk goes on in Spanish, Fang and Bubi.
-ba|||The kitchen table is where the family really talks.`],["compadres","Custom","hand","Godparents become family","Once you baptize someone’s child, you’re compadres for life.",19,`mx|Compadrazgo||There are godparents for baptisms, weddings, cakes and even the sound system.
+ba|||The kitchen table is where the family really talks.`],["compadres","Custom","hand","Godparents become family","Once you baptize someone’s child, you’re compadres (co-parents) for life.",19,`mx|Compadrazgo||There are godparents for baptisms, weddings, cakes and even the sound system.
 gt,hn,sv,ni,cr,pa|Compadres||You can ask them for anything.
-co,ve,ec|Compadres||Padrinos stand up at every milestone.
+co,ve,ec|Compadres||Padrinos (godparents) stand up at every milestone.
 pe,bol|Compadrazgo||Godparents sponsor the first haircut, roof and graduation.
 ar,uy,py,cl|Padrinos||In Argentina, the president can be godparent to a seventh son or daughter.
 es|Padrinos||They bring the cake and the gifts at Easter.

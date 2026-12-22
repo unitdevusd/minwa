@@ -1,0 +1,208 @@
+# word or phrase|short English meaning, added in parentheses after its first use in a line (see content.py)
+# Lines that already explain the word are left alone.
+áo dài|a long Vietnamese tunic dress
+abol, tona and baraka|first, second and third cups
+adaab|a Muslim greeting
+vanakkam|a Tamil greeting
+namaskar|a Hindu greeting with joined palms
+sat sri akal|a Sikh greeting
+adeni chai|spiced milk tea from Aden
+adumu|a jumping dance
+amapiano|a South African house music style
+tidinit|a small lute
+ardin|a harp played by women
+areca nut|a palm nut
+asador|grill master
+dai, didi, bhai and bahini|older brother, older sister, younger brother, younger sister
+bhaiya, didi|older brother, older sister
+bamieh|fried dough soaked in syrup
+zoolbia|fried syrupy swirls
+baraat|the groom’s wedding procession
+barong|a lion-like protector spirit
+gawi bawi bo|rock, paper, scissors
+berimbau|a one-string musical bow
+bibimbap|rice mixed with vegetables
+bibingka|baked rice cake
+puto bumbong|purple sticky rice
+queso de bola|Edam cheese
+bomma|lead singer
+bopomofo|a phonetic alphabet
+budae jjigae|army base stew
+bulgogi|marinated beef
+ceiba|a giant sacred tree
+cha chaan teng|a Hong Kong diner
+chaat|tangy snacks
+pakoras|fried fritters
+laddoo|sweet balls
+barfi|milk fudge
+chakli|crunchy spiral snack
+champeta|an Afro-Colombian dance music
+china poblana|a traditional embroidered dress
+charro|horseman
+cholitas|Indigenous Bolivian women in traditional dress
+chowtal|an Indo-Caribbean spring folk style
+chuppah|the wedding canopy
+diablos cojuelos|limping devils
+¿Ya comiste?|Have you eaten?
+compadres|co-parents
+deel|a long Mongolian robe
+dolma|stuffed grape leaves
+dombra|a two-string lute
+duppies|ghosts
+duppy|a ghost
+jumbie|a spirit
+jumbies|spirits
+moko jumbies|masked spirit dancers
+dügü|a Garifuna ancestor ceremony
+edikang ikong|vegetable soup
+egusi|melon seed soup
+efo|spinach stew
+eidiya|holiday money
+esfand|wild rue
+efficascent oil|a menthol rub
+lambanog|coconut liquor
+flaounes|Easter cheese pastries
+frangipani|a sweet-smelling flower
+fufu|pounded dough
+griot|a hereditary praise singer and historian
+griots|hereditary praise singers and historians
+guayabera|a pleated shirt
+karabela|a Haitian dress
+halva|a dense sweet
+helva|a dense sweet
+hanfu|traditional Han Chinese clothing
+harissa|chili paste
+headtie|a head wrap
+higue|a blood-sucking witch
+horsehead fiddle|a two-string fiddle
+ibeshu|a clapping game
+jicotea|turtle
+jollof|spiced tomato rice
+kachumbari|tomato and onion salad
+kinara|a seven-candle holder
+khala|aunt
+chacha|uncle
+sheer khurma|vermicelli milk pudding
+kopitiam|a coffee shop
+kopi or teh|coffee or tea
+kpokpoi|a festive corn dish
+kraal|cattle enclosure
+kumquat|a small citrus fruit
+lechon|roast pig
+lokma|fried dough balls
+lumpia|spring rolls
+siomay|steamed dumplings
+malanga|a root vegetable
+mandazi|fried dough
+marimondas|masked carnival dancers
+Mashallah|“God has willed it”
+masya Allah|“God has willed it”
+matatus|minibus taxis
+ma’amoul|filled semolina
+mochitsuki|rice cake pounding
+mooncake|a sweet festival pastry
+mooncakes|sweet festival pastries
+colada morada|a spiced purple corn drink
+musubi|rice wrapped with seaweed
+nsibidi|an old Igbo sign script
+omurice|an omelet over rice
+tonkatsu|breaded pork cutlet
+pakhlava|layered nut pastry
+pide|flatbread
+pikliz|spicy pickled slaw
+pilón|a wooden mortar
+piñata|a candy-filled figure to break
+plov|rice pilaf
+pomelo|a large citrus fruit
+pwera usog|“away from the evil eye”
+qeej|bamboo pipes
+qipao|a fitted dress
+qishr|coffee husk tea
+rendang|slow-cooked spiced beef
+rosca|a ring-shaped king cake
+salteñas|baked meat pastries
+sanzi|fried dough twists
+semeni|wheat sprout pudding
+serenatas|serenades
+bajo sexto|a bass guitar
+shisa|lion-dog guardians
+sidr|jujube
+sindoor|red powder in the hair part
+spand|wild rue
+sumalak|wheat sprout pudding
+songpyeon|half-moon rice cakes
+thabyay|a sacred tree
+takhian|a tall forest tree
+tangyuan|sweet rice balls
+terung|eggplant
+bungai terung|eggplant flower
+tfu, tfu|a mock spit
+tiffins|lunch boxes
+tikoy|sticky rice cake
+titas|aunts
+turrón|nougat
+Vitel toné|veal in tuna sauce
+zongzi|sticky rice in bamboo leaves
+Ahlan wa sahlan|“Welcome”
+Afehyia pa|“Happy New Year”
+Atithi devo bhava|“The guest is god”
+Nanay, Tatay|“Mother, Father”
+Bahay Kubo|“Nipa Hut”
+Eolssigu|“Hooray!”
+¿Cuánto es lo menos?|“What’s your lowest price?”
+Àlọ̀|“A story!”
+Bolani|stuffed flatbread
+Boleros|slow romantic songs
+Buuz|steamed dumplings
+Caldo|soup
+Copal|tree resin incense
+Darbukas|goblet drums
+Dashikis|loose printed shirts
+Deyas|clay oil lamps
+Doodh patti|milk-boiled tea
+Dukunu|a sweet corn pudding
+Halwa|a dense sweet
+Kleicha|Iraqi date cookies
+Kizomba|an Angolan partner dance
+Kompa|Haitian dance music
+Lamprais|rice baked in banana leaf
+Latkes|potato pancakes
+Loto|bingo
+Mbira|a thumb piano
+Padrinos|godparents
+Peepal|sacred fig
+Penjor|decorated bamboo pole
+Rakhis|sacred wrist threads
+Sambusa|fried pastries
+Saltah|meat stew
+Shemai|vermicelli pudding
+Suya|spiced grilled meat
+Sawine|vermicelli pudding
+Vastu|traditional building rules
+Vejigantes|masked devil figures
+Wontons|dumplings
+Yakamein|beef noodle soup
+Zydeco|Louisiana Creole dance music
+Tết|the Lunar New Year
+Navratri|a nine-night Hindu festival
+Navaratri|a nine-night Hindu festival
+Ekadashi|a Hindu fasting day
+Karva Chauth|a day wives fast for their husbands
+Chuseok|the Korean harvest festival
+Obon|a summer festival for ancestors
+Thingyan|the Burmese water festival
+Tihar|a Nepali festival of lights
+Jonkonnu|a Christmas masquerade
+Junkanoo|a Bahamian street parade
+J’ouvert|the dawn start of carnival
+Kadooment|the carnival’s final parade
+Grito|the cry of independence
+Pachamama|Mother Earth
+Ramakien|the Thai Ramayana epic
+Reamker|the Cambodian Ramayana epic
+Santería|an Afro-Cuban religion
+Nag Panchami|a snake festival
+Janai Purnima|a sacred thread festival
+Yomari Punhi|a rice harvest festival
+Ibeji|sacred twins
+Nyau|a secret masked society

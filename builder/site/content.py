@@ -118,6 +118,33 @@ for _k,_g in _json.load(open('content/links.json')).items():
     if _p not in P: continue
     _g=[[t,_fix.get(t.lower(),g)] for t,g in _g if t.lower() not in _skip and g in P]; _g=[x for x in _g if x[1]!=_p]
     if _g: DATA['LK'].setdefault(_p,{})[_name(_c)]=_g
+# short English meanings for foreign words, added after their first use in each line (content/gloss.txt)
+import re as _re
+_G=[l.rstrip('\n').split('|',1) for l in open('content/gloss.txt',encoding='utf-8') if l.strip() and l[0]!='#']
+_G=sorted(((w.replace("'",'’'),m.replace("'",'’')) for w,m in _G),key=lambda x:-len(x[0]))
+_GR=[(_re.compile(r'(?<![\w’])'+_re.escape(w)+r'(?![\w’])(?:[.,!?]?[”"’]+|[!?]+)?',_re.I),m) for w,m in _G]
+GLOSSED=[]
+def _gloss(s):
+    if not s: return s
+    used=[]; ins=[]
+    for rx,m in _GR:
+        for x in rx.finditer(s):
+            a,b=x.span()
+            if any(a<u2 and b>u1 for u1,u2 in used): continue
+            rest=s[b:b+40].lstrip(' ,')
+            if rest.startswith('(') or s[b:b+5].startswith(', or ') or rest.lower().startswith('meaning ') or m.lower().strip('“”') in s.lower(): used.append((a,b)); break
+            used.append((a,b))
+            nx=_re.match(r'\s+([A-Za-z]+)',s[b:])
+            if nx and nx.group(1).lower().rstrip('s')==_re.findall(r'[a-z]+',m.lower())[-1].rstrip('s'): b+=nx.end()
+            ins.append((b,' ('+m+')')); break
+    for b,t in sorted(ins,reverse=True): s=s[:b]+t+s[b:]
+    if ins: GLOSSED.append(s)
+    return s
+for _p in P.values():
+    _p['intro']=_gloss(_p['intro'])
+    for _c,_v in list(_p['e'].items()): _p['e'][_c]=[_v[0],_v[1],_gloss(_v[2])]+list(_v[3:])
+for _e in X.values():
+    for _c,_v in list(_e.items()): _e[_c]=[_v[0],_v[1],_gloss(_v[2])]+list(_v[3:])
 # package the pages again now that every change above is applied
 for _gone in ('organizations',): P.pop(_gone,None); X.pop(_gone,None)  # removed at the owner's request: not distinctive enough
 DATA['P']=[[i,p['kind'],p['pic'],p['name'],p['intro'],T.index(p['topic']),pack(p['e'])] for i,p in P.items()]
