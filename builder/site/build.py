@@ -169,7 +169,7 @@ reports: reports.map(x => ({ name: x.name, note: x.note, open: x.page === 'add' 
 a=L.index("step1: s.step === 1"); b=L.index("\n",a); L=L[:a]+L[b+1:]
 l("const fi = n => ['Japanese', 'Mexican', 'Indian', 'Chinese', 'Turkish', 'Finnish', 'Korean'].indexOf(n);","const fi = n => FN.indexOf(n);")
 l("(g.st === 'Approved' && fi(g.who) < 0 && g.who !== 'Asian American')","(g.st === 'Approved' && !C0.some(c => c.a === g.who))")
-l("const q = s.q.trim().toLowerCase();","const six = w0 => { const w = s.tags.length || s.q.trim() ? w0 : w0.filter(n => !DATA.SUBCN.includes(typeof n === 'string' ? n : n.a)); const k = s.tp === 'Don’t' ? 99 : 6; return { who: w.slice(0, k).map(n => typeof n === 'string' ? tag(n) : n), moreW: w.length > k ? '+' + (w.length - k) + ' more' : '' }; };\nconst q = unacc(s.q.trim());")
+l("const q = s.q.trim().toLowerCase();","const six = w0 => { const w = s.tags.length || s.q.trim() ? w0 : w0.filter(n => !DATA.SUBCN.includes(typeof n === 'string' ? n : n.a)); const k = 6; return { who: w.slice(0, k).map(n => typeof n === 'string' ? tag(n) : n), moreW: w.length > k ? '+' + (w.length - k) + ' more' : '' }; };\nconst q = unacc(s.q.trim());")
 l("const starts = (t, q) => t.toLowerCase()","const starts = (t, q) => unacc(t)")
 l(".slice(0, 3);\nconst mem",".slice(0, 6);\nconst mem")
 # one American entry: typing "american" offers the group, which holds every kind of American
