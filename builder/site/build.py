@@ -8,12 +8,12 @@ def DBL(): # the US flag in front (American first), the heritage flag peeking ou
     us=FLG['order'].index('us')
     one=lambda k,c: '<symbol id="PRE%s%d" viewBox="0 0 88 56"><use href="#PREf%d" x="28" width="60" height="40"/><rect x="28" y="0" width="60" height="40" fill="none" stroke="#1D2024" stroke-opacity=".3" stroke-width="1" vector-effect="non-scaling-stroke"/><use href="#PREf%d" y="16" width="60" height="40"/><rect x="0" y="16" width="60" height="40" fill="none" stroke="#1D2024" stroke-width="1.2" vector-effect="non-scaling-stroke"/></symbol>'%(k,FLG['order'].index(c),FLG['order'].index(c),us)
     # layered flags for places inside a bigger country: (culture code, flag in front, flag behind)
-    LAY=[('pr','pr','us'),('vi','vi','us'),('hw','us','hw'),('ok','jp','ok')]
+    LAY=[('pr','pr','us'),('vi','vi','us'),('gu','gu','us'),('hw','us','hw'),('ok','jp','ok')]
     o=FLG['order'].index
     lay=lambda c,f,k:'<symbol id="PREr%d" viewBox="0 0 88 56"><use href="#PREf%d" x="28" width="60" height="40"/><rect x="28" y="0" width="60" height="40" fill="none" stroke="#1D2024" stroke-opacity=".3" stroke-width="1" vector-effect="non-scaling-stroke"/><use href="#PREf%d" y="16" width="60" height="40"/><rect x="0" y="16" width="60" height="40" fill="none" stroke="#1D2024" stroke-width="1.2" vector-effect="non-scaling-stroke"/></symbol>'%(o(c),o(k),o(f))
     return ''.join(one('d',c)+one('v',c) for c in DATA['U'])+''.join(lay(*x) for x in LAY)
-LAYN=json.dumps([DATA['N'][c][0] for c in ('pr','vi','hw','ok')])
-LAYB=json.dumps({DATA['N'][c][0]:DATA['N'][k][0] for c,k in (('pr','us'),('vi','us'),('hw','us'),('ok','jp'))})
+LAYN=json.dumps([DATA['N'][c][0] for c in ('pr','vi','gu','hw','ok')])
+LAYB=json.dumps({DATA['N'][c][0]:DATA['N'][k][0] for c,k in (('pr','us'),('vi','us'),('gu','us'),('hw','us'),('ok','jp'))})
 src=open('../app.py').read().split("if __name__=='__main__':")[0]
 def r(o,n,c=1):
     global src
@@ -226,7 +226,7 @@ S=open('shell.html').read()
 from content import P as PGS
 def _venn():
     # One full cycle never repeats a culture or a shared custom. Pairs cross groups so every pair shows two different parts of the world.
-    lay={'pr','vi','hw','ok'}; od=FLG['order']
+    lay={'pr','vi','gu','hw','ok'}; od=FLG['order']
     GR={'b':['ba','jm','ng','gh','et','ht'],'a':['ph','vn','kr','cn','jp','in','pk','tw','hm','th','kh','la'],'h':['pr','co','mx','cu','dr','sv','gt','pe']}
     grp={c:g for g,cs in GR.items() for c in cs if c in od and c in DATA['N']}
     sh=lambda a,c: [PGS[k]['name'] for k in PGS if a in PGS[k]['e'] and c in PGS[k]['e']]

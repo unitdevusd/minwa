@@ -1,0 +1,550 @@
+gb|guesttea|A cuppa||Tea with milk goes on the moment a guest walks in.
+gb|christmas|Crackers and pudding|December 25|Paper crowns from crackers, the King's speech at 3 p.m., and Boxing Day on the 26th.
+gb|weeklymeal|Sunday roast||Roast meat, potatoes, Yorkshire pudding and gravy.
+gb|woodknock|Touch wood||Said out loud, with a tap on anything wooden.
+gb|mirrorladder|||Walking under a ladder and breaking a mirror both bring bad luck.
+gb|easter|Hot cross buns|Good Friday|Spiced buns marked with a cross.
+gb|anthem|God Save the King||Everyone stands. The words change with the monarch.
+gb|firstfoot|First-footing|New Year's Day|In Scotland, a tall, dark-haired first visitor brings coal, salt and shortbread for luck.
+ie|repast|The wake||The body rests at home, and neighbors bring food, stories and tea all night.
+ie|guesttea|||The kettle goes on before the coat comes off.
+ie|halloween|Samhain|October 31|Halloween began here, with turnip lanterns and bonfires.
+ie|pilgrimage|Croagh Patrick|Last Sunday in July|Pilgrims climb the holy mountain, some barefoot.
+ie|oralhistory|Seanchaí||Storytellers carried old tales and family histories by heart.
+ie|circledance|Céilí||Group dances in lines and circles at a céilí (a social dance night).
+ie|littlefolk|The fairies||Fairy forts are left alone, and some roads were built around them.
+ie|christmas|A candle in the window|Christmas Eve|A lit candle welcomes travelers. January 6 is Women's Christmas.
+fr|cheekkiss|La bise||One to four kisses, depending on the region.
+fr|threekings|Galette des rois|January 6|Whoever finds the charm in the cake is king or queen for the day.
+fr|easter|The flying bells|Easter|Church bells fly to Rome and come back with chocolate.
+fr|freedom|Bastille Day|July 14|A parade in the morning and fireworks at night.
+fr|sobremesa|||Lunch can last two hours, and nobody rushes the cheese.
+fr|bread|The baguette||Bread is bought fresh every day. Setting a loaf upside down is bad luck.
+fr|weeklymeal|Sunday lunch||Grandparents host the long family meal.
+fr|gifts|||Chrysanthemums are for graves, so they're never a gift.
+fr|gravevisit|Toussaint|November 1|Families bring chrysanthemums to the graves.
+de|christmas|Advent and markets|December|Christmas markets, an Advent wreath, and gifts opened on Christmas Eve.
+de|easter|Easter egg trees|Easter|Painted eggs hang from branches and trees.
+de|harvest|Erntedankfest|October|Churches are decorated with harvest food.
+de|carnival|Karneval, Fasching|February|Costumes and parades, mostly in the Rhineland and the south.
+de|midnight|Silvester|December 31|Fireworks, and wax poured into water to read the coming year.
+de|late|||Being on time is a sign of respect.
+de|newhome|Bread and salt||Given to new neighbors so they never go without.
+de|woodknock|||Knock three times on wood.
+it|weeklymeal|Sunday lunch||Lunch at grandma's, with pasta first.
+it|christmas|Feast of the Seven Fishes|Christmas Eve|Fish on the eve, and La Befana brings gifts on January 6.
+it|threekings|La Befana|January 6|A kind witch fills stockings with candy, or coal.
+it|midnight|||Red underwear and lentils at midnight. Some once threw old plates out the window.
+it|eye|Malocchio||A red horn charm keeps the evil eye away.
+it|fiesta|Festa del patrono||Each town parades its saint with a band and fireworks.
+it|cheekkiss|||Two kisses, starting on the right.
+it|thirteen|||In Italy, 17 is the unlucky number, not 13.
+it|sobremesa|||Coffee and a digestivo (an after-dinner drink) keep everyone at the table.
+pt|midnight|||Twelve raisins at midnight, one wish for each.
+pt|fiesta|Santos Populares|June|Lisbon grills sardines for Saint Anthony, and Porto taps heads with plastic hammers for Saint John.
+pt|christmas|Consoada|Christmas Eve|Salt cod with potatoes and cabbage.
+pt|serenata|Fado||Sad songs of saudade, a deep longing, sung in Lisbon and Coimbra.
+pt|pilgrimage|Fátima|May 13 and October 13|Pilgrims walk for days, some finishing on their knees.
+pt|soup|Canja||Chicken and rice soup for the sick.
+pt|holidaytable|Bacalhau||Salt cod, said to have 365 recipes.
+nl|christmas|Sinterklaas|December 5|Gifts and funny poems arrive the night before Saint Nicholas's Day.
+nl|freedom|King's Day|April 27|Everyone wears orange, and the streets become one big flea market.
+nl|sweetnews|Beschuit met muisjes||Rusks with pink or blue sugared aniseed welcome a new baby.
+nl|midnight|Oliebollen|December 31|Fried dough balls and fireworks.
+nl|cheekkiss|||Three kisses: left, right, left.
+nl|graduation|||Graduates hang a flag and their school bag outside the house.
+be|carnival|Carnival of Binche|February|The Gilles throw oranges, wearing wax masks and tall feathered hats.
+be|christmas|Saint Nicholas|December 6|Children get treats, and Christmas itself is quieter.
+be|cheekkiss|||One kiss on the cheek.
+be|easter|||Church bells bring the Easter eggs.
+be|fiesta|Ommegang, Holy Blood|Spring and summer|Medieval processions in Brussels and Bruges.
+lu|easter|Klibberen|Holy Week|Boys use wooden rattles in place of church bells.
+lu|freedom|National Day|June 23|A torchlight parade and fireworks.
+lu|cheekkiss|||Three kisses.
+lu|anthem|Ons Heemecht||“Our Homeland”, sung in Luxembourgish.
+ch|freedom|Swiss National Day|August 1|Bonfires on the hills and paper lanterns.
+ch|oldyear|Sechseläuten|April|Zurich burns the Böögg, a snowman. The faster its head blows, the better the summer.
+ch|call|Yodeling||Calls that carry across the valleys.
+ch|cheekkiss|||Three kisses.
+ch|carnival|Basel Fasnacht|February or March|It starts at 4 a.m. with the lights off and fifes playing.
+ch|late|||As punctual as the trains.
+ch|wrestle|Schwingen||Wrestlers in burlap shorts throw each other in sawdust.
+at|christmas|Krampus|December 5|A horned beast follows Saint Nicholas and scares naughty kids.
+at|maskdance|Perchtenlauf|Winter|Masked figures with bells chase winter away.
+at|lineup|The waltz||Vienna's ball season runs from January to Lent.
+at|coffee|The coffeehouse||A coffee comes with a glass of water, and you can stay all day.
+at|midnight|||The big bell of Saint Stephen's rings, then everyone waltzes to the Blue Danube.
+li|freedom|National Day|August 15|The prince invites everyone to the castle for a drink.
+li|anthem|Oben am jungen Rhein||Sung to the same tune as Britain's anthem.
+li|oldyear|Funken|First Sunday of Lent|A tall bonfire with a witch figure on top burns winter away.
+dk|christmas|Dancing around the tree|Christmas Eve|Families hold hands and sing around the tree.
+dk|midnight|||People jump off chairs at midnight and smash old plates on friends' doors.
+dk|pinata|Fastelavn|Before Lent|Kids in costume hit a barrel until the candy falls out.
+dk|graduation|The student cap||Graduates wear sailor-style caps and ride open trucks from house to house.
+no|freedom|Constitution Day|May 17|Children's parades, flags and national dress.
+no|nationaldress|Bunad||Each region has its own embroidered outfit.
+no|christmas|||Rice porridge hides one almond, and whoever finds it wins a marzipan pig.
+no|easter|Easter crime|Easter|Cabin trips, skiing and crime novels.
+se|lights|Lucia|December 13|A girl in white with candles in her hair leads a singing procession.
+se|circledance|Midsommar|June|Dancing like frogs around the maypole.
+se|coffee|Fika||A coffee and pastry break, built into the workday.
+se|christmas|||Donald Duck cartoons at 3 p.m. on Christmas Eve.
+se|holidaytable|Smörgåsbord||Herring, meatballs and potatoes at every holiday.
+is|christmas|The Yule Lads|December 12 to 24|Thirteen trickster brothers visit one by one and leave gifts in shoes.
+is|littlefolk|Huldufólk||Hidden people live in the rocks, and some roads bend around them.
+is|midnight|||Bonfires, and more fireworks per person than almost anywhere.
+is|babyname|Patronymics||Last names come from a parent's first name, like Jónsdóttir, “Jón's daughter”.
+ee|freedom|Song festival||Tens of thousands sang together, and the songs helped win freedom.
+ee|bath|Smoke sauna||Families gather in the smoke sauna, a tradition on UNESCO's list.
+ee|textiles|Woven belts and skirts||Patterns show which parish you come from.
+lv|textiles|Lielvārde belt||Woven symbols said to hold the nation's story.
+lv|epic|Dainas||Short folk songs, more than a million written down.
+lv|freedom|Song and Dance Festival||Thousands of singers in national dress.
+lt|easter|Margučiai|Easter|Eggs are decorated with wax and rolled down a slope.
+lt|christmas|Kūčios|Christmas Eve|Twelve meatless dishes, and a place set for the dead.
+lt|freedom|Independence Day|March 11|Flags and song.
+pl|christmas|Wigilia|Christmas Eve|Dinner starts at the first star, with an empty seat for a stranger.
+pl|easter|Święconka|Holy Saturday|A basket of eggs, bread and salt is blessed at church.
+pl|rain|Śmigus-dyngus|Easter Monday|Everyone drenches everyone with water.
+pl|gravevisit|All Saints' Day|November 1|Cemeteries glow with thousands of candles.
+pl|soup|Rosół||Chicken broth with noodles, for colds and for Sundays.
+pl|doublefold|Pierogi||Families fold dumplings together for Christmas Eve.
+pl|newhome|Bread and salt||Newlyweds and guests are greeted with bread and salt.
+cz|christmas|Carp in the bathtub|Christmas Eve|The fish lives in the tub until dinner, and a scale in your wallet brings money.
+cz|easter|Pomlázka|Easter Monday|Boys tap girls with braided willow switches and get eggs.
+cz|puppets|Marionettes||Puppet theater helped keep the Czech language alive.
+cz|gravevisit|Dušičky|November 2|Candles are lit on graves.
+sk|easter|Oblievačka|Easter Monday|Boys splash girls with water.
+sk|christmas|Kapustnica|Christmas Eve|Sauerkraut soup, and thin wafers with honey.
+sk|nationaldress|Kroj||Bright embroidered folk dress for festivals.
+hu|easter|Locsolás|Easter Monday|Boys sprinkle perfume on girls and recite a poem.
+hu|maskdance|Busójárás|February|Mohács chases winter away with horned wooden masks.
+hu|textiles|Matyó embroidery||Bright roses stitched on black cloth.
+hu|horses|Puszta horsemen||Riders stand on the backs of two horses at once.
+hu|freedom|Saint Stephen's Day|August 20|Fireworks over the Danube.
+si|maskdance|Kurentovanje|February|Shaggy kurent costumes with bells scare off winter.
+si|harvest|Martinovanje|November 11|Grape juice becomes wine, with roast goose and a toast.
+si|freedom|Statehood Day|June 25|Marks independence in 1991.
+hr|christmas|Wheat sprouts|December 13 to 25|Wheat is planted on Saint Lucy's Day, and a full green dish means a good year.
+hr|carnival|Rijeka Carnival|February|Bell ringers in sheepskin chase away winter.
+hr|call|Klapa||Men sing in close harmony without instruments.
+bih|coffee|Bosnian coffee||Served in a copper pot with a sugar cube and a slow chat.
+bih|eidfitr|Bajram||New clothes, visits and baklava.
+bih|epic|Sevdalinka||Old love songs full of longing.
+rs|christmas|Badnjak|January 7|An oak branch is burned, and a coin is hidden in the česnica (Christmas bread).
+rs|fiesta|Slava||Each family has its own patron saint and hosts everyone on that day.
+rs|circledance|Kolo||Everyone joins hands and dances in a line.
+rs|guesttea|Slatko||Guests get a spoonful of fruit preserves and a glass of water.
+me|circledance|Oro||Dancers stand on each other's shoulders in a circle.
+me|christmas|Badnjak|January 7|The Yule log is burned.
+me|freedom|Independence Day|May 21|Marks 2006.
+xk|freedom|Independence Day|February 17|Marks 2008.
+xk|henna|Kanagjegji||The bride's henna night, with songs from the women.
+mk|circledance|Oro||Dancers link arms to odd rhythms like 7/8.
+mk|easter|The first red egg|Easter|The first egg dyed red is kept all year to protect the house.
+mk|freedom|Ilinden|August 2|Remembers the 1903 uprising.
+al|epic|Songs of the Frontier Warriors||Epic songs sung with a one-string lahuta (a bowed lute).
+al|call|Iso-polyphony||Voices weave over a steady drone.
+al|freedom|Flag Day|November 28|Marks independence in 1912.
+al|eye|Dordolec||A doll or stuffed toy hangs on a new house to catch the evil eye.
+gr|easter|Red eggs and lamb|Orthodox Easter|Candles at midnight, and red eggs tapped together.
+gr|eye|Mati||A blue eye charm, and a fake spit, “ftou ftou”, after praise.
+gr|circledance|Syrtos, kalamatianos||Hands joined, the leader waves a handkerchief.
+gr|glass|Plate smashing||Plates were once broken for joy at weddings and parties.
+gr|luckyfood|Vasilopita|January 1|A coin is baked into the cake.
+gr|babyname|||The first son is often named after his father's father.
+gr|repast|Koliva||Boiled wheat with sugar and nuts is shared at memorials.
+gr|days|Mnemosyno|40 days and one year|Memorial services after a death.
+bg|strings|Martenitsa|March 1|Red and white strings are worn until you see a stork.
+bg|maskdance|Kukeri|Winter|Men in huge masks and bells chase away evil.
+bg|firejump|Nestinarstvo|June|Dancers walk barefoot on hot coals.
+bg|bread|Pogacha||Round bread welcomes guests and new babies.
+ro|strings|Mărțișor|March 1|A red and white string with a small charm, for spring.
+ro|maskdance|The bear dance|New Year|Dancers in bear skins chase the old year away.
+ro|christmas|Colinde|Christmas Eve|Carolers go house to house for treats.
+ro|days|Pomană||Food is given away in memory of the dead.
+ro|easter|||Red eggs are tapped together with “Hristos a înviat!” (“Christ is risen!”)
+md|strings|Mărțișor|March 1|Red and white strings welcome spring.
+md|harvest|Wine Day|October|Wine and dancing in Chișinău.
+md|christmas|Colinde|Christmas|Carols and a paper star go door to door.
+ua|easter|Pysanky|Easter|Eggs drawn with wax and dye, in patterns passed down.
+ua|christmas|Sviat Vechir|Christmas Eve|Twelve meatless dishes and kutia, wheat with honey and poppy seed.
+ua|textiles|Vyshyvanka||Embroidered shirts, worn proudly on Vyshyvanka Day.
+ua|newhome|Bread and salt||Round korovai bread and salt welcome guests.
+ua|doublefold|Varenyky||Families make dumplings together.
+ua|freedom|Independence Day|August 24|Marks 1991.
+by|christmas|Kaliady|January|Carolers in masks go door to door.
+by|textiles|Rushnyk||Embroidered towels for weddings and icons.
+by|bread|Karavai||A big round bread for weddings.
+ru|newhome|Bread and salt||Guests and newlyweds are greeted with bread and salt.
+ru|christmas|Ded Moroz|New Year's Eve|Grandfather Frost brings gifts to the New Year tree.
+ru|midnight|||People write a wish, burn it and drink the ash in champagne as the clock strikes.
+ru|gifts|||Flowers come in odd numbers. Even numbers are for funerals.
+ru|whistle|||Whistling indoors whistles your money away.
+ru|sneeze|Sit before the road||Everyone sits quietly for a moment before a trip.
+ru|threshold|||Don't shake hands or pass things across a doorway.
+ru|bath|Banya||Steam, birch branches and cold plunges.
+ru|soup|Bulyon||Chicken broth, and tea with raspberry jam for a cold.
+mt|fiesta|Festa|Summer|Each parish sets off fireworks and parades its saint.
+mt|choose|Il-quċċija|First birthday|A baby picks from a tray of objects to show its future.
+mt|eye|The eye of Osiris||Painted on the bows of fishing boats.
+mt|carnival|Carnival|February|Floats and costumes in Valletta.
+ad|freedom|Meritxell Day|September 8|The day of Andorra's patron saint.
+ad|cheekkiss|||Two kisses.
+mc|freedom|National Day|November 19|Fireworks, and the royal family on the balcony.
+mc|fiesta|Sainte Dévote|January 27|A boat is burned for the patron saint.
+sm|freedom|Saint Marinus Day|September 3|Marks the founding of one of the world's oldest republics.
+sm|cheekkiss|||Two kisses.
+ca|harvest|Thanksgiving|Second Monday of October|Turkey dinner, earlier than in the U.S.
+ca|freedom|Canada Day|July 1|Fireworks, red and white everywhere.
+ca|christmas|Boxing Day|December 26|Sales and leftovers.
+ca|superbowl|Hockey night||Hockey games are a national ritual.
+ca|picnic|Cabane à sucre|Spring|Maple taffy poured on snow at the sugar shack.
+ca|groundhog|Wiarton Willie|February 2|Ontario's groundhog predicts spring.
+br|carnival|Carnaval|February or March|Samba schools parade in Rio for days.
+br|midnight|Réveillon|December 31|White clothes, jumping seven waves and flowers for Iemanjá, the sea goddess.
+br|fiesta|Festa Junina|June|Square dancing, bonfires and corn treats for Saint John.
+br|cookout|Churrasco|Sunday|Barbecue with the whole family.
+br|cheekkiss|||One to three kisses, depending on the city.
+br|wrestle|Capoeira||A martial art hidden in a dance, started by enslaved Africans.
+au|cookout|The barbie||Barbecues everywhere, even on Christmas Day.
+au|christmas|||Christmas lunch at the beach, with seafood and pavlova.
+au|freedom|Anzac Day|April 25|A dawn service remembers the war dead.
+au|oralhistory|Songlines||Aboriginal songs map the land and its stories.
+au|smoke|Smoking ceremony||Aboriginal elders burn native plants to cleanse and welcome.
+nz|nose|Hongi||Māori press noses and foreheads to share breath.
+nz|tattoo|Tā moko||Māori face and body tattoos tell your ancestry.
+nz|lineup|Haka||A posture dance done at games, weddings and funerals.
+nz|cookout|Hāngī||Food cooked in an earth oven over hot stones.
+nz|peoplehood|Pepeha||Māori introduce themselves by their mountain, river, canoe and tribe.
+nz|repast|Tangihanga||The body lies on the marae (a meeting ground) for days, and everyone is fed.
+nz|freedom|Waitangi Day|February 6|Marks the 1840 treaty.
+fj|guesttea|Kava||A shared bowl of kava welcomes guests.
+fj|feet|||Touching someone's head is rude.
+fj|hatindoors|||Hats come off in villages, out of respect for the chief.
+fj|cookout|Lovo||A feast cooked in an earth oven.
+fj|lights|Diwali||A public holiday, kept by Fiji's large Indian community.
+pg|facepaint|Sing-sing||Clans paint their faces and wear feathers to dance.
+pg|bridegift|Bride price||Pigs, shell money and cash go to the bride's family.
+pg|cookout|Mumu||A feast cooked in an earth oven.
+pg|maskdance|The Mudmen||Asaro men dance in clay masks.
+ws|tattoo|Tatau||The word “tattoo” comes from here. Men's tatau runs from waist to knee.
+ws|cookout|Umu|Sunday|Food baked on hot stones every Sunday.
+ws|churchlife|||Sunday is for church, rest and family.
+ws|guesttea|ʻAva||A kava ceremony for honored guests.
+ws|elders|Faʻa Sāmoa||Big families live together, led by a matai (chief).
+to|textiles|Ngatu||Bark cloth made by groups of women.
+to|nationaldress|Taʻovala||A woven mat worn around the waist as a sign of respect.
+to|repast|||Mourners wear black and a large mat for months.
+to|churchlife|||Sunday is so strict that working is against the law.
+to|guesttea|Kava||Men drink kava late into the night.
+vu|guesttea|Kava||Kava bars, called nakamals, open at dusk.
+vu|comingofage|Land diving|April to June|Men leap from towers with vines tied to their ankles.
+sb|bridegift|Shell money||Strings of shell money are paid as bride price.
+sb|peoplehood|Wantok||Anyone who speaks your language is family you can call on.
+ki|freedom|Independence Day|July 12|Marks 1979, with canoe races and dancing.
+tv|circledance|Fatele||A group dance that speeds up until the end.
+tv|freedom|Independence Day|October 1|Marks 1978.
+nr|freedom|Independence Day|January 31|Marks 1968.
+pw|rest|Ngasech||A new mother is bathed with hot water and steam, then presented to the clan.
+pw|freedom|Independence Day|October 1|Marks 1994.
+mh|textiles|Jaki-ed||Woven mats from pandanus leaves.
+mh|freedom|Constitution Day|May 1|Marks self-rule in 1979.
+fm|bridegift|Rai stones||On Yap, giant stone disks still change hands at weddings and deals.
+fm|freedom|Independence Day|November 3|Marks 1986.
+gu|fiesta|Village fiesta||Each village feeds everyone on its patron saint's day.
+gu|handkiss|Mangnginge'||Sniffing an elder's hand as a greeting.
+gu|kinterms|Tan and Tun||Any older woman or man is Tan or Tun, auntie or uncle.
+gu|redrice|Red rice||Rice colored with achote seeds, at every party.
+gu|excuseme|Taotaomo'na||Ask the ancestor spirits' permission before entering the jungle.
+ru|easter|Kulich and red eggs|Orthodox Easter|Sweet bread is blessed at church, and eggs are tapped together.
+rs|easter|Red eggs|Orthodox Easter|Eggs are cracked together, and the last unbroken one wins.
+bg|easter|Red eggs|Orthodox Easter|The first red egg is rubbed on the children's cheeks for health.
+by|easter|Krashanki|Easter|Dyed eggs and egg-tapping games.
+gr|christmas|Kalanta|Christmas Eve|Children sing carols door to door, ringing triangles.
+fr|christmas|Réveillon|Christmas Eve|A late feast with oysters and a bûche de Noël (a log-shaped cake).
+ru|days|Sorokoviny|9 and 40 days|Family and friends gather to remember the dead.
+rs|days|Parastos|40 days|A memorial with koljivo (sweet boiled wheat).
+bg|days|Pomen|40 days|Bread and boiled wheat are shared in memory.
+ua|days|Sorokovyny|40 days|A memorial meal for the dead.
+gr|cheekkiss|||Two kisses.
+ru|cheekkiss|||Three kisses, above all at Easter.
+rs|cheekkiss|||Three kisses: right, left, right.
+mk|cheekkiss|||Three kisses.
+pt|cheekkiss|||Two kisses.
+gr|guesttea|Spoon sweet||Guests get preserved fruit and a glass of cold water.
+ru|guesttea|Tea with jam||Guests always get tea, often with jam or sweets.
+it|gravevisit|All Souls' Day|November 2|Flowers and candles on family graves.
+hr|gravevisit|All Saints' Day|November 1|Candles fill the cemeteries.
+lt|gravevisit|Vėlinės|November 2|Candles are lit on graves.
+hu|gravevisit|All Saints' Day|November 1|Candles at the graves.
+sk|gravevisit|Dušičky|November 2|Candles are lit on graves.
+by|newhome|Bread and salt||Guests are welcomed with bread and salt.
+ke|lights|Diwali|October or November|Kenya's Indian community lights oil lamps and sets off fireworks in Nairobi and Mombasa.
+gb|littlefolk|Brownies and pixies||Brownies do the chores at night if you leave out cream. Pixies lead travelers astray in Cornwall and Devon.
+de|littlefolk|Heinzelmännchen||Little house spirits in Cologne did all the work at night, until someone spied on them.
+dk|littlefolk|Nisse||A small farm spirit in a red cap. Leave him rice porridge at Christmas, or he plays tricks.
+no|littlefolk|Nisse||A farm gnome who expects his Christmas porridge, with butter on top.
+se|littlefolk|Tomte||A little old man guards the farm, as long as you treat him well.
+ru|littlefolk|Domovoi||A house spirit lives behind the stove. Families invite him along when they move.
+ua|littlefolk|Domovyk||A house spirit, kept happy with a bit of food.
+by|littlefolk|Damavik||A house spirit who guards the family.
+pl|littlefolk|Skrzat||A little house spirit that brings luck or mischief.
+lt|littlefolk|Kaukai||Tiny spirits that bring wealth to the house.
+it|littlefolk|Munaciello||In Naples, a little monk spirit hides things or leaves coins.
+fr|littlefolk|Lutins||Mischievous imps that braid horses' manes at night.
+br|littlefolk|Saci||A one-legged boy in a red cap who hides things and tangles horses' manes.
+nz|littlefolk|Patupaiarehe||Pale fairy people of the forest who play flutes and lure people away.
+gb|ghostlady|White ladies||Castles and manor houses each have their own lady in white.
+ie|ghostlady|The banshee||Her wail at night warns that someone in the family will die.
+de|ghostlady|The White Lady||She appears in castles before a death in the family.
+cz|ghostlady|Bílá paní||A white lady haunts castles like Český Krumlov.
+pt|ghostlady|Moura encantada||Enchanted Moorish maidens guard treasure at springs.
+br|ghostlady|Loira do banheiro||The blonde in the bathroom, a ghost story every school knows.
+ws|ghostlady|Saumaiafe||A beautiful spirit woman who appears to men at night.
+ru|water|Rusalka||Drowned maidens who lure young men into rivers.
+ua|water|Rusalka||Water nymphs who come out during Rusalka Week in early summer.
+by|water|Rusalka||Water maidens who tickle swimmers until they drown.
+cz|water|Vodník||A green water goblin keeps drowned souls under teacups.
+sk|water|Vodník||A water goblin in a dripping coat waits by ponds.
+pl|water|Topielec||A drowner spirit lurks in lakes.
+de|water|Lorelei||A siren on a Rhine cliff whose song sinks boats.
+gb|water|Jenny Greenteeth||A river hag who grabs children who get too close to the edge.
+no|water|Nøkken||A shape-shifting water spirit who plays the fiddle.
+se|water|Näcken||He plays the violin in streams and lures people in.
+lt|water|Jūratė||The goddess of the Baltic Sea, whose amber palace was smashed by thunder.
+au|water|Bunyip||A creature said to live in swamps and billabongs.
+nz|water|Taniwha||Powerful beings in rivers and seas. Some protect, some harm.
+br|water|Iara||A river mermaid who drowns men in the Amazon.
+ca|water|Ogopogo||A lake monster said to live in Okanagan Lake.
+fj|water|Dakuwaqa||A shark god who guards the reefs.
+fr|trickster|Renart||The fox who fools the wolf, Isengrim, again and again.
+de|trickster|Reineke Fuchs||The same sly fox, in German.
+nl|trickster|Reynaert||The Dutch version of the clever fox.
+ru|trickster|Kolobok||A runaway bun outsmarts everyone, until the fox.
+gb|trickster|Jack||Jack climbs the beanstalk and fools the giant.
+ro|trickster|Păcală||A clever fool who tricks priests and landlords.
+bg|trickster|Hitar Petar||Clever Peter outwits the rich and the powerful.
+br|trickster|Pedro Malasartes||A sly peasant who tricks the rich.
+nz|trickster|Māui||The demigod who fished up the North Island and slowed the sun.
+ws|trickster|Tiʻitiʻi||The Samoan Māui, who stole fire for people.
+ca|trickster|Nanabozho, Raven||The Ojibwe trickster hare, and Raven on the West Coast.
+gr|epic|Homer||The Iliad and the Odyssey were sung from memory long before they were written down.
+rs|epic|Gusle||Epic songs about Kosovo, sung to a one-string fiddle.
+me|epic|Gusle||Heroic songs sung to a one-string fiddle.
+ru|epic|Byliny||Old songs about heroes like Ilya Muromets.
+ee|epic|Kalevipoeg||The story of a giant hero, Estonia's national epic.
+ie|epic|The Táin||The cattle raid of Cooley, with the hero Cú Chulainn.
+de|epic|Nibelungenlied||Siegfried, the dragon and the cursed gold.
+fr|epic|Song of Roland||A knight's last stand, once sung across France.
+is|epic|Sagas and Eddas||Family sagas and old poems of the Norse gods.
+ua|epic|Dumy||Sung by blind kobzars (minstrels) with a bandura (a many-string lute).
+ru|dream|||Dreams from Thursday night to Friday morning come true.
+it|dream|La smorfia||In Naples, every dream image has a number to play in the lottery.
+gb|sleepparalysis|The Old Hag||A hag sits on your chest at night.
+ca|sleepparalysis|The Old Hag||In Newfoundland, being “hagged” means waking up unable to move.
+de|sleepparalysis|The Mahr||A spirit that sits on sleepers, the source of the word “nightmare”.
+pl|sleepparalysis|Zmora||A spirit that chokes sleepers at night.
+gr|sleepparalysis|Vrachnas||A demon that sits on the sleeper's chest.
+br|sleepparalysis|Pisadeira||A tall woman who steps on the chests of people who go to bed on a full stomach.
+gb|cat|||A black cat crossing your path is good luck in Britain.
+de|cat|||A black cat crossing from left to right is bad luck.
+ru|cat|||If a black cat crosses the road, turn back or spit three times.
+it|cat|||Black cats are bad luck, worse on a Friday.
+ru|mirrorladder|||A broken mirror brings seven years of bad luck.
+gb|umbrella|||Opening an umbrella indoors brings bad luck.
+gb|palm|||An itchy palm means money is coming.
+ru|palm|||An itchy left palm means money. An itchy right one means a handshake.
+gb|talkingabout|Burning ears||Your ears burn when someone talks about you.
+de|talkingabout|||Ringing in your ears means someone is talking about you.
+ru|talkingabout|||Hiccups mean someone is remembering you.
+it|woodknock|Tocca ferro||Italians touch iron, not wood.
+ru|woodknock|||Knock three times and spit over your left shoulder.
+pl|woodknock|Odpukać||Knock on unpainted wood.
+gr|thirteen|Tuesday the 13th||Tuesday, not Friday, is the unlucky day.
+ru|nopraise|||Praise for a baby is followed by “tfu, tfu, tfu” to undo it.
+pt|amulet|Figa||A fist charm against envy.
+br|amulet|Figa||A wooden fist charm hung for protection.
+ua|amulet|Motanka||A faceless rag doll that protects the home.
+ie|doorguard|Brigid's cross|February 1|A cross woven from rushes is hung over the door.
+gb|doorguard|A horseshoe||Hung points up, so the luck doesn't run out.
+de|groundhog|Candlemas badger|February 2|German farmers watched the badger, and immigrants brought the idea to Pennsylvania.
+gb|halloween|Guising|October 31|In Scotland, kids dress up and do a joke or song for treats.
+pl|dragon|The Wawel Dragon||Kraków's dragon was tricked into eating a sheep stuffed with sulfur.
+gb|dragon|Y Ddraig Goch||The red dragon on the Welsh flag.
+si|dragon|The Ljubljana dragon||The city's guardian, on its bridge and its coat of arms.
+rs|firstfoot|Polaznik|Christmas Day|The first visitor stirs the fire to bring luck for the year.
+hr|firstfoot|Polaznik|Christmas Day|The first guest of the day brings luck for the year.
+ki|circledance|Te mwaie||Dancers move like frigatebirds, arms stretched wide.
+ki|sharedwork|Maneaba||The village meeting house, where everyone has a set seat and decisions are made together.
+ki|cookout|Earth oven||Pork and fish are baked underground for feasts.
+ki|elders|Unimane||The old men of the village guide its decisions.
+ki|churchlife|||Most people are Christian, and Sunday is for church.
+ki|textiles|Pandanus mats||Woven mats are given at weddings and funerals.
+ki|reuse|||The coconut tree gives food, drink, rope, mats and roofs.
+ki|nationaldress|Dance costume||Grass skirts and woven mats for dancing.
+nr|falcon|Frigatebird catching||Men once tamed frigatebirds and held contests to catch wild ones.
+nr|churchlife|||Most Nauruans are Christian, and church is the center of community.
+nr|bigmama|||Belonging passes through the mother's line.
+nr|peoplehood|Twelve tribes||Everyone belongs to one of twelve tribes, shown by the twelve points of the star on the flag.
+nr|cookout|Earth oven||Fish and pork baked for celebrations.
+nr|nationaldress|||Grass skirts and flower crowns for dancing.
+nr|anthem|Nauru Bwiema||“Nauru, our homeland”.
+xk|guesttea|Çaj||Small glasses of tea come out for every guest.
+xk|eidfitr|Bajram||Families visit each other in new clothes.
+xk|epic|Lahuta songs||Epic songs sung to a one-string fiddle.
+xk|circledance|Valle||Line dances at weddings.
+xk|kinterms|Daja, halla||Every relative has a precise title, like a mother's brother or a father's sister.
+xk|nationaldress|Plis||The white felt cap Albanian men wear.
+al|circledance|Valle||Line dances led by someone waving a handkerchief.
+al|nationaldress|Plis and xhubleta||A white felt cap, and a bell-shaped wool skirt.
+al|guesttea|Besa||A guest is sacred, and a host keeps their word.
+al|coffee|Kafe turke||Hours can pass over one small coffee.
+ad|christmas|Tió de Nadal|December|Kids hit a log with sticks until it “poops” presents.
+ad|circledance|Sardana||Dancers join hands in a circle.
+ad|easter|Caramelles|Easter|Groups sing songs door to door.
+ad|threekings|Reis|January 6|The Three Kings bring gifts.
+ad|fiesta|Festa major|Summer|Each parish holds its big town festival.
+ad|firejump|Falles|June 23|People swing burning torches on Saint John's Eve.
+mc|christmas|Pain de Noël|Christmas Eve|Christmas bread topped with a cross of walnuts.
+mc|cheekkiss|||Two kisses.
+mc|superbowl|The Grand Prix|May|The whole country turns into a race track.
+mc|anthem|Hymne Monégasque||Sung in French and in Monégasque.
+mc|threekings|Galette des rois|January 6|A charm is hidden in the cake.
+mc|gravevisit|Toussaint|November 1|Families bring flowers to the graves.
+sm|fiesta|Saint Agatha|February 5|A second patron saint's day, for an old rescue from invasion.
+sm|anthem|Inno Nazionale||It has no words.
+sm|weeklymeal|Sunday lunch||A long family lunch, as in Italy.
+sm|threekings|La Befana|January 6|A kind witch fills stockings with candy.
+sm|holidaytable|Torta Tre Monti||A layered wafer cake named for the three towers.
+sm|gravevisit|All Souls' Day|November 2|Families visit the graves.
+vu|bridegift|Pigs and mats||The groom's family pays with pigs, mats and kava.
+vu|cookout|Laplap||Grated root dough baked in banana leaves in an earth oven.
+vu|textiles|Pandanus mats||Woven mats are wealth and gifts.
+vu|elders|Chiefs||Village chiefs settle disputes.
+vu|freedom|Independence Day|July 30|Marks 1980.
+vu|maskdance|Rom dance||On Ambrym, dancers wear tall cone masks.
+vu|drum|Slit drums||Tall carved drums stand in the village.
+sb|freedom|Independence Day|July 7|Marks 1978.
+sb|cookout|Motu||A feast cooked in an earth oven.
+sb|elders|Chiefs||Chiefs and elders lead each village.
+sb|churchlife|||Church is the center of village life.
+sb|savings|Shell money||Strings of shell money are saved for big events.
+sb|sharedwork|||Villages build houses and gardens together.
+tv|cookout|Pulaka||Swamp taro baked in an earth oven.
+tv|sharedwork|Falekaupule||The island's meeting house, where everyone decides together.
+tv|churchlife|||Sunday is for church and rest.
+tv|elders|Island elders||Elders lead each island.
+tv|textiles|Pandanus mats||Woven mats are given at big events.
+tv|anthem|Tuvalu mo te Atua||“Tuvalu for the Almighty”.
+pw|bridegift|Udoud||Bead money passes between families at weddings and births.
+pw|elders|Clan chiefs||In Palau's mother-line clans, senior women choose the chiefs.
+pw|oralhistory|Storyboards||Carved boards tell legends and history.
+pw|savings|Ocheraol||Relatives pool money to help a family build a house.
+pw|anthem|Belau rekid||“Our Palau”.
+pw|repast|||Relatives bring money and food to the funeral.
+mh|oralhistory|Stick charts||Navigators mapped ocean swells with sticks and shells.
+mh|churchlife|||Church is the center of community life.
+mh|bigmama|||Land and clan pass down through the mother's line.
+mh|elders|Iroij||Chiefs lead each atoll.
+mh|anthem|Forever Marshall Islands||The national anthem.
+mh|repast|||Families gather for days with food after a death.
+fm|oralhistory|Navigation||Master navigators read the stars and swells, and pass it on by memory.
+fm|bigmama|||Clans pass through the mother's line.
+fm|churchlife|||Church is the center of community life.
+fm|guesttea|Sakau||In Pohnpei, kava is shared at every gathering.
+fm|elders|Chiefs||Titles and the first harvest go to the chief.
+fm|harvest|Yam feasts||Pohnpei families compete to grow the biggest yams for the chief.
+li|cheekkiss|||Three kisses.
+li|christmas|Samichlaus|December 6|Saint Nicholas visits the children.
+li|harvest|Alpabfahrt|September|Cows come down from the mountain pastures wearing flowers.
+li|call|Yodeling||Calls that carry across the valleys.
+li|late|||Being on time matters.
+lv|firejump|Jāņi|June 23|People jump over bonfires and stay up all night.
+lv|bath|Pirts||The sauna, with birch whisks.
+lv|christmas|Ziemassvētki|December|Mummers in masks go house to house.
+lv|easter|||Eggs are dyed with onion skins, and swings are put up so you won't be bitten by mosquitoes.
+lv|gravevisit|Kapusvētki|Summer|Cemetery festivals, where families tidy the graves and gather.
+bih|cheekkiss|||Three kisses.
+bih|circledance|Kolo||Everyone joins hands and dances in a line.
+bih|bread|Somun||Fresh round bread, a must during Ramadan.
+bih|iftar|The iftar cannon||In Sarajevo, a cannon fires at sunset to end the fast.
+bih|freedom|Independence Day|March 1|Marks 1992.
+md|gravevisit|Paștele Blajinilor|A week after Easter|Families eat and share food at the graves.
+md|cheekkiss|||Three kisses.
+md|newhome|Bread and salt||Guests are welcomed with bread and salt.
+md|circledance|Hora||Everyone joins hands in a circle.
+md|freedom|Independence Day|August 27|Marks 1991.
+md|easter|||Red eggs are tapped together.
+lu|christmas|Kleeschen|December 6|Saint Nicholas brings treats.
+lu|pilgrimage|The Octave|Spring|Pilgrims walk to Our Lady, Comforter of the Afflicted.
+lu|oldyear|Buergbrennen|First Sunday of Lent|Bonfires burn away winter.
+lu|fiesta|Echternach procession|Whit Tuesday|Thousands hop through town for Saint Willibrord.
+ee|firejump|Jaanipäev|June 23|Bonfires, and lovers search for the fern flower.
+ee|christmas|||Blood sausage and sauerkraut.
+ee|gravevisit|Hingedeaeg|October and November|Candles in the windows for the souls of the dead.
+ee|call|Regilaul||Old songs where one person sings a line and the group repeats it.
+si|easter|Pirhi||Decorated eggs and a blessed basket of food.
+si|gravevisit|All Saints' Day|November 1|Candles at the graves.
+si|lineup|Polka||Folk polka plays at every party.
+si|christmas|Potica|Christmas|A rolled walnut cake.
+me|cheekkiss|||Three kisses.
+me|easter|Red eggs|Orthodox Easter|Eggs are tapped together.
+me|days|Forty days||A memorial is held 40 days after a death.
+me|fiesta|Slava||Each family honors its own patron saint.
+mk|days|Forty days||Memorials with boiled wheat.
+mk|christmas|Badnik|January 6|Oak branches burn on Christmas Eve.
+mk|guesttea|Slatko||Fruit preserves and a glass of water for guests.
+mk|strings|Martinka|March 1|Red and white strings for spring.
+mt|easter|Figolli|Easter|Almond cakes shaped like lambs and hearts.
+mt|christmas|Presepju|December|Nativity scenes in homes and churches.
+mt|cheekkiss|||Two kisses.
+mt|freedom|Independence Day|September 21|Marks 1964.
+pg|freedom|Independence Day|September 16|Marks 1975.
+pg|peoplehood|Wantok||Everyone who speaks your language is family you can count on.
+pg|tattoo|Face tattoos||Women in Oro Province are tattooed with curving patterns.
+pg|elders|Big men||Leaders earn their place by giving feasts.
+be|trickster|Tijl Uilenspiegel||A prankster who tricks the powerful in Flemish tales.
+be|gravevisit|All Saints' Day|November 1|Families bring chrysanthemums to the graves.
+be|freedom|National Day|July 21|Parades in Brussels.
+at|easter|Easter fires|Holy Saturday|Bonfires on the hills.
+at|gravevisit|All Saints' Day|November 1|Candles and flowers at the graves.
+at|cheekkiss|||Two kisses.
+dk|freedom|Constitution Day|June 5|Marks the 1849 constitution.
+dk|easter|Gækkebrev|Easter|Kids send riddle letters with a snowdrop. Guess the sender or owe an egg.
+dk|water|Nøkken||A water spirit who drags people under.
+is|freedom|National Day|June 17|Parades and the mountain woman reads a poem.
+is|bath|Hot pools||Everyone meets at the local geothermal pool.
+is|easter|Easter eggs|Easter|Chocolate eggs hide a proverb inside.
+sk|cheekkiss|||Two kisses.
+sk|freedom|Constitution Day|September 1|Marks 1992.
+sk|newhome|Bread and salt||Guests are welcomed with bread and salt.
+hr|cheekkiss|||Two kisses.
+hr|easter|Pisanice|Easter|Painted eggs, given as gifts.
+hr|freedom|Statehood Day|May 30|Marks 1990.
+to|cookout|ʻUmu||Food baked in an earth oven.
+to|freedom|Emancipation Day|June 4|Marks the end of serfdom in 1862.
+to|elders|Fahu||A father's sister outranks everyone in the family.
+gu|freedom|Liberation Day|July 21|Marks 1944 with a parade and a carnival.
+gu|repast|Novena||Nine nights of the rosary after a death, with food for everyone.
+gu|cookout|Barbecue||Every party is built around the grill.
+no|epic|Sagas||Old stories of kings and families.
+no|anthem|Ja, vi elsker||“Yes, we love this country”.
+lt|firejump|Joninės|June 23|Bonfires and flower wreaths on midsummer night.
+lt|textiles|Sashes||Woven sashes with old symbols.
+cz|oldyear|Pálení čarodějnic|April 30|Bonfires burn witch dummies.
+cz|freedom|Independence Day|October 28|Marks 1918.
+hu|christmas|Szaloncukor|December|Candies wrapped in foil hang on the tree.
+hu|luckyfood|Lentils and pork|January 1|Pigs root forward, so pork brings progress. Chicken scratches backward, so it's skipped.
+ro|freedom|Great Union Day|December 1|Marks 1918.
+ro|eye|A red thread||Babies wear a red thread against the evil eye.
+au|superbowl|The Melbourne Cup|First Tuesday of November|The horse race that stops the nation.
+au|easter|The Easter bilby|Easter|Chocolate bilbies stand in for rabbits.
+fj|elders|Chiefs||Villages are led by hereditary chiefs.
+fj|churchlife|||Sunday is for church.
+nl|anthem|Wilhelmus||One of the oldest anthems in the world.
+ch|christmas|Samichlaus|December 6|Saint Nicholas brings nuts and oranges.
+se|freedom|National Day|June 6|Flags and national dress.
+bg|cheekkiss|||Two kisses.
+by|firejump|Kupalle|July 7|People jump over bonfires and search for the fern flower.
+ws|freedom|Independence Day|June 1|Marks 1962.
