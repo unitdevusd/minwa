@@ -12,7 +12,7 @@ jp,cn,kr,tw,vn|||Lay them across the bowl or on a rest instead. Passing food fro
 kr|||Writing a living person’s name in red is like wishing them dead. Red name stamps are fine.
 cn,tw,jp|||Names in red can bring bad luck. In old China, condemned prisoners’ names were written in red.
 =badsigns|C|hand|Don’t give a thumbs up|A friendly sign in America can be a crude insult elsewhere.
-ir,iq,af|||A thumbs up is as rude as the middle finger. Younger people may use it the American way.
+ir,iq,af|||A thumbs up is as rude as the middle finger. Many younger people now use it to mean “good,” the way Americans do.
 tr|||The “OK” circle sign can be a crude insult.
 =pourown|C|cup|Don’t pour your own drink|You fill other people’s glasses, and they fill yours.
 kr,jp,cn|||Watch for empty glasses around you. In Korea, turn away from elders when you drink.

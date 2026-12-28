@@ -43,7 +43,7 @@ it|sobremesa|||Coffee and a digestivo (an after-dinner drink) keep everyone at t
 pt|midnight|||Twelve raisins at midnight, one wish for each.
 pt|fiesta|Santos Populares|June|Lisbon grills sardines for Saint Anthony, and Porto taps heads with plastic hammers for Saint John.
 pt|christmas|Consoada|Christmas Eve|Salt cod with potatoes and cabbage.
-pt|serenata|Fado||Sad songs of saudade, a deep longing, sung in Lisbon and Coimbra.
+pt|serenata|Coimbra serenade||Students in black capes sing fado, songs of saudade (deep longing), under windows at night.
 pt|pilgrimage|Fátima|May 13 and October 13|Pilgrims walk for days, some finishing on their knees.
 pt|soup|Canja||Chicken and rice soup for the sick.
 pt|holidaytable|Bacalhau||Salt cod, said to have 365 recipes.
@@ -378,7 +378,7 @@ hr|firstfoot|Polaznik|Christmas Day|The first guest of the day brings luck for t
 ki|circledance|Te mwaie||Dancers move like frigatebirds, arms stretched wide.
 ki|sharedwork|Maneaba||The village meeting house, where everyone has a set seat and decisions are made together.
 ki|cookout|Earth oven||Pork and fish are baked underground for feasts.
-ki|elders|Unimane||The old men of the village guide its decisions.
+ki|elders|||Extended families share one compound, and the old men guide decisions.
 ki|churchlife|||Most people are Christian, and Sunday is for church.
 ki|textiles|Pandanus mats||Woven mats are given at weddings and funerals.
 ki|reuse|||The coconut tree gives food, drink, rope, mats and roofs.
@@ -421,24 +421,24 @@ sm|gravevisit|All Souls' Day|November 2|Families visit the graves.
 vu|bridegift|Pigs and mats||The groom's family pays with pigs, mats and kava.
 vu|cookout|Laplap||Grated root dough baked in banana leaves in an earth oven.
 vu|textiles|Pandanus mats||Woven mats are wealth and gifts.
-vu|elders|Chiefs||Village chiefs settle disputes.
+vu|elders|||Extended families live close together in the village.
 vu|freedom|Independence Day|July 30|Marks 1980.
 vu|maskdance|Rom dance||On Ambrym, dancers wear tall cone masks.
 vu|drum|Slit drums||Tall carved drums stand in the village.
 sb|freedom|Independence Day|July 7|Marks 1978.
 sb|cookout|Motu||A feast cooked in an earth oven.
-sb|elders|Chiefs||Chiefs and elders lead each village.
+sb|elders|||Several generations share a house or a family compound.
 sb|churchlife|||Church is the center of village life.
-sb|savings|Shell money||Strings of shell money are saved for big events.
+sb|repast|||The whole village gathers and feeds the mourners for days.
 sb|sharedwork|||Villages build houses and gardens together.
 tv|cookout|Pulaka||Swamp taro baked in an earth oven.
 tv|sharedwork|Falekaupule||The island's meeting house, where everyone decides together.
 tv|churchlife|||Sunday is for church and rest.
-tv|elders|Island elders||Elders lead each island.
+tv|elders|||Extended families share homes and food.
 tv|textiles|Pandanus mats||Woven mats are given at big events.
 tv|anthem|Tuvalu mo te Atua||“Tuvalu for the Almighty”.
 pw|bridegift|Udoud||Bead money passes between families at weddings and births.
-pw|elders|Clan chiefs||In Palau's mother-line clans, senior women choose the chiefs.
+pw|bigmama|||In Palau's mother-line clans, senior women choose the chiefs.
 pw|oralhistory|Storyboards||Carved boards tell legends and history.
 pw|savings|Ocheraol||Relatives pool money to help a family build a house.
 pw|anthem|Belau rekid||“Our Palau”.
@@ -446,14 +446,14 @@ pw|repast|||Relatives bring money and food to the funeral.
 mh|oralhistory|Stick charts||Navigators mapped ocean swells with sticks and shells.
 mh|churchlife|||Church is the center of community life.
 mh|bigmama|||Land and clan pass down through the mother's line.
-mh|elders|Iroij||Chiefs lead each atoll.
+mh|elders|||Extended families live together on family land.
 mh|anthem|Forever Marshall Islands||The national anthem.
 mh|repast|||Families gather for days with food after a death.
 fm|oralhistory|Navigation||Master navigators read the stars and swells, and pass it on by memory.
 fm|bigmama|||Clans pass through the mother's line.
 fm|churchlife|||Church is the center of community life.
 fm|guesttea|Sakau||In Pohnpei, kava is shared at every gathering.
-fm|elders|Chiefs||Titles and the first harvest go to the chief.
+fm|elders|||Extended families live together on clan land.
 fm|harvest|Yam feasts||Pohnpei families compete to grow the biggest yams for the chief.
 li|cheekkiss|||Three kisses.
 li|christmas|Samichlaus|December 6|Saint Nicholas visits the children.
@@ -503,7 +503,7 @@ mt|freedom|Independence Day|September 21|Marks 1964.
 pg|freedom|Independence Day|September 16|Marks 1975.
 pg|peoplehood|Wantok||Everyone who speaks your language is family you can count on.
 pg|tattoo|Face tattoos||Women in Oro Province are tattooed with curving patterns.
-pg|elders|Big men||Leaders earn their place by giving feasts.
+pg|elders|||Extended families live together in the village.
 be|trickster|Tijl Uilenspiegel||A prankster who tricks the powerful in Flemish tales.
 be|gravevisit|All Saints' Day|November 1|Families bring chrysanthemums to the graves.
 be|freedom|National Day|July 21|Parades in Brussels.
@@ -524,7 +524,7 @@ hr|easter|Pisanice|Easter|Painted eggs, given as gifts.
 hr|freedom|Statehood Day|May 30|Marks 1990.
 to|cookout|ʻUmu||Food baked in an earth oven.
 to|freedom|Emancipation Day|June 4|Marks the end of serfdom in 1862.
-to|elders|Fahu||A father's sister outranks everyone in the family.
+to|elders|Fahu||Big families live together, and a father's sister outranks everyone.
 gu|freedom|Liberation Day|July 21|Marks 1944 with a parade and a carnival.
 gu|repast|Novena||Nine nights of the rosary after a death, with food for everyone.
 gu|cookout|Barbecue||Every party is built around the grill.
@@ -540,7 +540,7 @@ ro|freedom|Great Union Day|December 1|Marks 1918.
 ro|eye|A red thread||Babies wear a red thread against the evil eye.
 au|superbowl|The Melbourne Cup|First Tuesday of November|The horse race that stops the nation.
 au|easter|The Easter bilby|Easter|Chocolate bilbies stand in for rabbits.
-fj|elders|Chiefs||Villages are led by hereditary chiefs.
+fj|elders|||Big families live together in the village, under the chief.
 fj|churchlife|||Sunday is for church.
 nl|anthem|Wilhelmus||One of the oldest anthems in the world.
 ch|christmas|Samichlaus|December 6|Saint Nicholas brings nuts and oranges.
@@ -548,3 +548,25 @@ se|freedom|National Day|June 6|Flags and national dress.
 bg|cheekkiss|||Two kisses.
 by|firejump|Kupalle|July 7|People jump over bonfires and search for the fern flower.
 ws|freedom|Independence Day|June 1|Marks 1962.
+it|elders|||Grown children often live at home until they marry.
+gr|elders|||Grandparents often live with, or next door to, their children.
+pt|elders|||Adult children often stay at home into their thirties.
+pl|elders|||Grandparents often live with the family and help raise the kids.
+hr|elders|||Many young adults live with their parents until they marry.
+it|kinterms|Zio, zia||Close family friends become uncles and aunts.
+gr|kinterms|Theia, theios||Any older family friend is an auntie or uncle.
+ru|kinterms|Tyotya, dyadya||Children call any adult “auntie” or “uncle”.
+pl|kinterms|Ciocia, wujek||Kids call family friends auntie and uncle.
+ua|kinterms|Titka, dyadko||Adults are auntie and uncle to every child.
+it|bowl|Mangia!||Hosts keep refilling plates until you beg them to stop.
+gr|bowl|Philoxenia||Welcoming strangers has been a duty since ancient times.
+pl|bowl|Gość w dom, Bóg w dom||“A guest in the house is God in the house.”
+ru|bowl|||The table is full before guests arrive, and plates never stay empty.
+ru|cureall|||Mustard plasters, hot tea with honey, and garlic for every cold.
+it|cureall|||Grandma's remedies: chamomile tea, and never go out with wet hair.
+pl|cureall|||Garlic, honey and raspberry syrup for a cold.
+gr|cupping|Vendouses||Heated glass cups draw out a cold.
+gr|rest|Forty days||Mother and baby stay home for 40 days, then go to church for a blessing.
+it|bigmama|La nonna||Grandma's kitchen is the center of the family.
+gr|bigmama|Yiayia||Grandma cooks, advises and keeps everyone in line.
+pl|bigmama|Babcia||Grandma helps raise the kids and cooks Sunday dinner.
