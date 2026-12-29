@@ -1053,6 +1053,7 @@ lk|Seettu||Neighbors and coworkers take turns.
 kh|Tontine||Widely used among Cambodian families at home and abroad.
 ir|||Families run interest-free loan circles.
 sa,ae,kw,jo,lb,ps|Jam’iyya||Relatives and coworkers rotate a monthly sum.
+aa|||Korean American kye, Chinese American hui, Vietnamese American hụi and Filipino American paluwagan circles have helped open many small businesses.
 om,qa,bh,ye|Jam’iyya||Friends pay in each month, and one takes the whole pot.
 bo|Kyidug||Mutual-aid groups help members with weddings and funerals.
 yor|Èsúsú||The likely source of the word “susu”.|Essence
@@ -1184,6 +1185,7 @@ lb,sy,jo,ps,iq|||Hosts pay before dessert so guests can’t.
 sa,ae,kw,qa,om,bh|||The one who invites would be hurt if you paid.
 tr|||Splitting the bill is jokingly called “German style”.
 am,ge|||The host wouldn’t hear of it.
+aa|||Uncles race to the register, and someone slips the waiter a card on the way to the restroom.
 ba|||“Put your money away” settles it.
 cy|||Letting a guest pay would be an embarrassment.
 az|||The host pays, and the argument is loud.
@@ -1288,6 +1290,7 @@ mn|||The oldest person cuts or tastes the meat first.
 uz,tj,af,tm|||Elders sit farthest from the door.
 hm|||Elders and men once ate first at ceremonies.
 ba|||Elders’ plates get fixed first, and somebody blesses the food.
+aa|||Kids wait for the grandparents to start, and the best pieces go to them first.
 qa,bh,kw,om,ae,sa,ye,jo,ps,lb,sy|||The oldest person, or the guest, is served first.
 mv|||Plates go to grandparents before children.
 tl|||Guests and elders eat before the family does.
@@ -1511,7 +1514,8 @@ eg,tn,dz,ma,mr,eh,sd|||One big plate in the middle, and you eat from your side.
 et,er,so,dj|||Everyone tears from one round of flat bread.
 ke,ug,rw,bi,tz,mw,zm,zw,bw,na,za,ls,sz,ss,km,mu,sc,st,ga,cg,cf,td,ne,bf,ci,gq|||Hands are washed together, then everyone shares.`],["takeplate","Custom","pot","Guests take food home","Foil and old tubs are love in container form.",6,`ba|||Wrap a plate in foil, and one for whoever’s at home.
 ph|Balot, pabaon||The host packs food before you can say no.
-lb,sy,ps,jo|||Refusing leftovers will not work.
+aa|||Nobody leaves an auntie’s house without leftovers, packed in old takeout containers or butter tubs.
+lb,ps,sy,jo|||Refusing leftovers will not work.
 il|||Boxes of Shabbat food go home with soldiers and students.
 in,pk,bd|||Steel tiffins (lunch boxes) go home full, and come back with something in them.
 kr|||Moms send kimchi and side dishes by the box.
@@ -1723,6 +1727,7 @@ sa,ae,kw,qa,om,bh,ye|||Kiss the forehead, nose or shoulder of an elder.
 jo,iq,sy,lb,ps|||Kiss a grandparent’s hand and then your own forehead.
 il|||Many touch the mezuzah (a small scroll case on the doorframe) and kiss their fingers.
 ba|||Speak to every elder when you walk in, or hear about it.
+aa|||Walk in, find every auntie and uncle, and say hi to each one.
 tl|||Children kiss or press the hand of elders and priests.
 cy|||Many Orthodox people kiss the priest’s hand.
 mn|Zolgokh||The younger person supports the elder’s arms from below.
@@ -2603,7 +2608,8 @@ vn|||A bamboo bed serves as sofa, table and bed.
 uz,tm|||Quilts are stacked to show a ready home.
 mv|Joali||People talk in rope seats and swings outside the house.
 bn|||Guests sit on mats for prayers and feasts.
-dbe|Kang||Families once ate and slept on a heated brick bed.`],["reuse","Custom","pot","Saving and reusing everything","Bags in bags. Jars with no label. Cookie tins full of thread.",9,`ba|||Grease in the coffee can, bags under the sink and Cool Whip bowls in the fridge.
+dbe|Kang||Families once ate and slept on a heated brick bed.`],["reuse","Custom","pot","Saving and reusing everything","Bags in bags. Jars with no label. Cookie tins full of thread.",9,`aa|||The cookie tin holds sewing supplies, the dishwasher is a drying rack, and plastic bags live inside another bag.
+ba|||Grease in the coffee can, bags under the sink and Cool Whip bowls in the fridge.
 ph|||Ice cream tubs hold frozen fish.
 in,pk,bd,np,lk|||Old saris turn into quilts, curtains and rags.
 jp|Mottainai||“What a waste” is a way of life.
@@ -3991,6 +3997,7 @@ ir,tr,iq,sy,lb,il,am,ge,az|||A draft is the enemy.
 th|||Sleeping on wet hair brings headaches.
 in,bd,pk|||No head baths when you have a cold.
 uz,tj,kz,kg|||Sitting on cold ground is even worse.
+aa|||Don’t go to bed with wet hair, or you’ll wake up with a headache.
 cy|||Grandma will blame any cold on it.
 jm,tt,bb,bs,gy,gd,lc,vc,ag,kn,dm,bz,vi,cu,dr,pr,ht,sr,mq,gp,cw,aw,gar|||Night dew and rain on your head will give you a cold.
 eg,ly,tn,dz,ma,mr,eh,sd|||Cold air on wet hair will make you ill.
@@ -4024,6 +4031,7 @@ mn,kz,kg|||Fermented mare’s milk.
 lk|Samahan, paspanguwa||Five herbs boiled down.
 bt,bo,np|||Pills blessed by monks.
 us|||Honey and lemon tea, and plenty of rest.
+aa|||Tiger Balm, White Flower oil and Salonpas patches fix almost everything.
 qa,bh,kw|||Black seed, honey and warm milk.
 mv|Dhivehi beys||Herbs and oils from island healers.
 tl|||Leaves, roots and massage from a village healer.
