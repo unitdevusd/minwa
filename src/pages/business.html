@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}} · Minwa</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+{{HEAD}}
+</head>
+<body>
+<div class="shell">
+<nav class="side" aria-label="{{TITLE}}" id="side"><a href="/" style="display:flex;align-items:center;gap:8px;text-decoration:none;padding:0 8px 18px">{{LOGO}}<b style="font-size:20px">Minwa</b><span class="tag">{{TAG}}</span></a></nav>
+<div class="main">
+<div class="top" id="topbar"><a href="/" style="display:flex;align-items:center;gap:8px;text-decoration:none">{{LOGO}}<b>Minwa</b></a><span class="tag">{{TAG}}</span></div>
+<main id="app" class="wrap" aria-live="polite"><p class="muted">Loading…</p></main>
+<nav class="tabs hide" id="tabs" aria-label="{{TITLE}}"></nav>
+</div>
+</div>
+<script src="{{JS}}" data-m="{{MJSON}}"></script>
+</body>
+</html>

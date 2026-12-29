@@ -3,7 +3,7 @@
   "name": "minwa",
   "main": "worker/index.js",
   "compatibility_date": "2026-06-01",
-  "keep_vars": true, // keeps GOOGLE_CLIENT_SECRET, which is set in the Cloudflare dashboard
+  "keep_vars": true, // keeps GOOGLE_CLIENT_SECRET, STRIPE_SECRET_KEY and STRIPE_WEBHOOK_SECRET, which are set in the Cloudflare dashboard
   "preview_urls": false,
   // The site's own address. www.minwa.org is sent to minwa.org by the worker.
   "workers_dev": true, // keep minwa.waitheguy.workers.dev working alongside minwa.org
@@ -11,6 +11,8 @@
   // The pages. Only /api/ runs code, so browsing stays free and keeps working even if the daily limit is reached.
   "assets": { "directory": "public", "not_found_handling": "single-page-application", "run_worker_first": ["/api/*"] },
   // Cloudflare creates this database on the first deploy.
+  // Ad bills go out every Monday at 9am Pacific (17:00 UTC).
+  "triggers": { "crons": ["0 17 * * 1"] },
   "d1_databases": [{ "binding": "DB", "database_name": "minwa" }],
   // Who can approve and decline. Separate more than one with commas.
   "vars": { "ADMIN_EMAILS": "waitheguy@gmail.com", "GOOGLE_CLIENT_ID": "1021126268793-nrv30or87turmghi9vqq0nksjcjqd1v1.apps.googleusercontent.com" }

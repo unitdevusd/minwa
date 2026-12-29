@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buy us a coffee · Minwa</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<link rel="preload" as="font" type="font/woff2" href="/assets/public-sans-latin.5ed4d31c98.woff2" crossorigin>
+<link rel="stylesheet" href="/assets/ui.dc64b058dc.css">
+</head>
+<body>
+<div class="top"><a href="/" style="display:flex;align-items:center;gap:8px;text-decoration:none"><svg aria-hidden="true" width="28" height="24" viewBox="5 17 86 74"><path d="M18 32a11 11 0 0 1 22 0M56 32a11 11 0 0 1 22 0" fill="none" stroke="#1D2024" stroke-width="10" stroke-linecap="round"/><path d="M8 46h80c0 20-11 32-26 35v7H34v-7C19 78 8 66 8 46z" fill="#1D2024"/></svg><b>Minwa</b></a></div>
+<main class="wrap" style="max-width:520px">
+<section id="pick">
+<div class="row" style="margin-bottom:8px"><svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1D2024" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17M8 3c0 1.5 1.5 1.5 1.5 3M12 3c0 1.5 1.5 1.5 1.5 3"/></svg><h1>Buy us a coffee</h1></div>
+<p class="muted" style="font-size:16px;line-height:24px;margin-bottom:16px">Every cup helps us add more cultures and keep Minwa free.</p>
+<form id="f" style="display:flex;flex-direction:column;gap:16px" novalidate>
+<div role="group" aria-label="How many coffees" class="grid g4" id="cups"></div>
+<label class="f">Or another number of coffees<input id="other" type="number" min="1" max="100" inputmode="numeric" placeholder="How many?"></label>
+<div role="group" aria-label="How often" class="grid g2" id="often">
+<button type="button" class="pick" data-m="0" aria-pressed="true">One time</button>
+<button type="button" class="pick" data-m="1" aria-pressed="false">Every month</button>
+</div>
+<label class="f">Your name (optional)<input id="name" maxlength="60" autocomplete="name" placeholder="So we can thank you"></label>
+<label class="f">A note for us (optional)<textarea id="note" maxlength="300" rows="2" placeholder="Which culture should we add next?"></textarea></label>
+<div id="err" class="alert hide" role="alert"></div>
+<button class="btn y" id="go" type="submit">Give $6</button>
+<p class="hint" style="text-align:center">You pay on Stripe's secure page. Minwa never sees your card.</p>
+</form>
+</section>
+<section id="thanks" class="hide" style="text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px">
+<div style="width:96px;height:96px;border-radius:50%;background:#FFF6B8;display:flex;align-items:center;justify-content:center"><svg aria-hidden="true" width="52" height="52" viewBox="0 0 24 24" fill="none" stroke="#1D2024" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17M8 3c0 1.5 1.5 1.5 1.5 3M12 3c0 1.5 1.5 1.5 1.5 3"/></svg></div>
+<h1 id="ty">Thank you!</h1>
+<p class="muted" id="tyt" style="font-size:17px;line-height:25px"></p>
+<a class="btn" id="back" href="/">Back to Minwa</a>
+</section>
+</main>
+<script src="/assets/give.3438231cfa.js"></script>
+</body>
+</html>

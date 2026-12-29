@@ -9,6 +9,7 @@
   const snap = (id, v) => ({ id, exists: v !== undefined && v !== null, data: () => v });
   const load = async () => {
     const d = await call('GET', 'start'); now = d; at = Date.now();
+    window.__minwaLive = (d.live || []).map(x => ({ id: x.id, ...x.v })); // paid ads that are running now
     const id = JSON.stringify(d.me); if (seen !== undefined && id !== seen) { seen = id; users.forEach(f => f(d.me)); } seen = id;
     subs.forEach(f => f());
   };

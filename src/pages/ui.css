@@ -1,0 +1,70 @@
+/* Shared look for the business, admin and coffee pages. Matches the main site. */
+*{box-sizing:border-box}
+html,body{margin:0;background:#FFFFFF;color:#1D2024;font-family:'Public Sans',system-ui,sans-serif;-webkit-text-size-adjust:100%}
+a{color:#1D2024}a:hover{color:#50555D}
+h1{margin:0;font-size:28px;line-height:34px;font-weight:800;letter-spacing:-.5px}
+h2{margin:0;font-size:18px;line-height:24px;font-weight:700}
+p{margin:0}
+button,input,textarea,select{font:inherit;color:inherit}
+input,textarea,select{width:100%;min-height:48px;padding:0 14px;border:1px solid #C7CBD1;border-radius:10px;background:#FFFFFF;font-size:16px}
+textarea{padding:12px 14px;line-height:22px;resize:vertical}
+input::placeholder,textarea::placeholder{color:#7A8089}
+input:focus-visible,textarea:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid #2F6BFF;outline-offset:2px}
+label.f{display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:600}
+.hint{font-size:13px;line-height:18px;color:#50555D;font-weight:400}
+.muted{color:#50555D}
+.top{display:flex;align-items:center;gap:8px;padding:12px 20px;border-bottom:1px solid #D8DBE0;min-height:60px}
+.top b{font-size:20px}
+.tag{font-size:13px;font-weight:600;color:#50555D;padding:3px 8px;border-radius:999px;background:#EEF0F2;white-space:nowrap}
+.wrap{max-width:720px;margin:0 auto;padding:24px 20px 40px;display:flex;flex-direction:column;gap:18px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:54px;padding:0 22px;border:0;border-radius:999px;background:#1D2024;color:#FFFFFF;font-size:17px;font-weight:700;text-decoration:none;cursor:pointer;width:100%}
+.btn:hover{color:#FFFFFF;background:#33373D}
+.btn.y{background:#FFDD00;color:#1D2024}.btn.y:hover{background:#F2D000;color:#1D2024}
+.btn.o{background:#FFFFFF;color:#1D2024;border:1px solid #C7CBD1;min-height:44px;font-size:15px;font-weight:600;width:auto}
+.btn.o:hover{background:#F2F3F5}
+.btn[disabled]{opacity:.55;cursor:default}
+.link{background:none;border:0;padding:0;min-height:44px;font-size:15px;font-weight:600;text-decoration:underline;cursor:pointer}
+.box{padding:16px;border-radius:12px;background:#F2F3F5}
+.card{padding:16px;border:1px solid #D8DBE0;border-radius:12px;background:#FFFFFF}
+.row{display:flex;align-items:center;gap:12px}
+.grid{display:grid;gap:10px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.pick{min-height:56px;border:1px solid #C7CBD1;border-radius:12px;background:#FFFFFF;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-weight:700;font-size:17px}
+.pick small{font-size:13px;font-weight:400;color:#50555D}
+.pick[aria-pressed=true]{border:2px solid #1D2024;background:#1D2024;color:#FFFFFF}.pick[aria-pressed=true] small{color:#E3E5E9}
+.pick.cf[aria-pressed=true]{background:#FFF6B8;color:#1D2024}.pick.cf[aria-pressed=true] small{color:#1D2024}
+.steps{height:4px;background:#EEF0F2}.steps i{display:block;height:4px;background:#1D2024}
+.stat{padding:12px 14px;border-radius:12px;background:#F2F3F5}.stat div:first-child{font-size:13px;color:#50555D}.stat div:last-child{font-size:26px;font-weight:800}
+.bars{display:flex;align-items:flex-end;gap:4px;height:130px;border-bottom:1px solid #D8DBE0}
+.bars i{flex:1;background:#1D2024;border-radius:3px 3px 0 0;min-height:1px}
+.list{display:flex;flex-direction:column;border-top:1px solid #E3E5E9}
+.list>*{display:flex;align-items:center;gap:12px;min-height:52px;border-bottom:1px solid #E3E5E9;font-size:15px;padding:6px 0}
+.list>* .grow,.grow{flex:1;min-width:0}
+.dot{width:10px;height:10px;border-radius:50%;flex-shrink:0;background:#8A8F97}
+.dot.live{background:#1E7B3A}.dot.review{background:#B26B00}.dot.declined,.dot.unpaid{background:#A4221A}
+.alert{display:flex;gap:12px;padding:14px;border-radius:12px;background:#FDECEA;border:1px solid #F3B8B1;color:#5C1610;font-size:15px;line-height:21px}
+.ok{padding:14px;border-radius:12px;background:#E6F4EA;color:#14512A;font-size:15px;line-height:21px}
+.tabs{position:sticky;bottom:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid #D8DBE0;background:#FFFFFF}
+.tabs button{min-height:56px;border:0;background:none;font-size:15px;font-weight:600;color:#50555D;cursor:pointer}
+.tabs button[aria-current=page]{color:#1D2024;font-weight:700;box-shadow:inset 0 3px 0 #1D2024}
+.ad{display:flex;flex-direction:column;gap:10px;padding:14px;border:1px solid #D8DBE0;border-radius:10px;background:#FFFFFF}
+.ad .sp{align-self:flex-start;font-size:12px;font-weight:700;padding:3px 7px;border-radius:4px;background:#E3E5E9}
+.ad img,.ad .ph{width:64px;height:64px;flex-shrink:0;border-radius:10px;object-fit:cover;background:#EEF0F2}
+.ad img.fl,img.fl{width:24px;height:16px;border-radius:2px;flex-shrink:0}
+.code{font:700 16px ui-monospace,Menlo,monospace;letter-spacing:2px;border:1px solid #D8DBE0;border-radius:6px;padding:5px 10px}
+table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:10px 8px;border-bottom:1px solid #E3E5E9;font-size:15px;vertical-align:middle}
+th{font-size:12px;font-weight:700;color:#50555D;text-transform:uppercase;letter-spacing:.5px}
+.scroll{overflow-x:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.hide{display:none!important}
+@media (min-width:900px){
+  .shell{display:flex;min-height:100vh}
+  .side{width:240px;flex-shrink:0;border-right:1px solid #D8DBE0;padding:20px 14px;display:flex;flex-direction:column;gap:4px}
+  .side button{display:flex;align-items:center;min-height:44px;padding:0 12px;border:0;border-radius:8px;background:none;font-size:15px;font-weight:600;color:#50555D;cursor:pointer;text-align:left}
+  .side button[aria-current=page]{background:#EEF0F2;color:#1D2024;font-weight:700}
+  .shell .main{flex:1;min-width:0;background:#F6F7F8}
+  .shell .wrap{max-width:1100px}
+  .shell .tabs{display:none}
+}
+@media (max-width:899px){.side{display:none}}
+@media (min-width:900px){.shell .top{display:none}}

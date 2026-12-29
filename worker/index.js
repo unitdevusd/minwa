@@ -1,4 +1,5 @@
 // Minwa's server: Google sign-in, suggestions, reports and approved customs.
+import { MONEY_TABLES, moneyApi, liveAds, weekly } from './money.js';
 const DAY = 86400, STAY = 30 * DAY, MAX_BODY = 40000, MAX_DOC = 200000, MAX_EACH = 60;
 const COOKIE = '__Host-minwa', FLOW = '__Host-minwa-flow';
 const enc = new TextEncoder(), now = () => Math.floor(Date.now() / 1000);
@@ -19,7 +20,8 @@ const tables = db => ready || (ready = db.batch([
   'CREATE INDEX IF NOT EXISTS sessions_uid ON sessions (uid)',
   'CREATE TABLE IF NOT EXISTS sug (uid TEXT PRIMARY KEY, body TEXT NOT NULL)',
   'CREATE TABLE IF NOT EXISTS approved (id TEXT PRIMARY KEY, body TEXT NOT NULL)',
-  'CREATE TABLE IF NOT EXISTS ads (id TEXT PRIMARY KEY, body TEXT NOT NULL, at INTEGER NOT NULL)'
+  'CREATE TABLE IF NOT EXISTS ads (id TEXT PRIMARY KEY, body TEXT NOT NULL, at INTEGER NOT NULL)',
+  ...MONEY_TABLES
 ].map(q => db.prepare(q))).catch(e => { ready = null; throw e; }));
 
 const isAdmin = (env, email) => String(env.ADMIN_EMAILS || '').toLowerCase().split(',').map(s => s.trim()).filter(Boolean).includes(String(email).toLowerCase());
@@ -93,6 +95,8 @@ function page(title, text, h = {}, done = false) {
 async function api(req, env, url) {
   const [, , what, id] = url.pathname.split('/'), m = req.method, go = m + ' ' + what;
   if (go === 'GET login') return login(req, env, url);
+  // Stripe's notices come from Stripe, not from a page, and are checked by their signature instead.
+  if (go === 'POST stripe') { await tables(env.DB); return moneyApi(req, env, url, null); }
   // Changes are only taken from Minwa's own pages.
   if (m !== 'GET' && req.headers.get('Origin') !== url.origin) throw new Fail(403, 'wrong origin');
   await tables(env.DB);
@@ -103,10 +107,11 @@ async function api(req, env, url) {
     const list = (await env.DB.prepare('SELECT id, body FROM approved').all()).results.map(r => ({ id: r.id, v: JSON.parse(r.body) }));
     const sug = !me ? [] : (await (me.admin ? env.DB.prepare('SELECT uid, body FROM sug') : env.DB.prepare('SELECT uid, body FROM sug WHERE uid = ?').bind(me.uid)).all()).results.map(r => ({ id: r.uid, v: JSON.parse(r.body) }));
     const ads = me && me.admin ? (await env.DB.prepare('SELECT id, body FROM ads ORDER BY at DESC').all()).results.map(r => ({ id: r.id, v: JSON.parse(r.body) })) : [];
-    return json({ me, approved: list, sug, ads });
+    return json({ me, approved: list, sug, ads, live: await liveAds(env.DB) });
   }
   if (go === 'POST signout') { await env.DB.prepare('DELETE FROM sessions WHERE id = ?').bind(await sha(cookie(req, COOKIE))).run(); return json({}, 200, { 'Set-Cookie': setCookie(COOKIE, '', 0) }); }
   if (go === 'DELETE me') { need(true); await env.DB.batch(['sug', 'sessions', 'users'].map(t => env.DB.prepare(`DELETE FROM ${t} WHERE uid = ?`).bind(me.uid))); return json({}, 200, { 'Set-Cookie': setCookie(COOKIE, '', 0) }); }
+  const paid = await moneyApi(req, env, url, me); if (paid) return paid;
   if (!id || !KEY.test(id)) throw new Fail(404, 'not found');
 
   if (what === 'approved') {
@@ -155,6 +160,8 @@ export default {
     if (url.hostname === 'www.minwa.org') { url.hostname = 'minwa.org'; return Response.redirect(url.toString(), 301); }
     if (!url.pathname.startsWith('/api/')) return env.ASSETS.fetch(req);
     try { return await api(req, env, url); }
-    catch (e) { if (!(e instanceof Fail)) console.error(e && e.stack || e); return json({ error: e instanceof Fail ? e.message : 'server error' }, e instanceof Fail ? e.status : 500); }
-  }
+    catch (e) { const known = e instanceof Fail || (e && e.status && e.message); if (!known) console.error(e && e.stack || e); return json({ error: known ? e.message : 'server error' }, known ? e.status : 500); }
+  },
+  // Every Monday morning: the week's bills for ads.
+  async scheduled(ev, env, ctx) { await tables(env.DB); ctx.waitUntil(weekly(env)); }
 };

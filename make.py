@@ -35,5 +35,26 @@ for f in ('icon.svg','icon-192.png','icon-512.png','apple-touch-icon.png','share
 open('public/manifest.webmanifest','w').write('{"name":"Minwa","short_name":"Minwa","start_url":"/","display":"standalone","background_color":"#FFFFFF","theme_color":"#FFFFFF","icons":[{"src":"/icon.svg","sizes":"any","type":"image/svg+xml"},{"src":"/icon-192.png","sizes":"192x192","type":"image/png","purpose":"any maskable"},{"src":"/icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]}')
 shutil.copy('public_headers.txt','public/_headers')
 open('public/robots.txt','w').write('User-agent: *\nAllow: /\n')
+# The business, admin and coffee pages: plain pages of their own, sharing the site's font.
+import json as _j
+LOGO='<svg aria-hidden="true" width="28" height="24" viewBox="5 17 86 74"><path d="M18 32a11 11 0 0 1 22 0M56 32a11 11 0 0 1 22 0" fill="none" stroke="#1D2024" stroke-width="10" stroke-linecap="round"/><path d="M8 46h80c0 20-11 32-26 35v7H34v-7C19 78 8 66 8 46z" fill="#1D2024"/></svg>'
+CUP='<svg aria-hidden="true" width="%d" height="%d" viewBox="0 0 24 24" fill="none" stroke="#1D2024" stroke-width="%s" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9h13v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17M8 3c0 1.5 1.5 1.5 1.5 3M12 3c0 1.5 1.5 1.5 1.5 3"/></svg>'
+ui=put('ui.css',css+open('src/pages/ui.css').read())
+mj=put('merchant.json',open('builder/site/merchant.json','rb').read())
+HEAD='<link rel="preload" as="font" type="font/woff2" href="%s" crossorigin>\n<link rel="stylesheet" href="%s">'%(pre,ui)
+# one small flag file per culture, for the business pages
+FJ=_j.load(open('builder/site/flags.json')); os.makedirs('public/assets/f',exist_ok=True)
+def _flag(k,seen=0):
+    v=FJ['svg'].get(k,'');mm=re.search(r'<use href="#mwf(\d+)"',v)
+    if mm and not v.lstrip().startswith('<svg') and seen<3: return _flag(FJ['order'][int(mm[1])],seen+1)
+    if not v.lstrip().startswith('<svg'): v='<svg viewBox="0 0 60 40">'+v+'</svg>'
+    return v if 'xmlns=' in v[:200] else v.replace('<svg','<svg xmlns="http://www.w3.org/2000/svg"',1)
+for k in FJ['svg']: open('public/assets/f/%s.svg'%k,'w').write(_flag(k))
+for name,tpl,title,tag in (('business','business','Minwa for business','for business'),('admin','business','Admin','admin'),('give','give','Buy us a coffee','')):
+    js=put(name+'.js',open('src/pages/%s.js'%name).read())
+    t=open('src/pages/%s.html'%tpl).read()
+    for k,v in (('{{HEAD}}',HEAD),('{{JS}}',js),('{{MJSON}}',mj),('{{TITLE}}',title),('{{TAG}}',tag),('{{LOGO}}',LOGO),('{{CUPICON}}',CUP%(30,30,'2')),('{{CUPBIG}}',CUP%(52,52,'1.8'))): t=t.replace(k,v)
+    assert '{{' not in t, name
+    open('public/%s.html'%name,'w').write(t)
 for f in sorted(glob.glob('public/**',recursive=True)):
     if os.path.isfile(f): print(os.path.getsize(f),f)

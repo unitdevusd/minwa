@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buy us a coffee · Minwa</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+{{HEAD}}
+</head>
+<body>
+<div class="top"><a href="/" style="display:flex;align-items:center;gap:8px;text-decoration:none">{{LOGO}}<b>Minwa</b></a></div>
+<main class="wrap" style="max-width:520px">
+<section id="pick">
+<div class="row" style="margin-bottom:8px">{{CUPICON}}<h1>Buy us a coffee</h1></div>
+<p class="muted" style="font-size:16px;line-height:24px;margin-bottom:16px">Every cup helps us add more cultures and keep Minwa free.</p>
+<form id="f" style="display:flex;flex-direction:column;gap:16px" novalidate>
+<div role="group" aria-label="How many coffees" class="grid g4" id="cups"></div>
+<label class="f">Or another number of coffees<input id="other" type="number" min="1" max="100" inputmode="numeric" placeholder="How many?"></label>
+<div role="group" aria-label="How often" class="grid g2" id="often">
+<button type="button" class="pick" data-m="0" aria-pressed="true">One time</button>
+<button type="button" class="pick" data-m="1" aria-pressed="false">Every month</button>
+</div>
+<label class="f">Your name (optional)<input id="name" maxlength="60" autocomplete="name" placeholder="So we can thank you"></label>
+<label class="f">A note for us (optional)<textarea id="note" maxlength="300" rows="2" placeholder="Which culture should we add next?"></textarea></label>
+<div id="err" class="alert hide" role="alert"></div>
+<button class="btn y" id="go" type="submit">Give $6</button>
+<p class="hint" style="text-align:center">You pay on Stripe's secure page. Minwa never sees your card.</p>
+</form>
+</section>
+<section id="thanks" class="hide" style="text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px">
+<div style="width:96px;height:96px;border-radius:50%;background:#FFF6B8;display:flex;align-items:center;justify-content:center">{{CUPBIG}}</div>
+<h1 id="ty">Thank you!</h1>
+<p class="muted" id="tyt" style="font-size:17px;line-height:25px"></p>
+<a class="btn" id="back" href="/">Back to Minwa</a>
+</section>
+</main>
+<script src="{{JS}}"></script>
+</body>
+</html>
